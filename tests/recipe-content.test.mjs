@@ -6,6 +6,7 @@ import {
   loadRecipeContents,
 } from "../scripts/recipe-content.mjs";
 import { root } from "../scripts/build.mjs";
+import { loadRecipeSources } from "../scripts/recipe-sources.mjs";
 
 test("提取介绍与原文难度，保留嵌套步骤，不混入未定义基准的热量", () => {
   const parsed = parseRecipeContent(`# 示例菜的做法
@@ -49,9 +50,7 @@ test("提取介绍与原文难度，保留嵌套步骤，不混入未定义基�
 });
 
 test("已配图菜谱均可从固定摘要原文读取，拒绝摘要不一致", async () => {
-  const source = JSON.parse(
-    await readFile(`${root}/catalog/howtocook.json`, "utf8"),
-  );
+  const source = await loadRecipeSources(root);
   const config = JSON.parse(
     await readFile(`${root}/catalog/illustrations.json`, "utf8"),
   );

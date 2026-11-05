@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "cdad7dc5f8949de7",
+  "version": "b33395d2b773e80c",
   "source": {
     "name": "Anduin2017/HowToCook",
     "commit": "0e106eea348c734fe1586f781202994439cf98a5",
@@ -9,13 +9,19 @@
     "license_url": "https://github.com/Anduin2017/HowToCook/blob/0e106eea348c734fe1586f781202994439cf98a5/LICENSE"
   },
   "image_usage": "菜品示意图，不是用户照片；配方、营养与过敏信息需单独核实。",
+  "additional_recipe_sources": [
+    {
+      "name": "Recipe Art Catalog 项目整理菜谱",
+      "license": "LICENSE"
+    }
+  ],
   "nutrition_catalog": {
     "schema_version": 1,
     "path": "nutrition/index.json",
-    "version": "0a3cd2881d3fc190",
+    "version": "37c7daa23891780c",
     "coverage": {
-      "total": 372,
-      "direct_reference": 7,
+      "total": 374,
+      "direct_reference": 9,
       "recipe_estimate": 365,
       "candidate_pending": 0,
       "missing_evidence": 0,
@@ -25,8 +31,8 @@
     },
     "lite": {
       "path": "nutrition/index-lite.json",
-      "bytes": 1034018,
-      "sha256": "dd7efd47853032c988dfb7d89a418170c28eed2ae24db93e83abce0728e73ade"
+      "bytes": 1037175,
+      "sha256": "d775de65bff3e95515cbbb65e00b6d58165c9bec66214d7fcfa99126e8adba4c"
     }
   },
   "reuse": {
@@ -46,8 +52,8 @@
     "third_party_notices_path": "THIRD_PARTY_NOTICES.md"
   },
   "coverage": {
-    "artworks": 371,
-    "recipes": 372,
+    "artworks": 373,
+    "recipes": 374,
     "pending": 0,
     "excluded_templates": 1
   },
@@ -83806,6 +83812,347 @@
           "sha256": "bac52f305adb63df69d87884bb6083b627972959682a110d650503bd62fa4652"
         }
       }
+    },
+    {
+      "key": "plain-oatmeal",
+      "name": "原味燕麦粥",
+      "aliases": [
+        "燕麦",
+        "燕麦粥",
+        "清水燕麦",
+        "水煮燕麦"
+      ],
+      "category": "breakfast",
+      "recipe_ids": [
+        "catalog-plain-oatmeal"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-plain-oatmeal",
+          "name": "原味燕麦粥",
+          "category": "breakfast",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-oatmeal.md",
+          "blob_sha": "5f85ebdb8f8c903577dd465c6675b8d790e44955",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "用普通原味燕麦片和清水煮成的早餐粥，软糯温热，保留燕麦片的颗粒感。本菜谱由 Recipe Art Catalog 项目整理，约 2 人份；从备料到出锅预计 10–15 分钟，具体按燕麦包装说明调整。",
+            "difficulty": "★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 普通原味燕麦片、清水。\n- 小锅、勺子、厨房秤。"
+              },
+              {
+                "heading": "计算",
+                "markdown": "- 干燕麦片 80g，选择无添加糖的普通压片燕麦，不使用燕麦麸或调味冲饮粉。\n- 清水 400g，可按浓稠度另加少量水。\n- 不加牛奶、糖、蜂蜜、盐、油或其他配料。"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 将清水倒入锅中煮开，加入燕麦片并搅匀。\n2. 转小火，按包装说明煮至麦片充分软化；普通快熟燕麦通常再煮约 5–8 分钟，期间搅拌防止粘底。\n3. 太稠时少量加水，继续煮匀；关火静置 1–2 分钟后盛入碗中。"
+              },
+              {
+                "heading": "附加内容",
+                "markdown": "- 本页营养采用 USDA「无盐清水煮熟燕麦」的每100g成品通用参考，按实际盛出的熟粥可食重量换算。\n- 干料和加水量不等于成品重量；实际浓稠度及蒸发量会改变每100g营养。此参考不适用于牛奶燕麦、加糖燕麦或燕麦麸。\n- 份量、时长和难度为项目整理的烹饪参考，非 HowToCook 原文。"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": null,
+        "scope": "无盐清水煮熟的普通燕麦粥，每100g熟可食部分；不含牛奶、糖、油或配料，浓稠度不同会改变营养。",
+        "per_100g": {
+          "energy_kcal": 71,
+          "protein_g": 2.54,
+          "carbohydrate_g": 12,
+          "fat_g": 1.52
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/173905/nutrients",
+          "version": "498553a9c15a175f",
+          "fdc_ids": [
+            173905
+          ]
+        },
+        "profile_id": "plain-oatmeal-usda-v1",
+        "recipe_id": "catalog-plain-oatmeal",
+        "review_status": "approved",
+        "method": "usda_direct",
+        "match": {
+          "food_identity": "regular_and_quick_oats_cooked_with_water_without_salt",
+          "state": "cooked",
+          "cooking_method": "cooked_with_water",
+          "edible_part": "cooked_oatmeal_without_additions",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "variant": "plain_water_cooked_oats",
+          "excludes": [
+            "牛奶、糖、油或额外配料",
+            "燕麦麸、调味即食燕麦、干料重量或不同浓稠度的精确配方"
+          ]
+        },
+        "data_version": "498553a9c15a175f",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/plain-oatmeal-usda-v1.59f60562bbea39a6.json",
+          "bytes": 6170,
+          "sha256": "59f60562bbea39a6030f4f860ca21ade35622a1c1d985331f595aff5e7c066b5"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "plain-oatmeal-usda-v1",
+          "recipe_id": "catalog-plain-oatmeal",
+          "recipe_blob_sha": "5f85ebdb8f8c903577dd465c6675b8d790e44955",
+          "version": "1",
+          "data_version": "498553a9c15a175f",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "usda_direct",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "无盐清水煮熟的普通燕麦粥，每100g熟可食部分；不含牛奶、糖、油或配料，浓稠度不同会改变营养。",
+          "match": {
+            "food_identity": "regular_and_quick_oats_cooked_with_water_without_salt",
+            "state": "cooked",
+            "cooking_method": "cooked_with_water",
+            "edible_part": "cooked_oatmeal_without_additions",
+            "oil_added": false,
+            "sugar_added": false,
+            "sauce_added": false,
+            "brand": null,
+            "variant": "plain_water_cooked_oats",
+            "excludes": [
+              "牛奶、糖、油或额外配料",
+              "燕麦麸、调味即食燕麦、干料重量或不同浓稠度的精确配方"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 71,
+            "protein_g": 2.54,
+            "carbohydrate_g": 12,
+            "fat_g": 1.52
+          },
+          "source": {
+            "name": "USDA FoodData Central",
+            "url": "https://fdc.nal.usda.gov/food-details/173905/nutrients",
+            "version": "498553a9c15a175f",
+            "fdc_ids": [
+              173905
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": false,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/plain-oatmeal-usda-v1.59f60562bbea39a6.json",
+            "bytes": 6170,
+            "sha256": "59f60562bbea39a6030f4f860ca21ade35622a1c1d985331f595aff5e7c066b5"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "Use case: stylized-concept. Asset type: one standalone Q-version food illustration for Recipe Art Catalog. Consistent style: bold crisp deep navy blue outlines, rounded appetizing chibi food forms, softly painted highlights and gentle shadows inside the food, clean saturated colors, white ceramic with a pale sky-blue rim. Three-quarter overhead view, centered complete dish, square composition, broad clear silhouette readable at 44px, modest transparent margins. Real transparent RGBA background, no background plane, no checkerboard drawn into image, no cast shadow outside the dish. No people, hands, face, letters, labels, watermark, utensils or extra objects. This is a single isolated illustration, not a collage or sprite sheet. Subject: 原味燕麦粥, plain unsweetened oatmeal cooked in water. One small round white ceramic bowl with pale-blue rim, filled with thick soft warm beige oatmeal with clearly recognizable plump rolled oat flakes and a gently textured porridge surface. Plain oats only: NO milk glass, no eggs, no fruit, no nuts, no green garnish, no honey. Food and bowl occupy about 82 percent of the canvas. Keep the entire bowl visible.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "Recipe Art Catalog：深蓝轮廓、圆润Q版食材、白色浅蓝边餐具、真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_BREAKFAST_20261104.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/plain-oatmeal.2e613071ae190424.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 19324,
+          "sha256": "2e613071ae19042457a31fcae659c11c1b2d6d41a79d6b74bc77df23b662a814"
+        },
+        "512": {
+          "path": "assets/food-artwork/plain-oatmeal.958caa5278eec29f.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 49540,
+          "sha256": "958caa5278eec29f3b9b2301430db584e1b00f160859ebf55fed8472385b5373"
+        }
+      }
+    },
+    {
+      "key": "fried-egg",
+      "name": "煎蛋",
+      "aliases": [
+        "煎鸡蛋",
+        "平底锅煎蛋",
+        "荷包蛋"
+      ],
+      "category": "breakfast",
+      "recipe_ids": [
+        "catalog-fried-egg"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-fried-egg",
+          "name": "煎蛋",
+          "category": "breakfast",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/fried-egg.md",
+          "blob_sha": "7947dbb20fe86d32b401dd9cf59ffac46e436184",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "小火煎制的全鸡蛋，蛋白凝固、边缘微焦，适合搭配早餐或主食。本菜谱由 Recipe Art Catalog 项目整理，约 2 人份；从备料到出锅预计 5–8 分钟。",
+            "difficulty": "★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 新鲜鸡蛋、普通食用油。\n- 不粘平底锅、锅盖、锅铲。"
+              },
+              {
+                "heading": "计算",
+                "markdown": "- 鸡蛋 2 个；鸡蛋大小不同，营养换算使用去壳煎熟后的实际可食重量。\n- 食用油约 5g，用于锅底薄薄涂油；这是下锅量，不代表最终全部吃下。\n- 默认不加盐、糖、酱油、椒盐或其他配料。"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 平底锅小火预热，均匀薄涂食用油。\n2. 将鸡蛋分别打入锅中，小火煎至蛋白基本凝固。\n3. 盖上锅盖继续加热，必要时轻轻翻面，煎至蛋白和蛋黄均凝固；根据锅具、火力和蛋的大小调整时间。\n4. 铲出装盘，不将锅中残油一并倒入餐盘。"
+              },
+              {
+                "heading": "附加内容",
+                "markdown": "- 本页营养采用 USDA「煎熟全鸡蛋」的每100g熟可食部分通用参考，该条目已经包含其参考烹调脂肪，不再额外叠加一份油的营养。\n- 它不是本配方 5g 下锅油的精确吸油计算；实际保留油量不同会改变营养。煎后去壳可食重量单独称量，不按每个鸡蛋固定50g推算。\n- 不适用于水煮蛋、深炸蛋、单独蛋白或蛋黄，以及额外加油酱的版本。\n- 份量、时长和难度为项目整理的烹饪参考，非 HowToCook 原文。"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": null,
+        "scope": "通用煎熟全鸡蛋，每100g去壳熟可食部分；已含来源烹调脂肪，不再另加油的营养，非固定5g下锅油的实测。",
+        "per_100g": {
+          "energy_kcal": 196,
+          "protein_g": 13.6,
+          "carbohydrate_g": 0.83,
+          "fat_g": 14.8
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/173423/nutrients",
+          "version": "99e017e84c514a9f",
+          "fdc_ids": [
+            173423
+          ]
+        },
+        "profile_id": "fried-egg-usda-v1",
+        "recipe_id": "catalog-fried-egg",
+        "review_status": "approved",
+        "method": "usda_direct",
+        "match": {
+          "food_identity": "chicken_egg_whole_fried",
+          "state": "cooked",
+          "cooking_method": "pan_fry",
+          "edible_part": "fried_whole_egg_without_shell_including_reference_cooking_fat",
+          "oil_added": true,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "variant": "generic_fried_whole_chicken_egg",
+          "excludes": [
+            "水煮蛋、深炸蛋、单独蛋白或蛋黄",
+            "额外油酱、鸭蛋或把带壳毛重当熟可食重量"
+          ]
+        },
+        "data_version": "99e017e84c514a9f",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/fried-egg-usda-v1.90de31d15d53d3d9.json",
+          "bytes": 5957,
+          "sha256": "90de31d15d53d3d99c6d2017835fb6572513f3b7646d69f653e58c7dfd6330eb"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "fried-egg-usda-v1",
+          "recipe_id": "catalog-fried-egg",
+          "recipe_blob_sha": "7947dbb20fe86d32b401dd9cf59ffac46e436184",
+          "version": "1",
+          "data_version": "99e017e84c514a9f",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "usda_direct",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "通用煎熟全鸡蛋，每100g去壳熟可食部分；已含来源烹调脂肪，不再另加油的营养，非固定5g下锅油的实测。",
+          "match": {
+            "food_identity": "chicken_egg_whole_fried",
+            "state": "cooked",
+            "cooking_method": "pan_fry",
+            "edible_part": "fried_whole_egg_without_shell_including_reference_cooking_fat",
+            "oil_added": true,
+            "sugar_added": false,
+            "sauce_added": false,
+            "brand": null,
+            "variant": "generic_fried_whole_chicken_egg",
+            "excludes": [
+              "水煮蛋、深炸蛋、单独蛋白或蛋黄",
+              "额外油酱、鸭蛋或把带壳毛重当熟可食重量"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 196,
+            "protein_g": 13.6,
+            "carbohydrate_g": 0.83,
+            "fat_g": 14.8
+          },
+          "source": {
+            "name": "USDA FoodData Central",
+            "url": "https://fdc.nal.usda.gov/food-details/173423/nutrients",
+            "version": "99e017e84c514a9f",
+            "fdc_ids": [
+              173423
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": false,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/fried-egg-usda-v1.90de31d15d53d3d9.json",
+            "bytes": 5957,
+            "sha256": "90de31d15d53d3d99c6d2017835fb6572513f3b7646d69f653e58c7dfd6330eb"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "Use case: stylized-concept. Asset type: one standalone Q-version food illustration for Recipe Art Catalog. Consistent style: bold crisp deep navy blue outlines, rounded appetizing chibi food forms, softly painted highlights and gentle shadows inside the food, clean saturated colors, white ceramic with a pale sky-blue rim. Three-quarter overhead view, centered complete dish, square composition, broad clear silhouette readable at 44px, modest transparent margins. Real transparent RGBA background, no background plane, no checkerboard drawn into image, no cast shadow outside the dish. No people, hands, face, letters, labels, watermark, utensils or extra objects. This is a single isolated illustration, not a collage or sprite sheet. Subject: 煎蛋, one freshly pan-fried chicken egg served on a small shallow round white ceramic plate with pale-blue rim. One round golden-yellow softly domed set yolk, opaque white gently irregular egg white with appetizing delicate golden crisp edge. The egg looks tender and fully set, no leaking raw egg. NO oatmeal, no toast, no vegetables, no bacon, no garnish, no frying pan. Egg and plate occupy about 82 percent of canvas. Keep the entire plate visible.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "Recipe Art Catalog：深蓝轮廓、圆润Q版食材、白色浅蓝边餐具、真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_BREAKFAST_20261104.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/fried-egg.e05b4bafd5657f8b.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17654,
+          "sha256": "e05b4bafd5657f8bca3c13ec89a39450c8d99811e383233c5555ce32b9f3c687"
+        },
+        "512": {
+          "path": "assets/food-artwork/fried-egg.6d3f07fb8c70bd61.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 45186,
+          "sha256": "6d3f07fb8c70bd61f6ca596fe78e660ff9fdb0b1b87efa4a70e17d8bb6ef96fe"
+        }
+      }
     }
   ],
   "recipes": [
@@ -86791,6 +87138,22 @@
       "category": "vegetable_dish",
       "source_url": "https://github.com/Anduin2017/HowToCook/blob/0e106eea348c734fe1586f781202994439cf98a5/dishes/vegetable_dish/%E9%B8%A1%E8%9B%8B%E8%8A%B1/%E9%B8%A1%E8%9B%8B%E8%8A%B1.md",
       "artwork_key": "dish-a1b5c702a812",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-plain-oatmeal",
+      "name": "原味燕麦粥",
+      "category": "breakfast",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-oatmeal.md",
+      "artwork_key": "plain-oatmeal",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-fried-egg",
+      "name": "煎蛋",
+      "category": "breakfast",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/fried-egg.md",
+      "artwork_key": "fried-egg",
       "status": "ready"
     }
   ]

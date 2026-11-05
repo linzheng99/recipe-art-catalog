@@ -1,0 +1,63 @@
+{
+  "schema_version": 1,
+  "batch_id": "project-breakfast-20261104",
+  "tool": "image_gen",
+  "style_reference": "Recipe Art Catalog：深蓝轮廓、圆润Q版食材、白色浅蓝边餐具、真实透明背景。",
+  "artworks": [
+    {
+      "key": "plain-oatmeal",
+      "name": "原味燕麦粥",
+      "recipe_id": "catalog-plain-oatmeal",
+      "prompt": "Use case: stylized-concept. Asset type: one standalone Q-version food illustration for Recipe Art Catalog. Consistent style: bold crisp deep navy blue outlines, rounded appetizing chibi food forms, softly painted highlights and gentle shadows inside the food, clean saturated colors, white ceramic with a pale sky-blue rim. Three-quarter overhead view, centered complete dish, square composition, broad clear silhouette readable at 44px, modest transparent margins. Real transparent RGBA background, no background plane, no checkerboard drawn into image, no cast shadow outside the dish. No people, hands, face, letters, labels, watermark, utensils or extra objects. This is a single isolated illustration, not a collage or sprite sheet. Subject: 原味燕麦粥, plain unsweetened oatmeal cooked in water. One small round white ceramic bowl with pale-blue rim, filled with thick soft warm beige oatmeal with clearly recognizable plump rolled oat flakes and a gently textured porridge surface. Plain oats only: NO milk glass, no eggs, no fruit, no nuts, no green garnish, no honey. Food and bowl occupy about 82 percent of the canvas. Keep the entire bowl visible.",
+      "original": "sources/artwork/originals/plain-oatmeal.png",
+      "status": "approved",
+      "review": "sources/artwork/reviews/e789efc783c5.json",
+      "aliases": [
+        "燕麦",
+        "燕麦粥",
+        "清水燕麦",
+        "水煮燕麦"
+      ],
+      "visual_review": {
+        "decision": "approved",
+        "reviewed_at": "2026-11-04",
+        "reviewer": "Codex visual inspection",
+        "checks": [
+          "已查看两张完整生成原稿",
+          "已查看252px和44px审核预览，燕麦与煎蛋轮廓清楚",
+          "白色浅蓝边餐具、深蓝轮廓与图鉴风格一致",
+          "脚本核对RGBA真实透明背景，非棋盘格底图",
+          "无文字水印、无多菜拼图、完整餐具未裁切"
+        ],
+        "original_sha256": "b68c8182b8b3982d82a378bd9c8887fd2d3255e02452f2c3251cfb93b02cd506"
+      }
+    },
+    {
+      "key": "fried-egg",
+      "name": "煎蛋",
+      "recipe_id": "catalog-fried-egg",
+      "prompt": "Use case: stylized-concept. Asset type: one standalone Q-version food illustration for Recipe Art Catalog. Consistent style: bold crisp deep navy blue outlines, rounded appetizing chibi food forms, softly painted highlights and gentle shadows inside the food, clean saturated colors, white ceramic with a pale sky-blue rim. Three-quarter overhead view, centered complete dish, square composition, broad clear silhouette readable at 44px, modest transparent margins. Real transparent RGBA background, no background plane, no checkerboard drawn into image, no cast shadow outside the dish. No people, hands, face, letters, labels, watermark, utensils or extra objects. This is a single isolated illustration, not a collage or sprite sheet. Subject: 煎蛋, one freshly pan-fried chicken egg served on a small shallow round white ceramic plate with pale-blue rim. One round golden-yellow softly domed set yolk, opaque white gently irregular egg white with appetizing delicate golden crisp edge. The egg looks tender and fully set, no leaking raw egg. NO oatmeal, no toast, no vegetables, no bacon, no garnish, no frying pan. Egg and plate occupy about 82 percent of canvas. Keep the entire plate visible.",
+      "original": "sources/artwork/originals/fried-egg.png",
+      "status": "approved",
+      "review": "sources/artwork/reviews/e789efc783c5.json",
+      "aliases": [
+        "煎鸡蛋",
+        "平底锅煎蛋",
+        "荷包蛋"
+      ],
+      "visual_review": {
+        "decision": "approved",
+        "reviewed_at": "2026-11-04",
+        "reviewer": "Codex visual inspection",
+        "checks": [
+          "已查看两张完整生成原稿",
+          "已查看252px和44px审核预览，燕麦与煎蛋轮廓清楚",
+          "白色浅蓝边餐具、深蓝轮廓与图鉴风格一致",
+          "脚本核对RGBA真实透明背景，非棋盘格底图",
+          "无文字水印、无多菜拼图、完整餐具未裁切"
+        ],
+        "original_sha256": "1a2a45a13522c5ac19e75713c739828e7f99c9098a4b296f576ee1767560f049"
+      }
+    }
+  ]
+}

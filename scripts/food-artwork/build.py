@@ -64,6 +64,9 @@ def cached_variants(previous, original_sha):
 
 def main():
     source = json.loads((CATALOG/'howtocook.json').read_text())
+    project = CATALOG / 'project-recipes.json'
+    if project.exists():
+        source['recipes'] += json.loads(project.read_text())['recipes']
     config = json.loads((CATALOG/'illustrations.json').read_text())
     recipes = {r['id']: r for r in source['recipes']}
     OUTPUT.mkdir(parents=True, exist_ok=True)

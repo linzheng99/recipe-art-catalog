@@ -8,6 +8,7 @@ import { loadRecipeContents } from "./recipe-content.mjs";
 import { createRuntimeCatalog } from "./runtime-catalog.mjs";
 import { loadNutritionCatalog } from "./nutrition-catalog.mjs";
 import { createNutritionLite } from "./nutrition-lite.mjs";
+import { loadRecipeSources } from "./recipe-sources.mjs";
 
 export const root = fileURLToPath(new URL("../", import.meta.url));
 const readJSON = async (filename) =>
@@ -102,12 +103,13 @@ export function assemble(
       recipe_ids: artwork.recipe_ids,
       illustration_only: true,
       reference_recipes: references.map(
-        ({ id, name, category, source_url, blob_sha }) => ({
+        ({ id, name, category, source_url, blob_sha, origin, version }) => ({
           id,
           name,
           category,
           url: source_url,
           blob_sha,
+          ...(origin === "project" ? { origin, version } : {}),
           details: recipeContents.get(id) ?? null,
         }),
       ),
@@ -129,6 +131,9 @@ export function assemble(
       license_url: source.license_url,
     },
     image_usage: "菜品示意图，不是用户照片；配方、营养与过敏信息需单独核实。",
+    ...(source.additional_sources
+      ? { additional_recipe_sources: source.additional_sources }
+      : {}),
     ...(nutritionCatalog
       ? {
           nutrition_catalog: {
@@ -189,14 +194,14 @@ export function assemble(
 
 export async function build({ check = false } = {}) {
   await writeFrontendNotices(root, { check });
-  const [source, config, variants, nutrition] = await Promise.all(
-    [
-      "catalog/howtocook.json",
+  const [source, config, variants, nutrition] = await Promise.all([
+    loadRecipeSources(root),
+    ...[
       "catalog/illustrations.json",
       "catalog/variants.json",
       "catalog/nutrition.json",
     ].map(readJSON),
-  );
+  ]);
   const prompts = await loadGenerationPrompts(root);
   const recipeContents = await loadRecipeContents(root, source, config);
   const nutritionCatalog = await loadNutritionCatalog(

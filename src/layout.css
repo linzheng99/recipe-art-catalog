@@ -401,6 +401,28 @@
     min-width: 0;
     font-size: 13px;
   }
+  .catalog-downloads {
+    display: grid;
+    gap: 18px;
+    margin-block: 24px 12px;
+  }
+  .catalog-download {
+    display: grid;
+    justify-items: start;
+    gap: 7px;
+  }
+  .catalog-download p {
+    color: var(--muted-foreground);
+    font-size: 12px;
+  }
+  .catalog-full-downloads {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 4px 12px;
+  }
+  .catalog-full-downloads a {
+    padding-inline: 0;
+  }
   .code-header {
     display: flex;
     align-items: center;

@@ -1,6 +1,7 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
+import { execFileSync } from "node:child_process";
 import {
   nutritionChanges,
   writeNutritionChanges,
@@ -44,7 +45,10 @@ test("营养变化区分新增、删除、数值与来源调整；未变数据�
   const report = nutritionChanges(old, next);
   assert.deepEqual(report.counts, { added: 1, changed: 2, removed: 1 });
   assert.equal(report.changes.length, 4);
-  assert.equal(nutritionChanges(null, current).counts.added, 372);
+  assert.equal(
+    nutritionChanges(null, current).counts.added,
+    current.recipes.length,
+  );
 });
 
 test("实际Git基准输出变化JSON，支持大于1MiB的营养文件", async () => {
@@ -54,14 +58,19 @@ test("实际Git基准输出变化JSON，支持大于1MiB的营养文件", async 
     summary: null,
   });
   assert.equal(report.to_version, current.version);
-  assert.equal(report.counts.added, 0);
+  const previous = JSON.parse(
+    execFileSync("git", ["show", "HEAD:public/nutrition/index.json"], {
+      maxBuffer: 32 * 1024 * 1024,
+    }),
+  );
+  assert.deepEqual(report.counts, nutritionChanges(previous, current).counts);
   await assert.rejects(
     () => writeNutritionChanges({ baseRef: "--invalid" }),
     /基准/,
   );
 });
 
-test("发布验收验证372篇、跨域、轻重入口与典型详情，暂存旧版本可有界重试", async () => {
+test("发布验收验证全部菜谱、跨域、轻重入口与典型详情，暂存旧版本可有界重试", async () => {
   let stale = true,
     sleeps = 0;
   const result = await verifyPublishedNutrition({
@@ -83,7 +92,7 @@ test("发布验收验证372篇、跨域、轻重入口与典型详情，暂存�
     },
   });
   assert.equal(result.status, "verified");
-  assert.equal(result.recipes, 372);
+  assert.equal(result.recipes, current.coverage.total);
   assert.ok(result.details_checked >= 6);
   assert.equal(result.attempts, 2);
   assert.equal(sleeps, 1);

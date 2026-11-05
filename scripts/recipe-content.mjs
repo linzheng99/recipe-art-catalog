@@ -76,14 +76,22 @@ export async function loadRecipeContents(root, source, config) {
     source.recipes
       .filter((recipe) => published.has(recipe.id))
       .map(async (recipe) => {
-        if (!/^howtocook-[a-f0-9]{12}$/.test(recipe.id))
+        const project = recipe.origin === "project";
+        if (
+          project
+            ? !/^catalog-[a-z0-9]+(?:-[a-z0-9]+)*$/.test(recipe.id) ||
+              !/^sources\/recipes\/[a-z0-9-]+\.md$/.test(recipe.path)
+            : !/^howtocook-[a-f0-9]{12}$/.test(recipe.id)
+        )
           throw new Error(`非法菜谱ID：${recipe.id}`);
         const data = await readFile(
-          path.join(
-            root,
-            "sources/references/howtocook-sources",
-            `${recipe.id}.md`,
-          ),
+          project
+            ? path.join(root, recipe.path)
+            : path.join(
+                root,
+                "sources/references/howtocook-sources",
+                `${recipe.id}.md`,
+              ),
         );
         const digest = createHash("sha1")
           .update(`blob ${data.length}\0`)

@@ -12,6 +12,8 @@
 
 ## 独立插画与项目代码
 
+原味燕麦粥、煎蛋为 Recipe Art Catalog 项目补充整理的菜谱，不属于 HowToCook 归档。来源清单保存在 `catalog/project-recipes.json`，正文位于 `sources/recipes/`，公开 JSON 标记 `origin=project` 并保留版本与正文摘要；上游固定提交及归档文字保持不变。
+
 Q 版插画由 AI 独立生成，以菜谱文字作为外观参考；插画不是 HowToCook 原照片，也不是用户实拍。
 
 任何人均可免费使用本项目的独立插画、新增代码、生成提示词和自行维护的目录内容，包括个人或商业用途，允许复制、修改和分发，无需另行申请。完整授权见仓库根目录 LICENSE，网站副本位于 `licenses/PROJECT-REUSE.txt`。此授权由本项目维护者提供；HowToCook 菜谱资料、第三方代码和字体继续遵循各自原有许可，使用时保留其要求的许可与版权声明。

@@ -9299,6 +9299,65 @@
         }
       },
       "original_sha256": "e6d60c59dc8b2ffbc3f275e49630865cc190cdca2c7ea3d6585360c2e941590c"
+    },
+    {
+      "key": "plain-oatmeal",
+      "name": "原味燕麦粥",
+      "aliases": [
+        "燕麦",
+        "燕麦粥",
+        "清水燕麦",
+        "水煮燕麦"
+      ],
+      "recipe_ids": [
+        "catalog-plain-oatmeal"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/plain-oatmeal.2e613071ae190424.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 19324,
+          "sha256": "2e613071ae19042457a31fcae659c11c1b2d6d41a79d6b74bc77df23b662a814"
+        },
+        "512": {
+          "path": "assets/food-artwork/plain-oatmeal.958caa5278eec29f.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 49540,
+          "sha256": "958caa5278eec29f3b9b2301430db584e1b00f160859ebf55fed8472385b5373"
+        }
+      },
+      "original_sha256": "b68c8182b8b3982d82a378bd9c8887fd2d3255e02452f2c3251cfb93b02cd506"
+    },
+    {
+      "key": "fried-egg",
+      "name": "煎蛋",
+      "aliases": [
+        "煎鸡蛋",
+        "平底锅煎蛋",
+        "荷包蛋"
+      ],
+      "recipe_ids": [
+        "catalog-fried-egg"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/fried-egg.e05b4bafd5657f8b.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17654,
+          "sha256": "e05b4bafd5657f8bca3c13ec89a39450c8d99811e383233c5555ce32b9f3c687"
+        },
+        "512": {
+          "path": "assets/food-artwork/fried-egg.6d3f07fb8c70bd61.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 45186,
+          "sha256": "6d3f07fb8c70bd61f6ca596fe78e660ff9fdb0b1b87efa4a70e17d8bb6ef96fe"
+        }
+      },
+      "original_sha256": "1a2a45a13522c5ac19e75713c739828e7f99c9098a4b296f576ee1767560f049"
     }
   ]
 }

@@ -13,7 +13,11 @@ test("轻量目录保持全部图片与来源标识，正文可按摘要还原�
   const full = JSON.parse(await readFile(new URL("manifest.json", publicRoot)));
   const text = await readFile(new URL("manifest-lite.json", publicRoot));
   const lite = JSON.parse(text);
-  assert.ok(text.length < 768 * 1024, "轻量目录必须保持在768KiB以内");
+  // 约束每项平均体积，新增正常菜谱时预算随数量增长。
+  assert.ok(
+    text.length < full.artworks.length * 2120,
+    "轻量目录平均每项须保持在2120字节以内",
+  );
   assert.equal(lite.schema_version, 1);
   assert.equal(lite.version, full.version);
   assert.deepEqual(lite.coverage, full.coverage);

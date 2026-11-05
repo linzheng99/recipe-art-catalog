@@ -109935,6 +109935,128 @@
           }
         ]
       }
+    },
+    {
+      "id": "plain-oatmeal-usda-v1",
+      "version": "1",
+      "recipe_id": "catalog-plain-oatmeal",
+      "recipe_blob_sha": "5f85ebdb8f8c903577dd465c6675b8d790e44955",
+      "method": "usda_direct",
+      "default_for_artwork": true,
+      "scope": "无盐清水煮熟的普通燕麦粥，每100g熟可食部分；不含牛奶、糖、油或配料，浓稠度不同会改变营养。",
+      "match": {
+        "food_identity": "regular_and_quick_oats_cooked_with_water_without_salt",
+        "state": "cooked",
+        "cooking_method": "cooked_with_water",
+        "edible_part": "cooked_oatmeal_without_additions",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "variant": "plain_water_cooked_oats",
+        "excludes": [
+          "牛奶、糖、油或额外配料",
+          "燕麦麸、调味即食燕麦、干料重量或不同浓稠度的精确配方"
+        ]
+      },
+      "assumptions": [
+        "采用现有USDA熟食通用参考，按实际成品可食克数换算。",
+        "烹饪时长、下锅重量和家庭人数不用于反推USDA成品含水量或出成率。"
+      ],
+      "uncertainty": [
+        "通用食物参考不是本次配方的实测，含水量和燕麦品种会改变结果。"
+      ],
+      "food": {
+        "fdc_id": 173905,
+        "description": "Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "9eb3d863a5c10c01ab722f61f296e973d343138dcbc0580a20049d032cb2a135"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review (not USDA approval; no human sign-off claimed)",
+        "reviewed_at": "2026-11-04",
+        "checks": {
+          "recipe_version": "5f85ebdb8f8c903577dd465c6675b8d790e44955",
+          "food_identity": "Cereals, oats, regular and quick, unenriched, cooked with water (includes boiling and microwaving), without salt",
+          "state_and_cooking": "清水煮熟燕麦，对应熟食营养，不使用干料基准。",
+          "edible_part": "成品可食部分，按熟重，不按原料投料重量。",
+          "additions": "无油糖酱及其他配料。",
+          "brand": "通用食品，不声明特定品牌。"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-oatmeal.md",
+            "blob_sha": "5f85ebdb8f8c903577dd465c6675b8d790e44955",
+            "note": "读取本项目新增菜谱，核对原料、操作和营养适用范围。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173905/nutrients",
+            "note": "复用项目已核验的USDA熟食原始快照，逐项核对描述、生熟、数据类型与摘要；没有新增网络请求。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fried-egg-usda-v1",
+      "version": "1",
+      "recipe_id": "catalog-fried-egg",
+      "recipe_blob_sha": "7947dbb20fe86d32b401dd9cf59ffac46e436184",
+      "method": "usda_direct",
+      "default_for_artwork": true,
+      "scope": "通用煎熟全鸡蛋，每100g去壳熟可食部分；已含来源烹调脂肪，不再另加油的营养，非固定5g下锅油的实测。",
+      "match": {
+        "food_identity": "chicken_egg_whole_fried",
+        "state": "cooked",
+        "cooking_method": "pan_fry",
+        "edible_part": "fried_whole_egg_without_shell_including_reference_cooking_fat",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "variant": "generic_fried_whole_chicken_egg",
+        "excludes": [
+          "水煮蛋、深炸蛋、单独蛋白或蛋黄",
+          "额外油酱、鸭蛋或把带壳毛重当熟可食重量"
+        ]
+      },
+      "assumptions": [
+        "采用现有USDA煎熟全蛋参考，已包含条目中的烹调脂肪，不重复计油。",
+        "只按煎后去壳实称可食重量换算，不把每颗蛋固定为50g。"
+      ],
+      "uncertainty": [
+        "不同鸡蛋和煎制方式、实际保留油量会改变结果；不声称固定5g下锅油全部被食用。"
+      ],
+      "food": {
+        "fdc_id": 173423,
+        "description": "Egg, whole, cooked, fried",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "98f06ca47c2d27ee64ba5ab624d3496e9318df435d7ef562f683795372e011bb"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review (not USDA approval; no human sign-off claimed)",
+        "reviewed_at": "2026-11-04",
+        "checks": {
+          "recipe_version": "7947dbb20fe86d32b401dd9cf59ffac46e436184",
+          "food_identity": "Egg, whole, cooked, fried",
+          "state_and_cooking": "全鸡蛋煎熟，匹配fried条目，不套用水煮蛋。",
+          "edible_part": "成品可食部分，按熟重，不按原料投料重量。",
+          "additions": "来源已含烹调脂肪；默认无盐糖酱，不重复另算一份油。",
+          "brand": "通用食品，不声明特定品牌。"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/fried-egg.md",
+            "blob_sha": "7947dbb20fe86d32b401dd9cf59ffac46e436184",
+            "note": "读取本项目新增菜谱，核对原料、操作和营养适用范围。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173423/nutrients",
+            "note": "复用项目已核验的USDA熟食原始快照，逐项核对描述、生熟、数据类型与摘要；没有新增网络请求。"
+          }
+        ]
+      }
     }
   ]
 }

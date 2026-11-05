@@ -89,6 +89,8 @@ export function RecipeDetails({
         const url = safeExternalURL(recipe.url, "github.com");
         const label = `recipe-${recipe.id}`;
         const stars = details?.difficulty?.match(/^★+$/)?.[0];
+        const sourceName =
+          recipe.origin === "project" ? "项目整理菜谱" : "HowToCook 原菜谱";
         return (
           <section
             key={recipe.id}
@@ -97,7 +99,7 @@ export function RecipeDetails({
           >
             <div className="recipe-heading">
               <div>
-                <p className="eyebrow">HowToCook 原菜谱</p>
+                <p className="eyebrow">{sourceName}</p>
                 <h3 id={label}>{recipe.name}</h3>
               </div>
               {url && (
@@ -117,7 +119,7 @@ export function RecipeDetails({
                   <strong
                     aria-label={
                       stars
-                        ? `HowToCook 预估难度：${stars.length} 星`
+                        ? `${recipe.origin === "project" ? "项目" : "HowToCook"} 预估难度：${stars.length} 星`
                         : undefined
                     }
                   >

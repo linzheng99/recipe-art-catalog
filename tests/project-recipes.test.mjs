@@ -1,0 +1,106 @@
+import { test } from "node:test";
+import assert from "node:assert/strict";
+import { readFile, mkdtemp, mkdir, writeFile, rm } from "node:fs/promises";
+import os from "node:os";
+import path from "node:path";
+import { execFileSync } from "node:child_process";
+import { loadRecipeSources } from "../scripts/recipe-sources.mjs";
+import { loadRecipeContents } from "../scripts/recipe-content.mjs";
+import { root } from "../scripts/build.mjs";
+
+const json = async (file) =>
+  JSON.parse(await readFile(path.join(root, file), "utf8"));
+
+test("项目新增菜谱独立合并并校验正文摘要，不改变上游归档及既有图片", async () => {
+  const upstream = await json("catalog/howtocook.json");
+  const project = await json("catalog/project-recipes.json");
+  const combined = await loadRecipeSources(root);
+  assert.deepEqual(
+    combined.recipes.slice(0, upstream.recipes.length),
+    upstream.recipes,
+  );
+  assert.equal(
+    combined.recipes.length,
+    upstream.recipes.length + project.recipes.length,
+  );
+  assert.equal(combined.source_commit, upstream.source_commit);
+  const config = await json("catalog/illustrations.json");
+  const content = await loadRecipeContents(root, combined, config);
+  for (const recipe of project.recipes) {
+    assert.match(recipe.id, /^catalog-/);
+    assert.equal(recipe.origin, "project");
+    assert.match(content.get(recipe.id).introduction, /项目整理/);
+  }
+  const invalid = structuredClone(combined);
+  invalid.recipes.find((r) => r.origin === "project").blob_sha = "0".repeat(40);
+  await assert.rejects(
+    () => loadRecipeContents(root, invalid, config),
+    /原文摘要不一致/,
+  );
+  const old = JSON.parse(
+    execFileSync("git", ["show", "HEAD:catalog/variants.json"]),
+  );
+  const variants = await json("catalog/variants.json");
+  for (const artwork of old.artworks)
+    assert.deepEqual(
+      variants.artworks.find((a) => a.key === artwork.key).variants,
+      artwork.variants,
+    );
+});
+
+test("项目来源拒绝重复ID和越界正文路径，缺少项目文件仍兼容旧仓库", async () => {
+  const temporary = await mkdtemp(
+    path.join(os.tmpdir(), "recipe-project-sources-"),
+  );
+  try {
+    await mkdir(path.join(temporary, "catalog"));
+    const upstream = await json("catalog/howtocook.json");
+    await writeFile(
+      path.join(temporary, "catalog/howtocook.json"),
+      JSON.stringify(upstream),
+    );
+    assert.deepEqual(await loadRecipeSources(temporary), upstream);
+    const project = await json("catalog/project-recipes.json");
+    for (const failure of ["duplicate", "path"]) {
+      const invalid = structuredClone(project);
+      if (failure === "duplicate")
+        invalid.recipes[1].id = invalid.recipes[0].id;
+      else invalid.recipes[0].path = "../outside.md";
+      await writeFile(
+        path.join(temporary, "catalog/project-recipes.json"),
+        JSON.stringify(invalid),
+      );
+      await assert.rejects(
+        () => loadRecipeSources(temporary),
+        /来源缺失、重复或路径/,
+      );
+    }
+  } finally {
+    await rm(temporary, { recursive: true, force: true });
+  }
+});
+
+test("燕麦与煎蛋可从公开轻重目录按稳定ID读取，营养使用各自熟食来源", async () => {
+  const lite = await json("public/manifest-lite.json");
+  const nutrition = await json("public/nutrition/index-lite.json");
+  for (const [key, fdc, kcal] of [
+    ["plain-oatmeal", 173905, 71],
+    ["fried-egg", 173423, 196],
+  ]) {
+    const artwork = lite.artworks.find((a) => a.key === key);
+    assert.deepEqual(artwork.recipe_ids, [`catalog-${key}`]);
+    assert.equal(artwork.reference_recipes[0].origin, "project");
+    assert.deepEqual(artwork.difficulty, [1]);
+    const profile = nutrition.recipes.find(
+      (r) => r.recipe_id === `catalog-${key}`,
+    ).nutrition;
+    assert.equal(profile.method, "usda_direct");
+    assert.equal(profile.per_100g.energy_kcal, kcal);
+    assert.deepEqual(profile.source.fdc_ids, [fdc]);
+    const detail = await json(`public/${profile.details.path}`);
+    assert.equal(detail.recipe_source.origin, "project");
+    assert.equal(detail.recipe_source.source_commit, undefined);
+    assert.equal(detail.recipe_source.version, "1");
+    assert.equal(detail.source_records[0].source.fdc_id, fdc);
+  }
+});

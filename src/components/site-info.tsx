@@ -1,4 +1,4 @@
-import { ArrowUpRight, Copy, FileJson } from "lucide-react";
+import { ArrowUpRight, Copy, Download, FileJson } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { getCatalogURL } from "@/lib/catalog";
 import { copyAddress } from "@/lib/clipboard";
@@ -16,20 +16,61 @@ export function SiteInfo() {
           <div>
             <p className="eyebrow">让插画走进你的项目</p>
             <h2 id="connect-title">
-              一份轻量目录，
+              下载轻量目录，
               <br />
-              连接整个图鉴。
+              <span className="inline-block">连接整个图鉴。</span>
             </h2>
             <p className="section-description">
               稳定的菜品标识、明确的别称、带摘要的图片路径。轻量目录适合网站和应用接入，完整目录保留菜谱正文与生成记录。
             </p>
-            <Button variant="link" asChild>
-              <a href="./manifest.json">
-                <FileJson aria-hidden="true" />
-                查看完整目录
-                <ArrowUpRight aria-hidden="true" />
-              </a>
-            </Button>
+            <div
+              className="catalog-downloads"
+              role="group"
+              aria-label="轻量 JSON 目录下载"
+            >
+              <div className="catalog-download">
+                <Button asChild>
+                  <a href="./manifest-lite.json" download="manifest-lite.json">
+                    <Download aria-hidden="true" />
+                    下载轻量图片目录
+                  </a>
+                </Button>
+                <p>图片地址、菜品分类、搜索词及营养摘要。</p>
+              </div>
+              <div className="catalog-download">
+                <Button variant="outline" asChild>
+                  <a
+                    href="./nutrition/index-lite.json"
+                    download="nutrition-index-lite.json"
+                  >
+                    <Download aria-hidden="true" />
+                    下载轻量营养目录
+                  </a>
+                </Button>
+                <p>每100g营养、配方用量、适用条件与来源。</p>
+              </div>
+            </div>
+            <div
+              className="catalog-full-downloads"
+              role="group"
+              aria-label="完整 JSON 目录下载"
+            >
+              <Button variant="link" size="sm" asChild>
+                <a href="./manifest.json" download="manifest.json">
+                  <FileJson aria-hidden="true" />
+                  下载完整图片目录
+                </a>
+              </Button>
+              <Button variant="link" size="sm" asChild>
+                <a
+                  href="./nutrition/index.json"
+                  download="nutrition-index.json"
+                >
+                  <FileJson aria-hidden="true" />
+                  下载完整营养目录
+                </a>
+              </Button>
+            </div>
           </div>
           <div className="code-panel">
             <div className="code-header">
@@ -81,6 +122,7 @@ const imageURL = new URL(
               <ArrowUpRight aria-hidden="true" />
             </a>
             ，遵循上游 Unlicense，并保留固定版本与逐篇来源。
+            项目补充的菜谱单独保存，并在详情标明来源。
           </p>
           <p>
             Q 版插画由 AI

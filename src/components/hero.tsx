@@ -26,9 +26,9 @@ export function Hero() {
             </a>
           </Button>
           <Button variant="ghost" asChild>
-            <a href="./manifest.json" download>
+            <a href="#connect">
               <Download aria-hidden="true" />
-              获取 JSON 目录
+              下载 JSON 目录
             </a>
           </Button>
         </div>

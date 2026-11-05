@@ -11671,6 +11671,48 @@
           "change_reason": "采用明确的家庭份估算假设并复核食材来源，保留先前缺项记录。"
         }
       ]
+    },
+    {
+      "recipe_id": "catalog-plain-oatmeal",
+      "recipe_blob_sha": "5f85ebdb8f8c903577dd465c6675b8d790e44955",
+      "status": "evaluated",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "直接复用已核验的USDA熟食来源，独立核对新增菜谱；按适用范围使用通用参考，不冒充实测配方。"
+      ],
+      "evaluated_at": "2026-11-04",
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-oatmeal.md",
+          "blob_sha": "5f85ebdb8f8c903577dd465c6675b8d790e44955",
+          "note": "读取本项目新增菜谱，核对原料、操作和营养适用范围。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173905/nutrients",
+          "note": "复用项目已核验的USDA熟食原始快照，逐项核对描述、生熟、数据类型与摘要；没有新增网络请求。"
+        }
+      ]
+    },
+    {
+      "recipe_id": "catalog-fried-egg",
+      "recipe_blob_sha": "7947dbb20fe86d32b401dd9cf59ffac46e436184",
+      "status": "evaluated",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "直接复用已核验的USDA熟食来源，独立核对新增菜谱；按适用范围使用通用参考，不冒充实测配方。"
+      ],
+      "evaluated_at": "2026-11-04",
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/fried-egg.md",
+          "blob_sha": "7947dbb20fe86d32b401dd9cf59ffac46e436184",
+          "note": "读取本项目新增菜谱，核对原料、操作和营养适用范围。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173423/nutrients",
+          "note": "复用项目已核验的USDA熟食原始快照，逐项核对描述、生熟、数据类型与摘要；没有新增网络请求。"
+        }
+      ]
     }
   ]
 }

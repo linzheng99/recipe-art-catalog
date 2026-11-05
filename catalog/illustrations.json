@@ -3363,11 +3363,39 @@
         "howtocook-a1b5c702a812"
       ],
       "source_file": "sources/artwork/originals/dish-a1b5c702a812.png"
+    },
+    {
+      "key": "plain-oatmeal",
+      "name": "原味燕麦粥",
+      "aliases": [
+        "燕麦",
+        "燕麦粥",
+        "清水燕麦",
+        "水煮燕麦"
+      ],
+      "recipe_ids": [
+        "catalog-plain-oatmeal"
+      ],
+      "source_file": "sources/artwork/originals/plain-oatmeal.png"
+    },
+    {
+      "key": "fried-egg",
+      "name": "煎蛋",
+      "aliases": [
+        "煎鸡蛋",
+        "平底锅煎蛋",
+        "荷包蛋"
+      ],
+      "recipe_ids": [
+        "catalog-fried-egg"
+      ],
+      "source_file": "sources/artwork/originals/fried-egg.png"
     }
   ],
   "batches": [
     "howtocook-001",
     "howtocook-002",
-    "howtocook-remainder"
+    "howtocook-remainder",
+    "project-breakfast-20261104"
   ]
 }

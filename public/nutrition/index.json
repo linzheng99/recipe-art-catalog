@@ -3,8 +3,8 @@
   "rules_version": "nutrition-1.6.0",
   "source_commit": "0e106eea348c734fe1586f781202994439cf98a5",
   "coverage": {
-    "total": 372,
-    "direct_reference": 7,
+    "total": 374,
+    "direct_reference": 9,
     "recipe_estimate": 365,
     "candidate_pending": 0,
     "missing_evidence": 0,
@@ -14,7 +14,7 @@
   },
   "reference_quality": {
     "food_group_proxy": 21,
-    "other_available": 351
+    "other_available": 353
   },
   "profiles": [
     {
@@ -39161,6 +39161,106 @@
         "path": "assets/nutrition/family-c8756846df80-v2.6d650b613c021759.json",
         "bytes": 41040,
         "sha256": "6d650b613c021759b5d5dcb4c3f1e8194576c9bcf6e91c350591161d202db03b"
+      }
+    },
+    {
+      "id": "plain-oatmeal-usda-v1",
+      "recipe_id": "catalog-plain-oatmeal",
+      "recipe_blob_sha": "5f85ebdb8f8c903577dd465c6675b8d790e44955",
+      "version": "1",
+      "data_version": "498553a9c15a175f",
+      "status": "reference",
+      "review_status": "approved",
+      "method": "usda_direct",
+      "basis": "per_100g",
+      "completeness": "complete",
+      "scope": "无盐清水煮熟的普通燕麦粥，每100g熟可食部分；不含牛奶、糖、油或配料，浓稠度不同会改变营养。",
+      "match": {
+        "food_identity": "regular_and_quick_oats_cooked_with_water_without_salt",
+        "state": "cooked",
+        "cooking_method": "cooked_with_water",
+        "edible_part": "cooked_oatmeal_without_additions",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "variant": "plain_water_cooked_oats",
+        "excludes": [
+          "牛奶、糖、油或额外配料",
+          "燕麦麸、调味即食燕麦、干料重量或不同浓稠度的精确配方"
+        ]
+      },
+      "per_100g": {
+        "energy_kcal": 71,
+        "protein_g": 2.54,
+        "carbohydrate_g": 12,
+        "fat_g": 1.52
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/173905/nutrients",
+        "version": "498553a9c15a175f",
+        "fdc_ids": [
+          173905
+        ]
+      },
+      "rules_version": "nutrition-1.6.0",
+      "is_estimate": false,
+      "requires_independent_match": true,
+      "details": {
+        "path": "assets/nutrition/plain-oatmeal-usda-v1.59f60562bbea39a6.json",
+        "bytes": 6170,
+        "sha256": "59f60562bbea39a6030f4f860ca21ade35622a1c1d985331f595aff5e7c066b5"
+      }
+    },
+    {
+      "id": "fried-egg-usda-v1",
+      "recipe_id": "catalog-fried-egg",
+      "recipe_blob_sha": "7947dbb20fe86d32b401dd9cf59ffac46e436184",
+      "version": "1",
+      "data_version": "99e017e84c514a9f",
+      "status": "reference",
+      "review_status": "approved",
+      "method": "usda_direct",
+      "basis": "per_100g",
+      "completeness": "complete",
+      "scope": "通用煎熟全鸡蛋，每100g去壳熟可食部分；已含来源烹调脂肪，不再另加油的营养，非固定5g下锅油的实测。",
+      "match": {
+        "food_identity": "chicken_egg_whole_fried",
+        "state": "cooked",
+        "cooking_method": "pan_fry",
+        "edible_part": "fried_whole_egg_without_shell_including_reference_cooking_fat",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "variant": "generic_fried_whole_chicken_egg",
+        "excludes": [
+          "水煮蛋、深炸蛋、单独蛋白或蛋黄",
+          "额外油酱、鸭蛋或把带壳毛重当熟可食重量"
+        ]
+      },
+      "per_100g": {
+        "energy_kcal": 196,
+        "protein_g": 13.6,
+        "carbohydrate_g": 0.83,
+        "fat_g": 14.8
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/173423/nutrients",
+        "version": "99e017e84c514a9f",
+        "fdc_ids": [
+          173423
+        ]
+      },
+      "rules_version": "nutrition-1.6.0",
+      "is_estimate": false,
+      "requires_independent_match": true,
+      "details": {
+        "path": "assets/nutrition/fried-egg-usda-v1.90de31d15d53d3d9.json",
+        "bytes": 5957,
+        "sha256": "90de31d15d53d3d99c6d2017835fb6572513f3b7646d69f653e58c7dfd6330eb"
       }
     }
   ],
@@ -88985,8 +89085,146 @@
         173647,
         169655
       ]
+    },
+    {
+      "recipe_id": "catalog-plain-oatmeal",
+      "artwork_key": "plain-oatmeal",
+      "name": "原味燕麦粥",
+      "batch_id": null,
+      "status": "direct_reference",
+      "review_status": "reference_available",
+      "blocker_code": null,
+      "next_action": null,
+      "evaluated_at": "2026-11-04",
+      "profile_ids": [
+        "plain-oatmeal-usda-v1"
+      ],
+      "nutrition": {
+        "id": "plain-oatmeal-usda-v1",
+        "recipe_id": "catalog-plain-oatmeal",
+        "recipe_blob_sha": "5f85ebdb8f8c903577dd465c6675b8d790e44955",
+        "version": "1",
+        "data_version": "498553a9c15a175f",
+        "status": "reference",
+        "review_status": "approved",
+        "method": "usda_direct",
+        "basis": "per_100g",
+        "completeness": "complete",
+        "scope": "无盐清水煮熟的普通燕麦粥，每100g熟可食部分；不含牛奶、糖、油或配料，浓稠度不同会改变营养。",
+        "match": {
+          "food_identity": "regular_and_quick_oats_cooked_with_water_without_salt",
+          "state": "cooked",
+          "cooking_method": "cooked_with_water",
+          "edible_part": "cooked_oatmeal_without_additions",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "variant": "plain_water_cooked_oats",
+          "excludes": [
+            "牛奶、糖、油或额外配料",
+            "燕麦麸、调味即食燕麦、干料重量或不同浓稠度的精确配方"
+          ]
+        },
+        "per_100g": {
+          "energy_kcal": 71,
+          "protein_g": 2.54,
+          "carbohydrate_g": 12,
+          "fat_g": 1.52
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/173905/nutrients",
+          "version": "498553a9c15a175f",
+          "fdc_ids": [
+            173905
+          ]
+        },
+        "rules_version": "nutrition-1.6.0",
+        "is_estimate": false,
+        "requires_independent_match": true,
+        "details": {
+          "path": "assets/nutrition/plain-oatmeal-usda-v1.59f60562bbea39a6.json",
+          "bytes": 6170,
+          "sha256": "59f60562bbea39a6030f4f860ca21ade35622a1c1d985331f595aff5e7c066b5"
+        },
+        "profile_id": "plain-oatmeal-usda-v1"
+      },
+      "reasons": [
+        "直接复用已核验的USDA熟食来源，独立核对新增菜谱；按适用范围使用通用参考，不冒充实测配方。"
+      ],
+      "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-fried-egg",
+      "artwork_key": "fried-egg",
+      "name": "煎蛋",
+      "batch_id": null,
+      "status": "direct_reference",
+      "review_status": "reference_available",
+      "blocker_code": null,
+      "next_action": null,
+      "evaluated_at": "2026-11-04",
+      "profile_ids": [
+        "fried-egg-usda-v1"
+      ],
+      "nutrition": {
+        "id": "fried-egg-usda-v1",
+        "recipe_id": "catalog-fried-egg",
+        "recipe_blob_sha": "7947dbb20fe86d32b401dd9cf59ffac46e436184",
+        "version": "1",
+        "data_version": "99e017e84c514a9f",
+        "status": "reference",
+        "review_status": "approved",
+        "method": "usda_direct",
+        "basis": "per_100g",
+        "completeness": "complete",
+        "scope": "通用煎熟全鸡蛋，每100g去壳熟可食部分；已含来源烹调脂肪，不再另加油的营养，非固定5g下锅油的实测。",
+        "match": {
+          "food_identity": "chicken_egg_whole_fried",
+          "state": "cooked",
+          "cooking_method": "pan_fry",
+          "edible_part": "fried_whole_egg_without_shell_including_reference_cooking_fat",
+          "oil_added": true,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "variant": "generic_fried_whole_chicken_egg",
+          "excludes": [
+            "水煮蛋、深炸蛋、单独蛋白或蛋黄",
+            "额外油酱、鸭蛋或把带壳毛重当熟可食重量"
+          ]
+        },
+        "per_100g": {
+          "energy_kcal": 196,
+          "protein_g": 13.6,
+          "carbohydrate_g": 0.83,
+          "fat_g": 14.8
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/173423/nutrients",
+          "version": "99e017e84c514a9f",
+          "fdc_ids": [
+            173423
+          ]
+        },
+        "rules_version": "nutrition-1.6.0",
+        "is_estimate": false,
+        "requires_independent_match": true,
+        "details": {
+          "path": "assets/nutrition/fried-egg-usda-v1.90de31d15d53d3d9.json",
+          "bytes": 5957,
+          "sha256": "90de31d15d53d3d99c6d2017835fb6572513f3b7646d69f653e58c7dfd6330eb"
+        },
+        "profile_id": "fried-egg-usda-v1"
+      },
+      "reasons": [
+        "直接复用已核验的USDA熟食来源，独立核对新增菜谱；按适用范围使用通用参考，不冒充实测配方。"
+      ],
+      "candidate_fdc_ids": []
     }
   ],
   "usage": "按recipe_id、配方版本和match条件独立核对；food_group_proxy是同类食物粗估，不代表原食材实测；候选与未知不可用于计算，不匹配时查询其他来源。",
-  "version": "0a3cd2881d3fc190"
+  "version": "37c7daa23891780c"
 }

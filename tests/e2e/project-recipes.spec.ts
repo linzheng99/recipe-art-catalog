@@ -1,0 +1,68 @@
+import { test, expect } from "@playwright/test";
+
+for (const sample of [
+  {
+    key: "plain-oatmeal",
+    name: "原味燕麦粥",
+    query: "燕麦",
+    kcal: "71",
+    ingredients: "干燕麦片 80g",
+  },
+  {
+    key: "fried-egg",
+    name: "煎蛋",
+    query: "煎鸡蛋",
+    kcal: "196",
+    ingredients: "鸡蛋 2 个",
+  },
+]) {
+  test(`项目菜谱可搜索、查看来源正文营养并下载：${sample.name}`, async ({
+    page,
+  }, testInfo) => {
+    await page.emulateMedia({
+      colorScheme: sample.key === "fried-egg" ? "dark" : "light",
+    });
+    await page.goto("./#catalog");
+    await page.getByRole("searchbox").fill(sample.query);
+    await page
+      .getByRole("button", { name: `查看${sample.name}插画详情`, exact: true })
+      .click();
+    const dialog = page.getByRole("dialog");
+    await expect(
+      dialog.getByRole("heading", { name: sample.name, level: 2 }),
+    ).toBeVisible();
+    await expect(
+      dialog.getByRole("img", { name: sample.name }),
+    ).toHaveJSProperty("naturalWidth", 512);
+    await expect(
+      dialog.getByText("项目整理菜谱", { exact: true }),
+    ).toBeVisible();
+    await expect(dialog.getByLabel("项目 预估难度：1 星")).toBeVisible();
+    await expect(
+      dialog.getByText(sample.ingredients, { exact: false }),
+    ).toBeVisible();
+    await expect(
+      dialog.getByRole("link", { name: "查看原菜谱", exact: true }),
+    ).toHaveAttribute(
+      "href",
+      new RegExp(
+        `recipe-art-catalog/blob/main/sources/recipes/${sample.key}\\.md$`,
+      ),
+    );
+    await expect(
+      dialog.getByText(`${sample.kcal} kcal / 100 g`, { exact: true }),
+    ).toBeVisible();
+    const download = page.waitForEvent("download");
+    await dialog.getByRole("link", { name: /下载 256 px/ }).click();
+    expect((await download).suggestedFilename()).toContain("256");
+    await dialog
+      .getByRole("heading", { name: sample.name, level: 2 })
+      .scrollIntoViewIfNeeded();
+    await page.screenshot({ path: testInfo.outputPath(`${sample.key}.png`) });
+    expect(
+      await page.evaluate(
+        () => document.documentElement.scrollWidth <= window.innerWidth,
+      ),
+    ).toBe(true);
+  });
+}

@@ -26,7 +26,7 @@ test("剩余21篇逐篇有代理方案、原缺项档案及来源精化待办，
   assert.equal(details.length, 21);
   assert.deepEqual(index.reference_quality, {
     food_group_proxy: 21,
-    other_available: 351,
+    other_available: index.coverage.total - 21,
   });
   assert.deepEqual(
     new Set(details.map((d) => d.recipe_id)),

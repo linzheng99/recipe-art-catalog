@@ -23,8 +23,12 @@ import { syncBatch } from "../scripts/nutrition-sync.mjs";
 import { importBulk } from "../scripts/nutrition-import.mjs";
 import { applyNutritionPlans } from "../scripts/nutrition-plans.mjs";
 import { applyUnresolvedReviews } from "../scripts/nutrition-review.mjs";
+import { loadRecipeSources } from "../scripts/recipe-sources.mjs";
 
-const load = (file) => readJSON(path.join(nutritionRoot, file));
+const load = (file) =>
+  file === "catalog/howtocook.json"
+    ? loadRecipeSources(nutritionRoot)
+    : readJSON(path.join(nutritionRoot, file));
 const [
   source,
   config,
@@ -108,7 +112,7 @@ const temp = async (fn) => {
   }
 };
 
-test("真实来源复核保留玉米值，全熟蛋按recipe_id与分支发布，完整覆盖372篇状态", async () => {
+test("真实来源复核保留玉米值，全熟蛋按recipe_id与分支发布，完整覆盖菜谱状态", async () => {
   const result = await loadNutritionCatalog(
     nutritionRoot,
     source,
@@ -116,8 +120,8 @@ test("真实来源复核保留玉米值，全熟蛋按recipe_id与分支发布�
     legacy,
   );
   assert.deepEqual(result.index.coverage, {
-    total: 372,
-    direct_reference: 7,
+    total: 374,
+    direct_reference: 9,
     recipe_estimate: 365,
     candidate_pending: 0,
     missing_evidence: 0,
@@ -127,7 +131,7 @@ test("真实来源复核保留玉米值，全熟蛋按recipe_id与分支发布�
   });
   assert.equal(
     new Set(result.index.recipes.map((row) => row.recipe_id)).size,
-    372,
+    374,
   );
   assert.deepEqual(
     result.defaults["dish-853f4dcc16af"].per_100g,
@@ -839,7 +843,7 @@ test("全部菜谱有逐篇结论，未发布条目有具体缺项与下一步�
     config,
     legacy,
   );
-  assert.equal(assessments.recipes.length, 372);
+  assert.equal(assessments.recipes.length, 374);
   const unresolved = result.index.recipes.filter(
     (row) => !row.profile_ids.length,
   );
@@ -939,7 +943,7 @@ test("标准配方和缺项结论可重复应用，无重复方案、不改变�
       assert.equal((await applyNutritionPlans({ root })).added, 0);
       assert.equal(
         (await applyUnresolvedReviews({ root })).assessment_count,
-        372,
+        374,
       );
     }
     assert.deepEqual(

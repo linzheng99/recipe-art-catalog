@@ -21,7 +21,7 @@ const fetchLocal = async (url) =>
 test("轻量营养保留全部运行时条件、未知值和同图独立配方，体积小于完整入口45%", async () => {
   const lite = createNutritionLite(full);
   assert.ok(Buffer.byteLength(lite.text) < Buffer.byteLength(fullText) * 0.45);
-  assert.equal(lite.document.recipes.length, 372);
+  assert.equal(lite.document.recipes.length, full.coverage.total);
   assert.equal(lite.document.version, full.version);
   assert.equal(lite.document.profiles, undefined);
   for (const row of lite.document.recipes) {

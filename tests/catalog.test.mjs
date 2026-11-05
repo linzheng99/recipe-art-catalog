@@ -2,12 +2,15 @@ import { test } from "node:test";
 import assert from "node:assert/strict";
 import { readFile } from "node:fs/promises";
 import { assemble, build, root } from "../scripts/build.mjs";
+import { loadRecipeSources } from "../scripts/recipe-sources.mjs";
 import {
   collectGenerationPrompts,
   loadGenerationPrompts,
 } from "../scripts/generation-prompts.mjs";
 const json = async (name) =>
-  JSON.parse(await readFile(`${root}/catalog/${name}.json`, "utf8"));
+  name === "howtocook"
+    ? loadRecipeSources(root)
+    : JSON.parse(await readFile(`${root}/catalog/${name}.json`, "utf8"));
 test("所有发布文件存在且摘要、尺寸预算和覆盖数据一致", async () => {
   const manifest = await build({ check: true });
   assert.equal(manifest.coverage.artworks, manifest.artworks.length);

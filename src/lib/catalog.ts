@@ -28,6 +28,8 @@ export interface ReferenceRecipe {
   id: string;
   name: string;
   url: string;
+  origin?: "project";
+  version?: string;
   details?: RecipeContent | null;
 }
 
@@ -184,6 +186,11 @@ export function parseReferenceRecipes(value: unknown): ReferenceRecipe[] {
   )
     throw new Error("Invalid source");
   for (const recipe of value) {
+    if (
+      recipe.origin !== undefined &&
+      (recipe.origin !== "project" || typeof recipe.version !== "string")
+    )
+      throw new Error("Invalid recipe origin");
     const details = recipe.details;
     if (
       details !== undefined &&

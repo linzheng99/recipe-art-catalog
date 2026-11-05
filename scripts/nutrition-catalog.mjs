@@ -314,7 +314,9 @@ export function compileNutrition({
       ...summary,
       recipe_source: {
         url: recipe.source_url,
-        source_commit: source.source_commit,
+        ...(recipe.origin === "project"
+          ? { origin: "project", version: recipe.version }
+          : { source_commit: source.source_commit }),
         blob_sha: recipe.blob_sha,
       },
       profile,
@@ -523,7 +525,7 @@ export function compileNutrition({
           `| ${row.name} (${row.recipe_id}) | ${labels[row.status]} | ${row.reasons.join("；").replaceAll("|", " / ")} | ${(row.next_action ?? "按独立营养匹配条件使用").replaceAll("|", " / ")} |`,
       ),
     "",
-    "完整372篇逐篇状态见 public/nutrition/index.json；未评估条目不计作已完成。",
+    `完整${coverage.total}篇逐篇状态见 public/nutrition/index.json；未评估条目不计作已完成。`,
     "",
   ].join("\n");
   for (const [key, value] of Object.entries(legacy.entries))

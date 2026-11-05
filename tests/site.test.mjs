@@ -37,7 +37,7 @@ test("仓库子路径下首页、脚本、样式、JSON、图片和许可证可�
       await fetch(new URL(lite.nutrition_catalog.path, base))
     ).json();
     assert.equal(nutrition.version, lite.nutrition_catalog.version);
-    assert.equal(nutrition.recipes.length, 372);
+    assert.equal(nutrition.recipes.length, catalog.coverage.recipes);
     for (const profile of nutrition.profiles) {
       const reference = await fetch(new URL(profile.details.path, base));
       assert.equal(reference.status, 200);

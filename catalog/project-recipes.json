@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "source": "Recipe Art Catalog 项目整理菜谱",
+  "license": "LICENSE",
+  "recipes": [
+    {
+      "id": "catalog-plain-oatmeal",
+      "name": "原味燕麦粥",
+      "category": "breakfast",
+      "path": "sources/recipes/plain-oatmeal.md",
+      "blob_sha": "5f85ebdb8f8c903577dd465c6675b8d790e44955",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-oatmeal.md",
+      "origin": "project",
+      "version": "1"
+    },
+    {
+      "id": "catalog-fried-egg",
+      "name": "煎蛋",
+      "category": "breakfast",
+      "path": "sources/recipes/fried-egg.md",
+      "blob_sha": "7947dbb20fe86d32b401dd9cf59ffac46e436184",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/fried-egg.md",
+      "origin": "project",
+      "version": "1"
+    }
+  ]
+}

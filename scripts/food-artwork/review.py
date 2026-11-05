@@ -81,18 +81,21 @@ def publish(arguments):
         if artwork['status'] not in ('generated', 'approved'):
             raise ValueError('没有已生成原稿：' + artwork['name'])
         if artwork['key'] not in existing:
-            config['artworks'].append({'key': artwork['key'], 'name': artwork['name'], 'aliases': [], 'recipe_ids': [artwork['recipe_id']], 'source_file': artwork['original']})
+            config['artworks'].append({'key': artwork['key'], 'name': artwork['name'], 'aliases': artwork.get('aliases', []), 'recipe_ids': [artwork['recipe_id']], 'source_file': artwork['original']})
         artwork['status'] = 'approved'
         artwork['review'] = str(arguments.review.resolve().relative_to(ROOT))
-    if 'howtocook-remainder' not in config.get('batches', []):
-        config.setdefault('batches', []).append('howtocook-remainder')
+    batch = queue.get('batch_id', 'howtocook-remainder')
+    if batch not in config.get('batches', []):
+        config.setdefault('batches', []).append(batch)
     write(CONFIG, config)
     write(QUEUE, queue)
     print(f'已登记{len(review["items"])}张审核通过原稿；运行 build.py 后才更新运行资源。')
 
 
 def main():
+    global QUEUE
     parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument('--queue', type=Path, default=QUEUE)
     commands = parser.add_subparsers(dest='command', required=True)
     sheet = commands.add_parser('sheet')
     sheet.add_argument('--limit', type=int, choices=range(1, 25), default=24)
@@ -101,6 +104,9 @@ def main():
     published = commands.add_parser('publish', help='仅在人工查看sheet后执行；不会自动判定视觉合格')
     published.add_argument('review', type=Path)
     arguments = parser.parse_args()
+    QUEUE = arguments.queue.resolve()
+    if not QUEUE.is_relative_to(ROOT):
+        raise ValueError('审核队列必须位于项目内')
     (make_sheet if arguments.command == 'sheet' else publish)(arguments)
 
 
