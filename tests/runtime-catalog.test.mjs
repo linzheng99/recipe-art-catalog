@@ -29,6 +29,7 @@ test("轻量目录保持全部图片与来源标识，正文可按摘要还原�
       reference_recipes,
       nutrition,
       nutrition_profiles,
+      food_references,
       ...fields
     } = original;
     const {
@@ -37,6 +38,7 @@ test("轻量目录保持全部图片与来源标识，正文可按摘要还原�
       difficulty,
       nutrition: compactNutrition,
       nutrition_profiles: compactProfiles,
+      food_count,
       ...summary
     } = item;
     assert.ok(
@@ -48,7 +50,9 @@ test("轻量目录保持全部图片与来源标识，正文可按摘要还原�
       difficulty,
       [
         ...new Set(
-          reference_recipes.map((recipe) => recipe.details.difficulty.length),
+          reference_recipes.flatMap((recipe) =>
+            recipe.details.difficulty ? [recipe.details.difficulty.length] : [],
+          ),
         ),
       ].sort(),
     );
@@ -58,6 +62,7 @@ test("轻量目录保持全部图片与来源标识，正文可按摘要还原�
         ({ details, ...source }) => source,
       ),
     });
+    assert.equal(food_count, food_references?.length);
     for (const key of [
       "status",
       "basis",
@@ -97,6 +102,7 @@ test("轻量目录保持全部图片与来源标识，正文可按摘要还原�
       reference_recipes,
       nutrition,
       ...(nutrition_profiles ? { nutrition_profiles } : {}),
+      ...(food_references ? { food_references } : {}),
     });
   }
 });

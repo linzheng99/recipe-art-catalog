@@ -4588,6 +4588,35 @@
           }
         ]
       }
+    },
+    {
+      "key": "pork_feet_simmered",
+      "name": "慢煮熟猪蹄净可食皮肉",
+      "state": "cooked",
+      "fdc_id": 168290,
+      "description": "Pork, fresh, variety meats and by-products, feet, cooked, simmered",
+      "data_type": "SR Legacy",
+      "snapshot_sha256": "52cc4faf51b791d4d539d8c950eac45556fde7e4d4f1542821337c06bdfad2f0",
+      "mapping_review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; not official approval",
+        "note": "按熟可食部分匹配，不用带骨毛重或原料生重。"
+      }
+    },
+    {
+      "key": "bok_choy_blanched",
+      "name": "清水焯熟沥水小白菜",
+      "state": "cooked",
+      "provider": "krda",
+      "food_id": "F1750000009c",
+      "description": "청경채, 데친것",
+      "data_type": "KRDA Standard Food Composition DB",
+      "snapshot_sha256": "28ccacf0e300aa6e78e86f4bd097d709b8e288410c04f1d40f03e254b13597b2",
+      "mapping_review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; not official approval",
+        "note": "按熟可食部分匹配，不用带骨毛重或原料生重。"
+      }
     }
   ]
 }

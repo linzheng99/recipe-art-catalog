@@ -57,8 +57,21 @@ test("已配图菜谱均可从固定摘要原文读取，拒绝摘要不一致",
   const contents = await loadRecipeContents(root, source, config);
   const published = new Set(config.artworks.flatMap((item) => item.recipe_ids));
   assert.equal(contents.size, published.size);
-  for (const content of contents.values()) {
+  for (const [id, content] of contents) {
     assert.ok(content.introduction);
+    if (
+      source.recipes.find((recipe) => recipe.id === id).entry_type ===
+      "generic_food"
+    ) {
+      assert.equal(content.difficulty, null);
+      assert.ok(
+        content.sections.some((section) => section.heading === "食品范围"),
+      );
+      assert.ok(
+        !content.sections.some((section) => section.heading === "操作"),
+      );
+      continue;
+    }
     assert.ok(content.difficulty);
     assert.ok(content.sections.some((section) => section.heading === "操作"));
   }

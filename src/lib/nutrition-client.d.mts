@@ -4,6 +4,68 @@ export interface NutrientValues {
   carbohydrate_g: number | null;
   fat_g: number | null;
 }
+export interface FoodReference {
+  id: string;
+  name: string;
+  kind: "generic_food" | "branded_food";
+  artwork_key: string;
+  brand: string | null;
+  market: string;
+  images: Record<"256" | "512", string>;
+  illustration_only: true;
+  illustration_match: string;
+  nutrition: {
+    status: "reference" | "unknown";
+    review_status: "approved" | "reviewed_without_reference";
+    method: "usda_direct" | "official_label" | null;
+    basis: "per_100g" | "per_serving" | null;
+    per_100g: NutrientValues;
+    per_serving: {
+      label: string;
+      grams: number | null;
+      nutrients: NutrientValues;
+      energy_kj?: number | null;
+    } | null;
+    scope: string;
+    source: {
+      url: string;
+      version: string;
+      publication_date?: string;
+      retrieved_at?: string;
+      [key: string]: unknown;
+    } | null;
+    requires_independent_match: true;
+    profile_id?: string;
+    recipe_id?: string;
+  };
+  fallback_food_id?: string;
+  fallback?: {
+    requires_explicit_acceptance: true;
+    estimation_level: "food_group_proxy";
+    target_food_id: string;
+    reference_food_id: string;
+    notice: string;
+    per_100g: NutrientValues;
+    source: { url: string; version: string; [key: string]: unknown };
+  };
+}
+export function calculateFoodServings(
+  food: FoodReference,
+  count: number,
+  options?: {
+    confirmedFoodId?: string;
+    brand?: string | null;
+    market?: string;
+  },
+):
+  | Fallback
+  | {
+      status: "available" | "partial";
+      food_id: string;
+      count: number;
+      nutrients: NutrientValues;
+      source: NonNullable<FoodReference["nutrition"]["source"]>;
+    };
 export interface NutritionProfile {
   id: string;
   supersedes?: string;
@@ -13,6 +75,7 @@ export interface NutritionProfile {
   status: "reference";
   review_status: "approved" | "pending";
   basis: "per_100g";
+  serving_g?: number;
   method: "usda_direct" | "usda_recipe_estimate" | "recipe_estimate";
   recipe_basis?: "source_recipe" | "standardized_assumptions";
   data_version: string;
@@ -56,6 +119,7 @@ export interface NutritionIndex {
   reference_quality?: { food_group_proxy: number; other_available: number };
   profiles: NutritionProfile[];
   recipes: NutritionRecipe[];
+  foods?: FoodReference[];
 }
 export interface Fallback {
   status: "fallback";

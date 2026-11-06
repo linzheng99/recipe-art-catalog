@@ -90,7 +90,11 @@ export function RecipeDetails({
         const label = `recipe-${recipe.id}`;
         const stars = details?.difficulty?.match(/^★+$/)?.[0];
         const sourceName =
-          recipe.origin === "project" ? "项目整理菜谱" : "HowToCook 原菜谱";
+          recipe.entry_type === "generic_food"
+            ? "项目整理食品参考"
+            : recipe.origin === "project"
+              ? "项目整理菜谱"
+              : "HowToCook 原菜谱";
         return (
           <section
             key={recipe.id}
@@ -105,7 +109,9 @@ export function RecipeDetails({
               {url && (
                 <Button variant="outline" size="sm" asChild>
                   <a href={url} target="_blank" rel="noopener noreferrer">
-                    查看原菜谱
+                    {recipe.entry_type === "generic_food"
+                      ? "查看食品资料"
+                      : "查看原菜谱"}
                     <ExternalLink aria-hidden="true" />
                   </a>
                 </Button>
@@ -113,20 +119,22 @@ export function RecipeDetails({
             </div>
             {details ? (
               <>
-                <div className="recipe-difficulty">
-                  <ChefHat aria-hidden="true" />
-                  <span>烹饪难度</span>
-                  <strong
-                    aria-label={
-                      stars
-                        ? `${recipe.origin === "project" ? "项目" : "HowToCook"} 预估难度：${stars.length} 星`
-                        : undefined
-                    }
-                  >
-                    {details.difficulty ?? "原文未标注"}
-                  </strong>
-                  <span className="recipe-meta-note">原文预估</span>
-                </div>
+                {recipe.entry_type !== "generic_food" && (
+                  <div className="recipe-difficulty">
+                    <ChefHat aria-hidden="true" />
+                    <span>烹饪难度</span>
+                    <strong
+                      aria-label={
+                        stars
+                          ? `${recipe.origin === "project" ? "项目" : "HowToCook"} 预估难度：${stars.length} 星`
+                          : undefined
+                      }
+                    >
+                      {details.difficulty ?? "原文未标注"}
+                    </strong>
+                    <span className="recipe-meta-note">原文预估</span>
+                  </div>
+                )}
                 {details.introduction && (
                   <div className="recipe-introduction">
                     <RecipeMarkdown

@@ -8,6 +8,7 @@ export interface RecipeLoadState {
   recipes: ReferenceRecipe[] | null;
   nutrition?: Artwork["nutrition"];
   nutrition_profiles?: Artwork["nutrition_profiles"];
+  food_references?: Artwork["food_references"];
 }
 
 interface CatalogState {

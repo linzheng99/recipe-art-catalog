@@ -321,6 +321,11 @@ export function calculateRecipe(ingredients, finalWeight, process) {
 }
 
 export function validateProfile(profile, recipe) {
+  if (profile.serving_g !== undefined)
+    ensure(
+      positive(profile.serving_g) && profile.serving_g <= 100000,
+      "单份参考克数必须是有限正数且不超过100000g",
+    );
   if (
     ["household_serving_assumption", "household_recipe_assumption"].includes(
       profile.final_weight?.method,

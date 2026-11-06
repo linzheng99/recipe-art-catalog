@@ -1,0 +1,84 @@
+{
+  "schema_version": 1,
+  "batch_id": "project-fast-food-20261106",
+  "tool": "image_gen",
+  "style_reference": "Recipe Art Catalog：深蓝轮廓、圆润Q版食材、浅蓝边白色餐具、真实透明背景。",
+  "artworks": [
+    {
+      "key": "beef-burger",
+      "name": "牛肉汉堡",
+      "aliases": [
+        "普通牛肉汉堡",
+        "牛肉汉堡包"
+      ],
+      "recipe_id": "catalog-beef-burger",
+      "prompt": "Use case: stylized-concept. Asset type: one independent food illustration for Recipe Art Catalog. Style: crisp thick deep navy blue outlines, rounded appetizing Q-version chibi food shapes, gentle hand-painted shading, warm natural food colors, white ceramic dish with a pale sky-blue rim. Composition: three-quarter overhead view, one complete centered dish on a square canvas, generous truly transparent margins, clear silhouette at 44px. Real transparent RGBA background, no checkerboard drawing, no floor, no external cast shadow. No text, brand logo, packaging, faces, people, watermark or collage. Do not crop the food or dish. Subject: one generic single-patty beef hamburger on a small white pale-blue-rim plate. Golden plain smooth bun top and bottom, one thick browned grilled beef patty, modest ketchup and mustard, two pickle slices and finely chopped onion visible. No cheese, no lettuce or tomato, no fries, no drink. It is not a particular restaurant product.",
+      "original": "sources/artwork/originals/beef-burger.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "checks": [
+          "已查看三张完整原稿及44px预览，牛肉汉堡、酥脆鸡肉汉堡、去骨鸡块可辨",
+          "深蓝轮廓、圆润Q版食材、浅蓝边白色餐具风格一致",
+          "RGBA真实透明，餐具与主体完整且未裁切",
+          "无品牌标识、套餐饮料或蘸酱；非品牌实拍，图片数量不作为份重依据"
+        ],
+        "original_sha256": "67347057a93ad29163c0e95a1f1665ddb36bb07b09b0335599c7337b3d02e739"
+      },
+      "review": "sources/artwork/reviews/c5c11765a557.json"
+    },
+    {
+      "key": "crispy-chicken-burger",
+      "name": "酥脆鸡肉汉堡",
+      "aliases": [
+        "炸鸡汉堡",
+        "鸡肉汉堡",
+        "鸡排汉堡"
+      ],
+      "recipe_id": "catalog-crispy-chicken-burger",
+      "prompt": "Use case: stylized-concept. Asset type: one independent food illustration for Recipe Art Catalog. Style: crisp thick deep navy blue outlines, rounded appetizing Q-version chibi food shapes, gentle hand-painted shading, warm natural food colors, white ceramic dish with a pale sky-blue rim. Composition: three-quarter overhead view, one complete centered dish on a square canvas, generous truly transparent margins, clear silhouette at 44px. Real transparent RGBA background, no checkerboard drawing, no floor, no external cast shadow. No text, brand logo, packaging, faces, people, watermark or collage. Do not crop the food or dish. Subject: one generic crispy fried chicken fillet sandwich on a small white pale-blue-rim plate. One golden sesame bun, one thick irregular golden breaded chicken fillet, a layer of bright-green lettuce and a little pale mayonnaise. No cheese, no tomato, no fries, no drink. Not a particular restaurant product.",
+      "original": "sources/artwork/originals/crispy-chicken-burger.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "checks": [
+          "已查看三张完整原稿及44px预览，牛肉汉堡、酥脆鸡肉汉堡、去骨鸡块可辨",
+          "深蓝轮廓、圆润Q版食材、浅蓝边白色餐具风格一致",
+          "RGBA真实透明，餐具与主体完整且未裁切",
+          "无品牌标识、套餐饮料或蘸酱；非品牌实拍，图片数量不作为份重依据"
+        ],
+        "original_sha256": "3b2a0f0ca6dcbc4f8db387345bfb17eef58c13745a8585c6c212a64ea28a6d7d"
+      },
+      "review": "sources/artwork/reviews/c5c11765a557.json"
+    },
+    {
+      "key": "chicken-nuggets",
+      "name": "鸡块",
+      "aliases": [
+        "炸鸡块",
+        "裹粉鸡块"
+      ],
+      "recipe_id": "catalog-chicken-nuggets",
+      "prompt": "Use case: stylized-concept. Asset type: one independent food illustration for Recipe Art Catalog. Style: crisp thick deep navy blue outlines, rounded appetizing Q-version chibi food shapes, gentle hand-painted shading, warm natural food colors, white ceramic dish with a pale sky-blue rim. Composition: three-quarter overhead view, one complete centered dish on a square canvas, generous truly transparent margins, clear silhouette at 44px. Real transparent RGBA background, no checkerboard drawing, no floor, no external cast shadow. No text, brand logo, packaging, faces, people, watermark or collage. Do not crop the food or dish. Subject: six bite-size boneless golden breaded chicken nuggets loosely arranged on one small white pale-blue-rim plate. Rounded irregular nugget shapes with an appetizing crisp breading texture, not bone-in fried chicken. No dipping sauce, garnish, fries or drink. Not a particular restaurant product.",
+      "original": "sources/artwork/originals/chicken-nuggets.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "checks": [
+          "已查看三张完整原稿及44px预览，牛肉汉堡、酥脆鸡肉汉堡、去骨鸡块可辨",
+          "深蓝轮廓、圆润Q版食材、浅蓝边白色餐具风格一致",
+          "RGBA真实透明，餐具与主体完整且未裁切",
+          "无品牌标识、套餐饮料或蘸酱；非品牌实拍，图片数量不作为份重依据"
+        ],
+        "original_sha256": "dd781a72e0ff5a9ae1643485ccafe7c3a3ef2fef4ba5123958fe4cbd572c7de1"
+      },
+      "review": "sources/artwork/reviews/c5c11765a557.json"
+    }
+  ]
+}

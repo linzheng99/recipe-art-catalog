@@ -9358,6 +9358,121 @@
         }
       },
       "original_sha256": "1a2a45a13522c5ac19e75713c739828e7f99c9098a4b296f576ee1767560f049"
+    },
+    {
+      "key": "longjiang-pork-rice",
+      "name": "隆江猪脚饭",
+      "aliases": [
+        "隆江猪蹄饭",
+        "隆江卤猪脚饭",
+        "猪脚饭",
+        "猪蹄饭"
+      ],
+      "recipe_ids": [
+        "catalog-longjiang-pork-rice"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/longjiang-pork-rice.7c5fb1b95033e5bd.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 21082,
+          "sha256": "7c5fb1b95033e5bd9757ebe40bfd1cbfb1bedf5a49f6b8141338430d1682442f"
+        },
+        "512": {
+          "path": "assets/food-artwork/longjiang-pork-rice.57af860f93474a64.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 60920,
+          "sha256": "57af860f93474a64cb30a17f8c43bd5ce31a6539a431e4f697833ea643e68a88"
+        }
+      },
+      "original_sha256": "96ed8a79ebbd6608d73d01faeb36365fa854b61bd36b78a96a6b29ba3cb0d752"
+    },
+    {
+      "key": "beef-burger",
+      "name": "牛肉汉堡",
+      "aliases": [
+        "普通牛肉汉堡",
+        "牛肉汉堡包"
+      ],
+      "recipe_ids": [
+        "catalog-beef-burger"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/beef-burger.9c5b1d183c51ce55.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17874,
+          "sha256": "9c5b1d183c51ce55601bb3b7ce760e1f5f7e1e7a097698ee3ddf631b5c78a4ea"
+        },
+        "512": {
+          "path": "assets/food-artwork/beef-burger.9d85af15afb8fc9d.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 49436,
+          "sha256": "9d85af15afb8fc9d4f65b2c0f00737f584954c5458ac0fcc84d51260cfd5c5bd"
+        }
+      },
+      "original_sha256": "67347057a93ad29163c0e95a1f1665ddb36bb07b09b0335599c7337b3d02e739"
+    },
+    {
+      "key": "crispy-chicken-burger",
+      "name": "酥脆鸡肉汉堡",
+      "aliases": [
+        "炸鸡汉堡",
+        "鸡肉汉堡",
+        "鸡排汉堡"
+      ],
+      "recipe_ids": [
+        "catalog-crispy-chicken-burger"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/crispy-chicken-burger.69be099e9669a5c0.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 19798,
+          "sha256": "69be099e9669a5c02dc2563dfa6511db73c4d3468c9db3af8e92b1cd1c1a3865"
+        },
+        "512": {
+          "path": "assets/food-artwork/crispy-chicken-burger.dee24dcc8801e049.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 52676,
+          "sha256": "dee24dcc8801e0499dee70f8bd5ac5e32738dc23bafe1f3ccf801ef13d10f10e"
+        }
+      },
+      "original_sha256": "3b2a0f0ca6dcbc4f8db387345bfb17eef58c13745a8585c6c212a64ea28a6d7d"
+    },
+    {
+      "key": "chicken-nuggets",
+      "name": "鸡块",
+      "aliases": [
+        "炸鸡块",
+        "裹粉鸡块"
+      ],
+      "recipe_ids": [
+        "catalog-chicken-nuggets"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/chicken-nuggets.e5cf06ca5733e438.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 21008,
+          "sha256": "e5cf06ca5733e43810da4f1a94740af8d6bdcecfbc6448e5d5d027f44c7c9b64"
+        },
+        "512": {
+          "path": "assets/food-artwork/chicken-nuggets.5c328d47fe9fe762.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 60436,
+          "sha256": "5c328d47fe9fe7623b7354653f1aebc0ea239cfd458760f4843813eda24237e4"
+        }
+      },
+      "original_sha256": "dd781a72e0ff5a9ae1643485ccafe7c3a3ef2fef4ba5123958fe4cbd572c7de1"
     }
   ]
 }

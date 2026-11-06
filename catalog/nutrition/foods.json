@@ -1,0 +1,380 @@
+{
+  "schema_version": 1,
+  "version": "1",
+  "foods": [
+    {
+      "id": "food-beef-burger",
+      "name": "牛肉汉堡",
+      "kind": "generic_food",
+      "artwork_key": "beef-burger",
+      "profile_id": "generic-beef-burger-v1",
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or USDA sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "checks": {
+          "food_identity": "普通单层牛肉饼汉堡，含面包和调味料",
+          "state_and_cooking": "grilled_patty_in_bun",
+          "edible_part": "全部可食汉堡，含面包、熟牛肉饼及来源条目中的调味料",
+          "additions": "保留来源中的油脂及调味，不再额外加油；蘸酱等排除项不计入。",
+          "brand": "来源是通用快餐，不映射为任何具体品牌产品。",
+          "recipe_version": "项目食品条目版本1 / 3c1617c9683a915197b3f3723da7e2ba647496ba"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/beef-burger.md",
+            "note": "项目整理的食品范围、排除项和克数使用规则。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170694/nutrients",
+            "note": "已核对完整描述：Fast foods, hamburger; single, regular patty; with condiments；SR Legacy发布版本与缓存摘要保留。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "food-crispy-chicken-burger",
+      "name": "酥脆鸡肉汉堡",
+      "kind": "generic_food",
+      "artwork_key": "crispy-chicken-burger",
+      "profile_id": "generic-crispy-chicken-burger-v1",
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or USDA sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "checks": {
+          "food_identity": "裹粉油炸鸡排汉堡，含生菜和蛋黄酱",
+          "state_and_cooking": "breaded_fried_fillet_in_bun",
+          "edible_part": "完整可食汉堡，含面包、炸鸡排、生菜和蛋黄酱",
+          "additions": "保留来源中的油脂及调味，不再额外加油；蘸酱等排除项不计入。",
+          "brand": "来源是通用快餐，不映射为任何具体品牌产品。",
+          "recipe_version": "项目食品条目版本1 / 8ee53ed5765679508b332c8a92c47768ad073681"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/crispy-chicken-burger.md",
+            "note": "项目整理的食品范围、排除项和克数使用规则。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170318/nutrients",
+            "note": "已核对完整描述：Fast Foods, crispy chicken filet sandwich, with lettuce and mayonnaise；SR Legacy发布版本与缓存摘要保留。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "food-chicken-nuggets",
+      "name": "鸡块",
+      "kind": "generic_food",
+      "artwork_key": "chicken-nuggets",
+      "profile_id": "generic-chicken-nuggets-v1",
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or USDA sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "checks": {
+          "food_identity": "普通去骨裹粉油炸鸡块，不含蘸酱",
+          "state_and_cooking": "breaded_and_fried",
+          "edible_part": "去骨鸡肉、保留裹粉及来源成品已含的炸制脂肪",
+          "additions": "保留来源中的油脂及调味，不再额外加油；蘸酱等排除项不计入。",
+          "brand": "来源是通用快餐，不映射为任何具体品牌产品。",
+          "recipe_version": "项目食品条目版本1 / 0ecfdd0fc8685e5ea02b234e0e34f2d98271923a"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/chicken-nuggets.md",
+            "note": "项目整理的食品范围、排除项和克数使用规则。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170718/nutrients",
+            "note": "已核对完整描述：Fast foods, chicken, breaded and fried, boneless pieces, plain；SR Legacy发布版本与缓存摘要保留。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "food-french-fries",
+      "name": "炸薯条（通用）",
+      "kind": "generic_food",
+      "artwork_key": "dish-f3e472bcc3e6",
+      "food": {
+        "fdc_id": 170698,
+        "description": "Fast foods, potato, french fried in vegetable oil",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "eb0c9849180d1d331d48db87222a5242d5c96449d0240ce405524c20784abeb5"
+      },
+      "scope": "USDA 美国通用快餐：植物油炸薯条，不含番茄酱、蛋黄酱或其他蘸酱。不同于本项目家庭版炸薯条的配方估算。",
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no brand endorsement or human sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "evidence": [
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170698/nutrients",
+            "note": "Fast foods, potato, french fried in vegetable oil"
+          },
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog",
+            "note": "通用成品营养独立于家庭菜谱，插画仅作为相近食品示意。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "food-mcd-cn-42-1",
+      "kind": "branded_food",
+      "name": "麦当劳 汉堡包",
+      "brand": "McDonald’s 麦当劳",
+      "market": "CN-mainland",
+      "artwork_key": "beef-burger",
+      "source": {
+        "snapshot": "mcdonalds-cn-20261106",
+        "snapshot_sha256": "18f03c5df2972cd5c4fd4b9392ccde0fe3d84ad0d074a1e0a2b702c960583d61",
+        "product_id": "42",
+        "type_id": "1"
+      },
+      "fallback_food_id": "food-beef-burger",
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no brand endorsement or human sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "evidence": [
+          {
+            "url": "https://www.mcdonalds.com.cn/nutrition_calculator",
+            "note": "官网以单份产品及规格提供kJ、蛋白质、脂肪、碳水；按官网算法换算kcal，不猜测重量。"
+          },
+          {
+            "url": "https://www.mcdonalds.com.cn/product/Hamburger",
+            "note": "官网产品页确认单份基准与营养资料更新时间为2025年4月。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "food-mcd-cn-49-28",
+      "kind": "branded_food",
+      "name": "麦当劳 巨无霸",
+      "brand": "McDonald’s 麦当劳",
+      "market": "CN-mainland",
+      "artwork_key": "beef-burger",
+      "source": {
+        "snapshot": "mcdonalds-cn-20261106",
+        "snapshot_sha256": "18f03c5df2972cd5c4fd4b9392ccde0fe3d84ad0d074a1e0a2b702c960583d61",
+        "product_id": "49",
+        "type_id": "28"
+      },
+      "fallback_food_id": "food-beef-burger",
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no brand endorsement or human sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "evidence": [
+          {
+            "url": "https://www.mcdonalds.com.cn/nutrition_calculator",
+            "note": "官网以单份产品及规格提供kJ、蛋白质、脂肪、碳水；按官网算法换算kcal，不猜测重量。"
+          },
+          {
+            "url": "https://www.mcdonalds.com.cn/product/Hamburger",
+            "note": "官网产品页确认单份基准与营养资料更新时间为2025年4月。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "food-mcd-cn-47-26",
+      "kind": "branded_food",
+      "name": "麦当劳 麦辣鸡腿汉堡",
+      "brand": "McDonald’s 麦当劳",
+      "market": "CN-mainland",
+      "artwork_key": "crispy-chicken-burger",
+      "source": {
+        "snapshot": "mcdonalds-cn-20261106",
+        "snapshot_sha256": "18f03c5df2972cd5c4fd4b9392ccde0fe3d84ad0d074a1e0a2b702c960583d61",
+        "product_id": "47",
+        "type_id": "26"
+      },
+      "fallback_food_id": "food-crispy-chicken-burger",
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no brand endorsement or human sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "evidence": [
+          {
+            "url": "https://www.mcdonalds.com.cn/nutrition_calculator",
+            "note": "官网以单份产品及规格提供kJ、蛋白质、脂肪、碳水；按官网算法换算kcal，不猜测重量。"
+          },
+          {
+            "url": "https://www.mcdonalds.com.cn/product/Hamburger",
+            "note": "官网产品页确认单份基准与营养资料更新时间为2025年4月。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "food-mcd-cn-21-11",
+      "kind": "branded_food",
+      "name": "麦当劳 薯条（小）",
+      "brand": "McDonald’s 麦当劳",
+      "market": "CN-mainland",
+      "artwork_key": "dish-f3e472bcc3e6",
+      "source": {
+        "snapshot": "mcdonalds-cn-20261106",
+        "snapshot_sha256": "18f03c5df2972cd5c4fd4b9392ccde0fe3d84ad0d074a1e0a2b702c960583d61",
+        "product_id": "21",
+        "type_id": "11"
+      },
+      "fallback_food_id": "food-french-fries",
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no brand endorsement or human sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "evidence": [
+          {
+            "url": "https://www.mcdonalds.com.cn/nutrition_calculator",
+            "note": "官网以单份产品及规格提供kJ、蛋白质、脂肪、碳水；按官网算法换算kcal，不猜测重量。"
+          },
+          {
+            "url": "https://www.mcdonalds.com.cn/product/Hamburger",
+            "note": "官网产品页确认单份基准与营养资料更新时间为2025年4月。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "food-mcd-cn-21-12",
+      "kind": "branded_food",
+      "name": "麦当劳 薯条（中）",
+      "brand": "McDonald’s 麦当劳",
+      "market": "CN-mainland",
+      "artwork_key": "dish-f3e472bcc3e6",
+      "source": {
+        "snapshot": "mcdonalds-cn-20261106",
+        "snapshot_sha256": "18f03c5df2972cd5c4fd4b9392ccde0fe3d84ad0d074a1e0a2b702c960583d61",
+        "product_id": "21",
+        "type_id": "12"
+      },
+      "fallback_food_id": "food-french-fries",
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no brand endorsement or human sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "evidence": [
+          {
+            "url": "https://www.mcdonalds.com.cn/nutrition_calculator",
+            "note": "官网以单份产品及规格提供kJ、蛋白质、脂肪、碳水；按官网算法换算kcal，不猜测重量。"
+          },
+          {
+            "url": "https://www.mcdonalds.com.cn/product/Hamburger",
+            "note": "官网产品页确认单份基准与营养资料更新时间为2025年4月。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "food-mcd-cn-21-14",
+      "kind": "branded_food",
+      "name": "麦当劳 薯条（大）",
+      "brand": "McDonald’s 麦当劳",
+      "market": "CN-mainland",
+      "artwork_key": "dish-f3e472bcc3e6",
+      "source": {
+        "snapshot": "mcdonalds-cn-20261106",
+        "snapshot_sha256": "18f03c5df2972cd5c4fd4b9392ccde0fe3d84ad0d074a1e0a2b702c960583d61",
+        "product_id": "21",
+        "type_id": "14"
+      },
+      "fallback_food_id": "food-french-fries",
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no brand endorsement or human sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "evidence": [
+          {
+            "url": "https://www.mcdonalds.com.cn/nutrition_calculator",
+            "note": "官网以单份产品及规格提供kJ、蛋白质、脂肪、碳水；按官网算法换算kcal，不猜测重量。"
+          },
+          {
+            "url": "https://www.mcdonalds.com.cn/product/Hamburger",
+            "note": "官网产品页确认单份基准与营养资料更新时间为2025年4月。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "food-mcd-cn-23-15",
+      "kind": "branded_food",
+      "name": "麦当劳 麦乐鸡 (5块)",
+      "brand": "McDonald’s 麦当劳",
+      "market": "CN-mainland",
+      "artwork_key": "chicken-nuggets",
+      "source": {
+        "snapshot": "mcdonalds-cn-20261106",
+        "snapshot_sha256": "18f03c5df2972cd5c4fd4b9392ccde0fe3d84ad0d074a1e0a2b702c960583d61",
+        "product_id": "23",
+        "type_id": "15"
+      },
+      "fallback_food_id": "food-chicken-nuggets",
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no brand endorsement or human sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "evidence": [
+          {
+            "url": "https://www.mcdonalds.com.cn/nutrition_calculator",
+            "note": "官网以单份产品及规格提供kJ、蛋白质、脂肪、碳水；按官网算法换算kcal，不猜测重量。"
+          },
+          {
+            "url": "https://www.mcdonalds.com.cn/product/Hamburger",
+            "note": "官网产品页确认单份基准与营养资料更新时间为2025年4月。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "food-kfc-cn-spicy-chicken-burger",
+      "name": "肯德基 香辣鸡腿堡",
+      "kind": "branded_food",
+      "brand": "KFC 肯德基",
+      "market": "CN-mainland",
+      "artwork_key": "crispy-chicken-burger",
+      "source": null,
+      "source_status": "official_data_unavailable",
+      "fallback_food_id": "food-crispy-chicken-burger",
+      "reason": "已检查中国官网与公开检索，尚未取得可核验的中国大陆产品完整营养与份重。未使用海外同名产品或第三方用户录入数值。",
+      "review": {
+        "status": "reviewed_without_reference",
+        "reviewer": "Codex evidence review",
+        "reviewed_at": "2026-11-06",
+        "evidence": [
+          {
+            "url": "https://www.kfc.com.cn/",
+            "note": "已核对中国官网；未找到可供本批核验的对应完整营养表。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "food-kfc-cn-fries",
+      "name": "肯德基 薯条（规格未确认）",
+      "kind": "branded_food",
+      "brand": "KFC 肯德基",
+      "market": "CN-mainland",
+      "artwork_key": "dish-f3e472bcc3e6",
+      "source": null,
+      "source_status": "official_data_unavailable",
+      "fallback_food_id": "food-french-fries",
+      "reason": "已检查中国官网与公开检索，尚未取得可核验的中国大陆产品完整营养与份重。未使用海外同名产品或第三方用户录入数值。",
+      "review": {
+        "status": "reviewed_without_reference",
+        "reviewer": "Codex evidence review",
+        "reviewed_at": "2026-11-06",
+        "evidence": [
+          {
+            "url": "https://www.kfc.com.cn/",
+            "note": "已核对中国官网；未找到可供本批核验的对应完整营养表。"
+          }
+        ]
+      }
+    }
+  ]
+}

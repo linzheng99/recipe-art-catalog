@@ -11713,6 +11713,96 @@
           "note": "复用项目已核验的USDA熟食原始快照，逐项核对描述、生熟、数据类型与摘要；没有新增网络请求。"
         }
       ]
+    },
+    {
+      "recipe_id": "catalog-longjiang-pork-rice",
+      "recipe_blob_sha": "70f45838af6cfb3643806598d8911d23f8e4c430",
+      "status": "evaluated",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对熟食来源并按独立项目配方计算；明确净可食装盘用量、单份510g及食用料汁模型。"
+      ],
+      "evaluated_at": "2026-11-06",
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/longjiang-pork-rice.md",
+          "blob_sha": "70f45838af6cfb3643806598d8911d23f8e4c430",
+          "note": "独立项目菜谱，明确装盘熟重、排除项和家庭版料汁模型。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/168290/nutrients",
+          "note": "核对慢煮熟猪蹄净可食皮肉：Pork, fresh, variety meats and by-products, feet, cooked, simmered，状态cooked，食品编号、单位和来源摘要匹配。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+          "note": "核对短粒熟白米饭：Rice, white, short-grain, cooked, unenriched，状态cooked，食品编号、单位和来源摘要匹配。"
+        },
+        {
+          "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+          "note": "核对清水焯熟沥水小白菜：청경채, 데친것，状态cooked，食品编号、单位和来源摘要匹配。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+          "note": "核对通用酱油（shoyu近似）：Soy sauce made from soy and wheat (shoyu)，状态ready_to_eat，食品编号、单位和来源摘要匹配。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+          "note": "核对白砂糖：Sugars, granulated，状态ready_to_eat，食品编号、单位和来源摘要匹配。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+          "note": "核对饮用水：Beverages, water, tap, drinking，状态ready_to_eat，食品编号、单位和来源摘要匹配。"
+        },
+        {
+          "url": "https://ijieyang.jynews.net/detailArticle/26767250_113294_jieyangrb.html?from=h5&v=1",
+          "note": "仅参考猪前蹄慢卤配米饭的做法背景；本项目用量和营养非报道实测。"
+        }
+      ]
+    },
+    {
+      "recipe_id": "catalog-beef-burger",
+      "recipe_blob_sha": "3c1617c9683a915197b3f3723da7e2ba647496ba",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-06",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对 USDA FDC 170694 的成品、配料、生熟和通用范围，品牌匹配独立处理。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/beef-burger.md",
+        "https://fdc.nal.usda.gov/food-details/170694/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-crispy-chicken-burger",
+      "recipe_blob_sha": "8ee53ed5765679508b332c8a92c47768ad073681",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-06",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对 USDA FDC 170318 的成品、配料、生熟和通用范围，品牌匹配独立处理。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/crispy-chicken-burger.md",
+        "https://fdc.nal.usda.gov/food-details/170318/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-chicken-nuggets",
+      "recipe_blob_sha": "0ecfdd0fc8685e5ea02b234e0e34f2d98271923a",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-06",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对 USDA FDC 170718 的成品、配料、生熟和通用范围，品牌匹配独立处理。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/chicken-nuggets.md",
+        "https://fdc.nal.usda.gov/food-details/170718/nutrients"
+      ]
     }
   ]
 }

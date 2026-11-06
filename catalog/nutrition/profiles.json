@@ -110057,6 +110057,426 @@
           }
         ]
       }
+    },
+    {
+      "id": "family-longjiang-pork-rice-v1",
+      "version": "1",
+      "recipe_id": "catalog-longjiang-pork-rice",
+      "recipe_blob_sha": "70f45838af6cfb3643806598d8911d23f8e4c430",
+      "method": "recipe_estimate",
+      "default_for_artwork": true,
+      "recipe_basis": "source_recipe",
+      "serving_g": 510,
+      "scope": "家庭版两份装盘估算：熟米饭500g、去骨慢煮熟猪蹄皮肉300g、焯熟小白菜160g，食用卤汁按酱油30g、糖10g、水20g模型；共1020g，每份510g。不含骨头、剩卤水、浮油、卤蛋、酸菜、肉卷或鱼饼；料汁比例非实测。",
+      "match": {
+        "food_identity": "longjiang_style_braised_pork_feet_rice_bok_choy_home_recipe",
+        "state": "ready_to_eat",
+        "cooking_method": "assemble_pre_cooked_components",
+        "edible_part": "cooked_edible_meat_skin_without_bones_rice_vegetables_and_retained_sauce",
+        "oil_added": false,
+        "sugar_added": true,
+        "sauce_added": true,
+        "brand": null,
+        "variant": "two_510g_servings_without_egg_pickles_or_meat_roll",
+        "standard_ingredients": [
+          {
+            "key": "pork_feet_simmered",
+            "grams": 300
+          },
+          {
+            "key": "rice_cooked",
+            "grams": 500
+          },
+          {
+            "key": "bok_choy_blanched",
+            "grams": 160
+          },
+          {
+            "key": "soy",
+            "grams": 30
+          },
+          {
+            "key": "sugar",
+            "grams": 10
+          },
+          {
+            "key": "water",
+            "grams": 20
+          }
+        ],
+        "excludes": [
+          "带骨猪脚毛重、未装盘的肉、剩余卤水及撇出的油",
+          "增加卤蛋、酸菜、肉卷、鱼饼、辣椒油或不同米饭和料汁用量",
+          "任意店铺秘方、品牌酱油或将标准装盘模型视为实测"
+        ]
+      },
+      "assumptions": [
+        "两份熟食称量后组装，共1020g；每份510g是本菜谱明确的装盘情景，不是商家平均份量。",
+        "肉类采用USDA慢煮熟猪蹄，小白菜采用KRDA焯熟对应物种，米饭限定短粒熟白米饭。",
+        "只计附着和淋上的60g酱汁，按30g酱油、10g白糖、20g水模型，不按整锅投料营养求和。"
+      ],
+      "uncertainty": [
+        "熟猪蹄的肥瘦、皮肉比和卤制失水、撇油程度可能不同于USDA通用慢煮样本。",
+        "酱汁比例是家庭情景假设，香料浸出未量化；非精确零，未做额外营养保留率校正。",
+        "实际每份的饭肉菜比例、品牌和配菜变化需重算，非店铺检测结果。"
+      ],
+      "ingredients": [
+        {
+          "name": "慢煮熟猪蹄净可食皮肉",
+          "food": {
+            "fdc_id": 168290,
+            "description": "Pork, fresh, variety meats and by-products, feet, cooked, simmered",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "52cc4faf51b791d4d539d8c950eac45556fde7e4d4f1542821337c06bdfad2f0"
+          },
+          "source_state": "cooked",
+          "quantity": {
+            "value": 300,
+            "unit": "g",
+            "edible": true,
+            "state": "cooked",
+            "evidence": "项目两份装盘模型的净可食克数：肉饭菜按熟重、酱汁只计随饭食用的部分；不使用带骨采购量或整锅卤水。"
+          }
+        },
+        {
+          "name": "短粒熟白米饭",
+          "food": {
+            "fdc_id": 168932,
+            "description": "Rice, white, short-grain, cooked, unenriched",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2cdddef83f4c9042ac6245d63990ccb98bad2dc24f3bc66e441656588f1a0148"
+          },
+          "source_state": "cooked",
+          "quantity": {
+            "value": 500,
+            "unit": "g",
+            "edible": true,
+            "state": "cooked",
+            "evidence": "项目两份装盘模型的净可食克数：肉饭菜按熟重、酱汁只计随饭食用的部分；不使用带骨采购量或整锅卤水。"
+          }
+        },
+        {
+          "name": "清水焯熟沥水小白菜",
+          "food": {
+            "provider": "krda",
+            "food_id": "F1750000009c",
+            "description": "청경채, 데친것",
+            "data_type": "KRDA Standard Food Composition DB",
+            "snapshot_sha256": "28ccacf0e300aa6e78e86f4bd097d709b8e288410c04f1d40f03e254b13597b2"
+          },
+          "source_state": "cooked",
+          "quantity": {
+            "value": 160,
+            "unit": "g",
+            "edible": true,
+            "state": "cooked",
+            "evidence": "项目两份装盘模型的净可食克数：肉饭菜按熟重、酱汁只计随饭食用的部分；不使用带骨采购量或整锅卤水。"
+          }
+        },
+        {
+          "name": "通用酱油（shoyu近似）",
+          "food": {
+            "fdc_id": 174277,
+            "description": "Soy sauce made from soy and wheat (shoyu)",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 30,
+            "unit": "g",
+            "edible": true,
+            "state": "ready_to_eat",
+            "evidence": "项目两份装盘模型的净可食克数：肉饭菜按熟重、酱汁只计随饭食用的部分；不使用带骨采购量或整锅卤水。"
+          }
+        },
+        {
+          "name": "白砂糖",
+          "food": {
+            "fdc_id": 169655,
+            "description": "Sugars, granulated",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 10,
+            "unit": "g",
+            "edible": true,
+            "state": "ready_to_eat",
+            "evidence": "项目两份装盘模型的净可食克数：肉饭菜按熟重、酱汁只计随饭食用的部分；不使用带骨采购量或整锅卤水。"
+          }
+        },
+        {
+          "name": "饮用水",
+          "food": {
+            "fdc_id": 173647,
+            "description": "Beverages, water, tap, drinking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 20,
+            "unit": "g",
+            "edible": true,
+            "state": "ready_to_eat",
+            "evidence": "项目两份装盘模型的净可食克数：肉饭菜按熟重、酱汁只计随饭食用的部分；不使用带骨采购量或整锅卤水。"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 1020,
+        "method": "cold_mix_mass_balance",
+        "is_measured": false,
+        "evidence": "各熟可食装盘输入300+500+160+30+10+20=1020g；仅组装，不用生料加水之和推算热加工出成率。"
+      },
+      "process": {
+        "method": "assemble_pre_cooked_components",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex explicit recipe evidence review; no human sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "checks": {
+          "recipe_version": "70f45838af6cfb3643806598d8911d23f8e4c430",
+          "food_identity": "Pork, fresh, variety meats and by-products, feet, cooked, simmered; Rice, white, short-grain, cooked, unenriched; 청경채, 데친것; Soy sauce made from soy and wheat (shoyu); Sugars, granulated; Beverages, water, tap, drinking",
+          "state_and_cooking": "熟猪蹄、熟饭、熟菜按对应熟食来源，其余按直接可食料汁输入；称重后仅组装。",
+          "edible_part": "排除骨头、剩卤水、未装盘食物和弃去的浮油。",
+          "additions": "随饭食用的酱汁单独建模，无额外油、蛋、酸菜和肉卷。",
+          "brand": "通用酱油shoyu近似，不声明品牌或门店配方。"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/longjiang-pork-rice.md",
+            "blob_sha": "70f45838af6cfb3643806598d8911d23f8e4c430",
+            "note": "独立项目菜谱，明确装盘熟重、排除项和家庭版料汁模型。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168290/nutrients",
+            "note": "核对慢煮熟猪蹄净可食皮肉：Pork, fresh, variety meats and by-products, feet, cooked, simmered，状态cooked，食品编号、单位和来源摘要匹配。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+            "note": "核对短粒熟白米饭：Rice, white, short-grain, cooked, unenriched，状态cooked，食品编号、单位和来源摘要匹配。"
+          },
+          {
+            "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+            "note": "核对清水焯熟沥水小白菜：청경채, 데친것，状态cooked，食品编号、单位和来源摘要匹配。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+            "note": "核对通用酱油（shoyu近似）：Soy sauce made from soy and wheat (shoyu)，状态ready_to_eat，食品编号、单位和来源摘要匹配。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+            "note": "核对白砂糖：Sugars, granulated，状态ready_to_eat，食品编号、单位和来源摘要匹配。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "核对饮用水：Beverages, water, tap, drinking，状态ready_to_eat，食品编号、单位和来源摘要匹配。"
+          },
+          {
+            "url": "https://ijieyang.jynews.net/detailArticle/26767250_113294_jieyangrb.html?from=h5&v=1",
+            "note": "仅参考猪前蹄慢卤配米饭的做法背景；本项目用量和营养非报道实测。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "generic-beef-burger-v1",
+      "version": "1",
+      "recipe_id": "catalog-beef-burger",
+      "recipe_blob_sha": "3c1617c9683a915197b3f3723da7e2ba647496ba",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 170694,
+        "description": "Fast foods, hamburger; single, regular patty; with condiments",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "8f7a9966304a59731701888ddd2272d3dce1657433b83daae797ddf819bb57c4"
+      },
+      "scope": "USDA 美国通用快餐：普通单层牛肉饼汉堡，含调味料；不含芝士或额外蔬菜。不是麦当劳或其他品牌产品的实测值。",
+      "match": {
+        "food_identity": "普通单层牛肉饼汉堡，含面包和调味料",
+        "state": "ready_to_eat",
+        "cooking_method": "grilled_patty_in_bun",
+        "edible_part": "全部可食汉堡，含面包、熟牛肉饼及来源条目中的调味料",
+        "oil_added": true,
+        "sugar_added": true,
+        "sauce_added": true,
+        "brand": null,
+        "market": "US",
+        "excludes": [
+          "芝士汉堡",
+          "双层或大肉饼汉堡",
+          "额外蛋黄酱、培根、蔬菜",
+          "任何指定品牌或地区的具体产品"
+        ]
+      },
+      "assumptions": [
+        "按来源成品每100g可食部分使用，已包含成品保留的脂肪和注明配料。",
+        "无固定单份克数；按实际可食重量换算，不据插画数量估重。"
+      ],
+      "uncertainty": [
+        "美国通用快餐平均参考不代表中国餐厅、家庭自制或具体品牌产品。",
+        "肉、面包、裹粉与酱料比例及批次差异会影响实际营养。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or USDA sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "checks": {
+          "food_identity": "普通单层牛肉饼汉堡，含面包和调味料",
+          "state_and_cooking": "grilled_patty_in_bun",
+          "edible_part": "全部可食汉堡，含面包、熟牛肉饼及来源条目中的调味料",
+          "additions": "保留来源中的油脂及调味，不再额外加油；蘸酱等排除项不计入。",
+          "brand": "来源是通用快餐，不映射为任何具体品牌产品。",
+          "recipe_version": "项目食品条目版本1 / 3c1617c9683a915197b3f3723da7e2ba647496ba"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/beef-burger.md",
+            "note": "项目整理的食品范围、排除项和克数使用规则。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170694/nutrients",
+            "note": "已核对完整描述：Fast foods, hamburger; single, regular patty; with condiments；SR Legacy发布版本与缓存摘要保留。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "generic-crispy-chicken-burger-v1",
+      "version": "1",
+      "recipe_id": "catalog-crispy-chicken-burger",
+      "recipe_blob_sha": "8ee53ed5765679508b332c8a92c47768ad073681",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 170318,
+        "description": "Fast Foods, crispy chicken filet sandwich, with lettuce and mayonnaise",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "ccb4d0fe6fcdd3c97950ed1406b7a7e997207f9ea7fc9adc6ad467722cc45a2e"
+      },
+      "scope": "USDA 美国通用快餐：酥脆鸡排汉堡，含生菜和蛋黄酱；不含芝士或额外配菜。不是中国大陆肯德基、麦当劳具体汉堡的实测值。",
+      "match": {
+        "food_identity": "裹粉油炸鸡排汉堡，含生菜和蛋黄酱",
+        "state": "ready_to_eat",
+        "cooking_method": "breaded_fried_fillet_in_bun",
+        "edible_part": "完整可食汉堡，含面包、炸鸡排、生菜和蛋黄酱",
+        "oil_added": true,
+        "sugar_added": true,
+        "sauce_added": true,
+        "brand": null,
+        "market": "US",
+        "excludes": [
+          "烤鸡汉堡",
+          "无酱鸡排汉堡",
+          "芝士或培根加料款",
+          "任何指定品牌、辣度或地区的具体产品"
+        ]
+      },
+      "assumptions": [
+        "按来源成品每100g可食部分使用，已包含成品保留的脂肪和注明配料。",
+        "无固定单份克数；按实际可食重量换算，不据插画数量估重。"
+      ],
+      "uncertainty": [
+        "美国通用快餐平均参考不代表中国餐厅、家庭自制或具体品牌产品。",
+        "肉、面包、裹粉与酱料比例及批次差异会影响实际营养。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or USDA sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "checks": {
+          "food_identity": "裹粉油炸鸡排汉堡，含生菜和蛋黄酱",
+          "state_and_cooking": "breaded_fried_fillet_in_bun",
+          "edible_part": "完整可食汉堡，含面包、炸鸡排、生菜和蛋黄酱",
+          "additions": "保留来源中的油脂及调味，不再额外加油；蘸酱等排除项不计入。",
+          "brand": "来源是通用快餐，不映射为任何具体品牌产品。",
+          "recipe_version": "项目食品条目版本1 / 8ee53ed5765679508b332c8a92c47768ad073681"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/crispy-chicken-burger.md",
+            "note": "项目整理的食品范围、排除项和克数使用规则。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170318/nutrients",
+            "note": "已核对完整描述：Fast Foods, crispy chicken filet sandwich, with lettuce and mayonnaise；SR Legacy发布版本与缓存摘要保留。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "generic-chicken-nuggets-v1",
+      "version": "1",
+      "recipe_id": "catalog-chicken-nuggets",
+      "recipe_blob_sha": "0ecfdd0fc8685e5ea02b234e0e34f2d98271923a",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 170718,
+        "description": "Fast foods, chicken, breaded and fried, boneless pieces, plain",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "f8e641252a48f1b9518f24f49dd133d95e8a45481f5595be7260d24be86e9356"
+      },
+      "scope": "USDA 美国通用快餐：去骨裹粉油炸鸡块，不含蘸酱；油脂已计入成品参考，不额外叠加整锅油。不是麦乐鸡或其他品牌的实测数据。",
+      "match": {
+        "food_identity": "普通去骨裹粉油炸鸡块，不含蘸酱",
+        "state": "ready_to_eat",
+        "cooking_method": "breaded_and_fried",
+        "edible_part": "去骨鸡肉、保留裹粉及来源成品已含的炸制脂肪",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "market": "US",
+        "excludes": [
+          "带骨炸鸡",
+          "鸡柳或完整鸡胸排",
+          "蘸酱及额外油脂",
+          "任何指定品牌或地区的具体产品"
+        ]
+      },
+      "assumptions": [
+        "按来源成品每100g可食部分使用，已包含成品保留的脂肪和注明配料。",
+        "无固定单份克数；按实际可食重量换算，不据插画数量估重。"
+      ],
+      "uncertainty": [
+        "美国通用快餐平均参考不代表中国餐厅、家庭自制或具体品牌产品。",
+        "肉、面包、裹粉与酱料比例及批次差异会影响实际营养。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or USDA sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "checks": {
+          "food_identity": "普通去骨裹粉油炸鸡块，不含蘸酱",
+          "state_and_cooking": "breaded_and_fried",
+          "edible_part": "去骨鸡肉、保留裹粉及来源成品已含的炸制脂肪",
+          "additions": "保留来源中的油脂及调味，不再额外加油；蘸酱等排除项不计入。",
+          "brand": "来源是通用快餐，不映射为任何具体品牌产品。",
+          "recipe_version": "项目食品条目版本1 / 0ecfdd0fc8685e5ea02b234e0e34f2d98271923a"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/chicken-nuggets.md",
+            "note": "项目整理的食品范围、排除项和克数使用规则。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170718/nutrients",
+            "note": "已核对完整描述：Fast foods, chicken, breaded and fried, boneless pieces, plain；SR Legacy发布版本与缓存摘要保留。"
+          }
+        ]
+      }
     }
   ]
 }

@@ -176,3 +176,7 @@ const label = profile.estimation_level === 'food_group_proxy' ? '同类食物估
 ```
 
 希望采用较精确来源时，可依据estimation_level和match条件跳过代理方案，并在应用服务端用USDA查询实际食材/品牌。原方案不适用、值为null或未发布时仍按原规则回退；图片匹配不会自动接受营养代理。火锅底料仅针对浓缩底料，冰粉方案仅针对无糖基底，其他实际添加需另算。
+
+## 通用与品牌食品
+
+现有每100g菜谱读取方式不变。营养索引兼容追加 `foods` 数组，品牌食品按独立 `food.id`、`brand`、`market` 与规格匹配；图片路径由 `images` 提供。官方只有每份数据时使用 `nutrition.per_serving.nutrients` 和 `calculateFoodServings`，不能将未知克数或每100g数值当作0。肯德基待补充条目的 `fallback` 为需明确接受的同类粗估，不自动替代官方未知状态。字段、真实示例、同步和回退说明见 [通用与品牌食品](FAST_FOOD.md)。

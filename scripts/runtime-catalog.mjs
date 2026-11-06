@@ -30,6 +30,11 @@ export function nutritionSummary(nutrition) {
       nutrition.estimation_level === "food_group_proxy"
         ? "代理估算，见详情"
         : "见详情";
+  if (
+    nutrition.profile_id?.startsWith("generic-") ||
+    nutrition.id?.startsWith("generic-")
+  )
+    summary.scope = "通用成品参考，见详情";
   return summary;
 }
 
@@ -38,9 +43,11 @@ export function createRuntimeCatalog(manifest) {
   const details = [];
   const artworks = manifest.artworks.map(({ generation, ...artwork }) => {
     const references = artwork.reference_recipes;
-    const { nutrition, nutrition_profiles, ...fields } = artwork;
+    const { nutrition, nutrition_profiles, food_references, ...fields } =
+      artwork;
     const item = {
       ...fields,
+      ...(food_references ? { food_count: food_references.length } : {}),
       ...(nutrition ? { nutrition: nutritionSummary(nutrition) } : {}),
       ...(nutrition_profiles
         ? {
@@ -72,6 +79,7 @@ export function createRuntimeCatalog(manifest) {
           reference_recipes: references,
           ...(nutrition ? { nutrition } : {}),
           ...(nutrition_profiles ? { nutrition_profiles } : {}),
+          ...(food_references ? { food_references } : {}),
         }) + "\n";
       const sha256 = createHash("sha256").update(text).digest("hex");
       const descriptor = {

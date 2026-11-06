@@ -1,0 +1,188 @@
+import { useId, useState } from "react";
+import { ExternalLink } from "lucide-react";
+import { Button } from "@/components/ui/button";
+import { Input } from "@/components/ui/input";
+import { normalize, safeExternalURL } from "@/lib/catalog";
+import { calculateFoodServings } from "@/lib/nutrition-client.mjs";
+import type { FoodReference, NutrientValues } from "@/lib/nutrition-client.mjs";
+
+function Values({ values }: { values: NutrientValues }) {
+  return (
+    <dl className="nutrition-values">
+      {(
+        [
+          ["energy_kcal", "热量", "kcal"],
+          ["protein_g", "蛋白质", "g"],
+          ["carbohydrate_g", "碳水化合物", "g"],
+          ["fat_g", "脂肪", "g"],
+        ] as const
+      ).map(([key, label, unit]) => (
+        <div key={key}>
+          <dt>{label}</dt>
+          <dd>
+            {values[key] === null
+              ? "暂无数据"
+              : `${values[key].toFixed(key === "energy_kcal" ? 1 : 2)} ${unit}`}
+          </dd>
+        </div>
+      ))}
+    </dl>
+  );
+}
+
+function BrandValue({ food }: { food: FoodReference }) {
+  const amountId = useId();
+  const [amount, setAmount] = useState("1");
+  const [acceptProxy, setAcceptProxy] = useState(false);
+  const n = food.nutrition;
+  const count = amount.trim() ? Number(amount) : NaN;
+  const valid = Number.isFinite(count) && count > 0;
+  const result = valid
+    ? calculateFoodServings(food, count, {
+        confirmedFoodId: food.id,
+        brand: food.brand,
+        market: food.market,
+      })
+    : null;
+  const sourceURL = safeExternalURL(n.source?.url);
+  return (
+    <div className="space-y-3" aria-label={food.name}>
+      <p className="text-sm text-muted-foreground">
+        中国大陆 · 插画为通用外观示意
+      </p>
+      <h4 className="font-semibold">{food.name}</h4>
+      {n.method === "official_label" && n.per_serving ? (
+        <>
+          <p className="nutrition-basis">
+            官方每份参考 · {n.per_serving.label}
+          </p>
+          <Values values={n.per_serving.nutrients} />
+          <label className="flex items-center gap-3 text-sm" htmlFor={amountId}>
+            食用份数
+            <Input
+              id={amountId}
+              type="number"
+              className="max-w-24"
+              min="0"
+              step="any"
+              value={amount}
+              aria-invalid={!valid || result?.status === "fallback"}
+              onChange={(e) => setAmount(e.target.value)}
+            />
+          </label>
+          {!valid || result?.status === "fallback" ? (
+            <p role="alert" className="text-sm">
+              请输入大于0且可计算的有效份数。
+            </p>
+          ) : (
+            count !== 1 &&
+            result && (
+              <div aria-live="polite">
+                <p className="nutrition-basis">{count}份营养参考</p>
+                <Values values={result.nutrients} />
+              </div>
+            )
+          )}
+          <p className="detail-scope">{n.scope}</p>
+          <p className="text-sm text-muted-foreground">
+            资料版本：{n.source?.publication_date} ·
+            克数未核实，每100g暂无数据。
+          </p>
+          {sourceURL && (
+            <a
+              className="nutrition-source"
+              href={sourceURL}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              官方营养来源
+              <ExternalLink aria-hidden="true" />
+            </a>
+          )}
+        </>
+      ) : (
+        <>
+          <p className="nutrition-heading">官方营养待补充</p>
+          <p className="detail-scope">{n.scope}</p>
+        </>
+      )}
+      {food.fallback && (
+        <details className="nutrition-explanation">
+          <summary>需要通用估算时</summary>
+          <p className="detail-scope">{food.fallback.notice}</p>
+          <Button
+            size="sm"
+            variant="outline"
+            aria-pressed={acceptProxy}
+            onClick={() => setAcceptProxy(!acceptProxy)}
+          >
+            {acceptProxy ? "收起通用粗估" : "接受通用粗估"}
+          </Button>
+          {acceptProxy && (
+            <div className="space-y-2" aria-live="polite">
+              <p className="nutrition-basis">
+                同类食物粗估 · 每100g · 非该品牌官方数据
+              </p>
+              <Values values={food.fallback.per_100g} />
+              {safeExternalURL(food.fallback.source.url) && (
+                <a
+                  className="nutrition-source"
+                  href={food.fallback.source.url}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  通用参考来源
+                  <ExternalLink aria-hidden="true" />
+                </a>
+              )}
+            </div>
+          )}
+        </details>
+      )}
+    </div>
+  );
+}
+
+export function FoodReferencesPanel({
+  foods,
+  query,
+}: {
+  foods?: FoodReference[];
+  query: string;
+}) {
+  const selectId = useId();
+  const brands = (foods ?? []).filter((food) => food.kind === "branded_food");
+  const [selected, setSelected] = useState(
+    () =>
+      brands.find((food) => normalize(food.name).includes(normalize(query)))
+        ?.id ?? brands[0]?.id,
+  );
+  const current = brands.find((food) => food.id === selected) ?? brands[0];
+  if (!current) return null;
+  return (
+    <section className="recipe-details space-y-4" aria-label="品牌产品营养">
+      <h3 className="text-xl font-semibold">品牌产品营养</h3>
+      <p className="text-sm text-muted-foreground">
+        按品牌、地区和规格核对，以下数值独立于上方通用食品或家庭配方。
+      </p>
+      <div className="space-y-2">
+        <label className="text-sm font-medium" htmlFor={selectId}>
+          选择品牌产品
+        </label>
+        <select
+          id={selectId}
+          value={current.id}
+          onChange={(e) => setSelected(e.target.value)}
+          className="block h-10 w-full min-w-0 max-w-full rounded-lg border border-input bg-background px-3 text-sm outline-none focus-visible:ring-2 focus-visible:ring-ring"
+        >
+          {brands.map((food) => (
+            <option key={food.id} value={food.id}>
+              {food.name}
+            </option>
+          ))}
+        </select>
+      </div>
+      <BrandValue key={current.id} food={current} />
+    </section>
+  );
+}

@@ -47,7 +47,7 @@ export function SiteInfo() {
                     下载轻量营养目录
                   </a>
                 </Button>
-                <p>每100g营养、配方用量、适用条件与来源。</p>
+                <p>每100g营养、品牌每份参考、适用条件与来源。</p>
               </div>
             </div>
             <div

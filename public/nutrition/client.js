@@ -1,6 +1,66 @@
 const fields = ["energy_kcal", "protein_g", "carbohydrate_g", "fat_g"];
 const fallback = (reason) => ({ status: "fallback", reason, fallback: "USDA" });
 
+// 官方只有每份标签时须按品牌、地区和规格确认；克数未知不能转换为每100g。
+export function calculateFoodServings(
+  food,
+  count,
+  { confirmedFoodId, brand, market } = {},
+) {
+  if (!Number.isFinite(count) || count <= 0)
+    throw new Error("份数必须为有限正数");
+  if (
+    !food ||
+    food.id !== confirmedFoodId ||
+    food.brand !== brand ||
+    food.market !== market
+  )
+    return fallback("food_brand_market_not_confirmed");
+  const n = food.nutrition;
+  if (
+    n?.status !== "reference" ||
+    n.review_status !== "approved" ||
+    n.method !== "official_label" ||
+    n.basis !== "per_serving" ||
+    !n.per_serving ||
+    !n.source?.version ||
+    !/^https:\/\//.test(n.source.url)
+  )
+    return fallback("no_official_serving_reference");
+  const values = n.per_serving.nutrients;
+  if (
+    !fields.every(
+      (key) =>
+        values?.[key] === null ||
+        (Number.isFinite(values?.[key]) && values[key] >= 0),
+    )
+  )
+    return fallback("invalid_nutrients");
+  if (fields.every((key) => values[key] === null))
+    return fallback("nutrients_unknown");
+  const nutrients = Object.fromEntries(
+    fields.map((key) => [
+      key,
+      values[key] === null ? null : values[key] * count,
+    ]),
+  );
+  if (
+    fields.some(
+      (key) => nutrients[key] !== null && !Number.isFinite(nutrients[key]),
+    )
+  )
+    return fallback("calculation_overflow");
+  return {
+    status: fields.some((key) => nutrients[key] === null)
+      ? "partial"
+      : "available",
+    food_id: food.id,
+    count,
+    nutrients,
+    source: n.source,
+  };
+}
+
 async function getJSON(url, fetchImpl, timeoutMs) {
   const response = await fetchImpl(url, {
     signal: AbortSignal.timeout(timeoutMs),

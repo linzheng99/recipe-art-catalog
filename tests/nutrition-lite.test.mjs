@@ -43,6 +43,7 @@ test("轻量营养保留全部运行时条件、未知值和同图独立配方�
     base + "nutrition/index-lite.json",
   ]);
   assert.equal(loaded.index.profiles.length, full.profiles.length);
+  assert.deepEqual(loaded.index.foods, full.foods);
   const result = findNutritionProfiles(loaded, {
     recipeId: "howtocook-eb849be42cbb",
   });

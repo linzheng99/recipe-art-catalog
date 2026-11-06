@@ -22,6 +22,49 @@
       "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/fried-egg.md",
       "origin": "project",
       "version": "1"
+    },
+    {
+      "id": "catalog-longjiang-pork-rice",
+      "name": "隆江猪脚饭",
+      "category": "staple",
+      "path": "sources/recipes/longjiang-pork-rice.md",
+      "blob_sha": "70f45838af6cfb3643806598d8911d23f8e4c430",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/longjiang-pork-rice.md",
+      "origin": "project",
+      "version": "1"
+    },
+    {
+      "id": "catalog-beef-burger",
+      "name": "牛肉汉堡",
+      "category": "staple",
+      "path": "sources/recipes/beef-burger.md",
+      "blob_sha": "3c1617c9683a915197b3f3723da7e2ba647496ba",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/beef-burger.md",
+      "origin": "project",
+      "version": "1",
+      "entry_type": "generic_food"
+    },
+    {
+      "id": "catalog-crispy-chicken-burger",
+      "name": "酥脆鸡肉汉堡",
+      "category": "staple",
+      "path": "sources/recipes/crispy-chicken-burger.md",
+      "blob_sha": "8ee53ed5765679508b332c8a92c47768ad073681",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/crispy-chicken-burger.md",
+      "origin": "project",
+      "version": "1",
+      "entry_type": "generic_food"
+    },
+    {
+      "id": "catalog-chicken-nuggets",
+      "name": "鸡块",
+      "category": "meat_dish",
+      "path": "sources/recipes/chicken-nuggets.md",
+      "blob_sha": "0ecfdd0fc8685e5ea02b234e0e34f2d98271923a",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/chicken-nuggets.md",
+      "origin": "project",
+      "version": "1",
+      "entry_type": "generic_food"
     }
   ]
 }

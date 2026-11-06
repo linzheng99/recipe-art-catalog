@@ -254,6 +254,9 @@ export function compileNutrition({
       recipe_id: profile.recipe_id,
       recipe_blob_sha: profile.recipe_blob_sha,
       version: profile.version,
+      ...(profile.serving_g !== undefined
+        ? { serving_g: profile.serving_g }
+        : {}),
       ...(profile.supersedes ? { supersedes: profile.supersedes } : {}),
       data_version: sourceVersion,
       status: "reference",
@@ -356,7 +359,7 @@ export function compileNutrition({
       defaults[artwork.key] = {
         status: "reference",
         basis: "per_100g",
-        serving_g: null,
+        serving_g: summary.serving_g ?? null,
         scope: profile.scope,
         per_100g: values,
         source: summary.source,

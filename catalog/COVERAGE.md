@@ -1,6 +1,6 @@
 # 菜谱插画覆盖进度
 
-插画 373 张，覆盖 374 道菜，待生成 0 道。
+插画 377 张，覆盖 378 道菜，待生成 0 道。
 
 | 菜名 | 分类 | 状态 | 来源 |
 | --- | --- | --- | --- |
@@ -379,3 +379,7 @@
 | 鸡蛋花 | vegetable_dish | ready | [源文档](https://github.com/Anduin2017/HowToCook/blob/0e106eea348c734fe1586f781202994439cf98a5/dishes/vegetable_dish/%E9%B8%A1%E8%9B%8B%E8%8A%B1/%E9%B8%A1%E8%9B%8B%E8%8A%B1.md) |
 | 原味燕麦粥 | breakfast | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-oatmeal.md) |
 | 煎蛋 | breakfast | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/fried-egg.md) |
+| 隆江猪脚饭 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/longjiang-pork-rice.md) |
+| 牛肉汉堡 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/beef-burger.md) |
+| 酥脆鸡肉汉堡 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/crispy-chicken-burger.md) |
+| 鸡块 | meat_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/chicken-nuggets.md) |

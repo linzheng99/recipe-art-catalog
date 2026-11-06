@@ -10,6 +10,7 @@ import {
 import { ArtworkImage } from "@/components/artwork-image";
 import { DeferredRecipeDetails } from "@/components/deferred-recipe-details";
 import { NutritionPanel } from "@/components/nutrition-panel";
+import { FoodReferencesPanel } from "@/components/food-references-panel";
 import { categories, imageURL } from "@/lib/catalog";
 import { copyAddress, copyText } from "@/lib/clipboard";
 import { getDishURL } from "@/lib/dish-link";
@@ -27,6 +28,7 @@ export function ArtworkDetail({
   const details = useCatalogStore(
     (state) => state.recipeDetails[recipeDetailsCacheKey(item)],
   );
+  const query = useCatalogStore((state) => state.query);
   const nutritionItem =
     details?.status === "ready"
       ? {
@@ -113,6 +115,15 @@ export function ArtworkDetail({
             </div>
           </div>
         </div>
+        <FoodReferencesPanel
+          key={`${item.key}:${details?.status}`}
+          foods={
+            details?.status === "ready"
+              ? details.food_references
+              : item.food_references
+          }
+          query={query}
+        />
         <DeferredRecipeDetails item={item} />
       </div>
     </DialogContent>

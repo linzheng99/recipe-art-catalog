@@ -5,6 +5,7 @@ import {
   parseNutrition,
 } from "@/lib/catalog";
 import type { Artwork, ReferenceRecipe } from "@/lib/catalog";
+import { parseFoodReferences } from "./food-reference";
 
 export function recipeDetailsCacheKey(item: Artwork) {
   return `${item.key}:${item.recipe_details?.sha256 ?? "inline"}`;
@@ -42,12 +43,26 @@ export type RecipeData = {
   recipes: ReferenceRecipe[];
   nutrition?: Artwork["nutrition"];
   nutrition_profiles?: Artwork["nutrition_profiles"];
+  food_references?: Artwork["food_references"];
 };
 
 export function parseRecipeData(value: unknown, item: Artwork): RecipeData {
   const recipes = parseRecipeDetails(value, item);
   const data = value as Record<string, unknown>;
   const result: RecipeData = { recipes };
+  if (data.food_references !== undefined)
+    result.food_references = parseFoodReferences(
+      data.food_references,
+      item.key,
+      item.food_ids ?? item.food_references?.map((food) => food.id),
+    );
+  else if (item.food_ids?.length || item.food_count)
+    throw new Error("Missing food references");
+  if (
+    item.food_count !== undefined &&
+    result.food_references?.length !== item.food_count
+  )
+    throw new Error("Food reference count mismatch");
   const profileID = (nutrition: Artwork["nutrition"]) =>
     nutrition.profile_id ?? ("id" in nutrition ? nutrition.id : undefined);
   const sameReference = (

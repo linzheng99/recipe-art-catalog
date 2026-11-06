@@ -3390,12 +3390,65 @@
         "catalog-fried-egg"
       ],
       "source_file": "sources/artwork/originals/fried-egg.png"
+    },
+    {
+      "key": "longjiang-pork-rice",
+      "name": "隆江猪脚饭",
+      "aliases": [
+        "隆江猪蹄饭",
+        "隆江卤猪脚饭",
+        "猪脚饭",
+        "猪蹄饭"
+      ],
+      "recipe_ids": [
+        "catalog-longjiang-pork-rice"
+      ],
+      "source_file": "sources/artwork/originals/longjiang-pork-rice.png"
+    },
+    {
+      "key": "beef-burger",
+      "name": "牛肉汉堡",
+      "aliases": [
+        "普通牛肉汉堡",
+        "牛肉汉堡包"
+      ],
+      "recipe_ids": [
+        "catalog-beef-burger"
+      ],
+      "source_file": "sources/artwork/originals/beef-burger.png"
+    },
+    {
+      "key": "crispy-chicken-burger",
+      "name": "酥脆鸡肉汉堡",
+      "aliases": [
+        "炸鸡汉堡",
+        "鸡肉汉堡",
+        "鸡排汉堡"
+      ],
+      "recipe_ids": [
+        "catalog-crispy-chicken-burger"
+      ],
+      "source_file": "sources/artwork/originals/crispy-chicken-burger.png"
+    },
+    {
+      "key": "chicken-nuggets",
+      "name": "鸡块",
+      "aliases": [
+        "炸鸡块",
+        "裹粉鸡块"
+      ],
+      "recipe_ids": [
+        "catalog-chicken-nuggets"
+      ],
+      "source_file": "sources/artwork/originals/chicken-nuggets.png"
     }
   ],
   "batches": [
     "howtocook-001",
     "howtocook-002",
     "howtocook-remainder",
-    "project-breakfast-20261104"
+    "project-breakfast-20261104",
+    "project-longjiang-20261106",
+    "project-fast-food-20261106"
   ]
 }

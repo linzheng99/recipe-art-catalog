@@ -25,6 +25,10 @@ export function createSearchTerms(artwork) {
       artwork.name,
       ...(artwork.aliases ?? []),
       ...artwork.reference_recipes.map((recipe) => recipe.name),
+      ...(artwork.food_references ?? []).flatMap((food) => [
+        food.name.replace(/（[^）]*）|\([^)]*\)/g, "").trim(),
+        ...(food.brand?.split(/\s+/) ?? []),
+      ]),
     ].filter(Boolean),
   );
   for (const group of synonyms) {

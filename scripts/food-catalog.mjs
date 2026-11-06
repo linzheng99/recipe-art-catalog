@@ -1,0 +1,284 @@
+import path from "node:path";
+import { readJSON, sha256 } from "./nutrition-usda.mjs";
+import {
+  emptyNutrients,
+  ensure,
+  readFoodSnapshot,
+} from "./nutrition-model.mjs";
+export { calculateFoodServings } from "../src/lib/nutrition-client.mjs";
+
+export const FOOD_RULES_VERSION = "food-reference-1.0.0";
+const keys = Object.keys(emptyNutrients());
+
+function validateReview(review, usable) {
+  ensure(
+    review?.status === (usable ? "approved" : "reviewed_without_reference") &&
+      typeof review.reviewer === "string" &&
+      review.reviewer.trim() &&
+      Number.isFinite(Date.parse(review.reviewed_at)) &&
+      review.evidence?.length >= (usable ? 2 : 1) &&
+      review.evidence.every((e) => /^https:\/\//.test(e.url) && e.note?.trim()),
+    "食品参考缺少审核证据",
+  );
+}
+
+export function compileFoodCatalog(
+  document,
+  { profiles, artworks, snapshots },
+) {
+  ensure(
+    document.schema_version === 1 && Array.isArray(document.foods),
+    "食品目录schema错误",
+  );
+  const ids = new Set();
+  const foods = document.foods.map((entry) => {
+    ensure(
+      /^food-[a-z0-9]+(?:-[a-z0-9]+)*$/.test(entry.id) && !ids.has(entry.id),
+      "食品ID重复或非法",
+    );
+    ids.add(entry.id);
+    const artwork = artworks.find((a) => a.key === entry.artwork_key);
+    ensure(artwork?.variants && entry.name?.trim(), "食品图片映射或名称缺失");
+    ensure(
+      ["generic_food", "branded_food"].includes(entry.kind),
+      "食品类型错误",
+    );
+    let nutrition;
+    if (entry.kind === "generic_food") {
+      validateReview(entry.review, true);
+      const profile =
+        entry.profile_id && profiles.find((p) => p.id === entry.profile_id);
+      if (entry.profile_id)
+        ensure(
+          profile?.review_status === "approved" &&
+            profile.method === "usda_direct" &&
+            artwork.recipe_ids.includes(profile.recipe_id),
+          "通用食品方案与图片映射错误",
+        );
+      const reference =
+        profile ??
+        readFoodSnapshot(snapshots.get(entry.food?.fdc_id) ?? {}, entry.food);
+      nutrition = {
+        status: "reference",
+        review_status: "approved",
+        method: "usda_direct",
+        basis: "per_100g",
+        per_100g: reference.per_100g,
+        per_serving: null,
+        scope: profile?.scope ?? entry.scope,
+        source: reference.source,
+        ...(profile
+          ? { profile_id: profile.id, recipe_id: profile.recipe_id }
+          : {}),
+        requires_independent_match: true,
+      };
+      ensure(nutrition.scope?.trim(), "通用食品缺少适用范围");
+    } else if (entry.source) {
+      validateReview(entry.review, true);
+      ensure(
+        entry.brand === "McDonald’s 麦当劳" && entry.market === "CN-mainland",
+        "品牌及地区与来源不一致",
+      );
+      const snapshot = snapshots.get(entry.source.snapshot);
+      ensure(
+        snapshot?.schema_version === 1 &&
+          snapshot.provider === "mcdonalds_cn" &&
+          snapshot.url ===
+            "https://www.mcdonalds.com.cn/nutrition_calculator" &&
+          snapshot.raw_sha256 === sha256(JSON.stringify(snapshot.response)) &&
+          snapshot.raw_sha256 === entry.source.snapshot_sha256 &&
+          Number.isFinite(Date.parse(snapshot.retrieved_at)) &&
+          snapshot.publication_date &&
+          /^[a-f0-9]{64}$/.test(snapshot.page_sha256),
+        "品牌营养缓存或版本摘要不一致",
+      );
+      const product = snapshot.response.products.find(
+        (p) => p.id === entry.source.product_id,
+      );
+      const type = snapshot.response.product_types[entry.source.type_id];
+      ensure(
+        product?.ProductType.includes(entry.source.type_id) &&
+          type &&
+          entry.name.includes(product.title) &&
+          (type.title === "1个" || entry.name.includes(type.title)),
+        "品牌产品及规格映射错误",
+      );
+      ensure(
+        JSON.stringify(snapshot.response.column_map) ===
+          JSON.stringify({
+            energy_kj: 1,
+            protein_g: 2,
+            fat_g: 3,
+            carbohydrate_g: 4,
+          }),
+        "品牌营养字段位置变化，须重新审核",
+      );
+      const amount = (index) => {
+        const value = type.nutrition[index];
+        if (value === null) return null;
+        ensure(
+          typeof value === "string" &&
+            value.trim() &&
+            Number.isFinite(Number(value)) &&
+            Number(value) >= 0,
+          "品牌营养数值非法或缺失，不能默认0",
+        );
+        return Number(value);
+      };
+      const energyKJ = amount(1);
+      const values = {
+        energy_kcal: energyKJ === null ? null : Math.round(energyKJ / 4.184),
+        protein_g: amount(2),
+        carbohydrate_g: amount(4),
+        fat_g: amount(3),
+      };
+      ensure(
+        keys.some((k) => values[k] !== null),
+        "品牌来源没有可用营养",
+      );
+      nutrition = {
+        status: "reference",
+        review_status: "approved",
+        method: "official_label",
+        basis: "per_serving",
+        per_100g: emptyNutrients(),
+        per_serving: {
+          label: type.title,
+          grams: null,
+          nutrients: values,
+          energy_kj: energyKJ,
+        },
+        scope: `仅适用中国大陆${entry.name}，官网标准${type.title}；不含套餐饮料、配菜、额外蘸酱或改配。单份克数未核实，不能按克换算。`,
+        source: {
+          name: "麦当劳中国官网营养计算器",
+          url: snapshot.url,
+          version: `${snapshot.publication_date} / ${snapshot.raw_sha256.slice(0, 16)}`,
+          publication_date: snapshot.publication_date,
+          retrieved_at: snapshot.retrieved_at,
+          raw_sha256: snapshot.raw_sha256,
+          product_id: product.id,
+          type_id: type.id,
+        },
+        requires_independent_match: true,
+      };
+    } else {
+      validateReview(entry.review, false);
+      ensure(
+        entry.brand?.trim() &&
+          entry.market === "CN-mainland" &&
+          entry.source_status === "official_data_unavailable" &&
+          entry.reason?.trim(),
+        "品牌未知参考缺少具体原因",
+      );
+      nutrition = {
+        status: "unknown",
+        review_status: "reviewed_without_reference",
+        basis: null,
+        method: null,
+        per_100g: emptyNutrients(),
+        per_serving: null,
+        source: null,
+        scope: entry.reason,
+        requires_independent_match: true,
+      };
+    }
+    return {
+      id: entry.id,
+      name: entry.name,
+      kind: entry.kind,
+      artwork_key: entry.artwork_key,
+      brand: entry.brand ?? null,
+      market: entry.market ?? "US",
+      images: Object.fromEntries(
+        ["256", "512"].map((size) => [size, artwork.variants[size].path]),
+      ),
+      illustration_only: true,
+      illustration_match:
+        entry.kind === "branded_food"
+          ? "generic_visual_reference"
+          : "generic_food",
+      nutrition,
+      ...(entry.fallback_food_id
+        ? { fallback_food_id: entry.fallback_food_id }
+        : {}),
+      review: entry.review,
+    };
+  });
+  for (const food of foods) {
+    if (!food.fallback_food_id) continue;
+    const generic = foods.find((f) => f.id === food.fallback_food_id);
+    ensure(
+      generic?.kind === "generic_food" &&
+        generic.nutrition.status === "reference" &&
+        generic.artwork_key === food.artwork_key,
+      "品牌回退必须明确指向同类通用食品，不可循环或跨类",
+    );
+    food.fallback = {
+      requires_explicit_acceptance: true,
+      estimation_level: "food_group_proxy",
+      target_food_id: food.id,
+      reference_food_id: generic.id,
+      notice: `可选择${generic.name}作同类粗估，不代表${food.name}的官方数值；须自行提供实际可食克数，不能按品牌名称自动套用。`,
+      match: {
+        food_proxies: [
+          {
+            target: food.name,
+            reference_name: generic.name,
+            reason: "品牌与通用配方不等价；仅供使用方明确接受的同类粗估。",
+          },
+        ],
+      },
+      per_100g: generic.nutrition.per_100g,
+      source: generic.nutrition.source,
+    };
+  }
+  const coverage = {
+    total: foods.length,
+    generic_reference: foods.filter((f) => f.kind === "generic_food").length,
+    official_label: foods.filter((f) => f.nutrition.method === "official_label")
+      .length,
+    official_data_unavailable: foods.filter(
+      (f) => f.nutrition.status === "unknown",
+    ).length,
+  };
+  return { foods, coverage };
+}
+
+export async function loadFoodCatalog(root, profiles, artworks) {
+  let document;
+  try {
+    document = await readJSON(path.join(root, "catalog/nutrition/foods.json"));
+  } catch (e) {
+    if (e.code === "ENOENT") return { foods: [], coverage: null };
+    throw e;
+  }
+  const snapshots = new Map();
+  for (const entry of document.foods) {
+    if (entry.food && !snapshots.has(entry.food.fdc_id))
+      snapshots.set(
+        entry.food.fdc_id,
+        await readJSON(
+          path.join(
+            root,
+            "sources/nutrition/usda",
+            `${entry.food.fdc_id}.json`,
+          ),
+        ),
+      );
+    if (entry.source) {
+      ensure(/^[a-z0-9-]+$/.test(entry.source.snapshot), "非法品牌缓存路径");
+      if (!snapshots.has(entry.source.snapshot))
+        snapshots.set(
+          entry.source.snapshot,
+          await readJSON(
+            path.join(
+              root,
+              "sources/nutrition/restaurant",
+              `${entry.source.snapshot}.json`,
+            ),
+          ),
+        );
+    }
+  }
+  return compileFoodCatalog(document, { profiles, artworks, snapshots });
+}

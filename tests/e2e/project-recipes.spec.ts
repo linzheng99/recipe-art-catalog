@@ -15,6 +15,15 @@ for (const sample of [
     kcal: "196",
     ingredients: "鸡蛋 2 个",
   },
+  {
+    key: "longjiang-pork-rice",
+    name: "隆江猪脚饭",
+    query: "隆江",
+    kcal: "140.8",
+    ingredients: "500g，每份250g",
+    difficulty: 3,
+    estimated: true,
+  },
 ]) {
   test(`项目菜谱可搜索、查看来源正文营养并下载：${sample.name}`, async ({
     page,
@@ -37,7 +46,9 @@ for (const sample of [
     await expect(
       dialog.getByText("项目整理菜谱", { exact: true }),
     ).toBeVisible();
-    await expect(dialog.getByLabel("项目 预估难度：1 星")).toBeVisible();
+    await expect(
+      dialog.getByLabel(`项目 预估难度：${sample.difficulty ?? 1} 星`),
+    ).toBeVisible();
     await expect(
       dialog.getByText(sample.ingredients, { exact: false }),
     ).toBeVisible();
@@ -50,7 +61,10 @@ for (const sample of [
       ),
     );
     await expect(
-      dialog.getByText(`${sample.kcal} kcal / 100 g`, { exact: true }),
+      dialog.getByText(
+        `${sample.estimated ? "约 " : ""}${sample.kcal} kcal / 100 g`,
+        { exact: true },
+      ),
     ).toBeVisible();
     const download = page.waitForEvent("download");
     await dialog.getByRole("link", { name: /下载 256 px/ }).click();

@@ -3,9 +3,9 @@
   "rules_version": "nutrition-1.6.0",
   "source_commit": "0e106eea348c734fe1586f781202994439cf98a5",
   "coverage": {
-    "total": 374,
-    "direct_reference": 9,
-    "recipe_estimate": 365,
+    "total": 378,
+    "direct_reference": 12,
+    "recipe_estimate": 366,
     "candidate_pending": 0,
     "missing_evidence": 0,
     "no_match": 0,
@@ -14,7 +14,7 @@
   },
   "reference_quality": {
     "food_group_proxy": 21,
-    "other_available": 353
+    "other_available": 357
   },
   "profiles": [
     {
@@ -39261,6 +39261,258 @@
         "path": "assets/nutrition/fried-egg-usda-v1.90de31d15d53d3d9.json",
         "bytes": 5957,
         "sha256": "90de31d15d53d3d99c6d2017835fb6572513f3b7646d69f653e58c7dfd6330eb"
+      }
+    },
+    {
+      "id": "family-longjiang-pork-rice-v1",
+      "recipe_id": "catalog-longjiang-pork-rice",
+      "recipe_blob_sha": "70f45838af6cfb3643806598d8911d23f8e4c430",
+      "version": "1",
+      "serving_g": 510,
+      "data_version": "604318b7ae33a03c",
+      "status": "reference",
+      "review_status": "approved",
+      "method": "recipe_estimate",
+      "recipe_basis": "source_recipe",
+      "basis": "per_100g",
+      "completeness": "complete",
+      "scope": "家庭版两份装盘估算：熟米饭500g、去骨慢煮熟猪蹄皮肉300g、焯熟小白菜160g，食用卤汁按酱油30g、糖10g、水20g模型；共1020g，每份510g。不含骨头、剩卤水、浮油、卤蛋、酸菜、肉卷或鱼饼；料汁比例非实测。",
+      "match": {
+        "food_identity": "longjiang_style_braised_pork_feet_rice_bok_choy_home_recipe",
+        "state": "ready_to_eat",
+        "cooking_method": "assemble_pre_cooked_components",
+        "edible_part": "cooked_edible_meat_skin_without_bones_rice_vegetables_and_retained_sauce",
+        "oil_added": false,
+        "sugar_added": true,
+        "sauce_added": true,
+        "brand": null,
+        "variant": "two_510g_servings_without_egg_pickles_or_meat_roll",
+        "standard_ingredients": [
+          {
+            "key": "pork_feet_simmered",
+            "grams": 300
+          },
+          {
+            "key": "rice_cooked",
+            "grams": 500
+          },
+          {
+            "key": "bok_choy_blanched",
+            "grams": 160
+          },
+          {
+            "key": "soy",
+            "grams": 30
+          },
+          {
+            "key": "sugar",
+            "grams": 10
+          },
+          {
+            "key": "water",
+            "grams": 20
+          }
+        ],
+        "excludes": [
+          "带骨猪脚毛重、未装盘的肉、剩余卤水及撇出的油",
+          "增加卤蛋、酸菜、肉卷、鱼饼、辣椒油或不同米饭和料汁用量",
+          "任意店铺秘方、品牌酱油或将标准装盘模型视为实测"
+        ]
+      },
+      "per_100g": {
+        "energy_kcal": 140.803922,
+        "protein_g": 8.088431,
+        "carbohydrate_g": 15.477941,
+        "fat_g": 4.836176
+      },
+      "source": {
+        "name": "USDA FoodData Central + 韩国 RDA 国家标准食物成分 DB",
+        "url": "https://fdc.nal.usda.gov/food-details/168290/nutrients",
+        "version": "604318b7ae33a03c",
+        "fdc_ids": [
+          168290,
+          168932,
+          174277,
+          169655,
+          173647
+        ],
+        "providers": [
+          "usda",
+          "krda"
+        ],
+        "food_ids": [
+          {
+            "provider": "krda",
+            "id": "F1750000009c"
+          }
+        ]
+      },
+      "rules_version": "nutrition-1.6.0",
+      "is_estimate": true,
+      "requires_independent_match": true,
+      "details": {
+        "path": "assets/nutrition/family-longjiang-pork-rice-v1.b977ffaf428fe6b0.json",
+        "bytes": 27985,
+        "sha256": "b977ffaf428fe6b0b6167be284859d4838bf98bb4eb7bce76135e1f08cf5f5e0"
+      }
+    },
+    {
+      "id": "generic-beef-burger-v1",
+      "recipe_id": "catalog-beef-burger",
+      "recipe_blob_sha": "3c1617c9683a915197b3f3723da7e2ba647496ba",
+      "version": "1",
+      "data_version": "09e451b8967a00eb",
+      "status": "reference",
+      "review_status": "approved",
+      "method": "usda_direct",
+      "recipe_basis": "source_recipe",
+      "basis": "per_100g",
+      "completeness": "complete",
+      "scope": "USDA 美国通用快餐：普通单层牛肉饼汉堡，含调味料；不含芝士或额外蔬菜。不是麦当劳或其他品牌产品的实测值。",
+      "match": {
+        "food_identity": "普通单层牛肉饼汉堡，含面包和调味料",
+        "state": "ready_to_eat",
+        "cooking_method": "grilled_patty_in_bun",
+        "edible_part": "全部可食汉堡，含面包、熟牛肉饼及来源条目中的调味料",
+        "oil_added": true,
+        "sugar_added": true,
+        "sauce_added": true,
+        "brand": null,
+        "market": "US",
+        "excludes": [
+          "芝士汉堡",
+          "双层或大肉饼汉堡",
+          "额外蛋黄酱、培根、蔬菜",
+          "任何指定品牌或地区的具体产品"
+        ]
+      },
+      "per_100g": {
+        "energy_kcal": 263,
+        "protein_g": 13.3,
+        "carbohydrate_g": 29.6,
+        "fat_g": 10.2
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/170694/nutrients",
+        "version": "09e451b8967a00eb",
+        "fdc_ids": [
+          170694
+        ]
+      },
+      "rules_version": "nutrition-1.6.0",
+      "is_estimate": false,
+      "requires_independent_match": true,
+      "details": {
+        "path": "assets/nutrition/generic-beef-burger-v1.5a4211ed826fe18b.json",
+        "bytes": 6311,
+        "sha256": "5a4211ed826fe18b074b649ad2a462da7c962e64e9c2d6e74865517e4c5d44e6"
+      }
+    },
+    {
+      "id": "generic-crispy-chicken-burger-v1",
+      "recipe_id": "catalog-crispy-chicken-burger",
+      "recipe_blob_sha": "8ee53ed5765679508b332c8a92c47768ad073681",
+      "version": "1",
+      "data_version": "73054e3de43846be",
+      "status": "reference",
+      "review_status": "approved",
+      "method": "usda_direct",
+      "recipe_basis": "source_recipe",
+      "basis": "per_100g",
+      "completeness": "complete",
+      "scope": "USDA 美国通用快餐：酥脆鸡排汉堡，含生菜和蛋黄酱；不含芝士或额外配菜。不是中国大陆肯德基、麦当劳具体汉堡的实测值。",
+      "match": {
+        "food_identity": "裹粉油炸鸡排汉堡，含生菜和蛋黄酱",
+        "state": "ready_to_eat",
+        "cooking_method": "breaded_fried_fillet_in_bun",
+        "edible_part": "完整可食汉堡，含面包、炸鸡排、生菜和蛋黄酱",
+        "oil_added": true,
+        "sugar_added": true,
+        "sauce_added": true,
+        "brand": null,
+        "market": "US",
+        "excludes": [
+          "烤鸡汉堡",
+          "无酱鸡排汉堡",
+          "芝士或培根加料款",
+          "任何指定品牌、辣度或地区的具体产品"
+        ]
+      },
+      "per_100g": {
+        "energy_kcal": 276,
+        "protein_g": 10.9,
+        "carbohydrate_g": 27.4,
+        "fat_g": 13.6
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/170318/nutrients",
+        "version": "73054e3de43846be",
+        "fdc_ids": [
+          170318
+        ]
+      },
+      "rules_version": "nutrition-1.6.0",
+      "is_estimate": false,
+      "requires_independent_match": true,
+      "details": {
+        "path": "assets/nutrition/generic-crispy-chicken-burger-v1.4ca105a21750896b.json",
+        "bytes": 6392,
+        "sha256": "4ca105a21750896bcd2a5726ea0d951d1c1d7c694d7e97fb04b20396370f9cc1"
+      }
+    },
+    {
+      "id": "generic-chicken-nuggets-v1",
+      "recipe_id": "catalog-chicken-nuggets",
+      "recipe_blob_sha": "0ecfdd0fc8685e5ea02b234e0e34f2d98271923a",
+      "version": "1",
+      "data_version": "789f9a7395b137b3",
+      "status": "reference",
+      "review_status": "approved",
+      "method": "usda_direct",
+      "recipe_basis": "source_recipe",
+      "basis": "per_100g",
+      "completeness": "complete",
+      "scope": "USDA 美国通用快餐：去骨裹粉油炸鸡块，不含蘸酱；油脂已计入成品参考，不额外叠加整锅油。不是麦乐鸡或其他品牌的实测数据。",
+      "match": {
+        "food_identity": "普通去骨裹粉油炸鸡块，不含蘸酱",
+        "state": "ready_to_eat",
+        "cooking_method": "breaded_and_fried",
+        "edible_part": "去骨鸡肉、保留裹粉及来源成品已含的炸制脂肪",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "market": "US",
+        "excludes": [
+          "带骨炸鸡",
+          "鸡柳或完整鸡胸排",
+          "蘸酱及额外油脂",
+          "任何指定品牌或地区的具体产品"
+        ]
+      },
+      "per_100g": {
+        "energy_kcal": 307,
+        "protein_g": 15.9,
+        "carbohydrate_g": 14.9,
+        "fat_g": 20.4
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/170718/nutrients",
+        "version": "789f9a7395b137b3",
+        "fdc_ids": [
+          170718
+        ]
+      },
+      "rules_version": "nutrition-1.6.0",
+      "is_estimate": false,
+      "requires_independent_match": true,
+      "details": {
+        "path": "assets/nutrition/generic-chicken-nuggets-v1.aa453b87110fd2db.json",
+        "bytes": 6284,
+        "sha256": "aa453b87110fd2db68a17b184b50b54db64b4f3520cf801d57ca1a9f92ac21a0"
       }
     }
   ],
@@ -89223,8 +89475,1417 @@
         "直接复用已核验的USDA熟食来源，独立核对新增菜谱；按适用范围使用通用参考，不冒充实测配方。"
       ],
       "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-longjiang-pork-rice",
+      "artwork_key": "longjiang-pork-rice",
+      "name": "隆江猪脚饭",
+      "batch_id": null,
+      "status": "recipe_estimate",
+      "review_status": "reference_available",
+      "blocker_code": null,
+      "next_action": null,
+      "evaluated_at": "2026-11-06",
+      "profile_ids": [
+        "family-longjiang-pork-rice-v1"
+      ],
+      "nutrition": {
+        "id": "family-longjiang-pork-rice-v1",
+        "recipe_id": "catalog-longjiang-pork-rice",
+        "recipe_blob_sha": "70f45838af6cfb3643806598d8911d23f8e4c430",
+        "version": "1",
+        "serving_g": 510,
+        "data_version": "604318b7ae33a03c",
+        "status": "reference",
+        "review_status": "approved",
+        "method": "recipe_estimate",
+        "recipe_basis": "source_recipe",
+        "basis": "per_100g",
+        "completeness": "complete",
+        "scope": "家庭版两份装盘估算：熟米饭500g、去骨慢煮熟猪蹄皮肉300g、焯熟小白菜160g，食用卤汁按酱油30g、糖10g、水20g模型；共1020g，每份510g。不含骨头、剩卤水、浮油、卤蛋、酸菜、肉卷或鱼饼；料汁比例非实测。",
+        "match": {
+          "food_identity": "longjiang_style_braised_pork_feet_rice_bok_choy_home_recipe",
+          "state": "ready_to_eat",
+          "cooking_method": "assemble_pre_cooked_components",
+          "edible_part": "cooked_edible_meat_skin_without_bones_rice_vegetables_and_retained_sauce",
+          "oil_added": false,
+          "sugar_added": true,
+          "sauce_added": true,
+          "brand": null,
+          "variant": "two_510g_servings_without_egg_pickles_or_meat_roll",
+          "standard_ingredients": [
+            {
+              "key": "pork_feet_simmered",
+              "grams": 300
+            },
+            {
+              "key": "rice_cooked",
+              "grams": 500
+            },
+            {
+              "key": "bok_choy_blanched",
+              "grams": 160
+            },
+            {
+              "key": "soy",
+              "grams": 30
+            },
+            {
+              "key": "sugar",
+              "grams": 10
+            },
+            {
+              "key": "water",
+              "grams": 20
+            }
+          ],
+          "excludes": [
+            "带骨猪脚毛重、未装盘的肉、剩余卤水及撇出的油",
+            "增加卤蛋、酸菜、肉卷、鱼饼、辣椒油或不同米饭和料汁用量",
+            "任意店铺秘方、品牌酱油或将标准装盘模型视为实测"
+          ]
+        },
+        "per_100g": {
+          "energy_kcal": 140.803922,
+          "protein_g": 8.088431,
+          "carbohydrate_g": 15.477941,
+          "fat_g": 4.836176
+        },
+        "source": {
+          "name": "USDA FoodData Central + 韩国 RDA 国家标准食物成分 DB",
+          "url": "https://fdc.nal.usda.gov/food-details/168290/nutrients",
+          "version": "604318b7ae33a03c",
+          "fdc_ids": [
+            168290,
+            168932,
+            174277,
+            169655,
+            173647
+          ],
+          "providers": [
+            "usda",
+            "krda"
+          ],
+          "food_ids": [
+            {
+              "provider": "krda",
+              "id": "F1750000009c"
+            }
+          ]
+        },
+        "rules_version": "nutrition-1.6.0",
+        "is_estimate": true,
+        "requires_independent_match": true,
+        "details": {
+          "path": "assets/nutrition/family-longjiang-pork-rice-v1.b977ffaf428fe6b0.json",
+          "bytes": 27985,
+          "sha256": "b977ffaf428fe6b0b6167be284859d4838bf98bb4eb7bce76135e1f08cf5f5e0"
+        },
+        "profile_id": "family-longjiang-pork-rice-v1"
+      },
+      "reasons": [
+        "已核对熟食来源并按独立项目配方计算；明确净可食装盘用量、单份510g及食用料汁模型。"
+      ],
+      "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-beef-burger",
+      "artwork_key": "beef-burger",
+      "name": "牛肉汉堡",
+      "batch_id": null,
+      "status": "direct_reference",
+      "review_status": "reference_available",
+      "blocker_code": null,
+      "next_action": null,
+      "evaluated_at": "2026-11-06",
+      "profile_ids": [
+        "generic-beef-burger-v1"
+      ],
+      "nutrition": {
+        "id": "generic-beef-burger-v1",
+        "recipe_id": "catalog-beef-burger",
+        "recipe_blob_sha": "3c1617c9683a915197b3f3723da7e2ba647496ba",
+        "version": "1",
+        "data_version": "09e451b8967a00eb",
+        "status": "reference",
+        "review_status": "approved",
+        "method": "usda_direct",
+        "recipe_basis": "source_recipe",
+        "basis": "per_100g",
+        "completeness": "complete",
+        "scope": "USDA 美国通用快餐：普通单层牛肉饼汉堡，含调味料；不含芝士或额外蔬菜。不是麦当劳或其他品牌产品的实测值。",
+        "match": {
+          "food_identity": "普通单层牛肉饼汉堡，含面包和调味料",
+          "state": "ready_to_eat",
+          "cooking_method": "grilled_patty_in_bun",
+          "edible_part": "全部可食汉堡，含面包、熟牛肉饼及来源条目中的调味料",
+          "oil_added": true,
+          "sugar_added": true,
+          "sauce_added": true,
+          "brand": null,
+          "market": "US",
+          "excludes": [
+            "芝士汉堡",
+            "双层或大肉饼汉堡",
+            "额外蛋黄酱、培根、蔬菜",
+            "任何指定品牌或地区的具体产品"
+          ]
+        },
+        "per_100g": {
+          "energy_kcal": 263,
+          "protein_g": 13.3,
+          "carbohydrate_g": 29.6,
+          "fat_g": 10.2
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/170694/nutrients",
+          "version": "09e451b8967a00eb",
+          "fdc_ids": [
+            170694
+          ]
+        },
+        "rules_version": "nutrition-1.6.0",
+        "is_estimate": false,
+        "requires_independent_match": true,
+        "details": {
+          "path": "assets/nutrition/generic-beef-burger-v1.5a4211ed826fe18b.json",
+          "bytes": 6311,
+          "sha256": "5a4211ed826fe18b074b649ad2a462da7c962e64e9c2d6e74865517e4c5d44e6"
+        },
+        "profile_id": "generic-beef-burger-v1"
+      },
+      "reasons": [
+        "已核对 USDA FDC 170694 的成品、配料、生熟和通用范围，品牌匹配独立处理。"
+      ],
+      "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-crispy-chicken-burger",
+      "artwork_key": "crispy-chicken-burger",
+      "name": "酥脆鸡肉汉堡",
+      "batch_id": null,
+      "status": "direct_reference",
+      "review_status": "reference_available",
+      "blocker_code": null,
+      "next_action": null,
+      "evaluated_at": "2026-11-06",
+      "profile_ids": [
+        "generic-crispy-chicken-burger-v1"
+      ],
+      "nutrition": {
+        "id": "generic-crispy-chicken-burger-v1",
+        "recipe_id": "catalog-crispy-chicken-burger",
+        "recipe_blob_sha": "8ee53ed5765679508b332c8a92c47768ad073681",
+        "version": "1",
+        "data_version": "73054e3de43846be",
+        "status": "reference",
+        "review_status": "approved",
+        "method": "usda_direct",
+        "recipe_basis": "source_recipe",
+        "basis": "per_100g",
+        "completeness": "complete",
+        "scope": "USDA 美国通用快餐：酥脆鸡排汉堡，含生菜和蛋黄酱；不含芝士或额外配菜。不是中国大陆肯德基、麦当劳具体汉堡的实测值。",
+        "match": {
+          "food_identity": "裹粉油炸鸡排汉堡，含生菜和蛋黄酱",
+          "state": "ready_to_eat",
+          "cooking_method": "breaded_fried_fillet_in_bun",
+          "edible_part": "完整可食汉堡，含面包、炸鸡排、生菜和蛋黄酱",
+          "oil_added": true,
+          "sugar_added": true,
+          "sauce_added": true,
+          "brand": null,
+          "market": "US",
+          "excludes": [
+            "烤鸡汉堡",
+            "无酱鸡排汉堡",
+            "芝士或培根加料款",
+            "任何指定品牌、辣度或地区的具体产品"
+          ]
+        },
+        "per_100g": {
+          "energy_kcal": 276,
+          "protein_g": 10.9,
+          "carbohydrate_g": 27.4,
+          "fat_g": 13.6
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/170318/nutrients",
+          "version": "73054e3de43846be",
+          "fdc_ids": [
+            170318
+          ]
+        },
+        "rules_version": "nutrition-1.6.0",
+        "is_estimate": false,
+        "requires_independent_match": true,
+        "details": {
+          "path": "assets/nutrition/generic-crispy-chicken-burger-v1.4ca105a21750896b.json",
+          "bytes": 6392,
+          "sha256": "4ca105a21750896bcd2a5726ea0d951d1c1d7c694d7e97fb04b20396370f9cc1"
+        },
+        "profile_id": "generic-crispy-chicken-burger-v1"
+      },
+      "reasons": [
+        "已核对 USDA FDC 170318 的成品、配料、生熟和通用范围，品牌匹配独立处理。"
+      ],
+      "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-chicken-nuggets",
+      "artwork_key": "chicken-nuggets",
+      "name": "鸡块",
+      "batch_id": null,
+      "status": "direct_reference",
+      "review_status": "reference_available",
+      "blocker_code": null,
+      "next_action": null,
+      "evaluated_at": "2026-11-06",
+      "profile_ids": [
+        "generic-chicken-nuggets-v1"
+      ],
+      "nutrition": {
+        "id": "generic-chicken-nuggets-v1",
+        "recipe_id": "catalog-chicken-nuggets",
+        "recipe_blob_sha": "0ecfdd0fc8685e5ea02b234e0e34f2d98271923a",
+        "version": "1",
+        "data_version": "789f9a7395b137b3",
+        "status": "reference",
+        "review_status": "approved",
+        "method": "usda_direct",
+        "recipe_basis": "source_recipe",
+        "basis": "per_100g",
+        "completeness": "complete",
+        "scope": "USDA 美国通用快餐：去骨裹粉油炸鸡块，不含蘸酱；油脂已计入成品参考，不额外叠加整锅油。不是麦乐鸡或其他品牌的实测数据。",
+        "match": {
+          "food_identity": "普通去骨裹粉油炸鸡块，不含蘸酱",
+          "state": "ready_to_eat",
+          "cooking_method": "breaded_and_fried",
+          "edible_part": "去骨鸡肉、保留裹粉及来源成品已含的炸制脂肪",
+          "oil_added": true,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "market": "US",
+          "excludes": [
+            "带骨炸鸡",
+            "鸡柳或完整鸡胸排",
+            "蘸酱及额外油脂",
+            "任何指定品牌或地区的具体产品"
+          ]
+        },
+        "per_100g": {
+          "energy_kcal": 307,
+          "protein_g": 15.9,
+          "carbohydrate_g": 14.9,
+          "fat_g": 20.4
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/170718/nutrients",
+          "version": "789f9a7395b137b3",
+          "fdc_ids": [
+            170718
+          ]
+        },
+        "rules_version": "nutrition-1.6.0",
+        "is_estimate": false,
+        "requires_independent_match": true,
+        "details": {
+          "path": "assets/nutrition/generic-chicken-nuggets-v1.aa453b87110fd2db.json",
+          "bytes": 6284,
+          "sha256": "aa453b87110fd2db68a17b184b50b54db64b4f3520cf801d57ca1a9f92ac21a0"
+        },
+        "profile_id": "generic-chicken-nuggets-v1"
+      },
+      "reasons": [
+        "已核对 USDA FDC 170718 的成品、配料、生熟和通用范围，品牌匹配独立处理。"
+      ],
+      "candidate_fdc_ids": []
     }
   ],
   "usage": "按recipe_id、配方版本和match条件独立核对；food_group_proxy是同类食物粗估，不代表原食材实测；候选与未知不可用于计算，不匹配时查询其他来源。",
-  "version": "37c7daa23891780c"
+  "food_rules_version": "food-reference-1.0.0",
+  "food_coverage": {
+    "total": 13,
+    "generic_reference": 4,
+    "official_label": 7,
+    "official_data_unavailable": 2
+  },
+  "foods": [
+    {
+      "id": "food-beef-burger",
+      "name": "牛肉汉堡",
+      "kind": "generic_food",
+      "artwork_key": "beef-burger",
+      "brand": null,
+      "market": "US",
+      "images": {
+        "256": "assets/food-artwork/beef-burger.9c5b1d183c51ce55.256.webp",
+        "512": "assets/food-artwork/beef-burger.9d85af15afb8fc9d.512.webp"
+      },
+      "illustration_only": true,
+      "illustration_match": "generic_food",
+      "nutrition": {
+        "status": "reference",
+        "review_status": "approved",
+        "method": "usda_direct",
+        "basis": "per_100g",
+        "per_100g": {
+          "energy_kcal": 263,
+          "protein_g": 13.3,
+          "carbohydrate_g": 29.6,
+          "fat_g": 10.2
+        },
+        "per_serving": null,
+        "scope": "USDA 美国通用快餐：普通单层牛肉饼汉堡，含调味料；不含芝士或额外蔬菜。不是麦当劳或其他品牌产品的实测值。",
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/170694/nutrients",
+          "version": "09e451b8967a00eb",
+          "fdc_ids": [
+            170694
+          ]
+        },
+        "profile_id": "generic-beef-burger-v1",
+        "recipe_id": "catalog-beef-burger",
+        "requires_independent_match": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or USDA sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "checks": {
+          "food_identity": "普通单层牛肉饼汉堡，含面包和调味料",
+          "state_and_cooking": "grilled_patty_in_bun",
+          "edible_part": "全部可食汉堡，含面包、熟牛肉饼及来源条目中的调味料",
+          "additions": "保留来源中的油脂及调味，不再额外加油；蘸酱等排除项不计入。",
+          "brand": "来源是通用快餐，不映射为任何具体品牌产品。",
+          "recipe_version": "项目食品条目版本1 / 3c1617c9683a915197b3f3723da7e2ba647496ba"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/beef-burger.md",
+            "note": "项目整理的食品范围、排除项和克数使用规则。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170694/nutrients",
+            "note": "已核对完整描述：Fast foods, hamburger; single, regular patty; with condiments；SR Legacy发布版本与缓存摘要保留。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "food-crispy-chicken-burger",
+      "name": "酥脆鸡肉汉堡",
+      "kind": "generic_food",
+      "artwork_key": "crispy-chicken-burger",
+      "brand": null,
+      "market": "US",
+      "images": {
+        "256": "assets/food-artwork/crispy-chicken-burger.69be099e9669a5c0.256.webp",
+        "512": "assets/food-artwork/crispy-chicken-burger.dee24dcc8801e049.512.webp"
+      },
+      "illustration_only": true,
+      "illustration_match": "generic_food",
+      "nutrition": {
+        "status": "reference",
+        "review_status": "approved",
+        "method": "usda_direct",
+        "basis": "per_100g",
+        "per_100g": {
+          "energy_kcal": 276,
+          "protein_g": 10.9,
+          "carbohydrate_g": 27.4,
+          "fat_g": 13.6
+        },
+        "per_serving": null,
+        "scope": "USDA 美国通用快餐：酥脆鸡排汉堡，含生菜和蛋黄酱；不含芝士或额外配菜。不是中国大陆肯德基、麦当劳具体汉堡的实测值。",
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/170318/nutrients",
+          "version": "73054e3de43846be",
+          "fdc_ids": [
+            170318
+          ]
+        },
+        "profile_id": "generic-crispy-chicken-burger-v1",
+        "recipe_id": "catalog-crispy-chicken-burger",
+        "requires_independent_match": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or USDA sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "checks": {
+          "food_identity": "裹粉油炸鸡排汉堡，含生菜和蛋黄酱",
+          "state_and_cooking": "breaded_fried_fillet_in_bun",
+          "edible_part": "完整可食汉堡，含面包、炸鸡排、生菜和蛋黄酱",
+          "additions": "保留来源中的油脂及调味，不再额外加油；蘸酱等排除项不计入。",
+          "brand": "来源是通用快餐，不映射为任何具体品牌产品。",
+          "recipe_version": "项目食品条目版本1 / 8ee53ed5765679508b332c8a92c47768ad073681"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/crispy-chicken-burger.md",
+            "note": "项目整理的食品范围、排除项和克数使用规则。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170318/nutrients",
+            "note": "已核对完整描述：Fast Foods, crispy chicken filet sandwich, with lettuce and mayonnaise；SR Legacy发布版本与缓存摘要保留。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "food-chicken-nuggets",
+      "name": "鸡块",
+      "kind": "generic_food",
+      "artwork_key": "chicken-nuggets",
+      "brand": null,
+      "market": "US",
+      "images": {
+        "256": "assets/food-artwork/chicken-nuggets.e5cf06ca5733e438.256.webp",
+        "512": "assets/food-artwork/chicken-nuggets.5c328d47fe9fe762.512.webp"
+      },
+      "illustration_only": true,
+      "illustration_match": "generic_food",
+      "nutrition": {
+        "status": "reference",
+        "review_status": "approved",
+        "method": "usda_direct",
+        "basis": "per_100g",
+        "per_100g": {
+          "energy_kcal": 307,
+          "protein_g": 15.9,
+          "carbohydrate_g": 14.9,
+          "fat_g": 20.4
+        },
+        "per_serving": null,
+        "scope": "USDA 美国通用快餐：去骨裹粉油炸鸡块，不含蘸酱；油脂已计入成品参考，不额外叠加整锅油。不是麦乐鸡或其他品牌的实测数据。",
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/170718/nutrients",
+          "version": "789f9a7395b137b3",
+          "fdc_ids": [
+            170718
+          ]
+        },
+        "profile_id": "generic-chicken-nuggets-v1",
+        "recipe_id": "catalog-chicken-nuggets",
+        "requires_independent_match": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or USDA sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "checks": {
+          "food_identity": "普通去骨裹粉油炸鸡块，不含蘸酱",
+          "state_and_cooking": "breaded_and_fried",
+          "edible_part": "去骨鸡肉、保留裹粉及来源成品已含的炸制脂肪",
+          "additions": "保留来源中的油脂及调味，不再额外加油；蘸酱等排除项不计入。",
+          "brand": "来源是通用快餐，不映射为任何具体品牌产品。",
+          "recipe_version": "项目食品条目版本1 / 0ecfdd0fc8685e5ea02b234e0e34f2d98271923a"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/chicken-nuggets.md",
+            "note": "项目整理的食品范围、排除项和克数使用规则。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170718/nutrients",
+            "note": "已核对完整描述：Fast foods, chicken, breaded and fried, boneless pieces, plain；SR Legacy发布版本与缓存摘要保留。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "food-french-fries",
+      "name": "炸薯条（通用）",
+      "kind": "generic_food",
+      "artwork_key": "dish-f3e472bcc3e6",
+      "brand": null,
+      "market": "US",
+      "images": {
+        "256": "assets/food-artwork/dish-f3e472bcc3e6.d989f54f98c2b2eb.256.webp",
+        "512": "assets/food-artwork/dish-f3e472bcc3e6.f061f3610b9c6125.512.webp"
+      },
+      "illustration_only": true,
+      "illustration_match": "generic_food",
+      "nutrition": {
+        "status": "reference",
+        "review_status": "approved",
+        "method": "usda_direct",
+        "basis": "per_100g",
+        "per_100g": {
+          "energy_kcal": 312,
+          "protein_g": 3.43,
+          "carbohydrate_g": 41.4,
+          "fat_g": 14.7
+        },
+        "per_serving": null,
+        "scope": "USDA 美国通用快餐：植物油炸薯条，不含番茄酱、蛋黄酱或其他蘸酱。不同于本项目家庭版炸薯条的配方估算。",
+        "source": {
+          "name": "USDA FoodData Central",
+          "fdc_id": 170698,
+          "description": "Fast foods, potato, french fried in vegetable oil",
+          "data_type": "SR Legacy",
+          "publication_date": "2019-04-01",
+          "retrieved_at": "2026-11-06T14:19:21.495Z",
+          "url": "https://fdc.nal.usda.gov/food-details/170698/nutrients",
+          "version": "SR Legacy / 2019-04-01 / eb0c9849180d1d33",
+          "raw_sha256": "eb0c9849180d1d331d48db87222a5242d5c96449d0240ce405524c20784abeb5",
+          "transport": "api_search_snapshot",
+          "query_sha256": "b5472d074298cc1918d36cf04a19468e431c6f17a1322e1e26ea2988aa52362f"
+        },
+        "requires_independent_match": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no brand endorsement or human sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "evidence": [
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170698/nutrients",
+            "note": "Fast foods, potato, french fried in vegetable oil"
+          },
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog",
+            "note": "通用成品营养独立于家庭菜谱，插画仅作为相近食品示意。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "food-mcd-cn-42-1",
+      "name": "麦当劳 汉堡包",
+      "kind": "branded_food",
+      "artwork_key": "beef-burger",
+      "brand": "McDonald’s 麦当劳",
+      "market": "CN-mainland",
+      "images": {
+        "256": "assets/food-artwork/beef-burger.9c5b1d183c51ce55.256.webp",
+        "512": "assets/food-artwork/beef-burger.9d85af15afb8fc9d.512.webp"
+      },
+      "illustration_only": true,
+      "illustration_match": "generic_visual_reference",
+      "nutrition": {
+        "status": "reference",
+        "review_status": "approved",
+        "method": "official_label",
+        "basis": "per_serving",
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "per_serving": {
+          "label": "1个",
+          "grams": null,
+          "nutrients": {
+            "energy_kcal": 248,
+            "protein_g": 13,
+            "carbohydrate_g": 29,
+            "fat_g": 8
+          },
+          "energy_kj": 1039
+        },
+        "scope": "仅适用中国大陆麦当劳 汉堡包，官网标准1个；不含套餐饮料、配菜、额外蘸酱或改配。单份克数未核实，不能按克换算。",
+        "source": {
+          "name": "麦当劳中国官网营养计算器",
+          "url": "https://www.mcdonalds.com.cn/nutrition_calculator",
+          "version": "2025-04 / 18f03c5df2972cd5",
+          "publication_date": "2025-04",
+          "retrieved_at": "2026-11-06T14:22:03.746Z",
+          "raw_sha256": "18f03c5df2972cd5c4fd4b9392ccde0fe3d84ad0d074a1e0a2b702c960583d61",
+          "product_id": "42",
+          "type_id": "1"
+        },
+        "requires_independent_match": true
+      },
+      "fallback_food_id": "food-beef-burger",
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no brand endorsement or human sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "evidence": [
+          {
+            "url": "https://www.mcdonalds.com.cn/nutrition_calculator",
+            "note": "官网以单份产品及规格提供kJ、蛋白质、脂肪、碳水；按官网算法换算kcal，不猜测重量。"
+          },
+          {
+            "url": "https://www.mcdonalds.com.cn/product/Hamburger",
+            "note": "官网产品页确认单份基准与营养资料更新时间为2025年4月。"
+          }
+        ]
+      },
+      "fallback": {
+        "requires_explicit_acceptance": true,
+        "estimation_level": "food_group_proxy",
+        "target_food_id": "food-mcd-cn-42-1",
+        "reference_food_id": "food-beef-burger",
+        "notice": "可选择牛肉汉堡作同类粗估，不代表麦当劳 汉堡包的官方数值；须自行提供实际可食克数，不能按品牌名称自动套用。",
+        "match": {
+          "food_proxies": [
+            {
+              "target": "麦当劳 汉堡包",
+              "reference_name": "牛肉汉堡",
+              "reason": "品牌与通用配方不等价；仅供使用方明确接受的同类粗估。"
+            }
+          ]
+        },
+        "per_100g": {
+          "energy_kcal": 263,
+          "protein_g": 13.3,
+          "carbohydrate_g": 29.6,
+          "fat_g": 10.2
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/170694/nutrients",
+          "version": "09e451b8967a00eb",
+          "fdc_ids": [
+            170694
+          ]
+        }
+      }
+    },
+    {
+      "id": "food-mcd-cn-49-28",
+      "name": "麦当劳 巨无霸",
+      "kind": "branded_food",
+      "artwork_key": "beef-burger",
+      "brand": "McDonald’s 麦当劳",
+      "market": "CN-mainland",
+      "images": {
+        "256": "assets/food-artwork/beef-burger.9c5b1d183c51ce55.256.webp",
+        "512": "assets/food-artwork/beef-burger.9d85af15afb8fc9d.512.webp"
+      },
+      "illustration_only": true,
+      "illustration_match": "generic_visual_reference",
+      "nutrition": {
+        "status": "reference",
+        "review_status": "approved",
+        "method": "official_label",
+        "basis": "per_serving",
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "per_serving": {
+          "label": "1个",
+          "grams": null,
+          "nutrients": {
+            "energy_kcal": 513,
+            "protein_g": 27,
+            "carbohydrate_g": 42,
+            "fat_g": 26
+          },
+          "energy_kj": 2146
+        },
+        "scope": "仅适用中国大陆麦当劳 巨无霸，官网标准1个；不含套餐饮料、配菜、额外蘸酱或改配。单份克数未核实，不能按克换算。",
+        "source": {
+          "name": "麦当劳中国官网营养计算器",
+          "url": "https://www.mcdonalds.com.cn/nutrition_calculator",
+          "version": "2025-04 / 18f03c5df2972cd5",
+          "publication_date": "2025-04",
+          "retrieved_at": "2026-11-06T14:22:03.746Z",
+          "raw_sha256": "18f03c5df2972cd5c4fd4b9392ccde0fe3d84ad0d074a1e0a2b702c960583d61",
+          "product_id": "49",
+          "type_id": "28"
+        },
+        "requires_independent_match": true
+      },
+      "fallback_food_id": "food-beef-burger",
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no brand endorsement or human sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "evidence": [
+          {
+            "url": "https://www.mcdonalds.com.cn/nutrition_calculator",
+            "note": "官网以单份产品及规格提供kJ、蛋白质、脂肪、碳水；按官网算法换算kcal，不猜测重量。"
+          },
+          {
+            "url": "https://www.mcdonalds.com.cn/product/Hamburger",
+            "note": "官网产品页确认单份基准与营养资料更新时间为2025年4月。"
+          }
+        ]
+      },
+      "fallback": {
+        "requires_explicit_acceptance": true,
+        "estimation_level": "food_group_proxy",
+        "target_food_id": "food-mcd-cn-49-28",
+        "reference_food_id": "food-beef-burger",
+        "notice": "可选择牛肉汉堡作同类粗估，不代表麦当劳 巨无霸的官方数值；须自行提供实际可食克数，不能按品牌名称自动套用。",
+        "match": {
+          "food_proxies": [
+            {
+              "target": "麦当劳 巨无霸",
+              "reference_name": "牛肉汉堡",
+              "reason": "品牌与通用配方不等价；仅供使用方明确接受的同类粗估。"
+            }
+          ]
+        },
+        "per_100g": {
+          "energy_kcal": 263,
+          "protein_g": 13.3,
+          "carbohydrate_g": 29.6,
+          "fat_g": 10.2
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/170694/nutrients",
+          "version": "09e451b8967a00eb",
+          "fdc_ids": [
+            170694
+          ]
+        }
+      }
+    },
+    {
+      "id": "food-mcd-cn-47-26",
+      "name": "麦当劳 麦辣鸡腿汉堡",
+      "kind": "branded_food",
+      "artwork_key": "crispy-chicken-burger",
+      "brand": "McDonald’s 麦当劳",
+      "market": "CN-mainland",
+      "images": {
+        "256": "assets/food-artwork/crispy-chicken-burger.69be099e9669a5c0.256.webp",
+        "512": "assets/food-artwork/crispy-chicken-burger.dee24dcc8801e049.512.webp"
+      },
+      "illustration_only": true,
+      "illustration_match": "generic_visual_reference",
+      "nutrition": {
+        "status": "reference",
+        "review_status": "approved",
+        "method": "official_label",
+        "basis": "per_serving",
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "per_serving": {
+          "label": "1个",
+          "grams": null,
+          "nutrients": {
+            "energy_kcal": 485,
+            "protein_g": 24,
+            "carbohydrate_g": 42,
+            "fat_g": 24
+          },
+          "energy_kj": 2029
+        },
+        "scope": "仅适用中国大陆麦当劳 麦辣鸡腿汉堡，官网标准1个；不含套餐饮料、配菜、额外蘸酱或改配。单份克数未核实，不能按克换算。",
+        "source": {
+          "name": "麦当劳中国官网营养计算器",
+          "url": "https://www.mcdonalds.com.cn/nutrition_calculator",
+          "version": "2025-04 / 18f03c5df2972cd5",
+          "publication_date": "2025-04",
+          "retrieved_at": "2026-11-06T14:22:03.746Z",
+          "raw_sha256": "18f03c5df2972cd5c4fd4b9392ccde0fe3d84ad0d074a1e0a2b702c960583d61",
+          "product_id": "47",
+          "type_id": "26"
+        },
+        "requires_independent_match": true
+      },
+      "fallback_food_id": "food-crispy-chicken-burger",
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no brand endorsement or human sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "evidence": [
+          {
+            "url": "https://www.mcdonalds.com.cn/nutrition_calculator",
+            "note": "官网以单份产品及规格提供kJ、蛋白质、脂肪、碳水；按官网算法换算kcal，不猜测重量。"
+          },
+          {
+            "url": "https://www.mcdonalds.com.cn/product/Hamburger",
+            "note": "官网产品页确认单份基准与营养资料更新时间为2025年4月。"
+          }
+        ]
+      },
+      "fallback": {
+        "requires_explicit_acceptance": true,
+        "estimation_level": "food_group_proxy",
+        "target_food_id": "food-mcd-cn-47-26",
+        "reference_food_id": "food-crispy-chicken-burger",
+        "notice": "可选择酥脆鸡肉汉堡作同类粗估，不代表麦当劳 麦辣鸡腿汉堡的官方数值；须自行提供实际可食克数，不能按品牌名称自动套用。",
+        "match": {
+          "food_proxies": [
+            {
+              "target": "麦当劳 麦辣鸡腿汉堡",
+              "reference_name": "酥脆鸡肉汉堡",
+              "reason": "品牌与通用配方不等价；仅供使用方明确接受的同类粗估。"
+            }
+          ]
+        },
+        "per_100g": {
+          "energy_kcal": 276,
+          "protein_g": 10.9,
+          "carbohydrate_g": 27.4,
+          "fat_g": 13.6
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/170318/nutrients",
+          "version": "73054e3de43846be",
+          "fdc_ids": [
+            170318
+          ]
+        }
+      }
+    },
+    {
+      "id": "food-mcd-cn-21-11",
+      "name": "麦当劳 薯条（小）",
+      "kind": "branded_food",
+      "artwork_key": "dish-f3e472bcc3e6",
+      "brand": "McDonald’s 麦当劳",
+      "market": "CN-mainland",
+      "images": {
+        "256": "assets/food-artwork/dish-f3e472bcc3e6.d989f54f98c2b2eb.256.webp",
+        "512": "assets/food-artwork/dish-f3e472bcc3e6.f061f3610b9c6125.512.webp"
+      },
+      "illustration_only": true,
+      "illustration_match": "generic_visual_reference",
+      "nutrition": {
+        "status": "reference",
+        "review_status": "approved",
+        "method": "official_label",
+        "basis": "per_serving",
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "per_serving": {
+          "label": "小",
+          "grams": null,
+          "nutrients": {
+            "energy_kcal": 210,
+            "protein_g": 3,
+            "carbohydrate_g": 28,
+            "fat_g": 9
+          },
+          "energy_kj": 877
+        },
+        "scope": "仅适用中国大陆麦当劳 薯条（小），官网标准小；不含套餐饮料、配菜、额外蘸酱或改配。单份克数未核实，不能按克换算。",
+        "source": {
+          "name": "麦当劳中国官网营养计算器",
+          "url": "https://www.mcdonalds.com.cn/nutrition_calculator",
+          "version": "2025-04 / 18f03c5df2972cd5",
+          "publication_date": "2025-04",
+          "retrieved_at": "2026-11-06T14:22:03.746Z",
+          "raw_sha256": "18f03c5df2972cd5c4fd4b9392ccde0fe3d84ad0d074a1e0a2b702c960583d61",
+          "product_id": "21",
+          "type_id": "11"
+        },
+        "requires_independent_match": true
+      },
+      "fallback_food_id": "food-french-fries",
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no brand endorsement or human sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "evidence": [
+          {
+            "url": "https://www.mcdonalds.com.cn/nutrition_calculator",
+            "note": "官网以单份产品及规格提供kJ、蛋白质、脂肪、碳水；按官网算法换算kcal，不猜测重量。"
+          },
+          {
+            "url": "https://www.mcdonalds.com.cn/product/Hamburger",
+            "note": "官网产品页确认单份基准与营养资料更新时间为2025年4月。"
+          }
+        ]
+      },
+      "fallback": {
+        "requires_explicit_acceptance": true,
+        "estimation_level": "food_group_proxy",
+        "target_food_id": "food-mcd-cn-21-11",
+        "reference_food_id": "food-french-fries",
+        "notice": "可选择炸薯条（通用）作同类粗估，不代表麦当劳 薯条（小）的官方数值；须自行提供实际可食克数，不能按品牌名称自动套用。",
+        "match": {
+          "food_proxies": [
+            {
+              "target": "麦当劳 薯条（小）",
+              "reference_name": "炸薯条（通用）",
+              "reason": "品牌与通用配方不等价；仅供使用方明确接受的同类粗估。"
+            }
+          ]
+        },
+        "per_100g": {
+          "energy_kcal": 312,
+          "protein_g": 3.43,
+          "carbohydrate_g": 41.4,
+          "fat_g": 14.7
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "fdc_id": 170698,
+          "description": "Fast foods, potato, french fried in vegetable oil",
+          "data_type": "SR Legacy",
+          "publication_date": "2019-04-01",
+          "retrieved_at": "2026-11-06T14:19:21.495Z",
+          "url": "https://fdc.nal.usda.gov/food-details/170698/nutrients",
+          "version": "SR Legacy / 2019-04-01 / eb0c9849180d1d33",
+          "raw_sha256": "eb0c9849180d1d331d48db87222a5242d5c96449d0240ce405524c20784abeb5",
+          "transport": "api_search_snapshot",
+          "query_sha256": "b5472d074298cc1918d36cf04a19468e431c6f17a1322e1e26ea2988aa52362f"
+        }
+      }
+    },
+    {
+      "id": "food-mcd-cn-21-12",
+      "name": "麦当劳 薯条（中）",
+      "kind": "branded_food",
+      "artwork_key": "dish-f3e472bcc3e6",
+      "brand": "McDonald’s 麦当劳",
+      "market": "CN-mainland",
+      "images": {
+        "256": "assets/food-artwork/dish-f3e472bcc3e6.d989f54f98c2b2eb.256.webp",
+        "512": "assets/food-artwork/dish-f3e472bcc3e6.f061f3610b9c6125.512.webp"
+      },
+      "illustration_only": true,
+      "illustration_match": "generic_visual_reference",
+      "nutrition": {
+        "status": "reference",
+        "review_status": "approved",
+        "method": "official_label",
+        "basis": "per_serving",
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "per_serving": {
+          "label": "中",
+          "grams": null,
+          "nutrients": {
+            "energy_kcal": 289,
+            "protein_g": 4,
+            "carbohydrate_g": 38,
+            "fat_g": 12
+          },
+          "energy_kj": 1210
+        },
+        "scope": "仅适用中国大陆麦当劳 薯条（中），官网标准中；不含套餐饮料、配菜、额外蘸酱或改配。单份克数未核实，不能按克换算。",
+        "source": {
+          "name": "麦当劳中国官网营养计算器",
+          "url": "https://www.mcdonalds.com.cn/nutrition_calculator",
+          "version": "2025-04 / 18f03c5df2972cd5",
+          "publication_date": "2025-04",
+          "retrieved_at": "2026-11-06T14:22:03.746Z",
+          "raw_sha256": "18f03c5df2972cd5c4fd4b9392ccde0fe3d84ad0d074a1e0a2b702c960583d61",
+          "product_id": "21",
+          "type_id": "12"
+        },
+        "requires_independent_match": true
+      },
+      "fallback_food_id": "food-french-fries",
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no brand endorsement or human sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "evidence": [
+          {
+            "url": "https://www.mcdonalds.com.cn/nutrition_calculator",
+            "note": "官网以单份产品及规格提供kJ、蛋白质、脂肪、碳水；按官网算法换算kcal，不猜测重量。"
+          },
+          {
+            "url": "https://www.mcdonalds.com.cn/product/Hamburger",
+            "note": "官网产品页确认单份基准与营养资料更新时间为2025年4月。"
+          }
+        ]
+      },
+      "fallback": {
+        "requires_explicit_acceptance": true,
+        "estimation_level": "food_group_proxy",
+        "target_food_id": "food-mcd-cn-21-12",
+        "reference_food_id": "food-french-fries",
+        "notice": "可选择炸薯条（通用）作同类粗估，不代表麦当劳 薯条（中）的官方数值；须自行提供实际可食克数，不能按品牌名称自动套用。",
+        "match": {
+          "food_proxies": [
+            {
+              "target": "麦当劳 薯条（中）",
+              "reference_name": "炸薯条（通用）",
+              "reason": "品牌与通用配方不等价；仅供使用方明确接受的同类粗估。"
+            }
+          ]
+        },
+        "per_100g": {
+          "energy_kcal": 312,
+          "protein_g": 3.43,
+          "carbohydrate_g": 41.4,
+          "fat_g": 14.7
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "fdc_id": 170698,
+          "description": "Fast foods, potato, french fried in vegetable oil",
+          "data_type": "SR Legacy",
+          "publication_date": "2019-04-01",
+          "retrieved_at": "2026-11-06T14:19:21.495Z",
+          "url": "https://fdc.nal.usda.gov/food-details/170698/nutrients",
+          "version": "SR Legacy / 2019-04-01 / eb0c9849180d1d33",
+          "raw_sha256": "eb0c9849180d1d331d48db87222a5242d5c96449d0240ce405524c20784abeb5",
+          "transport": "api_search_snapshot",
+          "query_sha256": "b5472d074298cc1918d36cf04a19468e431c6f17a1322e1e26ea2988aa52362f"
+        }
+      }
+    },
+    {
+      "id": "food-mcd-cn-21-14",
+      "name": "麦当劳 薯条（大）",
+      "kind": "branded_food",
+      "artwork_key": "dish-f3e472bcc3e6",
+      "brand": "McDonald’s 麦当劳",
+      "market": "CN-mainland",
+      "images": {
+        "256": "assets/food-artwork/dish-f3e472bcc3e6.d989f54f98c2b2eb.256.webp",
+        "512": "assets/food-artwork/dish-f3e472bcc3e6.f061f3610b9c6125.512.webp"
+      },
+      "illustration_only": true,
+      "illustration_match": "generic_visual_reference",
+      "nutrition": {
+        "status": "reference",
+        "review_status": "approved",
+        "method": "official_label",
+        "basis": "per_serving",
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "per_serving": {
+          "label": "大",
+          "grams": null,
+          "nutrients": {
+            "energy_kcal": 379,
+            "protein_g": 6,
+            "carbohydrate_g": 50,
+            "fat_g": 16
+          },
+          "energy_kj": 1587
+        },
+        "scope": "仅适用中国大陆麦当劳 薯条（大），官网标准大；不含套餐饮料、配菜、额外蘸酱或改配。单份克数未核实，不能按克换算。",
+        "source": {
+          "name": "麦当劳中国官网营养计算器",
+          "url": "https://www.mcdonalds.com.cn/nutrition_calculator",
+          "version": "2025-04 / 18f03c5df2972cd5",
+          "publication_date": "2025-04",
+          "retrieved_at": "2026-11-06T14:22:03.746Z",
+          "raw_sha256": "18f03c5df2972cd5c4fd4b9392ccde0fe3d84ad0d074a1e0a2b702c960583d61",
+          "product_id": "21",
+          "type_id": "14"
+        },
+        "requires_independent_match": true
+      },
+      "fallback_food_id": "food-french-fries",
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no brand endorsement or human sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "evidence": [
+          {
+            "url": "https://www.mcdonalds.com.cn/nutrition_calculator",
+            "note": "官网以单份产品及规格提供kJ、蛋白质、脂肪、碳水；按官网算法换算kcal，不猜测重量。"
+          },
+          {
+            "url": "https://www.mcdonalds.com.cn/product/Hamburger",
+            "note": "官网产品页确认单份基准与营养资料更新时间为2025年4月。"
+          }
+        ]
+      },
+      "fallback": {
+        "requires_explicit_acceptance": true,
+        "estimation_level": "food_group_proxy",
+        "target_food_id": "food-mcd-cn-21-14",
+        "reference_food_id": "food-french-fries",
+        "notice": "可选择炸薯条（通用）作同类粗估，不代表麦当劳 薯条（大）的官方数值；须自行提供实际可食克数，不能按品牌名称自动套用。",
+        "match": {
+          "food_proxies": [
+            {
+              "target": "麦当劳 薯条（大）",
+              "reference_name": "炸薯条（通用）",
+              "reason": "品牌与通用配方不等价；仅供使用方明确接受的同类粗估。"
+            }
+          ]
+        },
+        "per_100g": {
+          "energy_kcal": 312,
+          "protein_g": 3.43,
+          "carbohydrate_g": 41.4,
+          "fat_g": 14.7
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "fdc_id": 170698,
+          "description": "Fast foods, potato, french fried in vegetable oil",
+          "data_type": "SR Legacy",
+          "publication_date": "2019-04-01",
+          "retrieved_at": "2026-11-06T14:19:21.495Z",
+          "url": "https://fdc.nal.usda.gov/food-details/170698/nutrients",
+          "version": "SR Legacy / 2019-04-01 / eb0c9849180d1d33",
+          "raw_sha256": "eb0c9849180d1d331d48db87222a5242d5c96449d0240ce405524c20784abeb5",
+          "transport": "api_search_snapshot",
+          "query_sha256": "b5472d074298cc1918d36cf04a19468e431c6f17a1322e1e26ea2988aa52362f"
+        }
+      }
+    },
+    {
+      "id": "food-mcd-cn-23-15",
+      "name": "麦当劳 麦乐鸡 (5块)",
+      "kind": "branded_food",
+      "artwork_key": "chicken-nuggets",
+      "brand": "McDonald’s 麦当劳",
+      "market": "CN-mainland",
+      "images": {
+        "256": "assets/food-artwork/chicken-nuggets.e5cf06ca5733e438.256.webp",
+        "512": "assets/food-artwork/chicken-nuggets.5c328d47fe9fe762.512.webp"
+      },
+      "illustration_only": true,
+      "illustration_match": "generic_visual_reference",
+      "nutrition": {
+        "status": "reference",
+        "review_status": "approved",
+        "method": "official_label",
+        "basis": "per_serving",
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "per_serving": {
+          "label": "5块",
+          "grams": null,
+          "nutrients": {
+            "energy_kcal": 213,
+            "protein_g": 12,
+            "carbohydrate_g": 13,
+            "fat_g": 12
+          },
+          "energy_kj": 890
+        },
+        "scope": "仅适用中国大陆麦当劳 麦乐鸡 (5块)，官网标准5块；不含套餐饮料、配菜、额外蘸酱或改配。单份克数未核实，不能按克换算。",
+        "source": {
+          "name": "麦当劳中国官网营养计算器",
+          "url": "https://www.mcdonalds.com.cn/nutrition_calculator",
+          "version": "2025-04 / 18f03c5df2972cd5",
+          "publication_date": "2025-04",
+          "retrieved_at": "2026-11-06T14:22:03.746Z",
+          "raw_sha256": "18f03c5df2972cd5c4fd4b9392ccde0fe3d84ad0d074a1e0a2b702c960583d61",
+          "product_id": "23",
+          "type_id": "15"
+        },
+        "requires_independent_match": true
+      },
+      "fallback_food_id": "food-chicken-nuggets",
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no brand endorsement or human sign-off claimed",
+        "reviewed_at": "2026-11-06",
+        "evidence": [
+          {
+            "url": "https://www.mcdonalds.com.cn/nutrition_calculator",
+            "note": "官网以单份产品及规格提供kJ、蛋白质、脂肪、碳水；按官网算法换算kcal，不猜测重量。"
+          },
+          {
+            "url": "https://www.mcdonalds.com.cn/product/Hamburger",
+            "note": "官网产品页确认单份基准与营养资料更新时间为2025年4月。"
+          }
+        ]
+      },
+      "fallback": {
+        "requires_explicit_acceptance": true,
+        "estimation_level": "food_group_proxy",
+        "target_food_id": "food-mcd-cn-23-15",
+        "reference_food_id": "food-chicken-nuggets",
+        "notice": "可选择鸡块作同类粗估，不代表麦当劳 麦乐鸡 (5块)的官方数值；须自行提供实际可食克数，不能按品牌名称自动套用。",
+        "match": {
+          "food_proxies": [
+            {
+              "target": "麦当劳 麦乐鸡 (5块)",
+              "reference_name": "鸡块",
+              "reason": "品牌与通用配方不等价；仅供使用方明确接受的同类粗估。"
+            }
+          ]
+        },
+        "per_100g": {
+          "energy_kcal": 307,
+          "protein_g": 15.9,
+          "carbohydrate_g": 14.9,
+          "fat_g": 20.4
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/170718/nutrients",
+          "version": "789f9a7395b137b3",
+          "fdc_ids": [
+            170718
+          ]
+        }
+      }
+    },
+    {
+      "id": "food-kfc-cn-spicy-chicken-burger",
+      "name": "肯德基 香辣鸡腿堡",
+      "kind": "branded_food",
+      "artwork_key": "crispy-chicken-burger",
+      "brand": "KFC 肯德基",
+      "market": "CN-mainland",
+      "images": {
+        "256": "assets/food-artwork/crispy-chicken-burger.69be099e9669a5c0.256.webp",
+        "512": "assets/food-artwork/crispy-chicken-burger.dee24dcc8801e049.512.webp"
+      },
+      "illustration_only": true,
+      "illustration_match": "generic_visual_reference",
+      "nutrition": {
+        "status": "unknown",
+        "review_status": "reviewed_without_reference",
+        "basis": null,
+        "method": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "per_serving": null,
+        "source": null,
+        "scope": "已检查中国官网与公开检索，尚未取得可核验的中国大陆产品完整营养与份重。未使用海外同名产品或第三方用户录入数值。",
+        "requires_independent_match": true
+      },
+      "fallback_food_id": "food-crispy-chicken-burger",
+      "review": {
+        "status": "reviewed_without_reference",
+        "reviewer": "Codex evidence review",
+        "reviewed_at": "2026-11-06",
+        "evidence": [
+          {
+            "url": "https://www.kfc.com.cn/",
+            "note": "已核对中国官网；未找到可供本批核验的对应完整营养表。"
+          }
+        ]
+      },
+      "fallback": {
+        "requires_explicit_acceptance": true,
+        "estimation_level": "food_group_proxy",
+        "target_food_id": "food-kfc-cn-spicy-chicken-burger",
+        "reference_food_id": "food-crispy-chicken-burger",
+        "notice": "可选择酥脆鸡肉汉堡作同类粗估，不代表肯德基 香辣鸡腿堡的官方数值；须自行提供实际可食克数，不能按品牌名称自动套用。",
+        "match": {
+          "food_proxies": [
+            {
+              "target": "肯德基 香辣鸡腿堡",
+              "reference_name": "酥脆鸡肉汉堡",
+              "reason": "品牌与通用配方不等价；仅供使用方明确接受的同类粗估。"
+            }
+          ]
+        },
+        "per_100g": {
+          "energy_kcal": 276,
+          "protein_g": 10.9,
+          "carbohydrate_g": 27.4,
+          "fat_g": 13.6
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/170318/nutrients",
+          "version": "73054e3de43846be",
+          "fdc_ids": [
+            170318
+          ]
+        }
+      }
+    },
+    {
+      "id": "food-kfc-cn-fries",
+      "name": "肯德基 薯条（规格未确认）",
+      "kind": "branded_food",
+      "artwork_key": "dish-f3e472bcc3e6",
+      "brand": "KFC 肯德基",
+      "market": "CN-mainland",
+      "images": {
+        "256": "assets/food-artwork/dish-f3e472bcc3e6.d989f54f98c2b2eb.256.webp",
+        "512": "assets/food-artwork/dish-f3e472bcc3e6.f061f3610b9c6125.512.webp"
+      },
+      "illustration_only": true,
+      "illustration_match": "generic_visual_reference",
+      "nutrition": {
+        "status": "unknown",
+        "review_status": "reviewed_without_reference",
+        "basis": null,
+        "method": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "per_serving": null,
+        "source": null,
+        "scope": "已检查中国官网与公开检索，尚未取得可核验的中国大陆产品完整营养与份重。未使用海外同名产品或第三方用户录入数值。",
+        "requires_independent_match": true
+      },
+      "fallback_food_id": "food-french-fries",
+      "review": {
+        "status": "reviewed_without_reference",
+        "reviewer": "Codex evidence review",
+        "reviewed_at": "2026-11-06",
+        "evidence": [
+          {
+            "url": "https://www.kfc.com.cn/",
+            "note": "已核对中国官网；未找到可供本批核验的对应完整营养表。"
+          }
+        ]
+      },
+      "fallback": {
+        "requires_explicit_acceptance": true,
+        "estimation_level": "food_group_proxy",
+        "target_food_id": "food-kfc-cn-fries",
+        "reference_food_id": "food-french-fries",
+        "notice": "可选择炸薯条（通用）作同类粗估，不代表肯德基 薯条（规格未确认）的官方数值；须自行提供实际可食克数，不能按品牌名称自动套用。",
+        "match": {
+          "food_proxies": [
+            {
+              "target": "肯德基 薯条（规格未确认）",
+              "reference_name": "炸薯条（通用）",
+              "reason": "品牌与通用配方不等价；仅供使用方明确接受的同类粗估。"
+            }
+          ]
+        },
+        "per_100g": {
+          "energy_kcal": 312,
+          "protein_g": 3.43,
+          "carbohydrate_g": 41.4,
+          "fat_g": 14.7
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "fdc_id": 170698,
+          "description": "Fast foods, potato, french fried in vegetable oil",
+          "data_type": "SR Legacy",
+          "publication_date": "2019-04-01",
+          "retrieved_at": "2026-11-06T14:19:21.495Z",
+          "url": "https://fdc.nal.usda.gov/food-details/170698/nutrients",
+          "version": "SR Legacy / 2019-04-01 / eb0c9849180d1d33",
+          "raw_sha256": "eb0c9849180d1d331d48db87222a5242d5c96449d0240ce405524c20784abeb5",
+          "transport": "api_search_snapshot",
+          "query_sha256": "b5472d074298cc1918d36cf04a19468e431c6f17a1322e1e26ea2988aa52362f"
+        }
+      }
+    }
+  ],
+  "version": "d31845144ed9d7de"
 }

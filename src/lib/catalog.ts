@@ -1,3 +1,6 @@
+import type { FoodReference } from "./nutrition-client.mjs";
+import { parseFoodReferences } from "./food-reference";
+
 export const categories: Record<string, string> = {
   meat_dish: "家常荤菜",
   vegetable_dish: "清爽素菜",
@@ -30,6 +33,7 @@ export interface ReferenceRecipe {
   url: string;
   origin?: "project";
   version?: string;
+  entry_type?: "generic_food";
   details?: RecipeContent | null;
 }
 
@@ -81,6 +85,9 @@ export interface Artwork {
   difficulty?: number[];
   nutrition: NutritionReference;
   nutrition_profiles?: NutritionProfile[];
+  food_ids?: string[];
+  food_count?: number;
+  food_references?: FoodReference[];
 }
 
 export interface Catalog {
@@ -186,6 +193,8 @@ export function parseReferenceRecipes(value: unknown): ReferenceRecipe[] {
   )
     throw new Error("Invalid source");
   for (const recipe of value) {
+    if (recipe.entry_type !== undefined && recipe.entry_type !== "generic_food")
+      throw new Error("Invalid entry type");
     if (
       recipe.origin !== undefined &&
       (recipe.origin !== "project" || typeof recipe.version !== "string")
@@ -383,6 +392,27 @@ export function parseCatalog(value: unknown): Catalog {
         throw new Error("Invalid variant");
     }
     parseReferenceRecipes(item.reference_recipes);
+    if (
+      item.food_count !== undefined &&
+      (!Number.isSafeInteger(item.food_count) ||
+        (item.food_count as number) <= 0)
+    )
+      throw new Error("Invalid food count");
+    if (
+      item.food_ids !== undefined &&
+      (!Array.isArray(item.food_ids) ||
+        item.food_ids.some(
+          (id) => typeof id !== "string" || !/^food-[a-z0-9-]+$/.test(id),
+        ) ||
+        new Set(item.food_ids).size !== item.food_ids.length)
+    )
+      throw new Error("Invalid food IDs");
+    if (item.food_references !== undefined)
+      parseFoodReferences(
+        item.food_references,
+        item.key,
+        item.food_ids as string[] | undefined,
+      );
     if (
       item.search_terms !== undefined &&
       (!Array.isArray(item.search_terms) ||

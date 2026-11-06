@@ -1,0 +1,170 @@
+{
+  "schema_version": 1,
+  "id": "generic-chicken-nuggets-v1",
+  "recipe_id": "catalog-chicken-nuggets",
+  "recipe_blob_sha": "0ecfdd0fc8685e5ea02b234e0e34f2d98271923a",
+  "version": "1",
+  "data_version": "789f9a7395b137b3",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "usda_direct",
+  "recipe_basis": "source_recipe",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "USDA 美国通用快餐：去骨裹粉油炸鸡块，不含蘸酱；油脂已计入成品参考，不额外叠加整锅油。不是麦乐鸡或其他品牌的实测数据。",
+  "match": {
+    "food_identity": "普通去骨裹粉油炸鸡块，不含蘸酱",
+    "state": "ready_to_eat",
+    "cooking_method": "breaded_and_fried",
+    "edible_part": "去骨鸡肉、保留裹粉及来源成品已含的炸制脂肪",
+    "oil_added": true,
+    "sugar_added": false,
+    "sauce_added": false,
+    "brand": null,
+    "market": "US",
+    "excludes": [
+      "带骨炸鸡",
+      "鸡柳或完整鸡胸排",
+      "蘸酱及额外油脂",
+      "任何指定品牌或地区的具体产品"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 307,
+    "protein_g": 15.9,
+    "carbohydrate_g": 14.9,
+    "fat_g": 20.4
+  },
+  "source": {
+    "name": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/170718/nutrients",
+    "version": "789f9a7395b137b3",
+    "fdc_ids": [
+      170718
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": false,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/chicken-nuggets.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "0ecfdd0fc8685e5ea02b234e0e34f2d98271923a"
+  },
+  "profile": {
+    "id": "generic-chicken-nuggets-v1",
+    "version": "1",
+    "recipe_id": "catalog-chicken-nuggets",
+    "recipe_blob_sha": "0ecfdd0fc8685e5ea02b234e0e34f2d98271923a",
+    "recipe_basis": "source_recipe",
+    "default_for_artwork": true,
+    "method": "usda_direct",
+    "food": {
+      "fdc_id": 170718,
+      "description": "Fast foods, chicken, breaded and fried, boneless pieces, plain",
+      "data_type": "SR Legacy",
+      "snapshot_sha256": "f8e641252a48f1b9518f24f49dd133d95e8a45481f5595be7260d24be86e9356"
+    },
+    "scope": "USDA 美国通用快餐：去骨裹粉油炸鸡块，不含蘸酱；油脂已计入成品参考，不额外叠加整锅油。不是麦乐鸡或其他品牌的实测数据。",
+    "match": {
+      "food_identity": "普通去骨裹粉油炸鸡块，不含蘸酱",
+      "state": "ready_to_eat",
+      "cooking_method": "breaded_and_fried",
+      "edible_part": "去骨鸡肉、保留裹粉及来源成品已含的炸制脂肪",
+      "oil_added": true,
+      "sugar_added": false,
+      "sauce_added": false,
+      "brand": null,
+      "market": "US",
+      "excludes": [
+        "带骨炸鸡",
+        "鸡柳或完整鸡胸排",
+        "蘸酱及额外油脂",
+        "任何指定品牌或地区的具体产品"
+      ]
+    },
+    "assumptions": [
+      "按来源成品每100g可食部分使用，已包含成品保留的脂肪和注明配料。",
+      "无固定单份克数；按实际可食重量换算，不据插画数量估重。"
+    ],
+    "uncertainty": [
+      "美国通用快餐平均参考不代表中国餐厅、家庭自制或具体品牌产品。",
+      "肉、面包、裹粉与酱料比例及批次差异会影响实际营养。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or USDA sign-off claimed",
+      "reviewed_at": "2026-11-06",
+      "checks": {
+        "food_identity": "普通去骨裹粉油炸鸡块，不含蘸酱",
+        "state_and_cooking": "breaded_and_fried",
+        "edible_part": "去骨鸡肉、保留裹粉及来源成品已含的炸制脂肪",
+        "additions": "保留来源中的油脂及调味，不再额外加油；蘸酱等排除项不计入。",
+        "brand": "来源是通用快餐，不映射为任何具体品牌产品。",
+        "recipe_version": "项目食品条目版本1 / 0ecfdd0fc8685e5ea02b234e0e34f2d98271923a"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/chicken-nuggets.md",
+          "note": "项目整理的食品范围、排除项和克数使用规则。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/170718/nutrients",
+          "note": "已核对完整描述：Fast foods, chicken, breaded and fried, boneless pieces, plain；SR Legacy发布版本与缓存摘要保留。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 307,
+        "protein_g": 15.9,
+        "carbohydrate_g": 14.9,
+        "fat_g": 20.4
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 307
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 15.9
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 14.9
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 20.4
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 170718,
+        "description": "Fast foods, chicken, breaded and fried, boneless pieces, plain",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-11-06T14:17:16.462Z",
+        "url": "https://fdc.nal.usda.gov/food-details/170718/nutrients",
+        "version": "SR Legacy / 2019-04-01 / f8e641252a48f1b9",
+        "raw_sha256": "f8e641252a48f1b9518f24f49dd133d95e8a45481f5595be7260d24be86e9356",
+        "transport": "api_search_snapshot",
+        "query_sha256": "e70d8b4deb81e337177914580f84a12eb58e3058056a8628aab05839d3bee36b"
+      }
+    }
+  ],
+  "calculation": null,
+  "quality_checks": {
+    "energy_from_macros_kcal": 306.8,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

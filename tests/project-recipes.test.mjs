@@ -7,9 +7,50 @@ import { execFileSync } from "node:child_process";
 import { loadRecipeSources } from "../scripts/recipe-sources.mjs";
 import { loadRecipeContents } from "../scripts/recipe-content.mjs";
 import { root } from "../scripts/build.mjs";
+import { validateProfile } from "../scripts/nutrition-model.mjs";
+import { calculateNutrition } from "../src/lib/nutrition-client.mjs";
 
 const json = async (file) =>
   JSON.parse(await readFile(path.join(root, file), "utf8"));
+
+test("隆江猪脚饭按熟食净重及食用料汁计算，单份克数公开且不能为非法值", async () => {
+  const catalog = await json("public/nutrition/index-lite.json");
+  const p = catalog.recipes.find(
+    (r) => r.recipe_id === "catalog-longjiang-pork-rice",
+  ).nutrition;
+  assert.equal(p.serving_g, 510);
+  assert.equal(p.method, "recipe_estimate");
+  const detail = await json(`public/${p.details.path}`);
+  const ingredients = detail.calculation.ingredients;
+  assert.equal(detail.calculation.final_edible_g, 1020);
+  assert.equal(
+    ingredients.reduce((sum, i) => sum + i.edible_g, 0),
+    1020,
+  );
+  assert.equal(ingredients[0].food.fdc_id, 168290);
+  assert.equal(ingredients[0].source_state, "cooked");
+  assert.equal(ingredients[0].edible_g, 300);
+  assert.deepEqual(
+    ingredients.slice(3).map((i) => i.edible_g),
+    [30, 10, 20],
+  );
+  const portion = calculateNutrition(p, 510, { confirmedProfileId: p.id });
+  assert.equal(portion.status, "available");
+  assert.ok(
+    Math.abs(
+      portion.portion.nutrients.energy_kcal -
+        detail.calculation.total.energy_kcal / 2,
+    ) < 0.00001,
+  );
+  const recipe = (await json("catalog/project-recipes.json")).recipes.find(
+    (r) => r.id === p.recipe_id,
+  );
+  for (const value of [0, -1, Infinity, NaN, 100001])
+    assert.throws(
+      () => validateProfile({ ...detail.profile, serving_g: value }, recipe),
+      /单份参考克数/,
+    );
+});
 
 test("项目新增菜谱独立合并并校验正文摘要，不改变上游归档及既有图片", async () => {
   const upstream = await json("catalog/howtocook.json");

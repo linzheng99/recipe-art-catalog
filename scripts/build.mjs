@@ -9,6 +9,7 @@ import { createRuntimeCatalog } from "./runtime-catalog.mjs";
 import { loadNutritionCatalog } from "./nutrition-catalog.mjs";
 import { createNutritionLite } from "./nutrition-lite.mjs";
 import { loadRecipeSources } from "./recipe-sources.mjs";
+import { loadFoodCatalog, FOOD_RULES_VERSION } from "./food-catalog.mjs";
 
 export const root = fileURLToPath(new URL("../", import.meta.url));
 const readJSON = async (filename) =>
@@ -27,6 +28,7 @@ export function assemble(
   prompts = new Map(),
   recipeContents = new Map(),
   nutritionCatalog = null,
+  foodCatalog = null,
 ) {
   const recipes = new Map(source.recipes.map((recipe) => [recipe.id, recipe]));
   const images = new Map(variants.artworks.map((image) => [image.key, image]));
@@ -103,17 +105,34 @@ export function assemble(
       recipe_ids: artwork.recipe_ids,
       illustration_only: true,
       reference_recipes: references.map(
-        ({ id, name, category, source_url, blob_sha, origin, version }) => ({
+        ({
+          id,
+          name,
+          category,
+          source_url,
+          blob_sha,
+          origin,
+          version,
+          entry_type,
+        }) => ({
           id,
           name,
           category,
           url: source_url,
           blob_sha,
           ...(origin === "project" ? { origin, version } : {}),
+          ...(entry_type ? { entry_type } : {}),
           details: recipeContents.get(id) ?? null,
         }),
       ),
       nutrition: reference,
+      ...(foodCatalog?.foods.some((food) => food.artwork_key === artwork.key)
+        ? {
+            food_references: foodCatalog.foods.filter(
+              (food) => food.artwork_key === artwork.key,
+            ),
+          }
+        : {}),
       ...(nutritionCatalog?.byArtwork.has(artwork.key)
         ? { nutrition_profiles: nutritionCatalog.byArtwork.get(artwork.key) }
         : {}),
@@ -210,6 +229,42 @@ export async function build({ check = false } = {}) {
     config,
     nutrition,
   );
+  const foodCatalog = await loadFoodCatalog(
+    root,
+    nutritionCatalog.index.profiles,
+    config.artworks.map((artwork) => ({
+      ...artwork,
+      variants: variants.artworks.find((v) => v.key === artwork.key)?.variants,
+    })),
+  );
+  if (foodCatalog.foods.length) {
+    const { version, ...body } = nutritionCatalog.index;
+    const extended = {
+      ...body,
+      food_rules_version: FOOD_RULES_VERSION,
+      food_coverage: foodCatalog.coverage,
+      foods: foodCatalog.foods,
+    };
+    nutritionCatalog.index = {
+      ...extended,
+      version: hash(JSON.stringify(extended)).slice(0, 16),
+    };
+    nutritionCatalog.report += [
+      "## 通用与品牌食品（独立食品条目）",
+      "",
+      `另收录${foodCatalog.coverage.total}个食品条目：${foodCatalog.coverage.generic_reference}个通用参考、${foodCatalog.coverage.official_label}个品牌官方每份参考、${foodCatalog.coverage.official_data_unavailable}个官方数据待补充。部分关联上方已有食品，不重复计为新增菜谱。`,
+      "",
+      "| 食品 | 状态 | 基准与限制 |",
+      "| --- | --- | --- |",
+      ...foodCatalog.foods.map(
+        (food) =>
+          `| ${food.name} (${food.id}) | ${food.nutrition.status === "unknown" ? "官方待补充；可选通用粗估" : food.nutrition.method === "official_label" ? "官方每份参考" : "USDA通用参考"} | ${food.nutrition.scope.replaceAll("|", " / ")} |`,
+      ),
+      "",
+      "详见 nutrition/index-lite.json 的 foods 数组。未知份重不生成每100g；品牌通用代理仅在显式接受后使用，不能因图片相似自动套用。",
+      "",
+    ].join("\n");
+  }
   const manifest = assemble(
     source,
     config,
@@ -221,6 +276,7 @@ export async function build({ check = false } = {}) {
     prompts,
     recipeContents,
     nutritionCatalog,
+    foodCatalog,
   );
   // Git checkout只需要压缩成品；不依赖未提交的PNG原稿、Python或其他应用仓库。
   for (const artwork of manifest.artworks) {
