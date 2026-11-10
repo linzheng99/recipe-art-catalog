@@ -11803,6 +11803,23 @@
         "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/chicken-nuggets.md",
         "https://fdc.nal.usda.gov/food-details/170718/nutrients"
       ]
+    },
+    {
+      "recipe_id": "catalog-korean-malatang",
+      "recipe_blob_sha": "ce755d0f5f066626c153575ce9ab2c2dce49eacc",
+      "status": "missing_evidence",
+      "evaluated_at": "2026-11-10",
+      "review_status": "reviewed_without_reference",
+      "candidate_fdc_ids": [],
+      "blocker_code": "variable_portion_and_broth",
+      "next_action": "取得一份明确配方的可食配料、汤汁和附着油脂重量，再独立核算每100克营养。",
+      "reasons": [
+        "韩国消费者院的结果是不同份量、含汤的连锁外卖整份统计。本条目为可自选配料的通用食品，尚无匹配的固定配方与成品营养来源。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/korean-malatang.md",
+        "https://www.kca.go.kr/webzine/board/view?div=kca_2609&linkId=1066&menuId=MENU00307"
+      ]
     }
   ]
 }

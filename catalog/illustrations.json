@@ -3441,6 +3441,18 @@
         "catalog-chicken-nuggets"
       ],
       "source_file": "sources/artwork/originals/chicken-nuggets.png"
+    },
+    {
+      "key": "korean-malatang",
+      "name": "韩式麻辣烫",
+      "aliases": [
+        "韩国麻辣烫",
+        "마라탕"
+      ],
+      "recipe_ids": [
+        "catalog-korean-malatang"
+      ],
+      "source_file": "sources/artwork/originals/korean-malatang.png"
     }
   ],
   "batches": [
@@ -3449,6 +3461,7 @@
     "howtocook-remainder",
     "project-breakfast-20261104",
     "project-longjiang-20261106",
-    "project-fast-food-20261106"
+    "project-fast-food-20261106",
+    "project-korean-malatang-20261110"
   ]
 }

@@ -80,3 +80,25 @@ for (const sample of [
     ).toBe(true);
   });
 }
+
+test("韩式麻辣烫可用韩文查找，门店抽样与通用营养分开展示", async ({ page }) => {
+  await page.goto("./#catalog");
+  await page.getByRole("searchbox").fill("마라탕");
+  await page
+    .getByRole("button", { name: "查看韩式麻辣烫插画详情", exact: true })
+    .click();
+
+  const dialog = page.getByRole("dialog");
+  await expect(
+    dialog.getByRole("img", { name: "韩式麻辣烫" }),
+  ).toHaveJSProperty("naturalWidth", 512);
+  await expect(dialog.getByText("暂缺可靠数据")).toBeVisible();
+  await expect(dialog.getByText(/976 千卡/)).toBeVisible();
+  await expect(
+    dialog.getByRole("link", { name: "韩国消费者院抽样结果" }),
+  ).toHaveAttribute("href", /^https:\/\/www\.kca\.go\.kr\//);
+
+  const download = page.waitForEvent("download");
+  await dialog.getByRole("link", { name: /下载 256 px/ }).click();
+  expect((await download).suggestedFilename()).toBe("korean-malatang.256.webp");
+});

@@ -96,9 +96,10 @@ test("Mealora浏览器按原字段获取代理营养和精度标记，来源详�
   expect(result.kcal).toBeCloseTo(105.3568425, 6);
   expect(result.level).toBe("food_group_proxy");
   expect(result.detail).toBe("available");
+  const coverage = fixture.nutrition_catalog.coverage;
   expect(result.quality).toEqual({
     food_group_proxy: 21,
-    other_available: fixture.coverage.recipes - 21,
+    other_available: coverage.direct_reference + coverage.recipe_estimate - 21,
   });
 });
 

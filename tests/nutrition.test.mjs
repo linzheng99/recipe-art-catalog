@@ -120,18 +120,18 @@ test("真实来源复核保留玉米值，全熟蛋按recipe_id与分支发布�
     legacy,
   );
   assert.deepEqual(result.index.coverage, {
-    total: 378,
+    total: 379,
     direct_reference: 12,
     recipe_estimate: 366,
     candidate_pending: 0,
-    missing_evidence: 0,
+    missing_evidence: 1,
     no_match: 0,
     request_failed: 0,
     not_assessed: 0,
   });
   assert.equal(
     new Set(result.index.recipes.map((row) => row.recipe_id)).size,
-    378,
+    379,
   );
   assert.deepEqual(
     result.defaults["dish-853f4dcc16af"].per_100g,
@@ -843,11 +843,14 @@ test("全部菜谱有逐篇结论，未发布条目有具体缺项与下一步�
     config,
     legacy,
   );
-  assert.equal(assessments.recipes.length, 378);
+  assert.equal(assessments.recipes.length, 379);
   const unresolved = result.index.recipes.filter(
     (row) => !row.profile_ids.length,
   );
-  assert.equal(unresolved.length, 0);
+  assert.deepEqual(
+    unresolved.map((row) => row.recipe_id),
+    ["catalog-korean-malatang"],
+  );
   for (const row of unresolved) {
     assert.equal(row.review_status, "reviewed_without_reference");
     assert.ok(row.blocker_code && row.next_action && row.reasons.length);
@@ -943,7 +946,7 @@ test("标准配方和缺项结论可重复应用，无重复方案、不改变�
       assert.equal((await applyNutritionPlans({ root })).added, 0);
       assert.equal(
         (await applyUnresolvedReviews({ root })).assessment_count,
-        378,
+        379,
       );
     }
     assert.deepEqual(

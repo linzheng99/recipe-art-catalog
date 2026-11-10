@@ -1,6 +1,6 @@
 # 菜谱插画覆盖进度
 
-插画 377 张，覆盖 378 道菜，待生成 0 道。
+插画 378 张，覆盖 379 道菜，待生成 0 道。
 
 | 菜名 | 分类 | 状态 | 来源 |
 | --- | --- | --- | --- |
@@ -383,3 +383,4 @@
 | 牛肉汉堡 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/beef-burger.md) |
 | 酥脆鸡肉汉堡 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/crispy-chicken-burger.md) |
 | 鸡块 | meat_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/chicken-nuggets.md) |
+| 韩式麻辣烫 | soup | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/korean-malatang.md) |

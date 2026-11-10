@@ -12,7 +12,7 @@
 
 ## 独立插画与项目代码
 
-原味燕麦粥、煎蛋、家庭版隆江猪脚饭为 Recipe Art Catalog 项目补充整理的菜谱；牛肉汉堡、酥脆鸡肉汉堡、鸡块为项目整理的通用食品参考，不提供或声称还原品牌商业配方。这些内容不属于 HowToCook 归档。来源清单保存在 `catalog/project-recipes.json`，正文位于 `sources/recipes/`，公开 JSON 标记 `origin=project` 并保留版本与正文摘要；上游固定提交及归档文字保持不变。
+原味燕麦粥、煎蛋、家庭版隆江猪脚饭为 Recipe Art Catalog 项目补充整理的菜谱；牛肉汉堡、酥脆鸡肉汉堡、鸡块和韩式麻辣烫为项目整理的通用食品参考，不提供或声称还原品牌商业配方。这些内容不属于 HowToCook 归档。来源清单保存在 `catalog/project-recipes.json`，正文位于 `sources/recipes/`，公开 JSON 标记 `origin=project` 并保留版本与正文摘要；上游固定提交及归档文字保持不变。
 
 Q 版插画由 AI 独立生成，以菜谱文字作为外观参考；插画不是 HowToCook 原照片，也不是用户实拍。
 

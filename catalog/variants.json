@@ -9473,6 +9473,34 @@
         }
       },
       "original_sha256": "dd781a72e0ff5a9ae1643485ccafe7c3a3ef2fef4ba5123958fe4cbd572c7de1"
+    },
+    {
+      "key": "korean-malatang",
+      "name": "韩式麻辣烫",
+      "aliases": [
+        "韩国麻辣烫",
+        "마라탕"
+      ],
+      "recipe_ids": [
+        "catalog-korean-malatang"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/korean-malatang.40034f652fc4c140.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 24096,
+          "sha256": "40034f652fc4c140b6f5df6f99cdb866b36d247c98845d51e0847994222bddf7"
+        },
+        "512": {
+          "path": "assets/food-artwork/korean-malatang.9283b6cb7e89db31.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 60168,
+          "sha256": "9283b6cb7e89db3166007692c18c85f15aa75b76f42e0c5f895357888dd3ca78"
+        }
+      },
+      "original_sha256": "99fa71812ddcebedec9d0855dbc7bd8a0971ebd4a5b04c2989021219deb16b11"
     }
   ]
 }

@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "batch_id": "project-korean-malatang-20261110",
+  "tool": "image_gen",
+  "style_reference": "Recipe Art Catalog：深蓝轮廓、圆润Q版食材、浅蓝边白色餐具、真实透明背景。",
+  "artworks": [
+    {
+      "key": "korean-malatang",
+      "name": "韩式麻辣烫",
+      "aliases": [
+        "韩国麻辣烫",
+        "마라탕"
+      ],
+      "recipe_id": "catalog-korean-malatang",
+      "prompt": "Use case: stylized-concept. Asset type: a single isolated food illustration for a Chinese recipe illustration catalog. Subject: one generous bowl of Korean restaurant-style malatang (마라탕), a Sichuan mala soup adapted to Korean self-select shops. Deep warm brick-red orange broth with a few shiny chili-oil droplets and clearly visible broth between the ingredients. Include translucent wide glass noodles, folded thin beef slices, bright green baby bok choy, a couple of pale lotus-root slices with holes, yellow folded tofu skin, two small fish balls and a modest cluster of enoki. All ingredients are partly submerged and loosely intermixed, naturally cooked together. Show the entire round white porcelain bowl with a pale sky-blue rim. Three-quarter overhead view, centered in a square frame with generous margin all around, appetizing rounded Q-style food illustration, crisp thick deep-navy outlines, warm colors and gently painted shading, silhouette readable at thumbnail size. Genuine transparent RGBA outside the bowl, no table or exterior shadow. Bowl only, no text, logo, people, utensils, extra dishes, framing or watermark.",
+      "original": "sources/artwork/originals/korean-malatang.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-10",
+        "checks": [
+          "已查看原稿及 44px 预览，红汤和主要食材可辨",
+          "深蓝轮廓、浅蓝边白瓷碗和 Q 版画风一致",
+          "真实 RGBA 透明背景，碗身完整",
+          "无品牌标识及外部配菜，图中分量不用于营养换算"
+        ],
+        "original_sha256": "99fa71812ddcebedec9d0855dbc7bd8a0971ebd4a5b04c2989021219deb16b11"
+      },
+      "review": "sources/artwork/reviews/ca3d3dcbd8c2.json"
+    }
+  ]
+}

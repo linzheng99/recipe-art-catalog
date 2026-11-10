@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "681f132ddecfcdb8",
+  "version": "b200ca64033b87c2",
   "source": {
     "name": "Anduin2017/HowToCook",
     "commit": "0e106eea348c734fe1586f781202994439cf98a5",
@@ -18,21 +18,21 @@
   "nutrition_catalog": {
     "schema_version": 1,
     "path": "nutrition/index.json",
-    "version": "d31845144ed9d7de",
+    "version": "55d552c50d141f21",
     "coverage": {
-      "total": 378,
+      "total": 379,
       "direct_reference": 12,
       "recipe_estimate": 366,
       "candidate_pending": 0,
-      "missing_evidence": 0,
+      "missing_evidence": 1,
       "no_match": 0,
       "request_failed": 0,
       "not_assessed": 0
     },
     "lite": {
       "path": "nutrition/index-lite.json",
-      "bytes": 1075984,
-      "sha256": "930c5268e2d66558e429d130ad89cf255f6cfd5cb70800f39745c06ac2dbb36c"
+      "bytes": 1076395,
+      "sha256": "00e36746361b9a58776449c6859df3398053737d2132828eed82c9ec109961d1"
     }
   },
   "reuse": {
@@ -52,8 +52,8 @@
     "third_party_notices_path": "THIRD_PARTY_NOTICES.md"
   },
   "coverage": {
-    "artworks": 377,
-    "recipes": 378,
+    "artworks": 378,
+    "recipes": 379,
     "pending": 0,
     "excluded_templates": 1
   },
@@ -86022,6 +86022,85 @@
           "sha256": "5c328d47fe9fe7623b7354653f1aebc0ea239cfd458760f4843813eda24237e4"
         }
       }
+    },
+    {
+      "key": "korean-malatang",
+      "name": "韩式麻辣烫",
+      "aliases": [
+        "韩国麻辣烫",
+        "마라탕"
+      ],
+      "category": "soup",
+      "recipe_ids": [
+        "catalog-korean-malatang"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-korean-malatang",
+          "name": "韩式麻辣烫",
+          "category": "soup",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/korean-malatang.md",
+          "blob_sha": "ce755d0f5f066626c153575ce9ab2c2dce49eacc",
+          "origin": "project",
+          "version": "1",
+          "entry_type": "generic_food",
+          "details": {
+            "introduction": "项目整理的通用食品参考，展示韩国自选麻辣烫店常见的一种搭配。插画画的是一碗红汤，配有宽粉、薄牛肉片、小白菜、藕片、豆皮、鱼丸和金针菇。",
+            "difficulty": null,
+            "sections": [
+              {
+                "heading": "食品范围",
+                "markdown": "这碗是韩国店式麻辣烫的插画示例。店里通常可自选配料和分量，汤底、辣油和酱料也随门店而异。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "插画里的配料是外观示意。估算一餐的营养时，应分别按实际吃下的配料、酱料和汤汁计算。"
+              },
+              {
+                "heading": "韩国门店抽样参考",
+                "markdown": "韩国消费者院于 2026 年公布了韩国 20 个连锁品牌的抽样结果。整份外卖含汤重约 842–1,945 克，样本平均为 976 千卡、蛋白质 53 克、碳水化合物 81 克、脂肪 49 克。这些是不同份量整份餐品的平均值。图鉴将它们作为抽样背景，单独保留本条目的通用营养为未知。\n\n[韩国消费者院抽样结果](https://www.kca.go.kr/webzine/board/view?div=kca_2609&linkId=1066&menuId=MENU00307)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "serving_g": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null
+      },
+      "generation": {
+        "prompt": "Use case: stylized-concept. Asset type: a single isolated food illustration for a Chinese recipe illustration catalog. Subject: one generous bowl of Korean restaurant-style malatang (마라탕), a Sichuan mala soup adapted to Korean self-select shops. Deep warm brick-red orange broth with a few shiny chili-oil droplets and clearly visible broth between the ingredients. Include translucent wide glass noodles, folded thin beef slices, bright green baby bok choy, a couple of pale lotus-root slices with holes, yellow folded tofu skin, two small fish balls and a modest cluster of enoki. All ingredients are partly submerged and loosely intermixed, naturally cooked together. Show the entire round white porcelain bowl with a pale sky-blue rim. Three-quarter overhead view, centered in a square frame with generous margin all around, appetizing rounded Q-style food illustration, crisp thick deep-navy outlines, warm colors and gently painted shading, silhouette readable at thumbnail size. Genuine transparent RGBA outside the bowl, no table or exterior shadow. Bowl only, no text, logo, people, utensils, extra dishes, framing or watermark.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "Recipe Art Catalog：深蓝轮廓、圆润Q版食材、浅蓝边白色餐具、真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_KOREAN_MALATANG_20261110.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/korean-malatang.40034f652fc4c140.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 24096,
+          "sha256": "40034f652fc4c140b6f5df6f99cdb866b36d247c98845d51e0847994222bddf7"
+        },
+        "512": {
+          "path": "assets/food-artwork/korean-malatang.9283b6cb7e89db31.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 60168,
+          "sha256": "9283b6cb7e89db3166007692c18c85f15aa75b76f42e0c5f895357888dd3ca78"
+        }
+      }
     }
   ],
   "recipes": [
@@ -89055,6 +89134,14 @@
       "category": "meat_dish",
       "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/chicken-nuggets.md",
       "artwork_key": "chicken-nuggets",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-korean-malatang",
+      "name": "韩式麻辣烫",
+      "category": "soup",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/korean-malatang.md",
+      "artwork_key": "korean-malatang",
       "status": "ready"
     }
   ]

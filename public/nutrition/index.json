@@ -3,11 +3,11 @@
   "rules_version": "nutrition-1.6.0",
   "source_commit": "0e106eea348c734fe1586f781202994439cf98a5",
   "coverage": {
-    "total": 378,
+    "total": 379,
     "direct_reference": 12,
     "recipe_estimate": 366,
     "candidate_pending": 0,
-    "missing_evidence": 0,
+    "missing_evidence": 1,
     "no_match": 0,
     "request_failed": 0,
     "not_assessed": 0
@@ -89803,6 +89803,36 @@
         "已核对 USDA FDC 170718 的成品、配料、生熟和通用范围，品牌匹配独立处理。"
       ],
       "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-korean-malatang",
+      "artwork_key": "korean-malatang",
+      "name": "韩式麻辣烫",
+      "batch_id": null,
+      "status": "missing_evidence",
+      "review_status": "reviewed_without_reference",
+      "blocker_code": "variable_portion_and_broth",
+      "next_action": "取得一份明确配方的可食配料、汤汁和附着油脂重量，再独立核算每100克营养。",
+      "evaluated_at": "2026-11-10",
+      "profile_ids": [],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null,
+        "requires_independent_match": true,
+        "reason": "no_approved_reference"
+      },
+      "reasons": [
+        "韩国消费者院的结果是不同份量、含汤的连锁外卖整份统计。本条目为可自选配料的通用食品，尚无匹配的固定配方与成品营养来源。"
+      ],
+      "candidate_fdc_ids": []
     }
   ],
   "usage": "按recipe_id、配方版本和match条件独立核对；food_group_proxy是同类食物粗估，不代表原食材实测；候选与未知不可用于计算，不匹配时查询其他来源。",
@@ -90887,5 +90917,5 @@
       }
     }
   ],
-  "version": "d31845144ed9d7de"
+  "version": "55d552c50d141f21"
 }
