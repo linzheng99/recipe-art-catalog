@@ -1,6 +1,6 @@
 # 菜谱插画覆盖进度
 
-插画 426 张，覆盖 427 道菜，待生成 0 道。
+插画 439 张，覆盖 440 道菜，待生成 0 道。
 
 | 菜名 | 分类 | 状态 | 来源 |
 | --- | --- | --- | --- |
@@ -432,3 +432,16 @@
 | 虾仁炒蛋 | meat_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shrimp-scrambled-eggs.md) |
 | 白切鸡 | meat_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/white-cut-chicken.md) |
 | 卤牛肉 | meat_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/soy-braised-beef-shank.md) |
+| 清水煮鸡胸肉 | meat_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/poached-chicken-breast.md) |
+| 少油煎鸡胸肉 | meat_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/pan-seared-chicken-breast.md) |
+| 清蒸鳕鱼 | aquatic | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-steamed-cod.md) |
+| 原味北豆腐 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-firm-tofu.md) |
+| 清水煮毛豆 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-boiled-edamame.md) |
+| 熟糙米饭 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cooked-brown-rice.md) |
+| 熟杂粮饭 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cooked-mixed-grain-rice.md) |
+| 原味无糖希腊酸奶 | breakfast | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-unsweetened-greek-yogurt.md) |
+| 无糖豆浆 | drink | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/unsweetened-soy-milk.md) |
+| 鸡胸西兰花糙米饭 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/chicken-broccoli-brown-rice-bowl.md) |
+| 虾仁蒸蛋配红薯 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shrimp-steamed-egg-sweet-potato-meal.md) |
+| 卤牛肉杂粮饭 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/braised-beef-mixed-grain-rice-bowl.md) |
+| 番茄豆腐菌菇饭 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/tomato-tofu-mushroom-rice-bowl.md) |

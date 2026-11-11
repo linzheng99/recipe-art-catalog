@@ -9,6 +9,7 @@ export function nutritionSummary(nutrition) {
       "serving_g",
       "scope",
       "per_100g",
+      "per_serving",
       "source",
       "profile_id",
       "review_status",

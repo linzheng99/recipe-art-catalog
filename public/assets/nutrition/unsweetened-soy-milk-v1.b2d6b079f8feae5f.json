@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "id": "unsweetened-soy-milk-v1",
+  "recipe_id": "catalog-unsweetened-soy-milk",
+  "recipe_blob_sha": "7089bd5225c2246f83001d961735fc1c1c3dccb5",
+  "version": "1",
+  "data_version": "362551dd69f943d3",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "usda_direct",
+  "recipe_basis": "source_recipe",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "每 100 克原味无糖常温豆浆，按实际饮用重量计。",
+  "match": {
+    "food_identity": "原味无糖常温豆浆，按实际饮用重量计",
+    "state": "ready_to_eat",
+    "cooking_method": "plain_unseasoned",
+    "edible_part": "原味无糖常温豆浆，按实际饮用重量计",
+    "oil_added": false,
+    "sugar_added": false,
+    "sauce_added": false,
+    "brand": null,
+    "excludes": [
+      "额外油、糖和酱料",
+      "不同生熟状态、部位或品种"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 38.5,
+    "protein_g": 3.55,
+    "carbohydrate_g": 1.29,
+    "fat_g": 2.12
+  },
+  "source": {
+    "name": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/1999630/nutrients",
+    "version": "362551dd69f943d3",
+    "fdc_ids": [
+      1999630
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": false,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/unsweetened-soy-milk.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "7089bd5225c2246f83001d961735fc1c1c3dccb5"
+  },
+  "profile": {
+    "id": "unsweetened-soy-milk-v1",
+    "version": "1",
+    "recipe_id": "catalog-unsweetened-soy-milk",
+    "recipe_blob_sha": "7089bd5225c2246f83001d961735fc1c1c3dccb5",
+    "recipe_basis": "source_recipe",
+    "default_for_artwork": true,
+    "method": "usda_direct",
+    "food": {
+      "fdc_id": 1999630,
+      "description": "Soy milk, unsweetened, plain, shelf stable",
+      "data_type": "Foundation",
+      "snapshot_sha256": "5ce49929ca2bb70104659ee72b0399d9c1442672321ba526a0b2c45bcc296841"
+    },
+    "scope": "每 100 克原味无糖常温豆浆，按实际饮用重量计。",
+    "match": {
+      "food_identity": "原味无糖常温豆浆，按实际饮用重量计",
+      "state": "ready_to_eat",
+      "cooking_method": "plain_unseasoned",
+      "edible_part": "原味无糖常温豆浆，按实际饮用重量计",
+      "oil_added": false,
+      "sugar_added": false,
+      "sauce_added": false,
+      "brand": null,
+      "excludes": [
+        "额外油、糖和酱料",
+        "不同生熟状态、部位或品种"
+      ]
+    },
+    "assumptions": [
+      "按上述可食部分实际称重。调味和用油按实际用量单独计算。"
+    ],
+    "uncertainty": [
+      "品种、部位、加工和含水量会改变实际成分。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-11",
+      "checks": {
+        "food_identity": "原味无糖常温豆浆，按实际饮用重量计",
+        "state_and_cooking": "plain_unseasoned",
+        "edible_part": "已核对生熟及可食克数",
+        "additions": "按上述可食部分实际称重。调味和用油按实际用量单独计算。",
+        "brand": "通用来源，具体品牌另行核对",
+        "recipe_version": "7089bd5225c2246f83001d961735fc1c1c3dccb5"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/unsweetened-soy-milk.md",
+          "note": "对应项目食品范围或家庭配方。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/1999630/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 38.5,
+        "protein_g": 3.55,
+        "carbohydrate_g": 1.29,
+        "fat_g": 2.12
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 2048,
+          "unit": "kcal",
+          "amount_per_100g": 38.5
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 3.55
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 1.29
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 2.12
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 1999630,
+        "description": "Soy milk, unsweetened, plain, shelf stable",
+        "data_type": "Foundation",
+        "publication_date": "2021-10-28",
+        "retrieved_at": "2026-10-28T07:06:56.580Z",
+        "url": "https://fdc.nal.usda.gov/food-details/1999630/nutrients",
+        "version": "Foundation / 2021-10-28 / 5ce49929ca2bb701",
+        "raw_sha256": "5ce49929ca2bb70104659ee72b0399d9c1442672321ba526a0b2c45bcc296841",
+        "transport": "api_search_snapshot",
+        "query_sha256": "c5053d55287442f838f470ca06f434000fb2c61f228f2b981c33a7ca661b022c"
+      }
+    }
+  ],
+  "calculation": null,
+  "quality_checks": {
+    "energy_from_macros_kcal": 38.44,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

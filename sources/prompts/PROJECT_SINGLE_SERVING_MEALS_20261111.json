@@ -1,0 +1,343 @@
+{
+  "schema_version": 1,
+  "batch_id": "project-single-serving-meals-20261111",
+  "tool": "image_gen",
+  "style_reference": "Recipe Art Catalog：深蓝轮廓、圆润 Q 版食材、浅蓝边白色餐具、真实透明背景。",
+  "artworks": [
+    {
+      "key": "poached-chicken-breast",
+      "name": "清水煮鸡胸肉",
+      "aliases": [
+        "水煮鸡胸",
+        "熟鸡胸肉"
+      ],
+      "category": "meat_dish",
+      "recipe_id": "catalog-poached-chicken-breast",
+      "prompt": "Use case: stylized-concept. Create one independent Chinese food sticker for Recipe Art Catalog. Subject: sliced poached skinless chicken breast, pale ivory cooked meat with moist cut surfaces, plain, no herbs and no grill marks. Use white ceramic with a pale sky-blue rim where applicable. Deep navy clean outlines, gently rounded Q-style proportions, soft warm highlights, simple readable color masses for 44px thumbnails. Three-quarter overhead view, square framing, center the complete subject with clear margins. Genuine RGBA transparency around the entire object. No people, ground shadow, backdrop, lettering, watermark or cutlery.",
+      "original": "sources/artwork/originals/poached-chicken-breast.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓和 Q 版食材，餐具遵循图鉴配色",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "316f8fa2a331d4598c3a47617df82ff70abb01afe3b8cb5d7bc801bef69c10e2"
+      },
+      "review": "sources/artwork/reviews/fec46dac40be.json"
+    },
+    {
+      "key": "pan-seared-chicken-breast",
+      "name": "少油煎鸡胸肉",
+      "aliases": [
+        "香煎鸡胸",
+        "煎鸡胸肉"
+      ],
+      "category": "meat_dish",
+      "recipe_id": "catalog-pan-seared-chicken-breast",
+      "prompt": "Use case: stylized-concept. Create one independent Chinese food sticker for Recipe Art Catalog. Subject: one skinless chicken breast sliced in a fan with light golden pan-seared faces and white cooked interior, no black grill marks. Use white ceramic with a pale sky-blue rim where applicable. Deep navy clean outlines, gently rounded Q-style proportions, soft warm highlights, simple readable color masses for 44px thumbnails. Three-quarter overhead view, square framing, center the complete subject with clear margins. Genuine RGBA transparency around the entire object. No people, ground shadow, backdrop, lettering, watermark or cutlery.",
+      "original": "sources/artwork/originals/pan-seared-chicken-breast.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓和 Q 版食材，餐具遵循图鉴配色",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "6477dcb9513b0d0f58caa94429918005927f41054af5feebe57041f0357ab70e"
+      },
+      "review": "sources/artwork/reviews/fec46dac40be.json"
+    },
+    {
+      "key": "plain-steamed-cod",
+      "name": "清蒸鳕鱼",
+      "aliases": [
+        "蒸鳕鱼",
+        "清蒸真鳕"
+      ],
+      "category": "aquatic",
+      "recipe_id": "catalog-plain-steamed-cod",
+      "prompt": "Use case: stylized-concept. Create one independent Chinese food sticker for Recipe Art Catalog. Subject: one ivory steamed true cod fillet with soft large visible flakes and no skin, plain, unbrowned. Use white ceramic with a pale sky-blue rim where applicable. Deep navy clean outlines, gently rounded Q-style proportions, soft warm highlights, simple readable color masses for 44px thumbnails. Three-quarter overhead view, square framing, center the complete subject with clear margins. Genuine RGBA transparency around the entire object. No people, ground shadow, backdrop, lettering, watermark or cutlery.",
+      "original": "sources/artwork/originals/plain-steamed-cod.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓和 Q 版食材，餐具遵循图鉴配色",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "e0c4067fb5520ec00ebc1b6a71f43ac50f66e2256cc6a5159effba8be0e8c97c"
+      },
+      "review": "sources/artwork/reviews/fec46dac40be.json"
+    },
+    {
+      "key": "plain-firm-tofu",
+      "name": "原味北豆腐",
+      "aliases": [
+        "北豆腐",
+        "老豆腐",
+        "硬豆腐"
+      ],
+      "category": "vegetable_dish",
+      "recipe_id": "catalog-plain-firm-tofu",
+      "prompt": "Use case: stylized-concept. Create one independent Chinese food sticker for Recipe Art Catalog. Subject: several chunky ivory firm tofu cubes, fine visible pores, clean square cuts, plain and unbrowned. Use white ceramic with a pale sky-blue rim where applicable. Deep navy clean outlines, gently rounded Q-style proportions, soft warm highlights, simple readable color masses for 44px thumbnails. Three-quarter overhead view, square framing, center the complete subject with clear margins. Genuine RGBA transparency around the entire object. No people, ground shadow, backdrop, lettering, watermark or cutlery.",
+      "original": "sources/artwork/originals/plain-firm-tofu.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓和 Q 版食材，餐具遵循图鉴配色",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "381c15f469d9e0af7c2a7ca16c40462170c241011e255dbc7a8a9a529a20d0f9"
+      },
+      "review": "sources/artwork/reviews/fec46dac40be.json"
+    },
+    {
+      "key": "plain-boiled-edamame",
+      "name": "清水煮毛豆",
+      "aliases": [
+        "水煮毛豆",
+        "毛豆仁"
+      ],
+      "category": "vegetable_dish",
+      "recipe_id": "catalog-plain-boiled-edamame",
+      "prompt": "Use case: stylized-concept. Create one independent Chinese food sticker for Recipe Art Catalog. Subject: a few jade-green boiled edamame pods and a compact handful of shelled bright green edamame beans, no other legumes. Use white ceramic with a pale sky-blue rim where applicable. Deep navy clean outlines, gently rounded Q-style proportions, soft warm highlights, simple readable color masses for 44px thumbnails. Three-quarter overhead view, square framing, center the complete subject with clear margins. Genuine RGBA transparency around the entire object. No people, ground shadow, backdrop, lettering, watermark or cutlery.",
+      "original": "sources/artwork/originals/plain-boiled-edamame.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓和 Q 版食材，餐具遵循图鉴配色",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "c28f50c8baaff222a73e0bade859c60901930df03aad380a64168e078f7a6c89"
+      },
+      "review": "sources/artwork/reviews/fec46dac40be.json"
+    },
+    {
+      "key": "cooked-brown-rice",
+      "name": "熟糙米饭",
+      "aliases": [
+        "糙米饭",
+        "糙米"
+      ],
+      "category": "staple",
+      "recipe_id": "catalog-cooked-brown-rice",
+      "prompt": "Use case: stylized-concept. Create one independent Chinese food sticker for Recipe Art Catalog. Subject: a small white ceramic bowl full of steamed tan brown rice, subtle fine brown-bran grain texture, no toppings. Use white ceramic with a pale sky-blue rim where applicable. Deep navy clean outlines, gently rounded Q-style proportions, soft warm highlights, simple readable color masses for 44px thumbnails. Three-quarter overhead view, square framing, center the complete subject with clear margins. Genuine RGBA transparency around the entire object. No people, ground shadow, backdrop, lettering, watermark or cutlery.",
+      "original": "sources/artwork/originals/cooked-brown-rice.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓和 Q 版食材，餐具遵循图鉴配色",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "8e1953f565e79dead267481d0bd4f080c2c3edb64b966fbc776b5dd84549a359"
+      },
+      "review": "sources/artwork/reviews/fec46dac40be.json"
+    },
+    {
+      "key": "cooked-mixed-grain-rice",
+      "name": "熟杂粮饭",
+      "aliases": [
+        "杂粮饭",
+        "糙米小米饭"
+      ],
+      "category": "staple",
+      "recipe_id": "catalog-cooked-mixed-grain-rice",
+      "prompt": "Use case: stylized-concept. Create one independent Chinese food sticker for Recipe Art Catalog. Subject: a small ceramic bowl with mixed cooked white rice, tan brown rice and golden millet grains, plainly prepared, no beans. Use white ceramic with a pale sky-blue rim where applicable. Deep navy clean outlines, gently rounded Q-style proportions, soft warm highlights, simple readable color masses for 44px thumbnails. Three-quarter overhead view, square framing, center the complete subject with clear margins. Genuine RGBA transparency around the entire object. No people, ground shadow, backdrop, lettering, watermark or cutlery.",
+      "original": "sources/artwork/originals/cooked-mixed-grain-rice.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓和 Q 版食材，餐具遵循图鉴配色",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "a6db3b515768f3f82210b51ef597c0630835c13871a4031a747626eb3ec85979"
+      },
+      "review": "sources/artwork/reviews/fec46dac40be.json"
+    },
+    {
+      "key": "plain-unsweetened-greek-yogurt",
+      "name": "原味无糖希腊酸奶",
+      "aliases": [
+        "无糖希腊酸奶",
+        "希腊酸奶"
+      ],
+      "category": "breakfast",
+      "recipe_id": "catalog-plain-unsweetened-greek-yogurt",
+      "prompt": "Use case: stylized-concept. Create one independent Chinese food sticker for Recipe Art Catalog. Subject: a small ceramic bowl of thick smooth ivory Greek yogurt with a simple soft swirl, no fruit, honey or granola. Use white ceramic with a pale sky-blue rim where applicable. Deep navy clean outlines, gently rounded Q-style proportions, soft warm highlights, simple readable color masses for 44px thumbnails. Three-quarter overhead view, square framing, center the complete subject with clear margins. Genuine RGBA transparency around the entire object. No people, ground shadow, backdrop, lettering, watermark or cutlery.",
+      "original": "sources/artwork/originals/plain-unsweetened-greek-yogurt.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓和 Q 版食材，餐具遵循图鉴配色",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "c78e5d164cb3ec9fbe6b3498eb59734036d69f86d061d411121e36c4e2626f90"
+      },
+      "review": "sources/artwork/reviews/fec46dac40be.json"
+    },
+    {
+      "key": "unsweetened-soy-milk",
+      "name": "无糖豆浆",
+      "aliases": [
+        "无糖豆乳",
+        "原味无糖豆浆"
+      ],
+      "category": "drink",
+      "recipe_id": "catalog-unsweetened-soy-milk",
+      "prompt": "Use case: stylized-concept. Create one independent Chinese food sticker for Recipe Art Catalog. Subject: a clear short glass containing opaque warm-ivory soy milk with a tiny cluster of recognizable yellow soybeans on a white pale-blue-edged saucer. Use white ceramic with a pale sky-blue rim where applicable. Deep navy clean outlines, gently rounded Q-style proportions, soft warm highlights, simple readable color masses for 44px thumbnails. Three-quarter overhead view, square framing, center the complete subject with clear margins. Genuine RGBA transparency around the entire object. No people, ground shadow, backdrop, lettering, watermark or cutlery.",
+      "original": "sources/artwork/originals/unsweetened-soy-milk.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓和 Q 版食材，餐具遵循图鉴配色",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "04a54227c0582dc4f2366dd4849af7b019d469ef5832b4204a68da962cad5677"
+      },
+      "review": "sources/artwork/reviews/7120d456a23a.json"
+    },
+    {
+      "key": "chicken-broccoli-brown-rice-bowl",
+      "name": "鸡胸西兰花糙米饭",
+      "aliases": [
+        "鸡胸糙米便当"
+      ],
+      "category": "staple",
+      "recipe_id": "catalog-chicken-broccoli-brown-rice-bowl",
+      "prompt": "Use case: stylized-concept. Create one independent Chinese food sticker for Recipe Art Catalog. Subject: one ceramic shallow plate with distinct sections of sliced pale cooked chicken breast, dark green broccoli florets and tan brown rice, no other vegetables. Use white ceramic with a pale sky-blue rim where applicable. Deep navy clean outlines, gently rounded Q-style proportions, soft warm highlights, simple readable color masses for 44px thumbnails. Three-quarter overhead view, square framing, center the complete subject with clear margins. Genuine RGBA transparency around the entire object. No people, ground shadow, backdrop, lettering, watermark or cutlery.",
+      "original": "sources/artwork/originals/chicken-broccoli-brown-rice-bowl.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓和 Q 版食材，餐具遵循图鉴配色",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "70f740b2c374ba1408939b789631f512fb981a790c04cb36837a9e9476f8e9e0"
+      },
+      "review": "sources/artwork/reviews/7120d456a23a.json"
+    },
+    {
+      "key": "shrimp-steamed-egg-sweet-potato-meal",
+      "name": "虾仁蒸蛋配红薯",
+      "aliases": [
+        "虾仁蒸蛋红薯"
+      ],
+      "category": "staple",
+      "recipe_id": "catalog-shrimp-steamed-egg-sweet-potato-meal",
+      "prompt": "Use case: stylized-concept. Create one independent Chinese food sticker for Recipe Art Catalog. Subject: one round shallow ceramic plate holding a small low white ramekin of pale yellow steamed egg custard topped with curved pink shrimp and a separate cluster of skinless bright orange sweet-potato chunks, no extra ingredients. Use white ceramic with a pale sky-blue rim where applicable. Deep navy clean outlines, gently rounded Q-style proportions, soft warm highlights, simple readable color masses for 44px thumbnails. Three-quarter overhead view, square framing, center the complete subject with clear margins. Genuine RGBA transparency around the entire object. No people, ground shadow, backdrop, lettering, watermark or cutlery.",
+      "original": "sources/artwork/originals/shrimp-steamed-egg-sweet-potato-meal.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓和 Q 版食材，餐具遵循图鉴配色",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "19e29f6db51f072d205b3570e3eff7532842375d86255382c8ecb455700e2dda"
+      },
+      "review": "sources/artwork/reviews/7120d456a23a.json"
+    },
+    {
+      "key": "braised-beef-mixed-grain-rice-bowl",
+      "name": "卤牛肉杂粮饭",
+      "aliases": [
+        "卤牛肉杂粮便当"
+      ],
+      "category": "staple",
+      "recipe_id": "catalog-braised-beef-mixed-grain-rice-bowl",
+      "prompt": "Use case: stylized-concept. Create one independent Chinese food sticker for Recipe Art Catalog. Subject: one shallow ceramic plate with clearly separate thin dark brown braised beef slices, green broccoli florets and a neat mound of mixed white rice, tan brown rice and golden millet. Use white ceramic with a pale sky-blue rim where applicable. Deep navy clean outlines, gently rounded Q-style proportions, soft warm highlights, simple readable color masses for 44px thumbnails. Three-quarter overhead view, square framing, center the complete subject with clear margins. Genuine RGBA transparency around the entire object. No people, ground shadow, backdrop, lettering, watermark or cutlery.",
+      "original": "sources/artwork/originals/braised-beef-mixed-grain-rice-bowl.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓和 Q 版食材，餐具遵循图鉴配色",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "4126893a8edb0863bcd0c99ace74f76dfc52684e9da423e3b80c50a82d5ca659"
+      },
+      "review": "sources/artwork/reviews/7120d456a23a.json"
+    },
+    {
+      "key": "tomato-tofu-mushroom-rice-bowl",
+      "name": "番茄豆腐菌菇饭",
+      "aliases": [
+        "番茄豆腐饭"
+      ],
+      "category": "staple",
+      "recipe_id": "catalog-tomato-tofu-mushroom-rice-bowl",
+      "prompt": "Use case: stylized-concept. Create one independent Chinese food sticker for Recipe Art Catalog. Subject: one shallow ceramic bowl with white rice and a distinct topping of red tomato wedges, cream firm tofu cubes and beige sliced king oyster mushrooms, a little natural tomato juice with no heavy sauce. Use white ceramic with a pale sky-blue rim where applicable. Deep navy clean outlines, gently rounded Q-style proportions, soft warm highlights, simple readable color masses for 44px thumbnails. Three-quarter overhead view, square framing, center the complete subject with clear margins. Genuine RGBA transparency around the entire object. No people, ground shadow, backdrop, lettering, watermark or cutlery.",
+      "original": "sources/artwork/originals/tomato-tofu-mushroom-rice-bowl.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓和 Q 版食材，餐具遵循图鉴配色",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "d37cc28b12bc7f2295056f9a560a7256b97ad53f9e04d075c4a537901e1df9bf"
+      },
+      "review": "sources/artwork/reviews/7120d456a23a.json"
+    }
+  ]
+}

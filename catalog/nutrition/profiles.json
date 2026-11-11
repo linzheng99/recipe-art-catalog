@@ -115039,6 +115039,1501 @@
           }
         ]
       }
+    },
+    {
+      "id": "poached-chicken-breast-v1",
+      "version": "1",
+      "recipe_id": "catalog-poached-chicken-breast",
+      "recipe_blob_sha": "83bd6ffcc15267dd1e11800ae34e1a94dccbae7a",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 171478,
+        "description": "Chicken, broilers or fryers, breast, meat only, cooked, stewed",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "b4b97d48d8b41aca60d51bcdc2cdab20a7ee6c3ea335791716854c3db1b6c01e"
+      },
+      "scope": "每 100 克清水慢煮、去皮去骨的鸡胸净肉。",
+      "match": {
+        "food_identity": "清水慢煮、去皮去骨的鸡胸净肉",
+        "state": "cooked",
+        "cooking_method": "poached",
+        "edible_part": "清水慢煮、去皮去骨的鸡胸净肉",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同生熟状态、部位或品种"
+        ]
+      },
+      "assumptions": [
+        "按上述可食部分实际称重。调味和用油按实际用量单独计算。"
+      ],
+      "uncertainty": [
+        "品种、部位、加工和含水量会改变实际成分。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "清水慢煮、去皮去骨的鸡胸净肉",
+          "state_and_cooking": "poached",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "按上述可食部分实际称重。调味和用油按实际用量单独计算。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "83bd6ffcc15267dd1e11800ae34e1a94dccbae7a"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/poached-chicken-breast.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171478/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "family-pan-seared-chicken-breast-v1",
+      "version": "1",
+      "recipe_id": "catalog-pan-seared-chicken-breast",
+      "recipe_blob_sha": "7e10d81b44b66252f7539d820fe2eb22a9aadf12",
+      "recipe_basis": "standardized_assumptions",
+      "default_for_artwork": true,
+      "method": "usda_recipe_estimate",
+      "estimate_confidence": "low",
+      "ingredients": [
+        {
+          "key": "chicken_breast",
+          "name": "去皮去骨生鸡胸肉",
+          "food": {
+            "fdc_id": 171077,
+            "description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "98ecd7042137b9f64797233cdf363cfaeba735ac9342fc43cc7245a65bff0394"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 300,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+          }
+        },
+        {
+          "key": "oil",
+          "name": "实际吃到的油",
+          "food": {
+            "fdc_id": 171411,
+            "description": "Oil, soybean, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 6,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "以本份成品实际食用油量作为家庭估算输入。"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 230,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 2
+        },
+        "evidence": "项目家庭份的成品可食重量假设，未实测。"
+      },
+      "process": {
+        "method": "pan_fry",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "家庭配方，去皮去骨生鸡胸肉300克、实际吃到的油6克。假设成品可食重230克。",
+      "match": {
+        "food_identity": "少油煎鸡胸肉家庭做法",
+        "state": "cooked",
+        "cooking_method": "pan_fry",
+        "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "未食用的油、汤底和不可食部分",
+          "改配、加料及未注明份量"
+        ]
+      },
+      "assumptions": [
+        "成品可食重量为两人份的家庭估算，未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。"
+      ],
+      "uncertainty": [
+        "成品净重与实际保留的油汁会改变每 100 克结果。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "少油煎鸡胸肉",
+          "state_and_cooking": "pan_fry",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "成品可食重量为两人份的家庭估算，未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "7e10d81b44b66252f7539d820fe2eb22a9aadf12"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/pan-seared-chicken-breast.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171077/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "family-plain-steamed-cod-v1",
+      "version": "1",
+      "recipe_id": "catalog-plain-steamed-cod",
+      "recipe_blob_sha": "62d7904f0515aa3f31dc362acb80366001282e46",
+      "recipe_basis": "standardized_assumptions",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "estimate_confidence": "low",
+      "ingredients": [
+        {
+          "key": "mext-10205",
+          "name": "生太平洋真鳕鱼净肉",
+          "food": {
+            "provider": "mext",
+            "food_id": "10205",
+            "description": "＜魚類＞　（たら類）　まだら　生",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "684dfa8970410393e56338af83b8111b2c788d35300dff4430f4fbe8a1152a3a"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 350,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 300,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 2
+        },
+        "evidence": "项目家庭份的成品可食重量假设，未实测。"
+      },
+      "process": {
+        "method": "covered_steaming",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "家庭配方，生太平洋真鳕鱼净肉350克。假设成品可食重300克。",
+      "match": {
+        "food_identity": "清蒸鳕鱼家庭做法",
+        "state": "cooked",
+        "cooking_method": "covered_steaming",
+        "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "未食用的油、汤底和不可食部分",
+          "改配、加料及未注明份量"
+        ]
+      },
+      "assumptions": [
+        "成品可食重量为两人份的家庭估算，未做烹饪损失校正。"
+      ],
+      "uncertainty": [
+        "成品净重与实际保留的油汁会改变每 100 克结果。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "清蒸鳕鱼",
+          "state_and_cooking": "covered_steaming",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "成品可食重量为两人份的家庭估算，未做烹饪损失校正。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "62d7904f0515aa3f31dc362acb80366001282e46"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-steamed-cod.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10205_7",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plain-firm-tofu-v1",
+      "version": "1",
+      "recipe_id": "catalog-plain-firm-tofu",
+      "recipe_blob_sha": "659a663402faab5fe83f0acce9d100335e598142",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 172475,
+        "description": "Tofu, raw, firm, prepared with calcium sulfate",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "19841edc6d3336881b75c80d2db48299291327c88c1de7985030f8c6a3cdd305"
+      },
+      "scope": "每 100 克以硫酸钙凝固的原味硬豆腐，烹调前沥水。",
+      "match": {
+        "food_identity": "以硫酸钙凝固的原味硬豆腐，烹调前沥水",
+        "state": "raw",
+        "cooking_method": "plain_unseasoned",
+        "edible_part": "以硫酸钙凝固的原味硬豆腐，烹调前沥水",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同生熟状态、部位或品种"
+        ]
+      },
+      "assumptions": [
+        "按上述可食部分实际称重。调味和用油按实际用量单独计算。"
+      ],
+      "uncertainty": [
+        "品种、部位、加工和含水量会改变实际成分。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "以硫酸钙凝固的原味硬豆腐，烹调前沥水",
+          "state_and_cooking": "plain_unseasoned",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "按上述可食部分实际称重。调味和用油按实际用量单独计算。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "659a663402faab5fe83f0acce9d100335e598142"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-firm-tofu.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/172475/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plain-boiled-edamame-v1",
+      "version": "1",
+      "recipe_id": "catalog-plain-boiled-edamame",
+      "recipe_blob_sha": "c6a1b6ed6e2183281025b31099787d7231c0c2ff",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "ingredients": [
+        {
+          "key": "plain-boiled-edamame",
+          "name": "清水煮熟沥水后的毛豆仁，去豆荚",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "来源表的每 100 克可食部分基准。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "06016",
+            "description": "えだまめ　ゆで",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "53bb9a2234ecaa54d243b362ee1dee96c449bab2c4a5b6621578a98e7e678502"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "is_measured": false,
+        "evidence": "同一食材按成分表 100 克可食口径归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "scope": "每 100 克清水煮熟沥水后的毛豆仁，去豆荚。",
+      "match": {
+        "food_identity": "清水煮熟沥水后的毛豆仁，去豆荚",
+        "state": "cooked",
+        "cooking_method": "boiled_unsalted",
+        "edible_part": "清水煮熟沥水后的毛豆仁，去豆荚",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同生熟状态、部位或品种"
+        ]
+      },
+      "assumptions": [
+        "按上述可食部分实际称重。调味和用油按实际用量单独计算。数值由官方成分表按每 100 克归一，沿用来源的能量与碳水口径。"
+      ],
+      "uncertainty": [
+        "品种、部位、加工和含水量会改变实际成分。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "清水煮熟沥水后的毛豆仁，去豆荚",
+          "state_and_cooking": "boiled_unsalted",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "按上述可食部分实际称重。调味和用油按实际用量单独计算。数值由官方成分表按每 100 克归一，沿用来源的能量与碳水口径。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "c6a1b6ed6e2183281025b31099787d7231c0c2ff"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-boiled-edamame.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06016_7",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cooked-brown-rice-v1",
+      "version": "1",
+      "recipe_id": "catalog-cooked-brown-rice",
+      "recipe_blob_sha": "ec88b351f35b6eb1d0a181cd9d92cdaa29f80832",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 169704,
+        "description": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "025234202ba7a41c117276da8b75268ce4d54a96d8c3d27726923d2aa242f16a"
+      },
+      "scope": "每 100 克清水煮熟的长粒糙米饭。",
+      "match": {
+        "food_identity": "清水煮熟的长粒糙米饭",
+        "state": "cooked",
+        "cooking_method": "cooked_in_water",
+        "edible_part": "清水煮熟的长粒糙米饭",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同生熟状态、部位或品种"
+        ]
+      },
+      "assumptions": [
+        "按上述可食部分实际称重。调味和用油按实际用量单独计算。"
+      ],
+      "uncertainty": [
+        "品种、部位、加工和含水量会改变实际成分。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "清水煮熟的长粒糙米饭",
+          "state_and_cooking": "cooked_in_water",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "按上述可食部分实际称重。调味和用油按实际用量单独计算。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "ec88b351f35b6eb1d0a181cd9d92cdaa29f80832"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cooked-brown-rice.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169704/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "family-cooked-mixed-grain-rice-v1",
+      "version": "1",
+      "recipe_id": "catalog-cooked-mixed-grain-rice",
+      "recipe_blob_sha": "2c89c7c82ca326633af0ff99a86d3b336ec0f18a",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_recipe_estimate",
+      "ingredients": [
+        {
+          "key": "168932",
+          "name": "熟白米饭",
+          "food": {
+            "fdc_id": 168932,
+            "description": "Rice, white, short-grain, cooked, unenriched",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2cdddef83f4c9042ac6245d63990ccb98bad2dc24f3bc66e441656588f1a0148"
+          },
+          "source_state": "cooked",
+          "quantity": {
+            "value": 120,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+          }
+        },
+        {
+          "key": "169704",
+          "name": "熟长粒糙米饭",
+          "food": {
+            "fdc_id": 169704,
+            "description": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "025234202ba7a41c117276da8b75268ce4d54a96d8c3d27726923d2aa242f16a"
+          },
+          "source_state": "cooked",
+          "quantity": {
+            "value": 90,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+          }
+        },
+        {
+          "key": "168871",
+          "name": "熟小米饭",
+          "food": {
+            "fdc_id": 168871,
+            "description": "Millet, cooked",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2dfb5c2a5e7b8ff535a3bf274b5b83c34ec3282176569fb899c28fd32c5e4617"
+          },
+          "source_state": "cooked",
+          "quantity": {
+            "value": 30,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 240,
+        "method": "cold_mix_mass_balance",
+        "is_measured": false,
+        "evidence": "配方写明的熟食及可食配料克数之和，仅称量组装，非成品实测。"
+      },
+      "process": {
+        "method": "assemble_after_cooking",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "scope": "家庭配方，熟白米饭120克、熟长粒糙米饭90克、熟小米饭30克。合计可食重量240克。",
+      "match": {
+        "food_identity": "熟杂粮饭家庭做法",
+        "state": "cooked",
+        "cooking_method": "assemble_after_cooking",
+        "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "未食用的油、汤底和不可食部分",
+          "改配、加料及未注明份量"
+        ]
+      },
+      "assumptions": [
+        "称量各项熟食及食用配料后组装，按注明克数计算。"
+      ],
+      "uncertainty": [
+        "品种、部位、加工和含水量会改变实际成分。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "熟杂粮饭",
+          "state_and_cooking": "assemble_after_cooking",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "称量各项熟食及食用配料后组装，按注明克数计算。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "2c89c7c82ca326633af0ff99a86d3b336ec0f18a"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cooked-mixed-grain-rice.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169704/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168871/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plain-unsweetened-greek-yogurt-v1",
+      "version": "1",
+      "recipe_id": "catalog-plain-unsweetened-greek-yogurt",
+      "recipe_blob_sha": "2435079a5bdb83666b252172992c7b5740d126e7",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 330137,
+        "description": "Yogurt, Greek, plain, nonfat",
+        "data_type": "Foundation",
+        "snapshot_sha256": "54d01424dcb61e6a1b9b636e023d690764c379265102c0816e25e104c94613e3"
+      },
+      "scope": "每 100 克原味、脱脂且无额外添加糖的希腊酸奶，含乳中天然糖。",
+      "match": {
+        "food_identity": "原味、脱脂且无额外添加糖的希腊酸奶，含乳中天然糖",
+        "state": "ready_to_eat",
+        "cooking_method": "plain_unseasoned",
+        "edible_part": "原味、脱脂且无额外添加糖的希腊酸奶，含乳中天然糖",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同生熟状态、部位或品种"
+        ]
+      },
+      "assumptions": [
+        "按上述可食部分实际称重。调味和用油按实际用量单独计算。"
+      ],
+      "uncertainty": [
+        "品种、部位、加工和含水量会改变实际成分。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "原味、脱脂且无额外添加糖的希腊酸奶，含乳中天然糖",
+          "state_and_cooking": "plain_unseasoned",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "按上述可食部分实际称重。调味和用油按实际用量单独计算。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "2435079a5bdb83666b252172992c7b5740d126e7"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-unsweetened-greek-yogurt.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/330137/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "unsweetened-soy-milk-v1",
+      "version": "1",
+      "recipe_id": "catalog-unsweetened-soy-milk",
+      "recipe_blob_sha": "7089bd5225c2246f83001d961735fc1c1c3dccb5",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 1999630,
+        "description": "Soy milk, unsweetened, plain, shelf stable",
+        "data_type": "Foundation",
+        "snapshot_sha256": "5ce49929ca2bb70104659ee72b0399d9c1442672321ba526a0b2c45bcc296841"
+      },
+      "scope": "每 100 克原味无糖常温豆浆，按实际饮用重量计。",
+      "match": {
+        "food_identity": "原味无糖常温豆浆，按实际饮用重量计",
+        "state": "ready_to_eat",
+        "cooking_method": "plain_unseasoned",
+        "edible_part": "原味无糖常温豆浆，按实际饮用重量计",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同生熟状态、部位或品种"
+        ]
+      },
+      "assumptions": [
+        "按上述可食部分实际称重。调味和用油按实际用量单独计算。"
+      ],
+      "uncertainty": [
+        "品种、部位、加工和含水量会改变实际成分。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "原味无糖常温豆浆，按实际饮用重量计",
+          "state_and_cooking": "plain_unseasoned",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "按上述可食部分实际称重。调味和用油按实际用量单独计算。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "7089bd5225c2246f83001d961735fc1c1c3dccb5"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/unsweetened-soy-milk.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/1999630/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "family-chicken-broccoli-brown-rice-bowl-v1",
+      "version": "1",
+      "recipe_id": "catalog-chicken-broccoli-brown-rice-bowl",
+      "recipe_blob_sha": "d6e4c268f36b4daca1cebf80d61edae8bbbc606d",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "serving_g": 413,
+      "method": "usda_recipe_estimate",
+      "ingredients": [
+        {
+          "key": "171478",
+          "name": "清水煮鸡胸肉（熟重）",
+          "food": {
+            "fdc_id": 171478,
+            "description": "Chicken, broilers or fryers, breast, meat only, cooked, stewed",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "b4b97d48d8b41aca60d51bcdc2cdab20a7ee6c3ea335791716854c3db1b6c01e"
+          },
+          "source_state": "cooked",
+          "quantity": {
+            "value": 130,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+          }
+        },
+        {
+          "key": "169704",
+          "name": "熟长粒糙米饭",
+          "food": {
+            "fdc_id": 169704,
+            "description": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "025234202ba7a41c117276da8b75268ce4d54a96d8c3d27726923d2aa242f16a"
+          },
+          "source_state": "cooked",
+          "quantity": {
+            "value": 120,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+          }
+        },
+        {
+          "key": "169967",
+          "name": "清水煮西兰花（熟重）",
+          "food": {
+            "fdc_id": 169967,
+            "description": "Broccoli, cooked, boiled, drained, without salt",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "11c0f8ddfd91f662dedd647f5ae21d153d9b0115d46344e3c95d148c45df2fa8"
+          },
+          "source_state": "cooked",
+          "quantity": {
+            "value": 150,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+          }
+        },
+        {
+          "key": "oil",
+          "name": "食用油",
+          "food": {
+            "fdc_id": 171411,
+            "description": "Oil, soybean, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 5,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "以本份成品实际食用油量作为家庭估算输入。"
+          }
+        },
+        {
+          "key": "soy",
+          "name": "酱油",
+          "food": {
+            "fdc_id": 174277,
+            "description": "Soy sauce made from soy and wheat (shoyu)",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 8,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 413,
+        "method": "cold_mix_mass_balance",
+        "is_measured": false,
+        "evidence": "配方写明的熟食及可食配料克数之和，仅称量组装，非成品实测。"
+      },
+      "process": {
+        "method": "assemble_after_cooking",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "scope": "一人份配方，清水煮鸡胸肉（熟重）130克、熟长粒糙米饭120克、清水煮西兰花（熟重）150克、食用油5克、酱油8克。合计可食重量413克。",
+      "match": {
+        "food_identity": "鸡胸西兰花糙米饭家庭做法",
+        "state": "cooked",
+        "cooking_method": "assemble_after_cooking",
+        "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": true,
+        "brand": null,
+        "excludes": [
+          "未食用的油、汤底和不可食部分",
+          "改配、加料及未注明份量"
+        ]
+      },
+      "assumptions": [
+        "称量各项熟食及食用配料后组装，按注明克数计算。 只计上表的食用油，锅中余油另行排除。 酱油按来源所列的 shoyu 配方计算，换用其他酱油时会有差异。"
+      ],
+      "uncertainty": [
+        "品种、部位、加工和含水量会改变实际成分。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "鸡胸西兰花糙米饭",
+          "state_and_cooking": "assemble_after_cooking",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "称量各项熟食及食用配料后组装，按注明克数计算。 只计上表的食用油，锅中余油另行排除。 酱油按来源所列的 shoyu 配方计算，换用其他酱油时会有差异。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "d6e4c268f36b4daca1cebf80d61edae8bbbc606d"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/chicken-broccoli-brown-rice-bowl.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171478/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169704/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169967/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "family-shrimp-steamed-egg-sweet-potato-meal-v1",
+      "version": "1",
+      "recipe_id": "catalog-shrimp-steamed-egg-sweet-potato-meal",
+      "recipe_blob_sha": "c0633bd8b8bf147c716a9613eac37e7e7f0d068e",
+      "recipe_basis": "standardized_assumptions",
+      "default_for_artwork": true,
+      "serving_g": 400,
+      "method": "recipe_estimate",
+      "estimate_confidence": "low",
+      "ingredients": [
+        {
+          "key": "shrimp",
+          "name": "去壳生虾仁",
+          "food": {
+            "fdc_id": 175179,
+            "description": "Crustaceans, shrimp, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "7adce367871bf8418863b3d1ff0f42d32598a098f9a4a2ae6876d11597639721"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 90,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+          }
+        },
+        {
+          "key": "egg",
+          "name": "去壳生全蛋液",
+          "food": {
+            "fdc_id": 171287,
+            "description": "Egg, whole, raw, fresh",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "f778a47f0b7d8141722f13a081115104573512342cd09521168eed671c2db251"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+          }
+        },
+        {
+          "key": "173647",
+          "name": "清水",
+          "food": {
+            "fdc_id": 173647,
+            "description": "Beverages, water, tap, drinking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 70,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+          }
+        },
+        {
+          "key": "mext-02007",
+          "name": "去皮蒸红薯（熟重）",
+          "food": {
+            "provider": "mext",
+            "food_id": "02007",
+            "description": "＜いも類＞　（さつまいも類）　さつまいも　塊根　皮なし　蒸し",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "78b91db5fb5900dd6e7ccc33465f0e7efbb367b87d25edba1c37b2367aee9395"
+          },
+          "source_state": "cooked",
+          "quantity": {
+            "value": 150,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 400,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 1,
+          "max": 1
+        },
+        "evidence": "虾仁蒸蛋熟重按 250 克估计，另配按装盘称取的 150 克去皮熟红薯。"
+      },
+      "process": {
+        "method": "covered_steaming",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "一人份配方，去壳生虾仁90克、去壳生全蛋液100克、清水70克、去皮蒸红薯（熟重）150克。假设成品可食重400克。",
+      "match": {
+        "food_identity": "虾仁蒸蛋配红薯家庭做法",
+        "state": "cooked",
+        "cooking_method": "covered_steaming",
+        "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "未食用的油、汤底和不可食部分",
+          "改配、加料及未注明份量"
+        ]
+      },
+      "assumptions": [
+        "成品可食重量为一人份的家庭估算，未做烹饪损失校正。虾仁蒸蛋熟重按 250 克估计，另配按装盘称取的 150 克去皮熟红薯。"
+      ],
+      "uncertainty": [
+        "成品净重与实际保留的油汁会改变每 100 克结果。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "虾仁蒸蛋配红薯",
+          "state_and_cooking": "covered_steaming",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "成品可食重量为一人份的家庭估算，未做烹饪损失校正。虾仁蒸蛋熟重按 250 克估计，另配按装盘称取的 150 克去皮熟红薯。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "c0633bd8b8bf147c716a9613eac37e7e7f0d068e"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shrimp-steamed-egg-sweet-potato-meal.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/175179/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171287/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02007_7",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "family-braised-beef-mixed-grain-rice-bowl-v1",
+      "version": "1",
+      "recipe_id": "catalog-braised-beef-mixed-grain-rice-bowl",
+      "recipe_blob_sha": "1564bb7797dc385d0d543e97555025c17bf6aa4f",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "serving_g": 360,
+      "method": "usda_recipe_estimate",
+      "ingredients": [
+        {
+          "key": "beef_shank_cooked",
+          "name": "卤煮后沥水的牛腱瘦肉（熟重）",
+          "food": {
+            "fdc_id": 169442,
+            "description": "Beef, shank crosscuts, separable lean only, trimmed to 1/4\" fat, choice, cooked, simmered",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "19ab59b3dac00632f3fd78e3f1306507bbd1037e1c0e8a714c4dad48b2755a21"
+          },
+          "source_state": "cooked",
+          "quantity": {
+            "value": 110,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+          }
+        },
+        {
+          "key": "168932",
+          "name": "熟白米饭",
+          "food": {
+            "fdc_id": 168932,
+            "description": "Rice, white, short-grain, cooked, unenriched",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2cdddef83f4c9042ac6245d63990ccb98bad2dc24f3bc66e441656588f1a0148"
+          },
+          "source_state": "cooked",
+          "quantity": {
+            "value": 60,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+          }
+        },
+        {
+          "key": "169704",
+          "name": "熟长粒糙米饭",
+          "food": {
+            "fdc_id": 169704,
+            "description": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "025234202ba7a41c117276da8b75268ce4d54a96d8c3d27726923d2aa242f16a"
+          },
+          "source_state": "cooked",
+          "quantity": {
+            "value": 45,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+          }
+        },
+        {
+          "key": "168871",
+          "name": "熟小米饭",
+          "food": {
+            "fdc_id": 168871,
+            "description": "Millet, cooked",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2dfb5c2a5e7b8ff535a3bf274b5b83c34ec3282176569fb899c28fd32c5e4617"
+          },
+          "source_state": "cooked",
+          "quantity": {
+            "value": 15,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+          }
+        },
+        {
+          "key": "169967",
+          "name": "清水煮西兰花（熟重）",
+          "food": {
+            "fdc_id": 169967,
+            "description": "Broccoli, cooked, boiled, drained, without salt",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "11c0f8ddfd91f662dedd647f5ae21d153d9b0115d46344e3c95d148c45df2fa8"
+          },
+          "source_state": "cooked",
+          "quantity": {
+            "value": 120,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+          }
+        },
+        {
+          "key": "soy",
+          "name": "随餐食用的酱油",
+          "food": {
+            "fdc_id": 174277,
+            "description": "Soy sauce made from soy and wheat (shoyu)",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 5,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+          }
+        },
+        {
+          "key": "sugar",
+          "name": "白糖",
+          "food": {
+            "fdc_id": 169655,
+            "description": "Sugars, granulated",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 2,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+          }
+        },
+        {
+          "key": "173647",
+          "name": "清水",
+          "food": {
+            "fdc_id": 173647,
+            "description": "Beverages, water, tap, drinking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 3,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 360,
+        "method": "cold_mix_mass_balance",
+        "is_measured": false,
+        "evidence": "配方写明的熟食及可食配料克数之和，仅称量组装，非成品实测。"
+      },
+      "process": {
+        "method": "assemble_after_cooking",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "scope": "一人份配方，卤煮后沥水的牛腱瘦肉（熟重）110克、熟白米饭60克、熟长粒糙米饭45克、熟小米饭15克、清水煮西兰花（熟重）120克、随餐食用的酱油5克、白糖2克、清水3克。合计可食重量360克。",
+      "match": {
+        "food_identity": "卤牛肉杂粮饭家庭做法",
+        "state": "cooked",
+        "cooking_method": "assemble_after_cooking",
+        "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+        "oil_added": false,
+        "sugar_added": true,
+        "sauce_added": true,
+        "brand": null,
+        "excludes": [
+          "未食用的油、汤底和不可食部分",
+          "改配、加料及未注明份量"
+        ]
+      },
+      "assumptions": [
+        "称量各项熟食及食用配料后组装，按注明克数计算。卤煮参考沥水熟牛腱，留在肉中的少量卤味成分未量化。随餐另称调味汁，剩卤和浮油另计。 酱油按来源所列的 shoyu 配方计算，换用其他酱油时会有差异。"
+      ],
+      "uncertainty": [
+        "品种、部位、加工和含水量会改变实际成分。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "卤牛肉杂粮饭",
+          "state_and_cooking": "assemble_after_cooking",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "称量各项熟食及食用配料后组装，按注明克数计算。卤煮参考沥水熟牛腱，留在肉中的少量卤味成分未量化。随餐另称调味汁，剩卤和浮油另计。 酱油按来源所列的 shoyu 配方计算，换用其他酱油时会有差异。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "1564bb7797dc385d0d543e97555025c17bf6aa4f"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/braised-beef-mixed-grain-rice-bowl.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169442/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169704/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168871/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169967/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "family-tomato-tofu-mushroom-rice-bowl-v1",
+      "version": "1",
+      "recipe_id": "catalog-tomato-tofu-mushroom-rice-bowl",
+      "recipe_blob_sha": "bf6275b8c3ea6e29a4b8e1f5a78aa52538fcd4af",
+      "recipe_basis": "standardized_assumptions",
+      "default_for_artwork": true,
+      "serving_g": 440,
+      "method": "recipe_estimate",
+      "estimate_confidence": "low",
+      "ingredients": [
+        {
+          "key": "tomato",
+          "name": "生番茄",
+          "food": {
+            "fdc_id": 170457,
+            "description": "Tomatoes, red, ripe, raw, year round average",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "7a6f6fda4ed26d644a4028cec1e4deb52bcd7fb31f563559468b93b55a02cf71"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 150,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+          }
+        },
+        {
+          "key": "172475",
+          "name": "原味北豆腐（烹调前）",
+          "food": {
+            "fdc_id": 172475,
+            "description": "Tofu, raw, firm, prepared with calcium sulfate",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "19841edc6d3336881b75c80d2db48299291327c88c1de7985030f8c6a3cdd305"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 150,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+          }
+        },
+        {
+          "key": "mext-08025",
+          "name": "生杏鲍菇",
+          "food": {
+            "provider": "mext",
+            "food_id": "08025",
+            "description": "（ひらたけ類）　エリンギ　生",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "0dde00e64bfb798f35f40873792dddb0b21ebccb785c1ca6b8c27c67fac219bf"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 80,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+          }
+        },
+        {
+          "key": "168932",
+          "name": "熟白米饭",
+          "food": {
+            "fdc_id": 168932,
+            "description": "Rice, white, short-grain, cooked, unenriched",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2cdddef83f4c9042ac6245d63990ccb98bad2dc24f3bc66e441656588f1a0148"
+          },
+          "source_state": "cooked",
+          "quantity": {
+            "value": 130,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+          }
+        },
+        {
+          "key": "oil",
+          "name": "实际吃到的油",
+          "food": {
+            "fdc_id": 171411,
+            "description": "Oil, soybean, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 5,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "以本份成品实际食用油量作为家庭估算输入。"
+          }
+        },
+        {
+          "key": "soy",
+          "name": "酱油",
+          "food": {
+            "fdc_id": 174277,
+            "description": "Soy sauce made from soy and wheat (shoyu)",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 6,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 440,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 1,
+          "max": 1
+        },
+        "evidence": "番茄豆腐菌菇浇头熟重按 310 克估计，另配按装盘称取的 130 克熟白米饭。"
+      },
+      "process": {
+        "method": "simmer",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "一人份配方，生番茄150克、原味北豆腐（烹调前）150克、生杏鲍菇80克、熟白米饭130克、实际吃到的油5克、酱油6克。假设成品可食重440克。",
+      "match": {
+        "food_identity": "番茄豆腐菌菇饭家庭做法",
+        "state": "cooked",
+        "cooking_method": "simmer",
+        "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": true,
+        "brand": null,
+        "excludes": [
+          "未食用的油、汤底和不可食部分",
+          "改配、加料及未注明份量"
+        ]
+      },
+      "assumptions": [
+        "成品可食重量为一人份的家庭估算，未做烹饪损失校正。番茄豆腐菌菇浇头熟重按 310 克估计，另配按装盘称取的 130 克熟白米饭。 只计上表的食用油，锅中余油另行排除。 酱油按来源所列的 shoyu 配方计算，换用其他酱油时会有差异。"
+      ],
+      "uncertainty": [
+        "成品净重与实际保留的油汁会改变每 100 克结果。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "番茄豆腐菌菇饭",
+          "state_and_cooking": "simmer",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "成品可食重量为一人份的家庭估算，未做烹饪损失校正。番茄豆腐菌菇浇头熟重按 310 克估计，另配按装盘称取的 130 克熟白米饭。 只计上表的食用油，锅中余油另行排除。 酱油按来源所列的 shoyu 配方计算，换用其他酱油时会有差异。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "bf6275b8c3ea6e29a4b8e1f5a78aa52538fcd4af"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/tomato-tofu-mushroom-rice-bowl.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170457/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/172475/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08025_7",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
     }
   ]
 }

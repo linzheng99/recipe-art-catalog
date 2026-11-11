@@ -17,6 +17,7 @@ interface CatalogState {
   query: string;
   category: string;
   difficulty: string;
+  servingSort: "catalog" | "energy_kcal" | "protein_g" | null;
   shown: number;
   selectedKey: string | null;
   theme: "system" | "light" | "dark";
@@ -27,6 +28,7 @@ interface CatalogState {
   setQuery: (query: string) => void;
   setCategory: (category: string) => void;
   setDifficulty: (difficulty: string) => void;
+  setServingSort: (sort: CatalogState["servingSort"]) => void;
   resetFilters: () => void;
   showMore: () => void;
   select: (key: string | null) => void;
@@ -40,6 +42,7 @@ export const useCatalogStore = create<CatalogState>((set, get) => ({
   query: "",
   category: "all",
   difficulty: "all",
+  servingSort: null,
   shown: 24,
   selectedKey: null,
   theme: "system",
@@ -86,8 +89,15 @@ export const useCatalogStore = create<CatalogState>((set, get) => ({
   setQuery: (query) => set({ query, shown: 24 }),
   setCategory: (category) => set({ category, shown: 24 }),
   setDifficulty: (difficulty) => set({ difficulty, shown: 24 }),
+  setServingSort: (servingSort) => set({ servingSort, shown: 24 }),
   resetFilters: () =>
-    set({ query: "", category: "all", difficulty: "all", shown: 24 }),
+    set({
+      query: "",
+      category: "all",
+      difficulty: "all",
+      servingSort: null,
+      shown: 24,
+    }),
   showMore: () => set((state) => ({ shown: state.shown + 24 })),
   select: (selectedKey) => set({ selectedKey }),
   setTheme: (theme) => set({ theme }),

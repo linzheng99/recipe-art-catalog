@@ -18,25 +18,43 @@ export function CatalogSection() {
   const query = useCatalogStore((state) => state.query);
   const category = useCatalogStore((state) => state.category);
   const difficulty = useCatalogStore((state) => state.difficulty);
+  const servingSort = useCatalogStore((state) => state.servingSort);
   const shown = useCatalogStore((state) => state.shown);
   const selectedKey = useCatalogStore((state) => state.selectedKey);
   const setQuery = useCatalogStore((state) => state.setQuery);
   const setCategory = useCatalogStore((state) => state.setCategory);
   const setDifficulty = useCatalogStore((state) => state.setDifficulty);
+  const setServingSort = useCatalogStore((state) => state.setServingSort);
   const resetFilters = useCatalogStore((state) => state.resetFilters);
   const select = useDishNavigation();
   const showMore = useCatalogStore((state) => state.showMore);
   const load = useCatalogStore((state) => state.load);
   const trigger = useRef<HTMLButtonElement | null>(null);
   const search = useRef<HTMLInputElement | null>(null);
-  const matches = filterArtworks(
+  const filtered = filterArtworks(
     catalog?.artworks ?? [],
     query,
     category,
     difficulty,
   );
+  const matches = servingSort
+    ? filtered.filter((item) => item.nutrition.per_serving)
+    : filtered;
+  if (servingSort === "energy_kcal" || servingSort === "protein_g") {
+    const descending = servingSort === "protein_g";
+    matches.sort((first, second) => {
+      const a = first.nutrition.per_serving?.nutrients[servingSort];
+      const b = second.nutrition.per_serving?.nutrients[servingSort];
+      if (a == null) return b == null ? 0 : 1;
+      if (b == null) return -1;
+      return descending ? b - a : a - b;
+    });
+  }
   const hasFilters =
-    query.trim() !== "" || category !== "all" || difficulty !== "all";
+    query.trim() !== "" ||
+    category !== "all" ||
+    difficulty !== "all" ||
+    servingSort !== null;
   const clearFilters = () => {
     resetFilters();
     search.current?.focus();
@@ -129,6 +147,42 @@ export function CatalogSection() {
           <p className="search-help">
             难度取自原菜谱；同一插画对应多篇菜谱时，任一篇符合即可。
           </p>
+          {catalog?.artworks.some((item) => item.nutrition.per_serving) && (
+            <div className="filters" role="group" aria-label="一人餐">
+              <Button
+                size="sm"
+                variant={servingSort ? "default" : "ghost"}
+                aria-pressed={servingSort !== null}
+                onClick={() => setServingSort(servingSort ? null : "catalog")}
+              >
+                一人餐
+              </Button>
+              {servingSort && (
+                <>
+                  <Button
+                    size="sm"
+                    variant={
+                      servingSort === "energy_kcal" ? "secondary" : "ghost"
+                    }
+                    aria-pressed={servingSort === "energy_kcal"}
+                    onClick={() => setServingSort("energy_kcal")}
+                  >
+                    每份热量从低到高
+                  </Button>
+                  <Button
+                    size="sm"
+                    variant={
+                      servingSort === "protein_g" ? "secondary" : "ghost"
+                    }
+                    aria-pressed={servingSort === "protein_g"}
+                    onClick={() => setServingSort("protein_g")}
+                  >
+                    每份蛋白质从高到低
+                  </Button>
+                </>
+              )}
+            </div>
+          )}
         </div>
       )}
       {loading && (
@@ -167,31 +221,41 @@ export function CatalogSection() {
       >
         {status === "ready" && (
           <div className="gallery" aria-label="菜品插画">
-            {matches.slice(0, shown).map((item) => (
-              <motion.button
-                key={item.key}
-                type="button"
-                className="food-card"
-                aria-label={`查看${item.name}插画详情`}
-                aria-haspopup="dialog"
-                whileHover={{ y: -3 }}
-                whileTap={{ scale: 0.98 }}
-                onClick={(event) => {
-                  trigger.current = event.currentTarget;
-                  select(item.key);
-                }}
-              >
-                <span className="food-image">
-                  <ArtworkImage item={item} />
-                </span>
-                <span className="food-caption">
-                  <span className="food-name">{item.name}</span>
-                  <Badge variant="secondary">
-                    {categories[item.category] ?? item.category}
-                  </Badge>
-                </span>
-              </motion.button>
-            ))}
+            {matches.slice(0, shown).map((item) => {
+              const portion = item.nutrition.per_serving?.nutrients;
+              return (
+                <motion.button
+                  key={item.key}
+                  type="button"
+                  className="food-card"
+                  aria-label={`查看${item.name}插画详情`}
+                  aria-haspopup="dialog"
+                  whileHover={{ y: -3 }}
+                  whileTap={{ scale: 0.98 }}
+                  onClick={(event) => {
+                    trigger.current = event.currentTarget;
+                    select(item.key);
+                  }}
+                >
+                  <span className="food-image">
+                    <ArtworkImage item={item} />
+                  </span>
+                  <span className="food-caption">
+                    <span className="food-name">{item.name}</span>
+                    <Badge variant="secondary">
+                      {categories[item.category] ?? item.category}
+                    </Badge>
+                    {portion?.energy_kcal != null &&
+                      portion.protein_g != null && (
+                        <span className="basis-full text-xs text-muted-foreground">
+                          每份约 {Math.round(portion.energy_kcal)} kcal · 蛋白质{" "}
+                          {portion.protein_g.toFixed(1)}g
+                        </span>
+                      )}
+                  </span>
+                </motion.button>
+              );
+            })}
           </div>
         )}
         {selected && (

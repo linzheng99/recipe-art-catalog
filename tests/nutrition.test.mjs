@@ -120,9 +120,9 @@ test("真实来源复核保留玉米值，全熟蛋按recipe_id与分支发布�
     legacy,
   );
   assert.deepEqual(result.index.coverage, {
-    total: 427,
-    direct_reference: 36,
-    recipe_estimate: 388,
+    total: 440,
+    direct_reference: 41,
+    recipe_estimate: 396,
     candidate_pending: 0,
     missing_evidence: 3,
     no_match: 0,
@@ -131,7 +131,7 @@ test("真实来源复核保留玉米值，全熟蛋按recipe_id与分支发布�
   });
   assert.equal(
     new Set(result.index.recipes.map((row) => row.recipe_id)).size,
-    427,
+    440,
   );
   assert.deepEqual(
     result.defaults["dish-853f4dcc16af"].per_100g,
@@ -843,7 +843,7 @@ test("全部菜谱有逐篇结论，未发布条目有具体缺项与下一步�
     config,
     legacy,
   );
-  assert.equal(assessments.recipes.length, 427);
+  assert.equal(assessments.recipes.length, 440);
   const unresolved = result.index.recipes.filter(
     (row) => !row.profile_ids.length,
   );
@@ -902,6 +902,35 @@ test("公开营养按生熟分别索引，单项成分表保留来源与计算�
   assert.equal(apple.reference_kind, "single_food_composition");
   assert.equal(apple.is_estimate, false);
   assert.deepEqual(apple.source.food_ids, [{ provider: "mext", id: "07176" }]);
+});
+
+test("一人餐的份重和营养总量从配方计算生成，并保留每100g口径", async () => {
+  const index = await load("public/nutrition/index-lite.json");
+  const meals = index.recipes.filter((row) => row.nutrition.per_serving);
+  assert.equal(meals.length, 4);
+  for (const { nutrition } of meals) {
+    const serving = nutrition.per_serving;
+    const detail = await load(`public/${nutrition.details.path}`);
+    assert.equal(serving.grams, nutrition.serving_g);
+    assert.equal(serving.grams, detail.calculation.final_edible_g);
+    assert.deepEqual(serving.nutrients, detail.calculation.total);
+    assert.equal(nutrition.basis, "per_100g");
+    for (const [key, value] of Object.entries(serving.nutrients)) {
+      if (value === null) assert.equal(nutrition.per_100g[key], null);
+      else {
+        const converted = (nutrition.per_100g[key] * serving.grams) / 100;
+        assert.ok(Math.abs(value - converted) < 0.00001);
+      }
+    }
+  }
+  const chicken = meals.find(
+    (row) => row.recipe_id === "catalog-chicken-broccoli-brown-rice-bowl",
+  );
+  assert.equal(chicken.nutrition.per_serving.grams, 413);
+  assert.deepEqual(
+    chicken.nutrition.source.fdc_ids.slice(0, 3),
+    [171478, 169704, 169967],
+  );
 });
 
 test("油炸家庭份仅计算保留油和裹粉，拒绝未声明或不一致的吸油量", () => {
@@ -970,7 +999,7 @@ test("标准配方和缺项结论可重复应用，无重复方案、不改变�
       assert.equal((await applyNutritionPlans({ root })).added, 0);
       assert.equal(
         (await applyUnresolvedReviews({ root })).assessment_count,
-        427,
+        440,
       );
     }
     assert.deepEqual(

@@ -251,6 +251,14 @@ export function compileNutrition({
     ).slice(0, 16);
     const compositionReference =
       profile.process?.method === "edible_weight_normalization";
+    const serving =
+      calculation?.final_edible_g === profile.serving_g && profile.serving_g
+        ? {
+            label: "一人份",
+            grams: profile.serving_g,
+            nutrients: calculation.total,
+          }
+        : null;
     const summary = {
       id: profile.id,
       recipe_id: profile.recipe_id,
@@ -259,6 +267,7 @@ export function compileNutrition({
       ...(profile.serving_g !== undefined
         ? { serving_g: profile.serving_g }
         : {}),
+      ...(serving ? { per_serving: serving } : {}),
       ...(profile.supersedes ? { supersedes: profile.supersedes } : {}),
       data_version: sourceVersion,
       status: "reference",
@@ -365,6 +374,7 @@ export function compileNutrition({
         status: "reference",
         basis: "per_100g",
         serving_g: summary.serving_g ?? null,
+        ...(serving ? { per_serving: serving } : {}),
         scope: profile.scope,
         per_100g: values,
         source: summary.source,

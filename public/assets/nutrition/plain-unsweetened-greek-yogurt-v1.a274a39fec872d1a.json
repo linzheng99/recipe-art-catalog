@@ -1,0 +1,161 @@
+{
+  "schema_version": 1,
+  "id": "plain-unsweetened-greek-yogurt-v1",
+  "recipe_id": "catalog-plain-unsweetened-greek-yogurt",
+  "recipe_blob_sha": "2435079a5bdb83666b252172992c7b5740d126e7",
+  "version": "1",
+  "data_version": "5e1621fd4bdfa7b1",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "usda_direct",
+  "recipe_basis": "source_recipe",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "每 100 克原味、脱脂且无额外添加糖的希腊酸奶，含乳中天然糖。",
+  "match": {
+    "food_identity": "原味、脱脂且无额外添加糖的希腊酸奶，含乳中天然糖",
+    "state": "ready_to_eat",
+    "cooking_method": "plain_unseasoned",
+    "edible_part": "原味、脱脂且无额外添加糖的希腊酸奶，含乳中天然糖",
+    "oil_added": false,
+    "sugar_added": false,
+    "sauce_added": false,
+    "brand": null,
+    "excludes": [
+      "额外油、糖和酱料",
+      "不同生熟状态、部位或品种"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 61,
+    "protein_g": 10.3,
+    "carbohydrate_g": 3.64,
+    "fat_g": 0.37
+  },
+  "source": {
+    "name": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/330137/nutrients",
+    "version": "5e1621fd4bdfa7b1",
+    "fdc_ids": [
+      330137
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": false,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-unsweetened-greek-yogurt.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "2435079a5bdb83666b252172992c7b5740d126e7"
+  },
+  "profile": {
+    "id": "plain-unsweetened-greek-yogurt-v1",
+    "version": "1",
+    "recipe_id": "catalog-plain-unsweetened-greek-yogurt",
+    "recipe_blob_sha": "2435079a5bdb83666b252172992c7b5740d126e7",
+    "recipe_basis": "source_recipe",
+    "default_for_artwork": true,
+    "method": "usda_direct",
+    "food": {
+      "fdc_id": 330137,
+      "description": "Yogurt, Greek, plain, nonfat",
+      "data_type": "Foundation",
+      "snapshot_sha256": "54d01424dcb61e6a1b9b636e023d690764c379265102c0816e25e104c94613e3"
+    },
+    "scope": "每 100 克原味、脱脂且无额外添加糖的希腊酸奶，含乳中天然糖。",
+    "match": {
+      "food_identity": "原味、脱脂且无额外添加糖的希腊酸奶，含乳中天然糖",
+      "state": "ready_to_eat",
+      "cooking_method": "plain_unseasoned",
+      "edible_part": "原味、脱脂且无额外添加糖的希腊酸奶，含乳中天然糖",
+      "oil_added": false,
+      "sugar_added": false,
+      "sauce_added": false,
+      "brand": null,
+      "excludes": [
+        "额外油、糖和酱料",
+        "不同生熟状态、部位或品种"
+      ]
+    },
+    "assumptions": [
+      "按上述可食部分实际称重。调味和用油按实际用量单独计算。"
+    ],
+    "uncertainty": [
+      "品种、部位、加工和含水量会改变实际成分。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-11",
+      "checks": {
+        "food_identity": "原味、脱脂且无额外添加糖的希腊酸奶，含乳中天然糖",
+        "state_and_cooking": "plain_unseasoned",
+        "edible_part": "已核对生熟及可食克数",
+        "additions": "按上述可食部分实际称重。调味和用油按实际用量单独计算。",
+        "brand": "通用来源，具体品牌另行核对",
+        "recipe_version": "2435079a5bdb83666b252172992c7b5740d126e7"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-unsweetened-greek-yogurt.md",
+          "note": "对应项目食品范围或家庭配方。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/330137/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 61,
+        "protein_g": 10.3,
+        "carbohydrate_g": 3.64,
+        "fat_g": 0.37
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 61
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 10.3
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 3.64
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.37
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 330137,
+        "description": "Yogurt, Greek, plain, nonfat",
+        "data_type": "Foundation",
+        "publication_date": "4/1/2019",
+        "retrieved_at": "2026-11-11T03:16:48.031Z",
+        "url": "https://fdc.nal.usda.gov/food-details/330137/nutrients",
+        "version": "Foundation / 4/1/2019 / 54d01424dcb61e6a",
+        "raw_sha256": "54d01424dcb61e6a1b9b636e023d690764c379265102c0816e25e104c94613e3",
+        "transport": "api"
+      }
+    }
+  ],
+  "calculation": null,
+  "quality_checks": {
+    "energy_from_macros_kcal": 59.09,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

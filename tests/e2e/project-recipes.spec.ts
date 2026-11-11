@@ -123,3 +123,32 @@ test("水果可独立筛选，苹果显示单项食品成分表参考", async ({
   await expect(dialog.getByText(/生带皮苹果果肉，去芯/).first()).toBeVisible();
   await expect(dialog.getByText("家庭配方估算，非实测")).toHaveCount(0);
 });
+
+test("一人餐按每份热量与蛋白质排序，打开详情可切换份重", async ({ page }) => {
+  await page.goto("./#catalog");
+  const group = page.getByRole("group", { name: "一人餐" });
+  await group.getByRole("button", { name: "一人餐", exact: true }).click();
+  const cards = page.getByRole("button", { name: /^查看.+插画详情$/ });
+  await expect(cards).toHaveCount(4);
+  await group.getByRole("button", { name: "每份热量从低到高" }).click();
+  const calories = (await cards.allTextContents()).map((text) =>
+    Number(text.match(/每份约 (\d+) kcal/)?.[1]),
+  );
+  expect(calories.every(Number.isFinite)).toBe(true);
+  expect(calories).toEqual([...calories].sort((a, b) => a - b));
+  await group.getByRole("button", { name: "每份蛋白质从高到低" }).click();
+  const protein = (await cards.allTextContents()).map((text) =>
+    Number(text.match(/蛋白质 ([\d.]+)g/)?.[1]),
+  );
+  expect(protein.every(Number.isFinite)).toBe(true);
+  expect(protein).toEqual([...protein].sort((a, b) => b - a));
+
+  await page
+    .getByRole("button", { name: "查看鸡胸西兰花糙米饭插画详情" })
+    .click();
+  const dialog = page.getByRole("dialog");
+  await expect(dialog.getByLabel("食用量")).toHaveValue("413");
+  await expect(dialog.getByText("一人份营养估算 · 413g")).toBeVisible();
+  await dialog.getByRole("button", { name: "150g", exact: true }).click();
+  await expect(dialog.getByText("150g 营养参考（估算）")).toBeVisible();
+});

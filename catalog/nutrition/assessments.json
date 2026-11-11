@@ -12594,6 +12594,223 @@
         "https://fdc.nal.usda.gov/food-details/169655/nutrients",
         "https://fdc.nal.usda.gov/food-details/173647/nutrients"
       ]
+    },
+    {
+      "recipe_id": "catalog-poached-chicken-breast",
+      "recipe_blob_sha": "83bd6ffcc15267dd1e11800ae34e1a94dccbae7a",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对对应食品的成分表及可食重量口径。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/poached-chicken-breast.md",
+        "https://fdc.nal.usda.gov/food-details/171478/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-pan-seared-chicken-breast",
+      "recipe_blob_sha": "7e10d81b44b66252f7539d820fe2eb22a9aadf12",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对配料成分、可食重量及份量。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/pan-seared-chicken-breast.md",
+        "https://fdc.nal.usda.gov/food-details/171077/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171411/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-plain-steamed-cod",
+      "recipe_blob_sha": "62d7904f0515aa3f31dc362acb80366001282e46",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对配料成分、可食重量及份量。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-steamed-cod.md",
+        "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10205_7"
+      ]
+    },
+    {
+      "recipe_id": "catalog-plain-firm-tofu",
+      "recipe_blob_sha": "659a663402faab5fe83f0acce9d100335e598142",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对对应食品的成分表及可食重量口径。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-firm-tofu.md",
+        "https://fdc.nal.usda.gov/food-details/172475/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-plain-boiled-edamame",
+      "recipe_blob_sha": "c6a1b6ed6e2183281025b31099787d7231c0c2ff",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对对应食品的成分表及可食重量口径。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-boiled-edamame.md",
+        "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06016_7"
+      ]
+    },
+    {
+      "recipe_id": "catalog-cooked-brown-rice",
+      "recipe_blob_sha": "ec88b351f35b6eb1d0a181cd9d92cdaa29f80832",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对对应食品的成分表及可食重量口径。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cooked-brown-rice.md",
+        "https://fdc.nal.usda.gov/food-details/169704/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-cooked-mixed-grain-rice",
+      "recipe_blob_sha": "2c89c7c82ca326633af0ff99a86d3b336ec0f18a",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对配料成分、可食重量及份量。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cooked-mixed-grain-rice.md",
+        "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169704/nutrients",
+        "https://fdc.nal.usda.gov/food-details/168871/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-plain-unsweetened-greek-yogurt",
+      "recipe_blob_sha": "2435079a5bdb83666b252172992c7b5740d126e7",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对对应食品的成分表及可食重量口径。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-unsweetened-greek-yogurt.md",
+        "https://fdc.nal.usda.gov/food-details/330137/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-unsweetened-soy-milk",
+      "recipe_blob_sha": "7089bd5225c2246f83001d961735fc1c1c3dccb5",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对对应食品的成分表及可食重量口径。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/unsweetened-soy-milk.md",
+        "https://fdc.nal.usda.gov/food-details/1999630/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-chicken-broccoli-brown-rice-bowl",
+      "recipe_blob_sha": "d6e4c268f36b4daca1cebf80d61edae8bbbc606d",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对配料成分、可食重量及份量。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/chicken-broccoli-brown-rice-bowl.md",
+        "https://fdc.nal.usda.gov/food-details/171478/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169704/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169967/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "https://fdc.nal.usda.gov/food-details/174277/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-shrimp-steamed-egg-sweet-potato-meal",
+      "recipe_blob_sha": "c0633bd8b8bf147c716a9613eac37e7e7f0d068e",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对配料成分、可食重量及份量。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shrimp-steamed-egg-sweet-potato-meal.md",
+        "https://fdc.nal.usda.gov/food-details/175179/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171287/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+        "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02007_7"
+      ]
+    },
+    {
+      "recipe_id": "catalog-braised-beef-mixed-grain-rice-bowl",
+      "recipe_blob_sha": "1564bb7797dc385d0d543e97555025c17bf6aa4f",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对配料成分、可食重量及份量。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/braised-beef-mixed-grain-rice-bowl.md",
+        "https://fdc.nal.usda.gov/food-details/169442/nutrients",
+        "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169704/nutrients",
+        "https://fdc.nal.usda.gov/food-details/168871/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169967/nutrients",
+        "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173647/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-tomato-tofu-mushroom-rice-bowl",
+      "recipe_blob_sha": "bf6275b8c3ea6e29a4b8e1f5a78aa52538fcd4af",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对配料成分、可食重量及份量。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/tomato-tofu-mushroom-rice-bowl.md",
+        "https://fdc.nal.usda.gov/food-details/170457/nutrients",
+        "https://fdc.nal.usda.gov/food-details/172475/nutrients",
+        "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08025_7",
+        "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "https://fdc.nal.usda.gov/food-details/174277/nutrients"
+      ]
     }
   ]
 }

@@ -10762,6 +10762,367 @@
         }
       },
       "original_sha256": "ec14c892223270decb2289a654e6954cf80145836b5dfe8c2c81d7ed2bad2fa2"
+    },
+    {
+      "key": "poached-chicken-breast",
+      "name": "清水煮鸡胸肉",
+      "aliases": [
+        "水煮鸡胸",
+        "熟鸡胸肉"
+      ],
+      "recipe_ids": [
+        "catalog-poached-chicken-breast"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/poached-chicken-breast.df0a1e507449da33.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14092,
+          "sha256": "df0a1e507449da33545b91ac2d15083a74f324aa4d834b5e73f080b13899e6c3"
+        },
+        "512": {
+          "path": "assets/food-artwork/poached-chicken-breast.8406a433ef3e0632.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 35470,
+          "sha256": "8406a433ef3e0632c559408c4afde826398c917de449ff4e4196db6b34d93127"
+        }
+      },
+      "original_sha256": "316f8fa2a331d4598c3a47617df82ff70abb01afe3b8cb5d7bc801bef69c10e2"
+    },
+    {
+      "key": "pan-seared-chicken-breast",
+      "name": "少油煎鸡胸肉",
+      "aliases": [
+        "香煎鸡胸",
+        "煎鸡胸肉"
+      ],
+      "recipe_ids": [
+        "catalog-pan-seared-chicken-breast"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/pan-seared-chicken-breast.109187986f666dbe.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 16894,
+          "sha256": "109187986f666dbeab3913a0cbf874f5fb02d99e87fbf071252596d6ac281185"
+        },
+        "512": {
+          "path": "assets/food-artwork/pan-seared-chicken-breast.184349b4d95b6e34.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 44094,
+          "sha256": "184349b4d95b6e345471f5beaba399da20bac33b9d6b99f1a69763d238ea801e"
+        }
+      },
+      "original_sha256": "6477dcb9513b0d0f58caa94429918005927f41054af5feebe57041f0357ab70e"
+    },
+    {
+      "key": "plain-steamed-cod",
+      "name": "清蒸鳕鱼",
+      "aliases": [
+        "蒸鳕鱼",
+        "清蒸真鳕"
+      ],
+      "recipe_ids": [
+        "catalog-plain-steamed-cod"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/plain-steamed-cod.5a45dd07a70160f2.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 12350,
+          "sha256": "5a45dd07a70160f269d22cec433c7bab566b264cac744d2b975b55eada9d8cd3"
+        },
+        "512": {
+          "path": "assets/food-artwork/plain-steamed-cod.472637da1b5b495d.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 30196,
+          "sha256": "472637da1b5b495d8b1a66c79f1768128fcf00b2fe58c1f0df0b776776ce6f62"
+        }
+      },
+      "original_sha256": "e0c4067fb5520ec00ebc1b6a71f43ac50f66e2256cc6a5159effba8be0e8c97c"
+    },
+    {
+      "key": "plain-firm-tofu",
+      "name": "原味北豆腐",
+      "aliases": [
+        "北豆腐",
+        "老豆腐",
+        "硬豆腐"
+      ],
+      "recipe_ids": [
+        "catalog-plain-firm-tofu"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/plain-firm-tofu.43ba09826696b802.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 13894,
+          "sha256": "43ba09826696b802e798fe5cdcfdee3e49613b355c559e7ad17bfa4963268c4a"
+        },
+        "512": {
+          "path": "assets/food-artwork/plain-firm-tofu.1db507d5e2c95ff4.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 33866,
+          "sha256": "1db507d5e2c95ff4e581c7156f1e93ca5f7ea63324203fdd0a6a4e4be6bda4ec"
+        }
+      },
+      "original_sha256": "381c15f469d9e0af7c2a7ca16c40462170c241011e255dbc7a8a9a529a20d0f9"
+    },
+    {
+      "key": "plain-boiled-edamame",
+      "name": "清水煮毛豆",
+      "aliases": [
+        "水煮毛豆",
+        "毛豆仁"
+      ],
+      "recipe_ids": [
+        "catalog-plain-boiled-edamame"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/plain-boiled-edamame.b2ea549e6b9e3329.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14720,
+          "sha256": "b2ea549e6b9e3329c4aceba9bbd493df29a8c5187936ca52c8c24a8ee9286d9a"
+        },
+        "512": {
+          "path": "assets/food-artwork/plain-boiled-edamame.4cfb21439fadb07c.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 36112,
+          "sha256": "4cfb21439fadb07c9af75b4deee57ca9e9a68916f4471b1c671b9d9cdddf8595"
+        }
+      },
+      "original_sha256": "c28f50c8baaff222a73e0bade859c60901930df03aad380a64168e078f7a6c89"
+    },
+    {
+      "key": "cooked-brown-rice",
+      "name": "熟糙米饭",
+      "aliases": [
+        "糙米饭",
+        "糙米"
+      ],
+      "recipe_ids": [
+        "catalog-cooked-brown-rice"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/cooked-brown-rice.7a8b0b828a198f45.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14266,
+          "sha256": "7a8b0b828a198f455aaf38140ba868fcd1b7e5143ebf78ed3a93f61455bba6bf"
+        },
+        "512": {
+          "path": "assets/food-artwork/cooked-brown-rice.4df11a7f5c770eda.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 34498,
+          "sha256": "4df11a7f5c770eda3c138fbb72f02d96282312c3b45dc6beefd0e1b06f190fc1"
+        }
+      },
+      "original_sha256": "8e1953f565e79dead267481d0bd4f080c2c3edb64b966fbc776b5dd84549a359"
+    },
+    {
+      "key": "cooked-mixed-grain-rice",
+      "name": "熟杂粮饭",
+      "aliases": [
+        "杂粮饭",
+        "糙米小米饭"
+      ],
+      "recipe_ids": [
+        "catalog-cooked-mixed-grain-rice"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/cooked-mixed-grain-rice.04d80c0dbc84ce81.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 15644,
+          "sha256": "04d80c0dbc84ce815ec69c215f2ff1580768e24e76af63f4e9a277d4ba99b50c"
+        },
+        "512": {
+          "path": "assets/food-artwork/cooked-mixed-grain-rice.54ac01a46211cc50.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 39332,
+          "sha256": "54ac01a46211cc5036babf91f5c56a9ddec6f8abbab041ddaf99c67a2461f6a8"
+        }
+      },
+      "original_sha256": "a6db3b515768f3f82210b51ef597c0630835c13871a4031a747626eb3ec85979"
+    },
+    {
+      "key": "plain-unsweetened-greek-yogurt",
+      "name": "原味无糖希腊酸奶",
+      "aliases": [
+        "无糖希腊酸奶",
+        "希腊酸奶"
+      ],
+      "recipe_ids": [
+        "catalog-plain-unsweetened-greek-yogurt"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/plain-unsweetened-greek-yogurt.cdcf9fc8cafa67a8.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 10588,
+          "sha256": "cdcf9fc8cafa67a8ebe976525ab5637b038e4faec8b9fa906b4fd019cdbc7e79"
+        },
+        "512": {
+          "path": "assets/food-artwork/plain-unsweetened-greek-yogurt.08669b8b83675167.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 24330,
+          "sha256": "08669b8b8367516778c5b1f6b6a8dd43044c74a6a17bb87b93f80a0fbe010d50"
+        }
+      },
+      "original_sha256": "c78e5d164cb3ec9fbe6b3498eb59734036d69f86d061d411121e36c4e2626f90"
+    },
+    {
+      "key": "unsweetened-soy-milk",
+      "name": "无糖豆浆",
+      "aliases": [
+        "无糖豆乳",
+        "原味无糖豆浆"
+      ],
+      "recipe_ids": [
+        "catalog-unsweetened-soy-milk"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/unsweetened-soy-milk.b8d23239189fa20b.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 12454,
+          "sha256": "b8d23239189fa20b2f3529f9a7cd5c38dafe0bd11c3aa6cb2060e842bf8458ca"
+        },
+        "512": {
+          "path": "assets/food-artwork/unsweetened-soy-milk.8fb9a6a520779539.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 29634,
+          "sha256": "8fb9a6a5207795392e13aa7526b3b2e53ef443966237b564580dcaf0fd29d24c"
+        }
+      },
+      "original_sha256": "04a54227c0582dc4f2366dd4849af7b019d469ef5832b4204a68da962cad5677"
+    },
+    {
+      "key": "chicken-broccoli-brown-rice-bowl",
+      "name": "鸡胸西兰花糙米饭",
+      "aliases": [
+        "鸡胸糙米便当"
+      ],
+      "recipe_ids": [
+        "catalog-chicken-broccoli-brown-rice-bowl"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/chicken-broccoli-brown-rice-bowl.d8336dda7cb55d19.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 18422,
+          "sha256": "d8336dda7cb55d19ecb6af6b1294638e30ed88ee0d23f006b98e85bacda3fe69"
+        },
+        "512": {
+          "path": "assets/food-artwork/chicken-broccoli-brown-rice-bowl.accdd3ad84666998.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 46326,
+          "sha256": "accdd3ad846669983950c6e6faddaecab506cf5fac0658a59cd6ce175359de89"
+        }
+      },
+      "original_sha256": "70f740b2c374ba1408939b789631f512fb981a790c04cb36837a9e9476f8e9e0"
+    },
+    {
+      "key": "shrimp-steamed-egg-sweet-potato-meal",
+      "name": "虾仁蒸蛋配红薯",
+      "aliases": [
+        "虾仁蒸蛋红薯"
+      ],
+      "recipe_ids": [
+        "catalog-shrimp-steamed-egg-sweet-potato-meal"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/shrimp-steamed-egg-sweet-potato-meal.5afd77b9aa296f2e.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 15648,
+          "sha256": "5afd77b9aa296f2e809964c3c1f8821ce4af4eb8ebc67ae8cc36a48224169047"
+        },
+        "512": {
+          "path": "assets/food-artwork/shrimp-steamed-egg-sweet-potato-meal.ebbb8ab1af6371ce.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 38680,
+          "sha256": "ebbb8ab1af6371ceb3469741c393ceb0dcef76833e5bf816755db1e0c30b347c"
+        }
+      },
+      "original_sha256": "19e29f6db51f072d205b3570e3eff7532842375d86255382c8ecb455700e2dda"
+    },
+    {
+      "key": "braised-beef-mixed-grain-rice-bowl",
+      "name": "卤牛肉杂粮饭",
+      "aliases": [
+        "卤牛肉杂粮便当"
+      ],
+      "recipe_ids": [
+        "catalog-braised-beef-mixed-grain-rice-bowl"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/braised-beef-mixed-grain-rice-bowl.1c2a38efac56693b.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 19586,
+          "sha256": "1c2a38efac56693bb9c737355da860d380f5feb768f72359d04b3d7b1b403f11"
+        },
+        "512": {
+          "path": "assets/food-artwork/braised-beef-mixed-grain-rice-bowl.3a7965ec452bbb6f.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 53706,
+          "sha256": "3a7965ec452bbb6f5a9a9e76c59be883b3bd4d95dcc0cab5a890aa3023c7ec32"
+        }
+      },
+      "original_sha256": "4126893a8edb0863bcd0c99ace74f76dfc52684e9da423e3b80c50a82d5ca659"
+    },
+    {
+      "key": "tomato-tofu-mushroom-rice-bowl",
+      "name": "番茄豆腐菌菇饭",
+      "aliases": [
+        "番茄豆腐饭"
+      ],
+      "recipe_ids": [
+        "catalog-tomato-tofu-mushroom-rice-bowl"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/tomato-tofu-mushroom-rice-bowl.fad8a8fb337d2184.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 16940,
+          "sha256": "fad8a8fb337d21842e363ace99bbe64d91b1dd3c8ca4adf673c30d6efd04625e"
+        },
+        "512": {
+          "path": "assets/food-artwork/tomato-tofu-mushroom-rice-bowl.2ac0fb4bdbe7e1d7.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 42882,
+          "sha256": "2ac0fb4bdbe7e1d769a03c987382ebcf37be24c076436ecd7afdd66450e828a3"
+        }
+      },
+      "original_sha256": "d37cc28b12bc7f2295056f9a560a7256b97ad53f9e04d075c4a537901e1df9bf"
     }
   ]
 }

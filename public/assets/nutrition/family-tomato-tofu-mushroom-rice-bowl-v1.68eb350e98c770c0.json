@@ -1,0 +1,760 @@
+{
+  "schema_version": 1,
+  "id": "family-tomato-tofu-mushroom-rice-bowl-v1",
+  "recipe_id": "catalog-tomato-tofu-mushroom-rice-bowl",
+  "recipe_blob_sha": "bf6275b8c3ea6e29a4b8e1f5a78aa52538fcd4af",
+  "version": "1",
+  "serving_g": 440,
+  "per_serving": {
+    "label": "一人份",
+    "grams": 440,
+    "nutrients": {
+      "energy_kcal": 484.18,
+      "protein_g": 33.0664,
+      "carbohydrate_g": 52.4108,
+      "fat_g": 18.9812
+    }
+  },
+  "data_version": "d94f4e3e47d835ff",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "recipe_estimate",
+  "recipe_basis": "standardized_assumptions",
+  "estimate_confidence": "low",
+  "final_weight": {
+    "grams": 440,
+    "method": "household_recipe_assumption",
+    "basis": "standard_recipe_assumption",
+    "is_measured": false,
+    "servings": {
+      "min": 1,
+      "max": 1
+    },
+    "evidence": "番茄豆腐菌菇浇头熟重按 310 克估计，另配按装盘称取的 130 克熟白米饭。"
+  },
+  "retention_correction": "not_applied",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "一人份配方，生番茄150克、原味北豆腐（烹调前）150克、生杏鲍菇80克、熟白米饭130克、实际吃到的油5克、酱油6克。假设成品可食重440克。",
+  "match": {
+    "food_identity": "番茄豆腐菌菇饭家庭做法",
+    "state": "cooked",
+    "cooking_method": "simmer",
+    "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+    "oil_added": true,
+    "sugar_added": false,
+    "sauce_added": true,
+    "brand": null,
+    "excludes": [
+      "未食用的油、汤底和不可食部分",
+      "改配、加料及未注明份量"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 110.040909,
+    "protein_g": 7.515091,
+    "carbohydrate_g": 11.911545,
+    "fat_g": 4.313909
+  },
+  "source": {
+    "name": "USDA FoodData Central + MEXT 日本食品標準成分表",
+    "url": "https://fdc.nal.usda.gov/food-details/170457/nutrients",
+    "version": "d94f4e3e47d835ff",
+    "fdc_ids": [
+      170457,
+      172475,
+      168932,
+      171411,
+      174277
+    ],
+    "providers": [
+      "usda",
+      "mext"
+    ],
+    "food_ids": [
+      {
+        "provider": "mext",
+        "id": "08025"
+      }
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": true,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/tomato-tofu-mushroom-rice-bowl.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "bf6275b8c3ea6e29a4b8e1f5a78aa52538fcd4af"
+  },
+  "profile": {
+    "id": "family-tomato-tofu-mushroom-rice-bowl-v1",
+    "version": "1",
+    "recipe_id": "catalog-tomato-tofu-mushroom-rice-bowl",
+    "recipe_blob_sha": "bf6275b8c3ea6e29a4b8e1f5a78aa52538fcd4af",
+    "recipe_basis": "standardized_assumptions",
+    "default_for_artwork": true,
+    "serving_g": 440,
+    "method": "recipe_estimate",
+    "estimate_confidence": "low",
+    "ingredients": [
+      {
+        "key": "tomato",
+        "name": "生番茄",
+        "food": {
+          "fdc_id": 170457,
+          "description": "Tomatoes, red, ripe, raw, year round average",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "7a6f6fda4ed26d644a4028cec1e4deb52bcd7fb31f563559468b93b55a02cf71"
+        },
+        "source_state": "raw",
+        "quantity": {
+          "value": 150,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        }
+      },
+      {
+        "key": "172475",
+        "name": "原味北豆腐（烹调前）",
+        "food": {
+          "fdc_id": 172475,
+          "description": "Tofu, raw, firm, prepared with calcium sulfate",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "19841edc6d3336881b75c80d2db48299291327c88c1de7985030f8c6a3cdd305"
+        },
+        "source_state": "raw",
+        "quantity": {
+          "value": 150,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        }
+      },
+      {
+        "key": "mext-08025",
+        "name": "生杏鲍菇",
+        "food": {
+          "provider": "mext",
+          "food_id": "08025",
+          "description": "（ひらたけ類）　エリンギ　生",
+          "data_type": "MEXT Standard Tables",
+          "snapshot_sha256": "0dde00e64bfb798f35f40873792dddb0b21ebccb785c1ca6b8c27c67fac219bf"
+        },
+        "source_state": "raw",
+        "quantity": {
+          "value": 80,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        }
+      },
+      {
+        "key": "168932",
+        "name": "熟白米饭",
+        "food": {
+          "fdc_id": 168932,
+          "description": "Rice, white, short-grain, cooked, unenriched",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2cdddef83f4c9042ac6245d63990ccb98bad2dc24f3bc66e441656588f1a0148"
+        },
+        "source_state": "cooked",
+        "quantity": {
+          "value": 130,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "实际吃到的油",
+        "food": {
+          "fdc_id": 171411,
+          "description": "Oil, soybean, salad or cooking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 5,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "以本份成品实际食用油量作为家庭估算输入。"
+        }
+      },
+      {
+        "key": "soy",
+        "name": "酱油",
+        "food": {
+          "fdc_id": 174277,
+          "description": "Soy sauce made from soy and wheat (shoyu)",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 6,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        }
+      }
+    ],
+    "final_weight": {
+      "grams": 440,
+      "method": "household_recipe_assumption",
+      "basis": "standard_recipe_assumption",
+      "is_measured": false,
+      "servings": {
+        "min": 1,
+        "max": 1
+      },
+      "evidence": "番茄豆腐菌菇浇头熟重按 310 克估计，另配按装盘称取的 130 克熟白米饭。"
+    },
+    "process": {
+      "method": "simmer",
+      "retention_correction": "not_applied",
+      "macronutrient_retention": "assumed_full",
+      "no_nutrient_bearing_liquid_discarded": true,
+      "all_added_fat_retained": true
+    },
+    "scope": "一人份配方，生番茄150克、原味北豆腐（烹调前）150克、生杏鲍菇80克、熟白米饭130克、实际吃到的油5克、酱油6克。假设成品可食重440克。",
+    "match": {
+      "food_identity": "番茄豆腐菌菇饭家庭做法",
+      "state": "cooked",
+      "cooking_method": "simmer",
+      "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+      "oil_added": true,
+      "sugar_added": false,
+      "sauce_added": true,
+      "brand": null,
+      "excludes": [
+        "未食用的油、汤底和不可食部分",
+        "改配、加料及未注明份量"
+      ]
+    },
+    "assumptions": [
+      "成品可食重量为一人份的家庭估算，未做烹饪损失校正。番茄豆腐菌菇浇头熟重按 310 克估计，另配按装盘称取的 130 克熟白米饭。 只计上表的食用油，锅中余油另行排除。 酱油按来源所列的 shoyu 配方计算，换用其他酱油时会有差异。"
+    ],
+    "uncertainty": [
+      "成品净重与实际保留的油汁会改变每 100 克结果。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-11",
+      "checks": {
+        "food_identity": "番茄豆腐菌菇饭",
+        "state_and_cooking": "simmer",
+        "edible_part": "已核对生熟及可食克数",
+        "additions": "成品可食重量为一人份的家庭估算，未做烹饪损失校正。番茄豆腐菌菇浇头熟重按 310 克估计，另配按装盘称取的 130 克熟白米饭。 只计上表的食用油，锅中余油另行排除。 酱油按来源所列的 shoyu 配方计算，换用其他酱油时会有差异。",
+        "brand": "通用来源，具体品牌另行核对",
+        "recipe_version": "bf6275b8c3ea6e29a4b8e1f5a78aa52538fcd4af"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/tomato-tofu-mushroom-rice-bowl.md",
+          "note": "对应项目食品范围或家庭配方。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/170457/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/172475/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        },
+        {
+          "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08025_7",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 18,
+        "protein_g": 0.88,
+        "carbohydrate_g": 3.89,
+        "fat_g": 0.2
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 18
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0.88
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 3.89
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.2
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 170457,
+        "description": "Tomatoes, red, ripe, raw, year round average",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-27T14:53:58.142Z",
+        "url": "https://fdc.nal.usda.gov/food-details/170457/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 7a6f6fda4ed26d64",
+        "raw_sha256": "7a6f6fda4ed26d644a4028cec1e4deb52bcd7fb31f563559468b93b55a02cf71",
+        "transport": "api_search_snapshot",
+        "query_sha256": "630c1cbe9efc5ed4e5344b8a4cb4cc66a1f2dd7739ca0227140e6cec551a4148"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 144,
+        "protein_g": 17.3,
+        "carbohydrate_g": 2.78,
+        "fat_g": 8.72
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 144
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 17.3
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 2.78
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 8.72
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 172475,
+        "description": "Tofu, raw, firm, prepared with calcium sulfate",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:03:09.152Z",
+        "url": "https://fdc.nal.usda.gov/food-details/172475/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 19841edc6d333688",
+        "raw_sha256": "19841edc6d3336881b75c80d2db48299291327c88c1de7985030f8c6a3cdd305",
+        "transport": "api_search_snapshot",
+        "query_sha256": "f0d6284fa6869c1bc2f119789b8002ff77c3bc8f8ef58550730a21ee71c78652"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 31,
+        "protein_g": 2.8,
+        "carbohydrate_g": 6,
+        "fat_g": 0.4
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "identifier": "ENERC_KCAL",
+          "column": "G",
+          "cell": "G1118",
+          "unit": "kcal",
+          "raw_value": "31",
+          "amount_per_100g": 31,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "protein_g": {
+          "identifier": "PROT-",
+          "column": "J",
+          "cell": "J1118",
+          "unit": "g",
+          "raw_value": "2.8",
+          "amount_per_100g": 2.8,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "carbohydrate_g": {
+          "identifier": "CHOCDF-",
+          "column": "U",
+          "cell": "U1118",
+          "unit": "g",
+          "raw_value": "6.0",
+          "amount_per_100g": 6,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "fat_g": {
+          "identifier": "FAT-",
+          "column": "M",
+          "cell": "M1118",
+          "unit": "g",
+          "raw_value": "0.4",
+          "amount_per_100g": 0.4,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        }
+      },
+      "source": {
+        "provider": "mext",
+        "name": "MEXT 日本食品標準成分表",
+        "food_id": "08025",
+        "description": "（ひらたけ類）　エリンギ　生",
+        "data_type": "MEXT Standard Tables",
+        "publication_date": "2026-03-27",
+        "retrieved_at": "2026-11-11T02:31:02.400Z",
+        "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08025_7",
+        "version": "日本食品標準成分表（八訂）増補2023年 / 正誤表2026-03-27 / 0dde00e64bfb798f",
+        "raw_sha256": "0dde00e64bfb798f35f40873792dddb0b21ebccb785c1ca6b8c27c67fac219bf",
+        "transport": "official_bulk_xlsx",
+        "dataset_url": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_02.xlsx",
+        "dataset_sha256": "0d5a77077dd6cd91cbc2e6e317b8b218a38728c409eed452f1c10635a0d3099c",
+        "sheet_name": "表全体",
+        "row_number": 1118,
+        "license": {
+          "name": "MEXT food composition data reuse with attribution",
+          "url": "https://www.mext.go.jp/a_menu/syokuhinseibun/",
+          "attribution": "出典：日本食品標準成分表（八訂）増補2023年（文部科学省）。本项目加工计算。"
+        },
+        "nutrient_definition": {
+          "carbohydrate_g": "CHOCDF-: 差减法总碳水，保留来源口径，不替换为可利用碳水",
+          "energy_kcal": "保留日本成分表能量值，未按4/4/9改写"
+        }
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 130,
+        "protein_g": 2.36,
+        "carbohydrate_g": 28.7,
+        "fat_g": 0.19
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 130
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 2.36
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 28.7
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.19
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 168932,
+        "description": "Rice, white, short-grain, cooked, unenriched",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-27T14:53:54.123Z",
+        "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 2cdddef83f4c9042",
+        "raw_sha256": "2cdddef83f4c9042ac6245d63990ccb98bad2dc24f3bc66e441656588f1a0148",
+        "transport": "api_search_snapshot",
+        "query_sha256": "99ddda4919b5c7b96835c629d67d17e0169643730843c6bcd7bae4eebc84db80"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 884,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 100
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 884
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 100
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 171411,
+        "description": "Oil, soybean, salad or cooking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T02:58:38.318Z",
+        "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 423fa32257e06f85",
+        "raw_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a",
+        "transport": "api_search_snapshot",
+        "query_sha256": "96c9e56e7b079c64bac9405209c4b4264e9d118e15026454759231ddc475aeba"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 53,
+        "protein_g": 8.14,
+        "carbohydrate_g": 4.93,
+        "fat_g": 0.57
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 53
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 8.14
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 4.93
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.57
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 174277,
+        "description": "Soy sauce made from soy and wheat (shoyu)",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:05:13.868Z",
+        "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 2f447d1325755a78",
+        "raw_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330",
+        "transport": "api_search_snapshot",
+        "query_sha256": "c3c53d6c22e3b94c55453de004da9da67f117c3128f034754e3135f8d2f4520a"
+      }
+    }
+  ],
+  "calculation": {
+    "ingredients": [
+      {
+        "key": "tomato",
+        "name": "生番茄",
+        "food": {
+          "fdc_id": 170457,
+          "description": "Tomatoes, red, ripe, raw, year round average",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "7a6f6fda4ed26d644a4028cec1e4deb52bcd7fb31f563559468b93b55a02cf71"
+        },
+        "source_state": "raw",
+        "quantity": {
+          "value": 150,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        },
+        "per_100g": {
+          "energy_kcal": 18,
+          "protein_g": 0.88,
+          "carbohydrate_g": 3.89,
+          "fat_g": 0.2
+        },
+        "edible_g": 150
+      },
+      {
+        "key": "172475",
+        "name": "原味北豆腐（烹调前）",
+        "food": {
+          "fdc_id": 172475,
+          "description": "Tofu, raw, firm, prepared with calcium sulfate",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "19841edc6d3336881b75c80d2db48299291327c88c1de7985030f8c6a3cdd305"
+        },
+        "source_state": "raw",
+        "quantity": {
+          "value": 150,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        },
+        "per_100g": {
+          "energy_kcal": 144,
+          "protein_g": 17.3,
+          "carbohydrate_g": 2.78,
+          "fat_g": 8.72
+        },
+        "edible_g": 150
+      },
+      {
+        "key": "mext-08025",
+        "name": "生杏鲍菇",
+        "food": {
+          "provider": "mext",
+          "food_id": "08025",
+          "description": "（ひらたけ類）　エリンギ　生",
+          "data_type": "MEXT Standard Tables",
+          "snapshot_sha256": "0dde00e64bfb798f35f40873792dddb0b21ebccb785c1ca6b8c27c67fac219bf"
+        },
+        "source_state": "raw",
+        "quantity": {
+          "value": 80,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        },
+        "per_100g": {
+          "energy_kcal": 31,
+          "protein_g": 2.8,
+          "carbohydrate_g": 6,
+          "fat_g": 0.4
+        },
+        "edible_g": 80
+      },
+      {
+        "key": "168932",
+        "name": "熟白米饭",
+        "food": {
+          "fdc_id": 168932,
+          "description": "Rice, white, short-grain, cooked, unenriched",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2cdddef83f4c9042ac6245d63990ccb98bad2dc24f3bc66e441656588f1a0148"
+        },
+        "source_state": "cooked",
+        "quantity": {
+          "value": 130,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        },
+        "per_100g": {
+          "energy_kcal": 130,
+          "protein_g": 2.36,
+          "carbohydrate_g": 28.7,
+          "fat_g": 0.19
+        },
+        "edible_g": 130
+      },
+      {
+        "key": "oil",
+        "name": "实际吃到的油",
+        "food": {
+          "fdc_id": 171411,
+          "description": "Oil, soybean, salad or cooking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 5,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "以本份成品实际食用油量作为家庭估算输入。"
+        },
+        "per_100g": {
+          "energy_kcal": 884,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 100
+        },
+        "edible_g": 5
+      },
+      {
+        "key": "soy",
+        "name": "酱油",
+        "food": {
+          "fdc_id": 174277,
+          "description": "Soy sauce made from soy and wheat (shoyu)",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 6,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        },
+        "per_100g": {
+          "energy_kcal": 53,
+          "protein_g": 8.14,
+          "carbohydrate_g": 4.93,
+          "fat_g": 0.57
+        },
+        "edible_g": 6
+      }
+    ],
+    "total": {
+      "energy_kcal": 484.18,
+      "protein_g": 33.0664,
+      "carbohydrate_g": 52.4108,
+      "fat_g": 18.9812
+    },
+    "final_edible_g": 440,
+    "per_100g": {
+      "energy_kcal": 110.040909,
+      "protein_g": 7.515091,
+      "carbohydrate_g": 11.911545,
+      "fat_g": 4.313909
+    }
+  },
+  "quality_checks": {
+    "energy_from_macros_kcal": 116.53172500000001,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

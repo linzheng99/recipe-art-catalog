@@ -1,0 +1,409 @@
+{
+  "schema_version": 1,
+  "id": "family-cooked-mixed-grain-rice-v1",
+  "recipe_id": "catalog-cooked-mixed-grain-rice",
+  "recipe_blob_sha": "2c89c7c82ca326633af0ff99a86d3b336ec0f18a",
+  "version": "1",
+  "data_version": "e42ea40458e4b596",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "usda_recipe_estimate",
+  "recipe_basis": "source_recipe",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "家庭配方，熟白米饭120克、熟长粒糙米饭90克、熟小米饭30克。合计可食重量240克。",
+  "match": {
+    "food_identity": "熟杂粮饭家庭做法",
+    "state": "cooked",
+    "cooking_method": "assemble_after_cooking",
+    "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+    "oil_added": false,
+    "sugar_added": false,
+    "sauce_added": false,
+    "brand": null,
+    "excludes": [
+      "未食用的油、汤底和不可食部分",
+      "改配、加料及未注明份量"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 126,
+    "protein_g": 2.64625,
+    "carbohydrate_g": 26.90125,
+    "fat_g": 0.58375
+  },
+  "source": {
+    "name": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+    "version": "e42ea40458e4b596",
+    "fdc_ids": [
+      168932,
+      169704,
+      168871
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": true,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cooked-mixed-grain-rice.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "2c89c7c82ca326633af0ff99a86d3b336ec0f18a"
+  },
+  "profile": {
+    "id": "family-cooked-mixed-grain-rice-v1",
+    "version": "1",
+    "recipe_id": "catalog-cooked-mixed-grain-rice",
+    "recipe_blob_sha": "2c89c7c82ca326633af0ff99a86d3b336ec0f18a",
+    "recipe_basis": "source_recipe",
+    "default_for_artwork": true,
+    "method": "usda_recipe_estimate",
+    "ingredients": [
+      {
+        "key": "168932",
+        "name": "熟白米饭",
+        "food": {
+          "fdc_id": 168932,
+          "description": "Rice, white, short-grain, cooked, unenriched",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2cdddef83f4c9042ac6245d63990ccb98bad2dc24f3bc66e441656588f1a0148"
+        },
+        "source_state": "cooked",
+        "quantity": {
+          "value": 120,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        }
+      },
+      {
+        "key": "169704",
+        "name": "熟长粒糙米饭",
+        "food": {
+          "fdc_id": 169704,
+          "description": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "025234202ba7a41c117276da8b75268ce4d54a96d8c3d27726923d2aa242f16a"
+        },
+        "source_state": "cooked",
+        "quantity": {
+          "value": 90,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        }
+      },
+      {
+        "key": "168871",
+        "name": "熟小米饭",
+        "food": {
+          "fdc_id": 168871,
+          "description": "Millet, cooked",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2dfb5c2a5e7b8ff535a3bf274b5b83c34ec3282176569fb899c28fd32c5e4617"
+        },
+        "source_state": "cooked",
+        "quantity": {
+          "value": 30,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        }
+      }
+    ],
+    "final_weight": {
+      "grams": 240,
+      "method": "cold_mix_mass_balance",
+      "is_measured": false,
+      "evidence": "配方写明的熟食及可食配料克数之和，仅称量组装，非成品实测。"
+    },
+    "process": {
+      "method": "assemble_after_cooking",
+      "retention_correction": "not_applied",
+      "no_heating_after_weighing": true,
+      "all_edible_material_retained": true
+    },
+    "scope": "家庭配方，熟白米饭120克、熟长粒糙米饭90克、熟小米饭30克。合计可食重量240克。",
+    "match": {
+      "food_identity": "熟杂粮饭家庭做法",
+      "state": "cooked",
+      "cooking_method": "assemble_after_cooking",
+      "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+      "oil_added": false,
+      "sugar_added": false,
+      "sauce_added": false,
+      "brand": null,
+      "excludes": [
+        "未食用的油、汤底和不可食部分",
+        "改配、加料及未注明份量"
+      ]
+    },
+    "assumptions": [
+      "称量各项熟食及食用配料后组装，按注明克数计算。"
+    ],
+    "uncertainty": [
+      "品种、部位、加工和含水量会改变实际成分。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-11",
+      "checks": {
+        "food_identity": "熟杂粮饭",
+        "state_and_cooking": "assemble_after_cooking",
+        "edible_part": "已核对生熟及可食克数",
+        "additions": "称量各项熟食及食用配料后组装，按注明克数计算。",
+        "brand": "通用来源，具体品牌另行核对",
+        "recipe_version": "2c89c7c82ca326633af0ff99a86d3b336ec0f18a"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cooked-mixed-grain-rice.md",
+          "note": "对应项目食品范围或家庭配方。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169704/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/168871/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 130,
+        "protein_g": 2.36,
+        "carbohydrate_g": 28.7,
+        "fat_g": 0.19
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 130
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 2.36
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 28.7
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.19
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 168932,
+        "description": "Rice, white, short-grain, cooked, unenriched",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-27T14:53:54.123Z",
+        "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 2cdddef83f4c9042",
+        "raw_sha256": "2cdddef83f4c9042ac6245d63990ccb98bad2dc24f3bc66e441656588f1a0148",
+        "transport": "api_search_snapshot",
+        "query_sha256": "99ddda4919b5c7b96835c629d67d17e0169643730843c6bcd7bae4eebc84db80"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 123,
+        "protein_g": 2.74,
+        "carbohydrate_g": 25.58,
+        "fat_g": 0.97
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 123
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 2.74
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 25.58
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.97
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169704,
+        "description": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",
+        "data_type": "SR Legacy",
+        "publication_date": "4/1/2019",
+        "retrieved_at": "2026-11-11T03:16:34.735Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169704/nutrients",
+        "version": "SR Legacy / 4/1/2019 / 025234202ba7a41c",
+        "raw_sha256": "025234202ba7a41c117276da8b75268ce4d54a96d8c3d27726923d2aa242f16a",
+        "transport": "api"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 119,
+        "protein_g": 3.51,
+        "carbohydrate_g": 23.67,
+        "fat_g": 1
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 119
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 3.51
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 23.67
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 1
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 168871,
+        "description": "Millet, cooked",
+        "data_type": "SR Legacy",
+        "publication_date": "4/1/2019",
+        "retrieved_at": "2026-11-11T03:16:36.491Z",
+        "url": "https://fdc.nal.usda.gov/food-details/168871/nutrients",
+        "version": "SR Legacy / 4/1/2019 / 2dfb5c2a5e7b8ff5",
+        "raw_sha256": "2dfb5c2a5e7b8ff535a3bf274b5b83c34ec3282176569fb899c28fd32c5e4617",
+        "transport": "api"
+      }
+    }
+  ],
+  "calculation": {
+    "ingredients": [
+      {
+        "key": "168932",
+        "name": "熟白米饭",
+        "food": {
+          "fdc_id": 168932,
+          "description": "Rice, white, short-grain, cooked, unenriched",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2cdddef83f4c9042ac6245d63990ccb98bad2dc24f3bc66e441656588f1a0148"
+        },
+        "source_state": "cooked",
+        "quantity": {
+          "value": 120,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        },
+        "per_100g": {
+          "energy_kcal": 130,
+          "protein_g": 2.36,
+          "carbohydrate_g": 28.7,
+          "fat_g": 0.19
+        },
+        "edible_g": 120
+      },
+      {
+        "key": "169704",
+        "name": "熟长粒糙米饭",
+        "food": {
+          "fdc_id": 169704,
+          "description": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "025234202ba7a41c117276da8b75268ce4d54a96d8c3d27726923d2aa242f16a"
+        },
+        "source_state": "cooked",
+        "quantity": {
+          "value": 90,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        },
+        "per_100g": {
+          "energy_kcal": 123,
+          "protein_g": 2.74,
+          "carbohydrate_g": 25.58,
+          "fat_g": 0.97
+        },
+        "edible_g": 90
+      },
+      {
+        "key": "168871",
+        "name": "熟小米饭",
+        "food": {
+          "fdc_id": 168871,
+          "description": "Millet, cooked",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2dfb5c2a5e7b8ff535a3bf274b5b83c34ec3282176569fb899c28fd32c5e4617"
+        },
+        "source_state": "cooked",
+        "quantity": {
+          "value": 30,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        },
+        "per_100g": {
+          "energy_kcal": 119,
+          "protein_g": 3.51,
+          "carbohydrate_g": 23.67,
+          "fat_g": 1
+        },
+        "edible_g": 30
+      }
+    ],
+    "total": {
+      "energy_kcal": 302.4,
+      "protein_g": 6.351,
+      "carbohydrate_g": 64.563,
+      "fat_g": 1.401
+    },
+    "final_edible_g": 240,
+    "per_100g": {
+      "energy_kcal": 126,
+      "protein_g": 2.64625,
+      "carbohydrate_g": 26.90125,
+      "fat_g": 0.58375
+    }
+  },
+  "quality_checks": {
+    "energy_from_macros_kcal": 123.44375,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

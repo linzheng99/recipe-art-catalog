@@ -583,6 +583,139 @@
       "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/soy-braised-beef-shank.md",
       "origin": "project",
       "version": "1"
+    },
+    {
+      "id": "catalog-poached-chicken-breast",
+      "name": "清水煮鸡胸肉",
+      "category": "meat_dish",
+      "path": "sources/recipes/poached-chicken-breast.md",
+      "blob_sha": "83bd6ffcc15267dd1e11800ae34e1a94dccbae7a",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/poached-chicken-breast.md",
+      "origin": "project",
+      "version": "1"
+    },
+    {
+      "id": "catalog-pan-seared-chicken-breast",
+      "name": "少油煎鸡胸肉",
+      "category": "meat_dish",
+      "path": "sources/recipes/pan-seared-chicken-breast.md",
+      "blob_sha": "7e10d81b44b66252f7539d820fe2eb22a9aadf12",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/pan-seared-chicken-breast.md",
+      "origin": "project",
+      "version": "1"
+    },
+    {
+      "id": "catalog-plain-steamed-cod",
+      "name": "清蒸鳕鱼",
+      "category": "aquatic",
+      "path": "sources/recipes/plain-steamed-cod.md",
+      "blob_sha": "62d7904f0515aa3f31dc362acb80366001282e46",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-steamed-cod.md",
+      "origin": "project",
+      "version": "1"
+    },
+    {
+      "id": "catalog-plain-firm-tofu",
+      "name": "原味北豆腐",
+      "category": "vegetable_dish",
+      "path": "sources/recipes/plain-firm-tofu.md",
+      "blob_sha": "659a663402faab5fe83f0acce9d100335e598142",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-firm-tofu.md",
+      "origin": "project",
+      "version": "1",
+      "entry_type": "generic_food"
+    },
+    {
+      "id": "catalog-plain-boiled-edamame",
+      "name": "清水煮毛豆",
+      "category": "vegetable_dish",
+      "path": "sources/recipes/plain-boiled-edamame.md",
+      "blob_sha": "c6a1b6ed6e2183281025b31099787d7231c0c2ff",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-boiled-edamame.md",
+      "origin": "project",
+      "version": "1"
+    },
+    {
+      "id": "catalog-cooked-brown-rice",
+      "name": "熟糙米饭",
+      "category": "staple",
+      "path": "sources/recipes/cooked-brown-rice.md",
+      "blob_sha": "ec88b351f35b6eb1d0a181cd9d92cdaa29f80832",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cooked-brown-rice.md",
+      "origin": "project",
+      "version": "1"
+    },
+    {
+      "id": "catalog-cooked-mixed-grain-rice",
+      "name": "熟杂粮饭",
+      "category": "staple",
+      "path": "sources/recipes/cooked-mixed-grain-rice.md",
+      "blob_sha": "2c89c7c82ca326633af0ff99a86d3b336ec0f18a",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cooked-mixed-grain-rice.md",
+      "origin": "project",
+      "version": "1"
+    },
+    {
+      "id": "catalog-plain-unsweetened-greek-yogurt",
+      "name": "原味无糖希腊酸奶",
+      "category": "breakfast",
+      "path": "sources/recipes/plain-unsweetened-greek-yogurt.md",
+      "blob_sha": "2435079a5bdb83666b252172992c7b5740d126e7",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-unsweetened-greek-yogurt.md",
+      "origin": "project",
+      "version": "1",
+      "entry_type": "generic_food"
+    },
+    {
+      "id": "catalog-unsweetened-soy-milk",
+      "name": "无糖豆浆",
+      "category": "drink",
+      "path": "sources/recipes/unsweetened-soy-milk.md",
+      "blob_sha": "7089bd5225c2246f83001d961735fc1c1c3dccb5",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/unsweetened-soy-milk.md",
+      "origin": "project",
+      "version": "1",
+      "entry_type": "generic_food"
+    },
+    {
+      "id": "catalog-chicken-broccoli-brown-rice-bowl",
+      "name": "鸡胸西兰花糙米饭",
+      "category": "staple",
+      "path": "sources/recipes/chicken-broccoli-brown-rice-bowl.md",
+      "blob_sha": "d6e4c268f36b4daca1cebf80d61edae8bbbc606d",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/chicken-broccoli-brown-rice-bowl.md",
+      "origin": "project",
+      "version": "1"
+    },
+    {
+      "id": "catalog-shrimp-steamed-egg-sweet-potato-meal",
+      "name": "虾仁蒸蛋配红薯",
+      "category": "staple",
+      "path": "sources/recipes/shrimp-steamed-egg-sweet-potato-meal.md",
+      "blob_sha": "c0633bd8b8bf147c716a9613eac37e7e7f0d068e",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shrimp-steamed-egg-sweet-potato-meal.md",
+      "origin": "project",
+      "version": "1"
+    },
+    {
+      "id": "catalog-braised-beef-mixed-grain-rice-bowl",
+      "name": "卤牛肉杂粮饭",
+      "category": "staple",
+      "path": "sources/recipes/braised-beef-mixed-grain-rice-bowl.md",
+      "blob_sha": "1564bb7797dc385d0d543e97555025c17bf6aa4f",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/braised-beef-mixed-grain-rice-bowl.md",
+      "origin": "project",
+      "version": "1"
+    },
+    {
+      "id": "catalog-tomato-tofu-mushroom-rice-bowl",
+      "name": "番茄豆腐菌菇饭",
+      "category": "staple",
+      "path": "sources/recipes/tomato-tofu-mushroom-rice-bowl.md",
+      "blob_sha": "bf6275b8c3ea6e29a4b8e1f5a78aa52538fcd4af",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/tomato-tofu-mushroom-rice-bowl.md",
+      "origin": "project",
+      "version": "1"
     }
   ]
 }

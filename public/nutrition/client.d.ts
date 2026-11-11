@@ -76,6 +76,7 @@ export interface NutritionProfile {
   review_status: "approved" | "pending";
   basis: "per_100g";
   serving_g?: number;
+  per_serving?: { label: string; grams: number; nutrients: NutrientValues };
   method: "usda_direct" | "usda_recipe_estimate" | "recipe_estimate";
   recipe_basis?: "source_recipe" | "standardized_assumptions";
   reference_kind?: "single_food_composition";

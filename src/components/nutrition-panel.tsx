@@ -40,7 +40,11 @@ function ReferenceValues({
           ? "营养参考（限定做法）"
           : "营养参考";
   const sourceURL = safeExternalURL(nutrition.source?.url);
-  const portion = nutritionForGrams(nutrition.per_100g, grams);
+  const standardServing = nutrition.per_serving;
+  const isStandardServing = standardServing?.grams === grams;
+  const portion = isStandardServing
+    ? standardServing.nutrients
+    : nutritionForGrams(nutrition.per_100g, grams);
   const detailPath = nutrition.details?.path;
   const detailURL =
     detailPath &&
@@ -76,14 +80,16 @@ function ReferenceValues({
           );
         })}
       </dl>
-      {grams !== 100 && portion && (
+      {(grams !== 100 || isStandardServing) && portion && (
         <div
           className="nutrition-portion"
           aria-live="polite"
           aria-label={`${grams}g营养参考`}
         >
           <p>
-            {grams}g 营养参考{estimated ? "（估算）" : ""}
+            {isStandardServing
+              ? `一人份营养估算 · ${grams}g`
+              : `${grams}g 营养参考${estimated ? "（估算）" : ""}`}
           </p>
           <dl>
             {fields.map(([key, label, unit]) => (
@@ -162,7 +168,8 @@ function ReferenceValues({
 
 export function NutritionPanel({ item }: { item: Artwork }) {
   const inputId = useId();
-  const [amount, setAmount] = useState("100");
+  const servingGrams = item.nutrition.per_serving?.grams;
+  const [amount, setAmount] = useState(() => String(servingGrams ?? 100));
   const grams = amount.trim() ? Number(amount) : NaN;
   const defaultAvailable = hasReference(item.nutrition);
   const defaultProfile = item.nutrition_profiles?.find(
@@ -223,6 +230,17 @@ export function NutritionPanel({ item }: { item: Artwork }) {
                 {value}g
               </Button>
             ))}
+            {servingGrams && (
+              <Button
+                type="button"
+                size="sm"
+                variant={grams === servingGrams ? "secondary" : "ghost"}
+                aria-pressed={grams === servingGrams}
+                onClick={() => setAmount(String(servingGrams))}
+              >
+                一人份 · {servingGrams}g
+              </Button>
+            )}
           </div>
           <p
             id={`${inputId}-help`}

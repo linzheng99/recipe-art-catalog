@@ -3946,6 +3946,159 @@
         "catalog-soy-braised-beef-shank"
       ],
       "source_file": "sources/artwork/originals/soy-braised-beef-shank.png"
+    },
+    {
+      "key": "poached-chicken-breast",
+      "name": "清水煮鸡胸肉",
+      "aliases": [
+        "水煮鸡胸",
+        "熟鸡胸肉"
+      ],
+      "recipe_ids": [
+        "catalog-poached-chicken-breast"
+      ],
+      "source_file": "sources/artwork/originals/poached-chicken-breast.png"
+    },
+    {
+      "key": "pan-seared-chicken-breast",
+      "name": "少油煎鸡胸肉",
+      "aliases": [
+        "香煎鸡胸",
+        "煎鸡胸肉"
+      ],
+      "recipe_ids": [
+        "catalog-pan-seared-chicken-breast"
+      ],
+      "source_file": "sources/artwork/originals/pan-seared-chicken-breast.png"
+    },
+    {
+      "key": "plain-steamed-cod",
+      "name": "清蒸鳕鱼",
+      "aliases": [
+        "蒸鳕鱼",
+        "清蒸真鳕"
+      ],
+      "recipe_ids": [
+        "catalog-plain-steamed-cod"
+      ],
+      "source_file": "sources/artwork/originals/plain-steamed-cod.png"
+    },
+    {
+      "key": "plain-firm-tofu",
+      "name": "原味北豆腐",
+      "aliases": [
+        "北豆腐",
+        "老豆腐",
+        "硬豆腐"
+      ],
+      "recipe_ids": [
+        "catalog-plain-firm-tofu"
+      ],
+      "source_file": "sources/artwork/originals/plain-firm-tofu.png"
+    },
+    {
+      "key": "plain-boiled-edamame",
+      "name": "清水煮毛豆",
+      "aliases": [
+        "水煮毛豆",
+        "毛豆仁"
+      ],
+      "recipe_ids": [
+        "catalog-plain-boiled-edamame"
+      ],
+      "source_file": "sources/artwork/originals/plain-boiled-edamame.png"
+    },
+    {
+      "key": "cooked-brown-rice",
+      "name": "熟糙米饭",
+      "aliases": [
+        "糙米饭",
+        "糙米"
+      ],
+      "recipe_ids": [
+        "catalog-cooked-brown-rice"
+      ],
+      "source_file": "sources/artwork/originals/cooked-brown-rice.png"
+    },
+    {
+      "key": "cooked-mixed-grain-rice",
+      "name": "熟杂粮饭",
+      "aliases": [
+        "杂粮饭",
+        "糙米小米饭"
+      ],
+      "recipe_ids": [
+        "catalog-cooked-mixed-grain-rice"
+      ],
+      "source_file": "sources/artwork/originals/cooked-mixed-grain-rice.png"
+    },
+    {
+      "key": "plain-unsweetened-greek-yogurt",
+      "name": "原味无糖希腊酸奶",
+      "aliases": [
+        "无糖希腊酸奶",
+        "希腊酸奶"
+      ],
+      "recipe_ids": [
+        "catalog-plain-unsweetened-greek-yogurt"
+      ],
+      "source_file": "sources/artwork/originals/plain-unsweetened-greek-yogurt.png"
+    },
+    {
+      "key": "unsweetened-soy-milk",
+      "name": "无糖豆浆",
+      "aliases": [
+        "无糖豆乳",
+        "原味无糖豆浆"
+      ],
+      "recipe_ids": [
+        "catalog-unsweetened-soy-milk"
+      ],
+      "source_file": "sources/artwork/originals/unsweetened-soy-milk.png"
+    },
+    {
+      "key": "chicken-broccoli-brown-rice-bowl",
+      "name": "鸡胸西兰花糙米饭",
+      "aliases": [
+        "鸡胸糙米便当"
+      ],
+      "recipe_ids": [
+        "catalog-chicken-broccoli-brown-rice-bowl"
+      ],
+      "source_file": "sources/artwork/originals/chicken-broccoli-brown-rice-bowl.png"
+    },
+    {
+      "key": "shrimp-steamed-egg-sweet-potato-meal",
+      "name": "虾仁蒸蛋配红薯",
+      "aliases": [
+        "虾仁蒸蛋红薯"
+      ],
+      "recipe_ids": [
+        "catalog-shrimp-steamed-egg-sweet-potato-meal"
+      ],
+      "source_file": "sources/artwork/originals/shrimp-steamed-egg-sweet-potato-meal.png"
+    },
+    {
+      "key": "braised-beef-mixed-grain-rice-bowl",
+      "name": "卤牛肉杂粮饭",
+      "aliases": [
+        "卤牛肉杂粮便当"
+      ],
+      "recipe_ids": [
+        "catalog-braised-beef-mixed-grain-rice-bowl"
+      ],
+      "source_file": "sources/artwork/originals/braised-beef-mixed-grain-rice-bowl.png"
+    },
+    {
+      "key": "tomato-tofu-mushroom-rice-bowl",
+      "name": "番茄豆腐菌菇饭",
+      "aliases": [
+        "番茄豆腐饭"
+      ],
+      "recipe_ids": [
+        "catalog-tomato-tofu-mushroom-rice-bowl"
+      ],
+      "source_file": "sources/artwork/originals/tomato-tofu-mushroom-rice-bowl.png"
     }
   ],
   "batches": [
@@ -3958,6 +4111,7 @@
     "project-korean-malatang-20261110",
     "project-basic-vegetables-20261111",
     "project-simple-vegetable-dishes-20261111",
-    "project-everyday-foods-20261111"
+    "project-everyday-foods-20261111",
+    "project-single-serving-meals-20261111"
   ]
 }

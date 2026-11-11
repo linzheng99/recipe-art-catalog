@@ -1,4 +1,7 @@
-import type { FoodReference } from "./nutrition-client.mjs";
+import type {
+  FoodReference,
+  NutritionProfile as PublishedNutritionProfile,
+} from "./nutrition-client.mjs";
 import { parseFoodReferences } from "./food-reference";
 
 export const categories: Record<string, string> = {
@@ -59,6 +62,7 @@ export interface NutritionReference {
     carbohydrate_g: number | null;
     fat_g: number | null;
   };
+  per_serving?: PublishedNutritionProfile["per_serving"];
   source: { url: string; version: string } | null;
 }
 
@@ -283,6 +287,20 @@ export function parseNutrition(nutrition: unknown): NutritionReference {
     (nutrition.scope !== null && typeof nutrition.scope !== "string")
   )
     throw new Error("Invalid nutrition");
+  const serving = nutrition.per_serving;
+  if (
+    serving !== undefined &&
+    (!record(serving) ||
+      typeof serving.label !== "string" ||
+      typeof serving.grams !== "number" ||
+      !Number.isFinite(serving.grams) ||
+      serving.grams <= 0 ||
+      nutrition.serving_g !== serving.grams ||
+      nutrition.status !== "reference" ||
+      !record(serving.nutrients))
+  )
+    throw new Error("Invalid nutrition serving");
+  const servingValues = record(serving) ? serving.nutrients : undefined;
   for (const field of ["energy_kcal", "protein_g", "carbohydrate_g", "fat_g"]) {
     const number = nutrition.per_100g[field];
     if (
@@ -298,6 +316,15 @@ export function parseNutrition(nutrition: unknown): NutritionReference {
         typeof nutrition.source.version !== "string")
     )
       throw new Error("Invalid nutrition reference");
+    if (record(servingValues)) {
+      const total = servingValues[field];
+      if (
+        number === null
+          ? total !== null
+          : typeof total !== "number" || !Number.isFinite(total) || total < 0
+      )
+        throw new Error("Invalid serving nutrient");
+    }
   }
   if (
     nutrition.source !== null &&
