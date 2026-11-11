@@ -1,0 +1,417 @@
+{
+  "schema_version": 1,
+  "batch_id": "project-everyday-foods-20261111",
+  "tool": "image_gen",
+  "style_reference": "Recipe Art Catalog：深蓝轮廓、圆润 Q 版食材、浅蓝边白色餐具、真实透明背景。",
+  "artworks": [
+    {
+      "key": "raw-apple",
+      "name": "苹果",
+      "aliases": [],
+      "category": "staple",
+      "recipe_id": "catalog-raw-apple",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: one fresh red apple with green leaf and two pale apple wedges, thin red edible skin visible. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/raw-apple.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "2694ecd9d3f1e3167ba6fa4d548533c406b42d18c6803edda7408b9b2f7930ee"
+      },
+      "review": "sources/artwork/reviews/8c4d62b45955.json"
+    },
+    {
+      "key": "raw-banana",
+      "name": "香蕉",
+      "aliases": [],
+      "category": "staple",
+      "recipe_id": "catalog-raw-banana",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: one ripe yellow banana and several slices of its peeled creamy fruit. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/raw-banana.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "2659487ca5567863c1bb725b6aa254acdbd7d8fb5ace43517655c8271cf81534"
+      },
+      "review": "sources/artwork/reviews/8c4d62b45955.json"
+    },
+    {
+      "key": "raw-orange",
+      "name": "橙子",
+      "aliases": [
+        "甜橙"
+      ],
+      "category": "staple",
+      "recipe_id": "catalog-raw-orange",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: one bright sweet orange whole and one clean orange half, juicy segments visible. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/raw-orange.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "e47aae0e6f3a97dcd252cd15c2f8c3a2fd848ffd5be62102444f887939485023"
+      },
+      "review": "sources/artwork/reviews/8c4d62b45955.json"
+    },
+    {
+      "key": "raw-pear",
+      "name": "梨",
+      "aliases": [],
+      "category": "staple",
+      "recipe_id": "catalog-raw-pear",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: one ripe yellow-green fresh pear with one pale wedge, clear pear-shaped silhouette. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/raw-pear.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "46eb983eb6c69852c7df89136b0d4fcad71a3138a53b13e23106fb79f1b5ce34"
+      },
+      "review": "sources/artwork/reviews/8c4d62b45955.json"
+    },
+    {
+      "key": "raw-grapes",
+      "name": "葡萄",
+      "aliases": [],
+      "category": "staple",
+      "recipe_id": "catalog-raw-grapes",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: one small cluster of plump purple-red grapes attached to a short stem, no raisins. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/raw-grapes.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "7b875c93e9aec6927528d32b27e4d9235ba776cc84560a9ae750de4ee04a3fbf"
+      },
+      "review": "sources/artwork/reviews/8c4d62b45955.json"
+    },
+    {
+      "key": "raw-strawberry",
+      "name": "草莓",
+      "aliases": [],
+      "category": "staple",
+      "recipe_id": "catalog-raw-strawberry",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: four plump red fresh strawberries with green crowns, one halved. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/raw-strawberry.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "8d15c593aa2b24ee7c8840a8f54471845ba57239cbd6d2b24e2d594c9c612001"
+      },
+      "review": "sources/artwork/reviews/8c4d62b45955.json"
+    },
+    {
+      "key": "plain-mantou",
+      "name": "馒头",
+      "aliases": [
+        "白馒头"
+      ],
+      "category": "staple",
+      "recipe_id": "catalog-plain-mantou",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: two plain steamed white wheat mantou buns, simple round domes without pleats or filling, one split to show the airy crumb. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/plain-mantou.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "53c52ef6554d3c881a108e3f3ddd44e9fd69ceeafc46158144a4979cdfd38e96"
+      },
+      "review": "sources/artwork/reviews/8c4d62b45955.json"
+    },
+    {
+      "key": "steamed-sweet-potato",
+      "name": "蒸红薯",
+      "aliases": [
+        "蒸地瓜"
+      ],
+      "category": "staple",
+      "recipe_id": "catalog-steamed-sweet-potato",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: steamed orange-flesh sweet potato, a clean broken open piece with soft bright orange interior and a thin reddish skin, with a couple of pieces. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/steamed-sweet-potato.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "deaa103352485cf168602e8610660907be28c2466f5aa05d9f770f3ebe8601ee"
+      },
+      "review": "sources/artwork/reviews/8c4d62b45955.json"
+    },
+    {
+      "key": "steamed-purple-sweet-potato",
+      "name": "蒸紫薯",
+      "aliases": [],
+      "category": "staple",
+      "recipe_id": "catalog-steamed-purple-sweet-potato",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: steamed purple-flesh sweet potato, cut pieces exposing moist vibrant violet centers and dark-purple skin. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/steamed-purple-sweet-potato.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "b526f51e6265307cc9d148b400f4def5ff82470734b13ff24d5c573ab47c15bc"
+      },
+      "review": "sources/artwork/reviews/8c4d62b45955.json"
+    },
+    {
+      "key": "raw-chicken-breast",
+      "name": "鸡胸肉",
+      "aliases": [
+        "生鸡胸肉"
+      ],
+      "category": "meat_dish",
+      "recipe_id": "catalog-raw-chicken-breast",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: one clean raw boneless skinless chicken breast fillet with a smooth pale pink surface and tapered teardrop shape. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/raw-chicken-breast.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "8bdeef5240b639eb28cdfa498dc59055697f04f2c117906000b971e20499dbb0"
+      },
+      "review": "sources/artwork/reviews/8c4d62b45955.json"
+    },
+    {
+      "key": "raw-lean-pork",
+      "name": "瘦猪肉",
+      "aliases": [
+        "生瘦猪肉"
+      ],
+      "category": "meat_dish",
+      "recipe_id": "catalog-raw-lean-pork",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: one lean raw pink pork tenderloin piece and three small round cuts, no fat cap, ribs or bone. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/raw-lean-pork.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "352e1ed8511a3679c08592fa500ec82cdebd5d30a55f334d9a9a535d99d5af4a"
+      },
+      "review": "sources/artwork/reviews/8c4d62b45955.json"
+    },
+    {
+      "key": "pan-fried-small-yellow-croaker",
+      "name": "煎小黄鱼",
+      "aliases": [
+        "香煎小黄鱼"
+      ],
+      "category": "aquatic",
+      "recipe_id": "catalog-pan-fried-small-yellow-croaker",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: two small whole golden pan-fried yellow croaker with recognizable tapered bodies, distinct tails, crisp golden skin, lightly browned diagonal cuts. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/pan-fried-small-yellow-croaker.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "d9922f4813bf9da872c7037891a325dcda306c853de02454aef789f7335d910b"
+      },
+      "review": "sources/artwork/reviews/8c4d62b45955.json"
+    },
+    {
+      "key": "steamed-small-yellow-croaker",
+      "name": "清蒸小黄鱼",
+      "aliases": [
+        "蒸小黄鱼"
+      ],
+      "category": "aquatic",
+      "recipe_id": "catalog-steamed-small-yellow-croaker",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: two small whole steamed yellow croaker, delicate light silver-gold moist skin, visible heads and tails, a few scallion slivers. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/steamed-small-yellow-croaker.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "dfa2a0bba253cb7f89142b039c75e37c16607884a4de0f976e6aa0e62ec155a5"
+      },
+      "review": "sources/artwork/reviews/8c4d62b45955.json"
+    },
+    {
+      "key": "braised-hairtail",
+      "name": "红烧带鱼",
+      "aliases": [],
+      "category": "aquatic",
+      "recipe_id": "catalog-braised-hairtail",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: three rectangular cross-cut braised hairtail ribbonfish pieces with a bit of silver skin, dark red-brown braising glaze and a few scallion rings. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/braised-hairtail.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "697454e0599648980b43b85e66cac777a0aba29a2816c095912764abb0633bdc"
+      },
+      "review": "sources/artwork/reviews/8c4d62b45955.json"
+    },
+    {
+      "key": "shrimp-scrambled-eggs",
+      "name": "虾仁炒蛋",
+      "aliases": [],
+      "category": "meat_dish",
+      "recipe_id": "catalog-shrimp-scrambled-eggs",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: a generous serving of fluffy yellow Chinese scrambled eggs with a few distinct curled pink shelled shrimp, lightly glossy. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/shrimp-scrambled-eggs.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "b5d1f187311a6a58be7b96ae4b1f098348d335b2351fd3f0cf1f892c0ad1bbf6"
+      },
+      "review": "sources/artwork/reviews/8c4d62b45955.json"
+    },
+    {
+      "key": "white-cut-chicken",
+      "name": "白切鸡",
+      "aliases": [
+        "白斩鸡"
+      ],
+      "category": "meat_dish",
+      "recipe_id": "catalog-white-cut-chicken",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: several neatly sliced pieces of Chinese poached white-cut chicken, pale yellow skin, white tender meat, arranged like one small portion. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/white-cut-chicken.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "2d6ae2643a07d9797eb9a970ef518b59f0612b0349d6af07d06ca42bc5eb54d4"
+      },
+      "review": "sources/artwork/reviews/8c4d62b45955.json"
+    },
+    {
+      "key": "soy-braised-beef-shank",
+      "name": "卤牛肉",
+      "aliases": [
+        "五香卤牛肉"
+      ],
+      "category": "meat_dish",
+      "recipe_id": "catalog-soy-braised-beef-shank",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: a fanned pile of thin sliced Chinese soy-spice braised beef shank, warm brown edge, identifiable connective-tissue marbling, clean and moist. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/soy-braised-beef-shank.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "画面分量和呈盘内容不用于营养换算"
+        ],
+        "original_sha256": "ec14c892223270decb2289a654e6954cf80145836b5dfe8c2c81d7ed2bad2fa2"
+      },
+      "review": "sources/artwork/reviews/8c4d62b45955.json"
+    }
+  ]
+}

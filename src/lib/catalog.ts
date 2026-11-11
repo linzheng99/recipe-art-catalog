@@ -5,6 +5,7 @@ export const categories: Record<string, string> = {
   meat_dish: "家常荤菜",
   vegetable_dish: "清爽素菜",
   aquatic: "水产海鲜",
+  fruit: "水果",
   breakfast: "早餐",
   staple: "主食",
   dessert: "甜点",
@@ -47,6 +48,7 @@ export interface NutritionReference {
   estimation_level?: "food_group_proxy";
   status: "unknown" | "reference";
   method?: "usda_direct" | "usda_recipe_estimate" | "recipe_estimate";
+  reference_kind?: "single_food_composition";
   review_status?: "approved" | "pending";
   profile_id?: string;
   basis: "per_100g" | null;

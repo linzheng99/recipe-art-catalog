@@ -102,3 +102,24 @@ test("韩式麻辣烫可用韩文查找，门店抽样与通用营养分开展�
   await dialog.getByRole("link", { name: /下载 256 px/ }).click();
   expect((await download).suggestedFilename()).toBe("korean-malatang.256.webp");
 });
+
+test("水果可独立筛选，苹果显示单项食品成分表参考", async ({ page }) => {
+  await page.goto("./#catalog");
+  await page
+    .getByRole("group", { name: "菜品分类" })
+    .getByRole("button", { name: "水果", exact: true })
+    .click();
+  await expect(
+    page.getByRole("button", { name: /^查看.+插画详情$/ }),
+  ).toHaveCount(6);
+  await page
+    .getByRole("button", { name: "查看苹果插画详情", exact: true })
+    .click();
+
+  const dialog = page.getByRole("dialog");
+  await expect(
+    dialog.getByRole("region", { name: "营养参考", exact: true }),
+  ).toBeVisible();
+  await expect(dialog.getByText(/生带皮苹果果肉，去芯/).first()).toBeVisible();
+  await expect(dialog.getByText("家庭配方估算，非实测")).toHaveCount(0);
+});

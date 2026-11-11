@@ -1,15 +1,15 @@
 # 营养参考覆盖报告
 
-规则版本：nutrition-1.6.0。共379篇，已建立状态或候选任务379篇，其中378篇有可用营养方案。候选不等于审核通过；可用方案仍须核对适用范围。
+规则版本：nutrition-1.6.0。共427篇，已建立状态或候选任务427篇，其中424篇有可用营养方案。候选不等于审核通过；可用方案仍须核对适用范围。
 
-- 可用直接参考：12篇
-- 可用配方估算：366篇
+- 可用直接参考：36篇
+- 可用配方估算：388篇
 - 候选待核验：0篇
-- 缺少依据：1篇
+- 缺少依据：3篇
 - 无合理匹配：0篇
 - 请求待重试：0篇
 - 尚未评估：0篇
-- 其中同类食物代理粗估：21篇（已计入配方估算，非新增菜谱或原食材精确匹配）
+- 其中同类食物代理粗估：23篇（已计入配方估算，非新增菜谱或原食材精确匹配）
 
 | 批次 | 菜谱数 | 有可用方案 | 待核验或补充 |
 | --- | --- | --- | --- |
@@ -414,8 +414,56 @@ no_match只表示本轮核验候选无合理对应，不代表整个USDA数据�
 | 酥脆鸡肉汉堡 (catalog-crispy-chicken-burger) | 可用直接参考 | 已核对 USDA FDC 170318 的成品、配料、生熟和通用范围，品牌匹配独立处理。 | 按独立营养匹配条件使用 |
 | 鸡块 (catalog-chicken-nuggets) | 可用直接参考 | 已核对 USDA FDC 170718 的成品、配料、生熟和通用范围，品牌匹配独立处理。 | 按独立营养匹配条件使用 |
 | 韩式麻辣烫 (catalog-korean-malatang) | 缺少依据 | 韩国消费者院的结果是不同份量、含汤的连锁外卖整份统计。本条目为可自选配料的通用食品，尚无匹配的固定配方与成品营养来源。 | 取得一份明确配方的可食配料、汤汁和附着油脂重量，再独立核算每100克营养。 |
+| 小白菜 (catalog-raw-bok-choy) | 可用直接参考 | 已核对USDA FoodData Central中对应的生可食部分成分。 | 按独立营养匹配条件使用 |
+| 上海青 (catalog-raw-shanghai-bok-choy) | 缺少依据 | 通用小白菜来源未细分上海青栽培类型，缺少可核验的对应品种成分数据。 | 核对可区分品种的成分表及生重可食口径。 |
+| 菠菜 (catalog-raw-spinach) | 可用直接参考 | 已核对USDA FoodData Central中对应的生可食部分成分。 | 按独立营养匹配条件使用 |
+| 生菜 (catalog-raw-leaf-lettuce) | 可用直接参考 | 已核对USDA FoodData Central中对应的生可食部分成分。 | 按独立营养匹配条件使用 |
+| 油麦菜 (catalog-raw-chinese-lettuce) | 缺少依据 | 现有长叶莴苣是相近参考，缺少能单独确认油麦菜品种的可用成分表。 | 核对可区分品种的成分表及生重可食口径。 |
+| 西兰花 (catalog-raw-broccoli) | 可用直接参考 | 已核对USDA FoodData Central中对应的生可食部分成分。 | 按独立营养匹配条件使用 |
+| 花菜 (catalog-raw-cauliflower) | 可用直接参考 | 已核对USDA FoodData Central中对应的生可食部分成分。 | 按独立营养匹配条件使用 |
+| 黄瓜 (catalog-raw-cucumber) | 可用直接参考 | 已核对USDA FoodData Central中对应的生可食部分成分。 | 按独立营养匹配条件使用 |
+| 番茄 (catalog-raw-tomato) | 可用直接参考 | 已核对USDA FoodData Central中对应的生可食部分成分。 | 按独立营养匹配条件使用 |
+| 胡萝卜 (catalog-raw-carrot) | 可用直接参考 | 已核对USDA FoodData Central中对应的生可食部分成分。 | 按独立营养匹配条件使用 |
+| 冬瓜 (catalog-raw-winter-melon) | 可用直接参考 | 已核对USDA FoodData Central中对应的生可食部分成分。 | 按独立营养匹配条件使用 |
+| 南瓜 (catalog-raw-pumpkin) | 可用直接参考 | 已核对USDA FoodData Central中对应的生可食部分成分。 | 按独立营养匹配条件使用 |
+| 莲藕 (catalog-raw-lotus-root) | 可用直接参考 | 已核对USDA FoodData Central中对应的生可食部分成分。 | 按独立营养匹配条件使用 |
+| 山药 (catalog-raw-chinese-yam) | 可用配方估算 | 已核对日本文部科学省标准食物成分表中对应的生可食部分成分。 | 按独立营养匹配条件使用 |
+| 香菇 (catalog-raw-shiitake) | 可用直接参考 | 已核对USDA FoodData Central中对应的生可食部分成分。 | 按独立营养匹配条件使用 |
+| 杏鲍菇 (catalog-raw-king-oyster-mushroom) | 可用配方估算 | 已核对日本文部科学省标准食物成分表中对应的生可食部分成分。 | 按独立营养匹配条件使用 |
+| 金针菇 (catalog-raw-enoki) | 可用直接参考 | 已核对USDA FoodData Central中对应的生可食部分成分。 | 按独立营养匹配条件使用 |
+| 绿豆芽 (catalog-raw-mung-bean-sprouts) | 可用直接参考 | 已核对USDA FoodData Central中对应的生可食部分成分。 | 按独立营养匹配条件使用 |
+| 黄豆芽 (catalog-raw-soybean-sprouts) | 可用直接参考 | 已核对USDA FoodData Central中对应的生可食部分成分。 | 按独立营养匹配条件使用 |
+| 清水煮西兰花 (catalog-plain-boiled-broccoli) | 可用直接参考 | 已核对对应食品的成分表及可食重量口径。 | 按独立营养匹配条件使用 |
+| 清炒菠菜 (catalog-stir-fried-spinach) | 可用配方估算 | 已核对配料成分，按明确家庭份成品重量估算。 | 按独立营养匹配条件使用 |
+| 清炒上海青 (catalog-stir-fried-shanghai-bok-choy) | 可用配方估算 | 用 USDA 生小白菜（pak-choi）作为同类青梗菜代理，未核对上海青栽培品种。 | 按独立营养匹配条件使用 |
+| 清炒油麦菜 (catalog-stir-fried-chinese-lettuce) | 可用配方估算 | 采用日本成分表生长叶莴苣净叶代理油麦菜，同属叶用莴苣，品种有差异。 | 按独立营养匹配条件使用 |
+| 醋溜白菜 (catalog-vinegar-napa-cabbage) | 可用配方估算 | 已核对配料成分，按明确家庭份成品重量估算。 | 按独立营养匹配条件使用 |
+| 蒜蓉茼蒿 (catalog-garlic-crown-daisy) | 可用配方估算 | 已核对配料成分，按明确家庭份成品重量估算。 | 按独立营养匹配条件使用 |
+| 清炒苦瓜 (catalog-stir-fried-bitter-melon) | 可用配方估算 | 已核对配料成分，按明确家庭份成品重量估算。 | 按独立营养匹配条件使用 |
+| 清炒丝瓜 (catalog-stir-fried-loofah) | 可用配方估算 | 已核对配料成分，按明确家庭份成品重量估算。 | 按独立营养匹配条件使用 |
+| 清炒西葫芦 (catalog-stir-fried-zucchini) | 可用配方估算 | 已核对配料成分，按明确家庭份成品重量估算。 | 按独立营养匹配条件使用 |
+| 清炒绿豆芽 (catalog-stir-fried-mung-bean-sprouts) | 可用配方估算 | 已核对配料成分，按明确家庭份成品重量估算。 | 按独立营养匹配条件使用 |
+| 清炒黄豆芽 (catalog-stir-fried-soybean-sprouts) | 可用配方估算 | 已核对配料成分，按明确家庭份成品重量估算。 | 按独立营养匹配条件使用 |
+| 清蒸山药 (catalog-steamed-chinese-yam) | 可用配方估算 | 已核对配料成分，按明确家庭份成品重量估算。 | 按独立营养匹配条件使用 |
+| 苹果 (catalog-raw-apple) | 可用配方估算 | 已核对对应食品的成分表及可食重量口径。 | 按独立营养匹配条件使用 |
+| 香蕉 (catalog-raw-banana) | 可用直接参考 | 已核对对应食品的成分表及可食重量口径。 | 按独立营养匹配条件使用 |
+| 橙子 (catalog-raw-orange) | 可用直接参考 | 已核对对应食品的成分表及可食重量口径。 | 按独立营养匹配条件使用 |
+| 梨 (catalog-raw-pear) | 可用直接参考 | 已核对对应食品的成分表及可食重量口径。 | 按独立营养匹配条件使用 |
+| 葡萄 (catalog-raw-grapes) | 可用直接参考 | 已核对对应食品的成分表及可食重量口径。 | 按独立营养匹配条件使用 |
+| 草莓 (catalog-raw-strawberry) | 可用直接参考 | 已核对对应食品的成分表及可食重量口径。 | 按独立营养匹配条件使用 |
+| 馒头 (catalog-plain-mantou) | 可用配方估算 | 已核对配料成分，按明确家庭份成品重量估算。 | 按独立营养匹配条件使用 |
+| 蒸红薯 (catalog-steamed-sweet-potato) | 可用配方估算 | 已核对对应食品的成分表及可食重量口径。 | 按独立营养匹配条件使用 |
+| 蒸紫薯 (catalog-steamed-purple-sweet-potato) | 可用配方估算 | 已核对对应食品的成分表及可食重量口径。 | 按独立营养匹配条件使用 |
+| 鸡胸肉 (catalog-raw-chicken-breast) | 可用直接参考 | 已核对对应食品的成分表及可食重量口径。 | 按独立营养匹配条件使用 |
+| 瘦猪肉 (catalog-raw-lean-pork) | 可用直接参考 | 已核对对应食品的成分表及可食重量口径。 | 按独立营养匹配条件使用 |
+| 煎小黄鱼 (catalog-pan-fried-small-yellow-croaker) | 可用配方估算 | 已核对配料成分，按明确家庭份成品重量估算。 | 按独立营养匹配条件使用 |
+| 清蒸小黄鱼 (catalog-steamed-small-yellow-croaker) | 可用配方估算 | 已核对配料成分，按明确家庭份成品重量估算。 | 按独立营养匹配条件使用 |
+| 红烧带鱼 (catalog-braised-hairtail) | 可用配方估算 | 已核对配料成分，按明确家庭份成品重量估算。 | 按独立营养匹配条件使用 |
+| 虾仁炒蛋 (catalog-shrimp-scrambled-eggs) | 可用配方估算 | 已核对配料成分，按明确家庭份成品重量估算。 | 按独立营养匹配条件使用 |
+| 白切鸡 (catalog-white-cut-chicken) | 可用直接参考 | 已核对对应食品的成分表及可食重量口径。 | 按独立营养匹配条件使用 |
+| 卤牛肉 (catalog-soy-braised-beef-shank) | 可用配方估算 | 已核对配料成分，按明确家庭份成品重量估算。 | 按独立营养匹配条件使用 |
 
-完整379篇逐篇状态见 public/nutrition/index.json；未评估条目不计作已完成。
+完整427篇逐篇状态见 public/nutrition/index.json；未评估条目不计作已完成。
 ## 通用与品牌食品（独立食品条目）
 
 另收录13个食品条目：4个通用参考、7个品牌官方每份参考、2个官方数据待补充。部分关联上方已有食品，不重复计为新增菜谱。

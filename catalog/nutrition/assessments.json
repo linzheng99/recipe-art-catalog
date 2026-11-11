@@ -11820,6 +11820,780 @@
         "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/korean-malatang.md",
         "https://www.kca.go.kr/webzine/board/view?div=kca_2609&linkId=1066&menuId=MENU00307"
       ]
+    },
+    {
+      "recipe_id": "catalog-raw-bok-choy",
+      "recipe_blob_sha": "7e5c9d0f4b778c480daf09ac11ec351ec2f08ed6",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对USDA FoodData Central中对应的生可食部分成分。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-bok-choy.md",
+        "https://fdc.nal.usda.gov/food-details/170390/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-raw-shanghai-bok-choy",
+      "recipe_blob_sha": "49138b851c8c71b2ee96bdccdf1f30c03d85537b",
+      "status": "missing_evidence",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reviewed_without_reference",
+      "candidate_fdc_ids": [],
+      "blocker_code": "cultivar_reference_missing",
+      "next_action": "核对可区分品种的成分表及生重可食口径。",
+      "reasons": [
+        "通用小白菜来源未细分上海青栽培类型，缺少可核验的对应品种成分数据。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-shanghai-bok-choy.md"
+      ]
+    },
+    {
+      "recipe_id": "catalog-raw-spinach",
+      "recipe_blob_sha": "3084ea09d9471c2f75144d07a07417907d9ce41e",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对USDA FoodData Central中对应的生可食部分成分。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-spinach.md",
+        "https://fdc.nal.usda.gov/food-details/168462/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-raw-leaf-lettuce",
+      "recipe_blob_sha": "a0bb76c99b553f84cd2d9f7fb7149f94c93df2b9",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对USDA FoodData Central中对应的生可食部分成分。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-leaf-lettuce.md",
+        "https://fdc.nal.usda.gov/food-details/169249/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-raw-chinese-lettuce",
+      "recipe_blob_sha": "d038ea67f815768213acc0289c1596664e28b83e",
+      "status": "missing_evidence",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reviewed_without_reference",
+      "candidate_fdc_ids": [],
+      "blocker_code": "cultivar_reference_missing",
+      "next_action": "核对可区分品种的成分表及生重可食口径。",
+      "reasons": [
+        "现有长叶莴苣是相近参考，缺少能单独确认油麦菜品种的可用成分表。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-chinese-lettuce.md"
+      ]
+    },
+    {
+      "recipe_id": "catalog-raw-broccoli",
+      "recipe_blob_sha": "abb549468d293cc997c5aa5cbb5e0a8453285bad",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对USDA FoodData Central中对应的生可食部分成分。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-broccoli.md",
+        "https://fdc.nal.usda.gov/food-details/170379/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-raw-cauliflower",
+      "recipe_blob_sha": "6678f306f8ca4c4604955506c1790a0414819f10",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对USDA FoodData Central中对应的生可食部分成分。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-cauliflower.md",
+        "https://fdc.nal.usda.gov/food-details/169986/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-raw-cucumber",
+      "recipe_blob_sha": "7dcc93b9dc98c5c7f6921cf45826244f3c606c7e",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对USDA FoodData Central中对应的生可食部分成分。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-cucumber.md",
+        "https://fdc.nal.usda.gov/food-details/168409/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-raw-tomato",
+      "recipe_blob_sha": "26ec23d0f6d75b5b6fb056d6c51170982bf462c8",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对USDA FoodData Central中对应的生可食部分成分。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-tomato.md",
+        "https://fdc.nal.usda.gov/food-details/170457/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-raw-carrot",
+      "recipe_blob_sha": "f77f19a41b8ae6efd8c1a9f6865e79938de2d4ed",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对USDA FoodData Central中对应的生可食部分成分。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-carrot.md",
+        "https://fdc.nal.usda.gov/food-details/170393/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-raw-winter-melon",
+      "recipe_blob_sha": "dffa7380d859ba3a92070a7aff5c5f6f0a85d973",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对USDA FoodData Central中对应的生可食部分成分。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-winter-melon.md",
+        "https://fdc.nal.usda.gov/food-details/170069/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-raw-pumpkin",
+      "recipe_blob_sha": "43a96fb8d5f2509e1145b010a80de6f832c72561",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对USDA FoodData Central中对应的生可食部分成分。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-pumpkin.md",
+        "https://fdc.nal.usda.gov/food-details/168448/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-raw-lotus-root",
+      "recipe_blob_sha": "dac18dfd9c087bd303d9e2d0ef1d5244563b960c",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对USDA FoodData Central中对应的生可食部分成分。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-lotus-root.md",
+        "https://fdc.nal.usda.gov/food-details/169250/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-raw-chinese-yam",
+      "recipe_blob_sha": "089321f8b642b496c8d73a7e99064ba6fa6fb828",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对日本文部科学省标准食物成分表中对应的生可食部分成分。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-chinese-yam.md",
+        "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02023_7"
+      ]
+    },
+    {
+      "recipe_id": "catalog-raw-shiitake",
+      "recipe_blob_sha": "b00597fa2b27af307248a27634f9ac098c02a7c1",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对USDA FoodData Central中对应的生可食部分成分。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-shiitake.md",
+        "https://fdc.nal.usda.gov/food-details/169242/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-raw-king-oyster-mushroom",
+      "recipe_blob_sha": "9c8a9adb8e67b8466872b3672f3fee2549d25969",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对日本文部科学省标准食物成分表中对应的生可食部分成分。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-king-oyster-mushroom.md",
+        "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08025_7"
+      ]
+    },
+    {
+      "recipe_id": "catalog-raw-enoki",
+      "recipe_blob_sha": "4cca9ab9319d44c14c356b453a44a5e7b77a80c3",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对USDA FoodData Central中对应的生可食部分成分。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-enoki.md",
+        "https://fdc.nal.usda.gov/food-details/169382/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-raw-mung-bean-sprouts",
+      "recipe_blob_sha": "41029fc17f1e288c3d1e5e52389407ccd25f0040",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对USDA FoodData Central中对应的生可食部分成分。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-mung-bean-sprouts.md",
+        "https://fdc.nal.usda.gov/food-details/169957/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-raw-soybean-sprouts",
+      "recipe_blob_sha": "6b923a3449a9971ae0406bd7cbd23a5c814ca294",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对USDA FoodData Central中对应的生可食部分成分。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-soybean-sprouts.md",
+        "https://fdc.nal.usda.gov/food-details/169284/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-plain-boiled-broccoli",
+      "recipe_blob_sha": "7a35ab294161f784b9e221e1249dfdcd872387e8",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对对应食品的成分表及可食重量口径。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-boiled-broccoli.md",
+        "https://fdc.nal.usda.gov/food-details/169967/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-stir-fried-spinach",
+      "recipe_blob_sha": "77d69bb329131c594f8e3f6b1e7fc330b364eb82",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对配料成分，按明确家庭份成品重量估算。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/stir-fried-spinach.md",
+        "https://fdc.nal.usda.gov/food-details/168462/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173468/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-stir-fried-shanghai-bok-choy",
+      "recipe_blob_sha": "7fbe5be7f8467df6a64686aca0ad54277d90e260",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "用 USDA 生小白菜（pak-choi）作为同类青梗菜代理，未核对上海青栽培品种。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/stir-fried-shanghai-bok-choy.md",
+        "https://fdc.nal.usda.gov/food-details/170390/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173468/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-stir-fried-chinese-lettuce",
+      "recipe_blob_sha": "61eb18c77f40e0a5801cd84b7e07bb62968c818d",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "采用日本成分表生长叶莴苣净叶代理油麦菜，同属叶用莴苣，品种有差异。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/stir-fried-chinese-lettuce.md",
+        "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06316_7",
+        "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173468/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-vinegar-napa-cabbage",
+      "recipe_blob_sha": "809a4d48afcc63add58f90cf3aad2cbb81509e5f",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对配料成分，按明确家庭份成品重量估算。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/vinegar-napa-cabbage.md",
+        "https://fdc.nal.usda.gov/food-details/169979/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "https://fdc.nal.usda.gov/food-details/172237/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+        "https://fdc.nal.usda.gov/food-details/170932/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-garlic-crown-daisy",
+      "recipe_blob_sha": "3809b28501f0ebe482fa9d30e9a88150998bb3fe",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对配料成分，按明确家庭份成品重量估算。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/garlic-crown-daisy.md",
+        "https://fdc.nal.usda.gov/food-details/168491/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173468/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-stir-fried-bitter-melon",
+      "recipe_blob_sha": "0b36bc327065109e375c4acb38c1a5fbb6a5460e",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对配料成分，按明确家庭份成品重量估算。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/stir-fried-bitter-melon.md",
+        "https://fdc.nal.usda.gov/food-details/168393/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173468/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-stir-fried-loofah",
+      "recipe_blob_sha": "73ff14f39dba103f03f3aaefe34bc1b723abccfb",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对配料成分，按明确家庭份成品重量估算。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/stir-fried-loofah.md",
+        "https://fdc.nal.usda.gov/food-details/168414/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173468/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-stir-fried-zucchini",
+      "recipe_blob_sha": "64a5d6f2465e0ab7e5a58854bb9fa4c9efc551e7",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对配料成分，按明确家庭份成品重量估算。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/stir-fried-zucchini.md",
+        "https://fdc.nal.usda.gov/food-details/169291/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173468/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-stir-fried-mung-bean-sprouts",
+      "recipe_blob_sha": "98ba421b0ef93ce9b04855d245bf5c90b357fe71",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对配料成分，按明确家庭份成品重量估算。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/stir-fried-mung-bean-sprouts.md",
+        "https://fdc.nal.usda.gov/food-details/169957/nutrients",
+        "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173468/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-stir-fried-soybean-sprouts",
+      "recipe_blob_sha": "5f3b202435c9125f04dbbbbf42a97879cc17b3cb",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对配料成分，按明确家庭份成品重量估算。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/stir-fried-soybean-sprouts.md",
+        "https://fdc.nal.usda.gov/food-details/169284/nutrients",
+        "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173468/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-steamed-chinese-yam",
+      "recipe_blob_sha": "da3bd1f22a183efbcfc79e50fa735c97983cd608",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对配料成分，按明确家庭份成品重量估算。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/steamed-chinese-yam.md",
+        "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02023_7"
+      ]
+    },
+    {
+      "recipe_id": "catalog-raw-apple",
+      "recipe_blob_sha": "a2521297985865f6f1fa93cf8520c329216ccb17",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对对应食品的成分表及可食重量口径。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-apple.md",
+        "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07176_7"
+      ]
+    },
+    {
+      "recipe_id": "catalog-raw-banana",
+      "recipe_blob_sha": "e316cac9fc2f257db9a056785c3c2f27da8ed115",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对对应食品的成分表及可食重量口径。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-banana.md",
+        "https://fdc.nal.usda.gov/food-details/173944/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-raw-orange",
+      "recipe_blob_sha": "1def08e09193b447f5501eabcac1e0261a6f7455",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对对应食品的成分表及可食重量口径。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-orange.md",
+        "https://fdc.nal.usda.gov/food-details/169097/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-raw-pear",
+      "recipe_blob_sha": "21060be8703b3983faa8f85746574ca917eac1d3",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对对应食品的成分表及可食重量口径。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-pear.md",
+        "https://fdc.nal.usda.gov/food-details/169118/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-raw-grapes",
+      "recipe_blob_sha": "fc546dfddd81e82223ace426c867e5ec06f70387",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对对应食品的成分表及可食重量口径。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-grapes.md",
+        "https://fdc.nal.usda.gov/food-details/174683/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-raw-strawberry",
+      "recipe_blob_sha": "1e6c5e209e101a577deed79839fd04f36a7ac57f",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对对应食品的成分表及可食重量口径。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-strawberry.md",
+        "https://fdc.nal.usda.gov/food-details/167762/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-plain-mantou",
+      "recipe_blob_sha": "7a647b0ac66e64981ea6c4946c5cc6e0a63966fb",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对配料成分，按明确家庭份成品重量估算。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-mantou.md",
+        "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+        "https://fdc.nal.usda.gov/food-details/175043/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173647/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-steamed-sweet-potato",
+      "recipe_blob_sha": "71cfdcae7fd75430b0ccef9c9d9608b9a0f03d56",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对对应食品的成分表及可食重量口径。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/steamed-sweet-potato.md",
+        "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02007_7"
+      ]
+    },
+    {
+      "recipe_id": "catalog-steamed-purple-sweet-potato",
+      "recipe_blob_sha": "fb93e6cf8956b298c0eb694ffb8a205330f047f3",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对对应食品的成分表及可食重量口径。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/steamed-purple-sweet-potato.md",
+        "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02049_7"
+      ]
+    },
+    {
+      "recipe_id": "catalog-raw-chicken-breast",
+      "recipe_blob_sha": "30b3808008e4fca4db5286be9f701246e6dd7c9f",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对对应食品的成分表及可食重量口径。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-chicken-breast.md",
+        "https://fdc.nal.usda.gov/food-details/171077/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-raw-lean-pork",
+      "recipe_blob_sha": "5fe764e81d6469b4e07b465205d5d78b9a53adef",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对对应食品的成分表及可食重量口径。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-lean-pork.md",
+        "https://fdc.nal.usda.gov/food-details/168249/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-pan-fried-small-yellow-croaker",
+      "recipe_blob_sha": "3366db82825469f9cd8c68f5c769ecbbf2569783",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对配料成分，按明确家庭份成品重量估算。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/pan-fried-small-yellow-croaker.md",
+        "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+        "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173468/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-steamed-small-yellow-croaker",
+      "recipe_blob_sha": "b50238ae4794ed7b3c5ed68880b43b0db53d376b",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对配料成分，按明确家庭份成品重量估算。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/steamed-small-yellow-croaker.md",
+        "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+        "https://fdc.nal.usda.gov/food-details/169231/nutrients",
+        "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173468/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-braised-hairtail",
+      "recipe_blob_sha": "48bdbe8646a264961ca21826f8b13b3780179cff",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对配料成分，按明确家庭份成品重量估算。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/braised-hairtail.md",
+        "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10198_7",
+        "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169231/nutrients",
+        "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173647/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-shrimp-scrambled-eggs",
+      "recipe_blob_sha": "c5e1deffca6582d8582fa9ab025d6a54debec81d",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对配料成分，按明确家庭份成品重量估算。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shrimp-scrambled-eggs.md",
+        "https://fdc.nal.usda.gov/food-details/175179/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171287/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+        "https://fdc.nal.usda.gov/food-details/170005/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-white-cut-chicken",
+      "recipe_blob_sha": "eb438664cd7aa2bf83d661d404d88bc5991ba83c",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对对应食品的成分表及可食重量口径。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/white-cut-chicken.md",
+        "https://fdc.nal.usda.gov/food-details/171051/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-soy-braised-beef-shank",
+      "recipe_blob_sha": "1266727861c96df3475a1b7d0ff449b5fde8441b",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-11",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "已核对配料成分，按明确家庭份成品重量估算。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/soy-braised-beef-shank.md",
+        "https://fdc.nal.usda.gov/food-details/169442/nutrients",
+        "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173647/nutrients"
+      ]
     }
   ]
 }

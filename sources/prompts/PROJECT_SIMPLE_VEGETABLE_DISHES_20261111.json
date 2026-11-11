@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "batch_id": "project-simple-vegetable-dishes-20261111",
+  "tool": "image_gen",
+  "style_reference": "Recipe Art Catalog：深蓝轮廓、圆润 Q 版食材、浅蓝边白色餐具、真实透明背景。",
+  "artworks": [
+    {
+      "key": "plain-boiled-broccoli",
+      "name": "清水煮西兰花",
+      "aliases": [
+        "水煮西兰花",
+        "白灼西兰花"
+      ],
+      "recipe_id": "catalog-plain-boiled-broccoli",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: a mound of plain boiled vivid green broccoli florets, tender moist surfaces, no garlic or sauce. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/plain-boiled-broccoli.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，菜品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "熟菜外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "c8b2ae275441c765f63b6d0013ede493a90ab2e793ff32ae6f5737f05239e90e"
+      },
+      "review": "sources/artwork/reviews/945fcbc6c849.json"
+    },
+    {
+      "key": "stir-fried-spinach",
+      "name": "清炒菠菜",
+      "aliases": [
+        "炒菠菜"
+      ],
+      "recipe_id": "catalog-stir-fried-spinach",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: simple Chinese stir-fried spinach, long dark jade leaves and slender stems loosely piled, a few thin ivory garlic slices, lightly glossy. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/stir-fried-spinach.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，菜品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "熟菜外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "8d280bd68e0f17473addfc7bc1ae26a5af64f60e4ec50e351580e68dd5523405"
+      },
+      "review": "sources/artwork/reviews/945fcbc6c849.json"
+    },
+    {
+      "key": "stir-fried-shanghai-bok-choy",
+      "name": "清炒上海青",
+      "aliases": [
+        "炒上海青"
+      ],
+      "recipe_id": "catalog-stir-fried-shanghai-bok-choy",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: stir-fried Shanghai bok choy, recognizable thick glossy pale jade spoon stems with attached dark green leaves, cut lengthwise and neatly overlapping, a few ivory garlic slices. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/stir-fried-shanghai-bok-choy.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，菜品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "熟菜外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "f4767908a9aa815b8b75c619ae74ed526e4b210c7f23e792e3790c3a3b00331c"
+      },
+      "review": "sources/artwork/reviews/945fcbc6c849.json"
+    },
+    {
+      "key": "stir-fried-chinese-lettuce",
+      "name": "清炒油麦菜",
+      "aliases": [
+        "炒油麦菜"
+      ],
+      "recipe_id": "catalog-stir-fried-chinese-lettuce",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: Chinese stir-fried youmai lettuce, long narrow leaf strips in fresh jade green with pale midribs, light gloss, a few thin garlic slices. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/stir-fried-chinese-lettuce.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，菜品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "熟菜外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "31d821c57c1ea6dba4dc9d2bc8f91fc5c2adb32280069b89646d1a43b71f0bb7"
+      },
+      "review": "sources/artwork/reviews/945fcbc6c849.json"
+    },
+    {
+      "key": "vinegar-napa-cabbage",
+      "name": "醋溜白菜",
+      "aliases": [],
+      "recipe_id": "catalog-vinegar-napa-cabbage",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: Chinese stir-fried napa cabbage in a little light brown vinegar glaze, irregular pale ivory crunchy ribs and soft yellow-green leafy tips, a few small dried red chili pieces. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/vinegar-napa-cabbage.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，菜品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "熟菜外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "b71e26b512b25ff64c3ef71a18ad91afc91845017d5837357babb47e159adf9e"
+      },
+      "review": "sources/artwork/reviews/945fcbc6c849.json"
+    },
+    {
+      "key": "garlic-crown-daisy",
+      "name": "蒜蓉茼蒿",
+      "aliases": [
+        "清炒茼蒿"
+      ],
+      "recipe_id": "catalog-garlic-crown-daisy",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: stir-fried edible crown daisy greens, slender green stems and distinctly lobed tender dark green leaves, scattered ivory minced garlic. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/garlic-crown-daisy.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，菜品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "熟菜外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "e1f08b8080ba04f38c927d1ee60023782f380f305046b2a5d7bc7238c16767ed"
+      },
+      "review": "sources/artwork/reviews/945fcbc6c849.json"
+    },
+    {
+      "key": "stir-fried-bitter-melon",
+      "name": "清炒苦瓜",
+      "aliases": [
+        "炒苦瓜"
+      ],
+      "recipe_id": "catalog-stir-fried-bitter-melon",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: thin scalloped semicircular slices of stir-fried green bitter melon with ridged green skin and pale green centers, slight sheen, no eggs or meat. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/stir-fried-bitter-melon.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，菜品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "熟菜外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "32030cea3080fd1aef6da3887d0af1cb2edf500b54007a1d60a28cf0412ef946"
+      },
+      "review": "sources/artwork/reviews/945fcbc6c849.json"
+    },
+    {
+      "key": "stir-fried-loofah",
+      "name": "清炒丝瓜",
+      "aliases": [
+        "炒丝瓜"
+      ],
+      "recipe_id": "catalog-stir-fried-loofah",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: peeled stir-fried sponge gourd, tender oblique chunks of pale jade loofah with small soft seed centers, lightly glossy, no eggs or meat. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/stir-fried-loofah.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，菜品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "熟菜外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "62ef97693875f3c5fa816fcba1b3759443120ec6e1cde5c5e9830cf7b562ddfd"
+      },
+      "review": "sources/artwork/reviews/945fcbc6c849.json"
+    },
+    {
+      "key": "stir-fried-zucchini",
+      "name": "清炒西葫芦",
+      "aliases": [
+        "炒西葫芦"
+      ],
+      "recipe_id": "catalog-stir-fried-zucchini",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: lightly sautéed zucchini half moons with dark green smooth edible skin and pale centers, a few garlic slivers, no eggs or meat. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/stir-fried-zucchini.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，菜品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "熟菜外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "45cab98d6e806d5e5d1987e471a214e5d2f22139f78f8a891506c155210a3cd3"
+      },
+      "review": "sources/artwork/reviews/945fcbc6c849.json"
+    },
+    {
+      "key": "stir-fried-mung-bean-sprouts",
+      "name": "清炒绿豆芽",
+      "aliases": [
+        "炒绿豆芽"
+      ],
+      "recipe_id": "catalog-stir-fried-mung-bean-sprouts",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: stir-fried mung bean sprouts, glossy slender ivory stems and tiny yellow tips, a few thin green scallion pieces. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/stir-fried-mung-bean-sprouts.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，菜品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "熟菜外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "058bd17d74b80bacb5273259d22fae56bd4172c22540ac7d0d8b79825b29f88a"
+      },
+      "review": "sources/artwork/reviews/945fcbc6c849.json"
+    },
+    {
+      "key": "stir-fried-soybean-sprouts",
+      "name": "清炒黄豆芽",
+      "aliases": [
+        "炒黄豆芽"
+      ],
+      "recipe_id": "catalog-stir-fried-soybean-sprouts",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: stir-fried soybean sprouts with chunky bright-yellow soybean heads and long pale ivory stems, a little green scallion. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/stir-fried-soybean-sprouts.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，菜品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "熟菜外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "c31e3cb5daad28cd90d79f63ceed4aa0bb4117cdc405d6940968c12cd8b65e66"
+      },
+      "review": "sources/artwork/reviews/945fcbc6c849.json"
+    },
+    {
+      "key": "steamed-chinese-yam",
+      "name": "清蒸山药",
+      "aliases": [
+        "蒸山药"
+      ],
+      "recipe_id": "catalog-steamed-chinese-yam",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: simple steamed peeled Chinese yam, several soft ivory rounds cut from a cylindrical yam, delicate creamy shading and a slight moist sheen, no glaze or garnish. One white ceramic plate with a pale sky-blue rim. Complete plate centered at a three-quarter overhead view, square frame with ample transparent margin. Crisp deep-navy outline, rounded Q-style food shapes, softly hand-painted colors and highlights, legible thumbnail. True transparent RGBA. No text, logo, people, utensils, additional dishes, patterned backdrop or exterior shadow.",
+      "original": "sources/artwork/originals/steamed-chinese-yam.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，菜品外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "熟菜外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "71b7d2e6622f5a7b96c831546e24e9792159082df5b204b1b398e265b64ee736"
+      },
+      "review": "sources/artwork/reviews/945fcbc6c849.json"
+    }
+  ]
+}

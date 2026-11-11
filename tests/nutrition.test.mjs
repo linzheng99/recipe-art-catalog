@@ -120,18 +120,18 @@ test("真实来源复核保留玉米值，全熟蛋按recipe_id与分支发布�
     legacy,
   );
   assert.deepEqual(result.index.coverage, {
-    total: 379,
-    direct_reference: 12,
-    recipe_estimate: 366,
+    total: 427,
+    direct_reference: 36,
+    recipe_estimate: 388,
     candidate_pending: 0,
-    missing_evidence: 1,
+    missing_evidence: 3,
     no_match: 0,
     request_failed: 0,
     not_assessed: 0,
   });
   assert.equal(
     new Set(result.index.recipes.map((row) => row.recipe_id)).size,
-    379,
+    427,
   );
   assert.deepEqual(
     result.defaults["dish-853f4dcc16af"].per_100g,
@@ -843,13 +843,17 @@ test("全部菜谱有逐篇结论，未发布条目有具体缺项与下一步�
     config,
     legacy,
   );
-  assert.equal(assessments.recipes.length, 379);
+  assert.equal(assessments.recipes.length, 427);
   const unresolved = result.index.recipes.filter(
     (row) => !row.profile_ids.length,
   );
   assert.deepEqual(
     unresolved.map((row) => row.recipe_id),
-    ["catalog-korean-malatang"],
+    [
+      "catalog-korean-malatang",
+      "catalog-raw-shanghai-bok-choy",
+      "catalog-raw-chinese-lettuce",
+    ],
   );
   for (const row of unresolved) {
     assert.equal(row.review_status, "reviewed_without_reference");
@@ -878,6 +882,26 @@ test("全部菜谱有逐篇结论，未发布条目有具体缺项与下一步�
     ).artwork_key;
     assert.notEqual(result.defaults[key]?.profile_id, profile.id);
   }
+});
+
+test("公开营养按生熟分别索引，单项成分表保留来源与计算口径", async () => {
+  const index = await load("public/nutrition/index-lite.json");
+  const nutritionFor = (key) =>
+    index.recipes.find((recipe) => recipe.recipe_id === `catalog-${key}`)
+      .nutrition;
+  const raw = nutritionFor("raw-broccoli");
+  const boiled = nutritionFor("plain-boiled-broccoli");
+  assert.equal(raw.match.state, "raw");
+  assert.equal(boiled.match.state, "cooked");
+  assert.equal(boiled.match.cooking_method, "boiled_unsalted");
+  assert.deepEqual(raw.source.fdc_ids, [170379]);
+  assert.deepEqual(boiled.source.fdc_ids, [169967]);
+  assert.equal(raw.per_100g.energy_kcal, 34);
+  assert.equal(boiled.per_100g.energy_kcal, 35);
+  const apple = nutritionFor("raw-apple");
+  assert.equal(apple.reference_kind, "single_food_composition");
+  assert.equal(apple.is_estimate, false);
+  assert.deepEqual(apple.source.food_ids, [{ provider: "mext", id: "07176" }]);
 });
 
 test("油炸家庭份仅计算保留油和裹粉，拒绝未声明或不一致的吸油量", () => {
@@ -946,7 +970,7 @@ test("标准配方和缺项结论可重复应用，无重复方案、不改变�
       assert.equal((await applyNutritionPlans({ root })).added, 0);
       assert.equal(
         (await applyUnresolvedReviews({ root })).assessment_count,
-        379,
+        427,
       );
     }
     assert.deepEqual(

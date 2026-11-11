@@ -3453,6 +3453,499 @@
         "catalog-korean-malatang"
       ],
       "source_file": "sources/artwork/originals/korean-malatang.png"
+    },
+    {
+      "key": "raw-bok-choy",
+      "name": "小白菜",
+      "aliases": [
+        "青菜"
+      ],
+      "recipe_ids": [
+        "catalog-raw-bok-choy"
+      ],
+      "source_file": "sources/artwork/originals/raw-bok-choy.png"
+    },
+    {
+      "key": "raw-shanghai-bok-choy",
+      "name": "上海青",
+      "aliases": [
+        "上海青菜"
+      ],
+      "recipe_ids": [
+        "catalog-raw-shanghai-bok-choy"
+      ],
+      "source_file": "sources/artwork/originals/raw-shanghai-bok-choy.png"
+    },
+    {
+      "key": "raw-spinach",
+      "name": "菠菜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-spinach"
+      ],
+      "source_file": "sources/artwork/originals/raw-spinach.png"
+    },
+    {
+      "key": "raw-leaf-lettuce",
+      "name": "生菜",
+      "aliases": [
+        "散叶生菜"
+      ],
+      "recipe_ids": [
+        "catalog-raw-leaf-lettuce"
+      ],
+      "source_file": "sources/artwork/originals/raw-leaf-lettuce.png"
+    },
+    {
+      "key": "raw-chinese-lettuce",
+      "name": "油麦菜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-chinese-lettuce"
+      ],
+      "source_file": "sources/artwork/originals/raw-chinese-lettuce.png"
+    },
+    {
+      "key": "raw-broccoli",
+      "name": "西兰花",
+      "aliases": [
+        "西蓝花",
+        "绿花椰菜"
+      ],
+      "recipe_ids": [
+        "catalog-raw-broccoli"
+      ],
+      "source_file": "sources/artwork/originals/raw-broccoli.png"
+    },
+    {
+      "key": "raw-cauliflower",
+      "name": "花菜",
+      "aliases": [
+        "菜花",
+        "花椰菜"
+      ],
+      "recipe_ids": [
+        "catalog-raw-cauliflower"
+      ],
+      "source_file": "sources/artwork/originals/raw-cauliflower.png"
+    },
+    {
+      "key": "raw-cucumber",
+      "name": "黄瓜",
+      "aliases": [
+        "青瓜"
+      ],
+      "recipe_ids": [
+        "catalog-raw-cucumber"
+      ],
+      "source_file": "sources/artwork/originals/raw-cucumber.png"
+    },
+    {
+      "key": "raw-tomato",
+      "name": "番茄",
+      "aliases": [
+        "西红柿"
+      ],
+      "recipe_ids": [
+        "catalog-raw-tomato"
+      ],
+      "source_file": "sources/artwork/originals/raw-tomato.png"
+    },
+    {
+      "key": "raw-carrot",
+      "name": "胡萝卜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-carrot"
+      ],
+      "source_file": "sources/artwork/originals/raw-carrot.png"
+    },
+    {
+      "key": "raw-winter-melon",
+      "name": "冬瓜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-winter-melon"
+      ],
+      "source_file": "sources/artwork/originals/raw-winter-melon.png"
+    },
+    {
+      "key": "raw-pumpkin",
+      "name": "南瓜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-pumpkin"
+      ],
+      "source_file": "sources/artwork/originals/raw-pumpkin.png"
+    },
+    {
+      "key": "raw-lotus-root",
+      "name": "莲藕",
+      "aliases": [
+        "藕"
+      ],
+      "recipe_ids": [
+        "catalog-raw-lotus-root"
+      ],
+      "source_file": "sources/artwork/originals/raw-lotus-root.png"
+    },
+    {
+      "key": "raw-chinese-yam",
+      "name": "山药",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-chinese-yam"
+      ],
+      "source_file": "sources/artwork/originals/raw-chinese-yam.png"
+    },
+    {
+      "key": "raw-shiitake",
+      "name": "香菇",
+      "aliases": [
+        "鲜香菇"
+      ],
+      "recipe_ids": [
+        "catalog-raw-shiitake"
+      ],
+      "source_file": "sources/artwork/originals/raw-shiitake.png"
+    },
+    {
+      "key": "raw-king-oyster-mushroom",
+      "name": "杏鲍菇",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-king-oyster-mushroom"
+      ],
+      "source_file": "sources/artwork/originals/raw-king-oyster-mushroom.png"
+    },
+    {
+      "key": "raw-enoki",
+      "name": "金针菇",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-enoki"
+      ],
+      "source_file": "sources/artwork/originals/raw-enoki.png"
+    },
+    {
+      "key": "raw-mung-bean-sprouts",
+      "name": "绿豆芽",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-mung-bean-sprouts"
+      ],
+      "source_file": "sources/artwork/originals/raw-mung-bean-sprouts.png"
+    },
+    {
+      "key": "raw-soybean-sprouts",
+      "name": "黄豆芽",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-soybean-sprouts"
+      ],
+      "source_file": "sources/artwork/originals/raw-soybean-sprouts.png"
+    },
+    {
+      "key": "plain-boiled-broccoli",
+      "name": "清水煮西兰花",
+      "aliases": [
+        "水煮西兰花",
+        "白灼西兰花"
+      ],
+      "recipe_ids": [
+        "catalog-plain-boiled-broccoli"
+      ],
+      "source_file": "sources/artwork/originals/plain-boiled-broccoli.png"
+    },
+    {
+      "key": "stir-fried-spinach",
+      "name": "清炒菠菜",
+      "aliases": [
+        "炒菠菜"
+      ],
+      "recipe_ids": [
+        "catalog-stir-fried-spinach"
+      ],
+      "source_file": "sources/artwork/originals/stir-fried-spinach.png"
+    },
+    {
+      "key": "stir-fried-shanghai-bok-choy",
+      "name": "清炒上海青",
+      "aliases": [
+        "炒上海青"
+      ],
+      "recipe_ids": [
+        "catalog-stir-fried-shanghai-bok-choy"
+      ],
+      "source_file": "sources/artwork/originals/stir-fried-shanghai-bok-choy.png"
+    },
+    {
+      "key": "stir-fried-chinese-lettuce",
+      "name": "清炒油麦菜",
+      "aliases": [
+        "炒油麦菜"
+      ],
+      "recipe_ids": [
+        "catalog-stir-fried-chinese-lettuce"
+      ],
+      "source_file": "sources/artwork/originals/stir-fried-chinese-lettuce.png"
+    },
+    {
+      "key": "vinegar-napa-cabbage",
+      "name": "醋溜白菜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-vinegar-napa-cabbage"
+      ],
+      "source_file": "sources/artwork/originals/vinegar-napa-cabbage.png"
+    },
+    {
+      "key": "garlic-crown-daisy",
+      "name": "蒜蓉茼蒿",
+      "aliases": [
+        "清炒茼蒿"
+      ],
+      "recipe_ids": [
+        "catalog-garlic-crown-daisy"
+      ],
+      "source_file": "sources/artwork/originals/garlic-crown-daisy.png"
+    },
+    {
+      "key": "stir-fried-bitter-melon",
+      "name": "清炒苦瓜",
+      "aliases": [
+        "炒苦瓜"
+      ],
+      "recipe_ids": [
+        "catalog-stir-fried-bitter-melon"
+      ],
+      "source_file": "sources/artwork/originals/stir-fried-bitter-melon.png"
+    },
+    {
+      "key": "stir-fried-loofah",
+      "name": "清炒丝瓜",
+      "aliases": [
+        "炒丝瓜"
+      ],
+      "recipe_ids": [
+        "catalog-stir-fried-loofah"
+      ],
+      "source_file": "sources/artwork/originals/stir-fried-loofah.png"
+    },
+    {
+      "key": "stir-fried-zucchini",
+      "name": "清炒西葫芦",
+      "aliases": [
+        "炒西葫芦"
+      ],
+      "recipe_ids": [
+        "catalog-stir-fried-zucchini"
+      ],
+      "source_file": "sources/artwork/originals/stir-fried-zucchini.png"
+    },
+    {
+      "key": "stir-fried-mung-bean-sprouts",
+      "name": "清炒绿豆芽",
+      "aliases": [
+        "炒绿豆芽"
+      ],
+      "recipe_ids": [
+        "catalog-stir-fried-mung-bean-sprouts"
+      ],
+      "source_file": "sources/artwork/originals/stir-fried-mung-bean-sprouts.png"
+    },
+    {
+      "key": "stir-fried-soybean-sprouts",
+      "name": "清炒黄豆芽",
+      "aliases": [
+        "炒黄豆芽"
+      ],
+      "recipe_ids": [
+        "catalog-stir-fried-soybean-sprouts"
+      ],
+      "source_file": "sources/artwork/originals/stir-fried-soybean-sprouts.png"
+    },
+    {
+      "key": "steamed-chinese-yam",
+      "name": "清蒸山药",
+      "aliases": [
+        "蒸山药"
+      ],
+      "recipe_ids": [
+        "catalog-steamed-chinese-yam"
+      ],
+      "source_file": "sources/artwork/originals/steamed-chinese-yam.png"
+    },
+    {
+      "key": "raw-apple",
+      "name": "苹果",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-apple"
+      ],
+      "source_file": "sources/artwork/originals/raw-apple.png"
+    },
+    {
+      "key": "raw-banana",
+      "name": "香蕉",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-banana"
+      ],
+      "source_file": "sources/artwork/originals/raw-banana.png"
+    },
+    {
+      "key": "raw-orange",
+      "name": "橙子",
+      "aliases": [
+        "甜橙"
+      ],
+      "recipe_ids": [
+        "catalog-raw-orange"
+      ],
+      "source_file": "sources/artwork/originals/raw-orange.png"
+    },
+    {
+      "key": "raw-pear",
+      "name": "梨",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-pear"
+      ],
+      "source_file": "sources/artwork/originals/raw-pear.png"
+    },
+    {
+      "key": "raw-grapes",
+      "name": "葡萄",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-grapes"
+      ],
+      "source_file": "sources/artwork/originals/raw-grapes.png"
+    },
+    {
+      "key": "raw-strawberry",
+      "name": "草莓",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-strawberry"
+      ],
+      "source_file": "sources/artwork/originals/raw-strawberry.png"
+    },
+    {
+      "key": "plain-mantou",
+      "name": "馒头",
+      "aliases": [
+        "白馒头"
+      ],
+      "recipe_ids": [
+        "catalog-plain-mantou"
+      ],
+      "source_file": "sources/artwork/originals/plain-mantou.png"
+    },
+    {
+      "key": "steamed-sweet-potato",
+      "name": "蒸红薯",
+      "aliases": [
+        "蒸地瓜"
+      ],
+      "recipe_ids": [
+        "catalog-steamed-sweet-potato"
+      ],
+      "source_file": "sources/artwork/originals/steamed-sweet-potato.png"
+    },
+    {
+      "key": "steamed-purple-sweet-potato",
+      "name": "蒸紫薯",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-steamed-purple-sweet-potato"
+      ],
+      "source_file": "sources/artwork/originals/steamed-purple-sweet-potato.png"
+    },
+    {
+      "key": "raw-chicken-breast",
+      "name": "鸡胸肉",
+      "aliases": [
+        "生鸡胸肉"
+      ],
+      "recipe_ids": [
+        "catalog-raw-chicken-breast"
+      ],
+      "source_file": "sources/artwork/originals/raw-chicken-breast.png"
+    },
+    {
+      "key": "raw-lean-pork",
+      "name": "瘦猪肉",
+      "aliases": [
+        "生瘦猪肉"
+      ],
+      "recipe_ids": [
+        "catalog-raw-lean-pork"
+      ],
+      "source_file": "sources/artwork/originals/raw-lean-pork.png"
+    },
+    {
+      "key": "pan-fried-small-yellow-croaker",
+      "name": "煎小黄鱼",
+      "aliases": [
+        "香煎小黄鱼"
+      ],
+      "recipe_ids": [
+        "catalog-pan-fried-small-yellow-croaker"
+      ],
+      "source_file": "sources/artwork/originals/pan-fried-small-yellow-croaker.png"
+    },
+    {
+      "key": "steamed-small-yellow-croaker",
+      "name": "清蒸小黄鱼",
+      "aliases": [
+        "蒸小黄鱼"
+      ],
+      "recipe_ids": [
+        "catalog-steamed-small-yellow-croaker"
+      ],
+      "source_file": "sources/artwork/originals/steamed-small-yellow-croaker.png"
+    },
+    {
+      "key": "braised-hairtail",
+      "name": "红烧带鱼",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-braised-hairtail"
+      ],
+      "source_file": "sources/artwork/originals/braised-hairtail.png"
+    },
+    {
+      "key": "shrimp-scrambled-eggs",
+      "name": "虾仁炒蛋",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-shrimp-scrambled-eggs"
+      ],
+      "source_file": "sources/artwork/originals/shrimp-scrambled-eggs.png"
+    },
+    {
+      "key": "white-cut-chicken",
+      "name": "白切鸡",
+      "aliases": [
+        "白斩鸡"
+      ],
+      "recipe_ids": [
+        "catalog-white-cut-chicken"
+      ],
+      "source_file": "sources/artwork/originals/white-cut-chicken.png"
+    },
+    {
+      "key": "soy-braised-beef-shank",
+      "name": "卤牛肉",
+      "aliases": [
+        "五香卤牛肉"
+      ],
+      "recipe_ids": [
+        "catalog-soy-braised-beef-shank"
+      ],
+      "source_file": "sources/artwork/originals/soy-braised-beef-shank.png"
     }
   ],
   "batches": [
@@ -3462,6 +3955,9 @@
     "project-breakfast-20261104",
     "project-longjiang-20261106",
     "project-fast-food-20261106",
-    "project-korean-malatang-20261110"
+    "project-korean-malatang-20261110",
+    "project-basic-vegetables-20261111",
+    "project-simple-vegetable-dishes-20261111",
+    "project-everyday-foods-20261111"
   ]
 }

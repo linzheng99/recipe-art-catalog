@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "id": "raw-lean-pork-v1",
+  "recipe_id": "catalog-raw-lean-pork",
+  "recipe_blob_sha": "5fe764e81d6469b4e07b465205d5d78b9a53adef",
+  "version": "1",
+  "data_version": "cd3fa802f2c70fb8",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "usda_direct",
+  "recipe_basis": "source_recipe",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "每 100 克去骨生猪里脊瘦肉。",
+  "match": {
+    "food_identity": "去骨生猪里脊瘦肉",
+    "state": "raw",
+    "cooking_method": "uncooked",
+    "edible_part": "去骨生猪里脊瘦肉",
+    "oil_added": false,
+    "sugar_added": false,
+    "sauce_added": false,
+    "brand": null,
+    "excludes": [
+      "额外油、糖和酱料",
+      "不同生熟状态、部位或品种"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 109,
+    "protein_g": 21,
+    "carbohydrate_g": 0,
+    "fat_g": 2.17
+  },
+  "source": {
+    "name": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/168249/nutrients",
+    "version": "cd3fa802f2c70fb8",
+    "fdc_ids": [
+      168249
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": false,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-lean-pork.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "5fe764e81d6469b4e07b465205d5d78b9a53adef"
+  },
+  "profile": {
+    "id": "raw-lean-pork-v1",
+    "version": "1",
+    "recipe_id": "catalog-raw-lean-pork",
+    "recipe_blob_sha": "5fe764e81d6469b4e07b465205d5d78b9a53adef",
+    "recipe_basis": "source_recipe",
+    "default_for_artwork": true,
+    "method": "usda_direct",
+    "food": {
+      "fdc_id": 168249,
+      "description": "Pork, fresh, loin, tenderloin, separable lean only, raw",
+      "data_type": "SR Legacy",
+      "snapshot_sha256": "b04c119ef19e062456cc68c825a6c375ad4862756630d29e55cce535c18175e7"
+    },
+    "scope": "每 100 克去骨生猪里脊瘦肉。",
+    "match": {
+      "food_identity": "去骨生猪里脊瘦肉",
+      "state": "raw",
+      "cooking_method": "uncooked",
+      "edible_part": "去骨生猪里脊瘦肉",
+      "oil_added": false,
+      "sugar_added": false,
+      "sauce_added": false,
+      "brand": null,
+      "excludes": [
+        "额外油、糖和酱料",
+        "不同生熟状态、部位或品种"
+      ]
+    },
+    "assumptions": [
+      "按上述可食部分实际称重。调味和用油按实际用量单独计算。"
+    ],
+    "uncertainty": [
+      "品种、部位、加工和含水量会改变实际成分。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-11",
+      "checks": {
+        "food_identity": "去骨生猪里脊瘦肉",
+        "state_and_cooking": "uncooked",
+        "edible_part": "已核对生熟及可食克数",
+        "additions": "按上述可食部分实际称重。调味和用油按实际用量单独计算。",
+        "brand": "通用来源，具体品牌另行核对",
+        "recipe_version": "5fe764e81d6469b4e07b465205d5d78b9a53adef"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-lean-pork.md",
+          "note": "对应项目食品范围或家庭配方。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/168249/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 109,
+        "protein_g": 21,
+        "carbohydrate_g": 0,
+        "fat_g": 2.17
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 109
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 21
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 2.17
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 168249,
+        "description": "Pork, fresh, loin, tenderloin, separable lean only, raw",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:05:32.483Z",
+        "url": "https://fdc.nal.usda.gov/food-details/168249/nutrients",
+        "version": "SR Legacy / 2019-04-01 / b04c119ef19e0624",
+        "raw_sha256": "b04c119ef19e062456cc68c825a6c375ad4862756630d29e55cce535c18175e7",
+        "transport": "api_search_snapshot",
+        "query_sha256": "31487d672abceb9f59f91888b3a839348fbd1a1dad5872850748e11faba0f4c4"
+      }
+    }
+  ],
+  "calculation": null,
+  "quality_checks": {
+    "energy_from_macros_kcal": 103.53,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

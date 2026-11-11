@@ -66,6 +66,8 @@ const kcal = available && nutrition.per_100g.energy_kcal !== null
 
 已有图片匹配结果时，可用图片条目的 `reference_recipes[].id` 定位菜谱。按菜名搜索只用于发现候选；不能仅凭同图、别名或模糊菜名自动选择营养。同一张蒸蛋插画的两篇配方在索引中各有独立的 `nutrition`。
 
+基础食材也在 `recipes[]`。例如 `catalog-raw-broccoli` 对应生西兰花，`catalog-plain-boiled-broccoli` 对应清水煮西兰花，分别核对 `match.state` 与 `match.cooking_method`。日本官方成分表的单项参考兼容保留 `method=recipe_estimate`，并以 `reference_kind=single_food_composition`、`is_estimate=false` 标明数值直接按单项食品每 100 克口径取得。
+
 ## 复用已测试的客户端工具
 
 源码为 `src/lib/nutrition-client.mjs`，随站点发布为 `nutrition/client.js`。可以将源码及相邻的 `nutrition-client.d.mts` 类型声明一起复制到Mealora；它是无依赖ES模块，适用于现代浏览器、TypeScript项目和Node.js，不含任何密钥。

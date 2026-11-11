@@ -69,6 +69,7 @@ test("轻量目录保持全部图片与来源标识，正文可按摘要还原�
       "per_100g",
       "source",
       "method",
+      "reference_kind",
       "review_status",
       "profile_id",
     ])

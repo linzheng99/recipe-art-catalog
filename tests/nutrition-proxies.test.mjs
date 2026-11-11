@@ -22,18 +22,24 @@ const details = await Promise.all(
     .map((p) => load(`public/${p.details.path}`)),
 );
 
-test("剩余21篇逐篇有代理方案、原缺项档案及来源精化待办，不冒充原食材精确匹配", () => {
-  assert.equal(details.length, 21);
+test("同类代理各有来源与精化待办，保留上游菜谱原缺项档案", () => {
+  assert.equal(details.length, 23);
   assert.deepEqual(index.reference_quality, {
-    food_group_proxy: 21,
+    food_group_proxy: 23,
     other_available:
-      index.coverage.direct_reference + index.coverage.recipe_estimate - 21,
+      index.coverage.direct_reference +
+      index.coverage.recipe_estimate -
+      details.length,
   });
   assert.deepEqual(
-    new Set(details.map((d) => d.recipe_id)),
+    new Set(
+      details
+        .map((d) => d.recipe_id)
+        .filter((id) => id.startsWith("howtocook-")),
+    ),
     new Set(archive.recipes.map((r) => r.recipe_id)),
   );
-  assert.equal(backlog.recipes.length, 21);
+  assert.equal(backlog.recipes.length, details.length);
   for (const detail of details) {
     assert.equal(detail.profile.default_for_artwork, false);
     assert.equal(detail.profile.match.identity_precision, "food_group_proxy");

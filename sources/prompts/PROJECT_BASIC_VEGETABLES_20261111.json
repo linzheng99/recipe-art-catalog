@@ -1,0 +1,446 @@
+{
+  "schema_version": 1,
+  "batch_id": "project-basic-vegetables-20261111",
+  "tool": "image_gen",
+  "style_reference": "Recipe Art Catalog：深蓝轮廓、圆润 Q 版食材、浅蓝边白色餐具、真实透明背景。",
+  "artworks": [
+    {
+      "key": "raw-bok-choy",
+      "name": "小白菜",
+      "aliases": [
+        "青菜"
+      ],
+      "recipe_id": "catalog-raw-bok-choy",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: two fresh small Chinese bok choy rosettes, elongated slender pale green stems and broad oval medium green leaves; distinct stems visible. One small white ceramic plate with a pale sky-blue rim. Show the complete plate and food, centered, three-quarter overhead view, square framing, clear space around every edge. Crisp dark navy outlines, round Q-style silhouettes, gentle hand-painted color and highlights, few clean shapes legible at 44px, similar to an illustrated Chinese food sticker. Genuine transparent RGBA around the plate. No typography, watermark, cutlery, person, extra dish, checkerboard or ground shadow.",
+      "original": "sources/artwork/originals/raw-bok-choy.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食材外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "生食材外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "91675faae5cbbcc22687ed7f4b5d9291ce321e7143e8b1c2013a9ffd44f956ac"
+      },
+      "review": "sources/artwork/reviews/4903e7e41feb.json"
+    },
+    {
+      "key": "raw-shanghai-bok-choy",
+      "name": "上海青",
+      "aliases": [
+        "上海青菜"
+      ],
+      "recipe_id": "catalog-raw-shanghai-bok-choy",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: two compact Shanghai bok choy heads, smooth jade-green broad spoon-shaped thick stems swelling at the base, with dark glossy oval leaves and a very compact silhouette. One small white ceramic plate with a pale sky-blue rim. Show the complete plate and food, centered, three-quarter overhead view, square framing, clear space around every edge. Crisp dark navy outlines, round Q-style silhouettes, gentle hand-painted color and highlights, few clean shapes legible at 44px, similar to an illustrated Chinese food sticker. Genuine transparent RGBA around the plate. No typography, watermark, cutlery, person, extra dish, checkerboard or ground shadow.",
+      "original": "sources/artwork/originals/raw-shanghai-bok-choy.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食材外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "生食材外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "c87b4686b4b62849b379bde02424f5af7a23737d99fd5fd57470413d7dfdf865"
+      },
+      "review": "sources/artwork/reviews/4903e7e41feb.json"
+    },
+    {
+      "key": "raw-spinach",
+      "name": "菠菜",
+      "aliases": [],
+      "recipe_id": "catalog-raw-spinach",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: a small bunch of raw spinach, recognizable elongated dark green arrowhead-shaped leaves with tapered tips and thin individual green stems, roots trimmed. One small white ceramic plate with a pale sky-blue rim. Show the complete plate and food, centered, three-quarter overhead view, square framing, clear space around every edge. Crisp dark navy outlines, round Q-style silhouettes, gentle hand-painted color and highlights, few clean shapes legible at 44px, similar to an illustrated Chinese food sticker. Genuine transparent RGBA around the plate. No typography, watermark, cutlery, person, extra dish, checkerboard or ground shadow.",
+      "original": "sources/artwork/originals/raw-spinach.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食材外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "生食材外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "104f43672c6802a44468c5f5cf0a4309b46dbd10a2374ea5d80c1722734df174"
+      },
+      "review": "sources/artwork/reviews/4903e7e41feb.json"
+    },
+    {
+      "key": "raw-leaf-lettuce",
+      "name": "生菜",
+      "aliases": [
+        "散叶生菜"
+      ],
+      "recipe_id": "catalog-raw-leaf-lettuce",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: a single small whole loose-leaf green lettuce head, light green frilled and ruffled leaves forming a round airy rosette, no iceberg cut cross-section. One small white ceramic plate with a pale sky-blue rim. Show the complete plate and food, centered, three-quarter overhead view, square framing, clear space around every edge. Crisp dark navy outlines, round Q-style silhouettes, gentle hand-painted color and highlights, few clean shapes legible at 44px, similar to an illustrated Chinese food sticker. Genuine transparent RGBA around the plate. No typography, watermark, cutlery, person, extra dish, checkerboard or ground shadow.",
+      "original": "sources/artwork/originals/raw-leaf-lettuce.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食材外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "生食材外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "78a4d0bbafd029fad20a211896371028f3b0863cd452ae5aa51b0d07ac28b11e"
+      },
+      "review": "sources/artwork/reviews/4903e7e41feb.json"
+    },
+    {
+      "key": "raw-chinese-lettuce",
+      "name": "油麦菜",
+      "aliases": [],
+      "recipe_id": "catalog-raw-chinese-lettuce",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: a small fresh bunch of Chinese youmai lettuce, long narrow upright lance-shaped pale green leaves, slightly wavy margins and ivory midribs. One small white ceramic plate with a pale sky-blue rim. Show the complete plate and food, centered, three-quarter overhead view, square framing, clear space around every edge. Crisp dark navy outlines, round Q-style silhouettes, gentle hand-painted color and highlights, few clean shapes legible at 44px, similar to an illustrated Chinese food sticker. Genuine transparent RGBA around the plate. No typography, watermark, cutlery, person, extra dish, checkerboard or ground shadow.",
+      "original": "sources/artwork/originals/raw-chinese-lettuce.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食材外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "生食材外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "f39951d2ceaf04ac2fdc21d00faafcf3f94c5e0c5abde226584b01d9161ac132"
+      },
+      "review": "sources/artwork/reviews/4903e7e41feb.json"
+    },
+    {
+      "key": "raw-broccoli",
+      "name": "西兰花",
+      "aliases": [
+        "西蓝花",
+        "绿花椰菜"
+      ],
+      "recipe_id": "catalog-raw-broccoli",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: a compact raw broccoli crown with a cut green stem and three clearly distinct dense forest-green florets. One small white ceramic plate with a pale sky-blue rim. Show the complete plate and food, centered, three-quarter overhead view, square framing, clear space around every edge. Crisp dark navy outlines, round Q-style silhouettes, gentle hand-painted color and highlights, few clean shapes legible at 44px, similar to an illustrated Chinese food sticker. Genuine transparent RGBA around the plate. No typography, watermark, cutlery, person, extra dish, checkerboard or ground shadow.",
+      "original": "sources/artwork/originals/raw-broccoli.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食材外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "生食材外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "234072f31f3fc547138f91235d10eff2032d54ef13dcf236325684390c8fcdce"
+      },
+      "review": "sources/artwork/reviews/4903e7e41feb.json"
+    },
+    {
+      "key": "raw-cauliflower",
+      "name": "花菜",
+      "aliases": [
+        "菜花",
+        "花椰菜"
+      ],
+      "recipe_id": "catalog-raw-cauliflower",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: a raw ivory cauliflower crown with a tightly clustered bumpy head and two small green leaves wrapped around its base. One small white ceramic plate with a pale sky-blue rim. Show the complete plate and food, centered, three-quarter overhead view, square framing, clear space around every edge. Crisp dark navy outlines, round Q-style silhouettes, gentle hand-painted color and highlights, few clean shapes legible at 44px, similar to an illustrated Chinese food sticker. Genuine transparent RGBA around the plate. No typography, watermark, cutlery, person, extra dish, checkerboard or ground shadow.",
+      "original": "sources/artwork/originals/raw-cauliflower.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食材外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "生食材外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "88e43e9f14b3c6ae973773c25ce5b70f46568d6898cc2cbad6604cd052b9d725"
+      },
+      "review": "sources/artwork/reviews/4903e7e41feb.json"
+    },
+    {
+      "key": "raw-cucumber",
+      "name": "黄瓜",
+      "aliases": [
+        "青瓜"
+      ],
+      "recipe_id": "catalog-raw-cucumber",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: one raw dark green slender Chinese cucumber with tiny bumps and two pale-green cucumber rounds showing faint seeds. One small white ceramic plate with a pale sky-blue rim. Show the complete plate and food, centered, three-quarter overhead view, square framing, clear space around every edge. Crisp dark navy outlines, round Q-style silhouettes, gentle hand-painted color and highlights, few clean shapes legible at 44px, similar to an illustrated Chinese food sticker. Genuine transparent RGBA around the plate. No typography, watermark, cutlery, person, extra dish, checkerboard or ground shadow.",
+      "original": "sources/artwork/originals/raw-cucumber.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食材外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "生食材外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "4932d72aabc8e9e2b47b70d446a14a7be4e9dc82cedf5cd49328605bd76aa856"
+      },
+      "review": "sources/artwork/reviews/4903e7e41feb.json"
+    },
+    {
+      "key": "raw-tomato",
+      "name": "番茄",
+      "aliases": [
+        "西红柿"
+      ],
+      "recipe_id": "catalog-raw-tomato",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: two round ripe red tomatoes, one whole with star-shaped green calyx and one clean half showing red juicy seed chambers. One small white ceramic plate with a pale sky-blue rim. Show the complete plate and food, centered, three-quarter overhead view, square framing, clear space around every edge. Crisp dark navy outlines, round Q-style silhouettes, gentle hand-painted color and highlights, few clean shapes legible at 44px, similar to an illustrated Chinese food sticker. Genuine transparent RGBA around the plate. No typography, watermark, cutlery, person, extra dish, checkerboard or ground shadow.",
+      "original": "sources/artwork/originals/raw-tomato.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食材外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "生食材外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "b4c78674223d19e03c991a22ea037ba93020bea8dd534ba62d99c5f8e4a77542"
+      },
+      "review": "sources/artwork/reviews/4903e7e41feb.json"
+    },
+    {
+      "key": "raw-carrot",
+      "name": "胡萝卜",
+      "aliases": [],
+      "recipe_id": "catalog-raw-carrot",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: two whole tapered orange carrots with a little green stem and two orange rounds, clearly uncooked. One small white ceramic plate with a pale sky-blue rim. Show the complete plate and food, centered, three-quarter overhead view, square framing, clear space around every edge. Crisp dark navy outlines, round Q-style silhouettes, gentle hand-painted color and highlights, few clean shapes legible at 44px, similar to an illustrated Chinese food sticker. Genuine transparent RGBA around the plate. No typography, watermark, cutlery, person, extra dish, checkerboard or ground shadow.",
+      "original": "sources/artwork/originals/raw-carrot.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食材外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "生食材外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "9820bb628f4c3592e046baf5fd913e4f25dec873a4849ae2eb208e6c43be8c2e"
+      },
+      "review": "sources/artwork/reviews/4903e7e41feb.json"
+    },
+    {
+      "key": "raw-winter-melon",
+      "name": "冬瓜",
+      "aliases": [],
+      "recipe_id": "catalog-raw-winter-melon",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: one raw wedge of winter melon, thick white flesh with light green waxy rind and small flat cream seeds in the soft central core. One small white ceramic plate with a pale sky-blue rim. Show the complete plate and food, centered, three-quarter overhead view, square framing, clear space around every edge. Crisp dark navy outlines, round Q-style silhouettes, gentle hand-painted color and highlights, few clean shapes legible at 44px, similar to an illustrated Chinese food sticker. Genuine transparent RGBA around the plate. No typography, watermark, cutlery, person, extra dish, checkerboard or ground shadow.",
+      "original": "sources/artwork/originals/raw-winter-melon.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食材外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "生食材外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "dde1aa95e9ed1b6f39d9ee484547b97f8a4de79977d731dbaf995c2e3e6b8cbd"
+      },
+      "review": "sources/artwork/reviews/4903e7e41feb.json"
+    },
+    {
+      "key": "raw-pumpkin",
+      "name": "南瓜",
+      "aliases": [],
+      "recipe_id": "catalog-raw-pumpkin",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: a small round ribbed orange pumpkin and one raw cut wedge, bright orange flesh with cream seeds visible. One small white ceramic plate with a pale sky-blue rim. Show the complete plate and food, centered, three-quarter overhead view, square framing, clear space around every edge. Crisp dark navy outlines, round Q-style silhouettes, gentle hand-painted color and highlights, few clean shapes legible at 44px, similar to an illustrated Chinese food sticker. Genuine transparent RGBA around the plate. No typography, watermark, cutlery, person, extra dish, checkerboard or ground shadow.",
+      "original": "sources/artwork/originals/raw-pumpkin.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食材外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "生食材外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "3bcb3993ce293bab271728cdbf977acdfc2978b67572e11dc5979c4bd48a1478"
+      },
+      "review": "sources/artwork/reviews/4903e7e41feb.json"
+    },
+    {
+      "key": "raw-lotus-root",
+      "name": "莲藕",
+      "aliases": [
+        "藕"
+      ],
+      "recipe_id": "catalog-raw-lotus-root",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: two sections of fresh raw lotus root with pale sandy skin and two ivory round slices with a ring of large recognizable holes. One small white ceramic plate with a pale sky-blue rim. Show the complete plate and food, centered, three-quarter overhead view, square framing, clear space around every edge. Crisp dark navy outlines, round Q-style silhouettes, gentle hand-painted color and highlights, few clean shapes legible at 44px, similar to an illustrated Chinese food sticker. Genuine transparent RGBA around the plate. No typography, watermark, cutlery, person, extra dish, checkerboard or ground shadow.",
+      "original": "sources/artwork/originals/raw-lotus-root.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食材外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "生食材外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "18e048f4002772418e322c0224cf5b56ac2effc6d1e76cfcad46bae31d43d9a1"
+      },
+      "review": "sources/artwork/reviews/4903e7e41feb.json"
+    },
+    {
+      "key": "raw-chinese-yam",
+      "name": "山药",
+      "aliases": [],
+      "recipe_id": "catalog-raw-chinese-yam",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: one cut section of Chinese yam, narrow cylindrical tan lightly speckled skin and white flesh, with two clean uncooked ivory rounds. One small white ceramic plate with a pale sky-blue rim. Show the complete plate and food, centered, three-quarter overhead view, square framing, clear space around every edge. Crisp dark navy outlines, round Q-style silhouettes, gentle hand-painted color and highlights, few clean shapes legible at 44px, similar to an illustrated Chinese food sticker. Genuine transparent RGBA around the plate. No typography, watermark, cutlery, person, extra dish, checkerboard or ground shadow.",
+      "original": "sources/artwork/originals/raw-chinese-yam.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食材外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "生食材外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "a6654d15b127c1706a5b7c04bdaabcf67d04cbaf90488f03cf2348771a8195aa"
+      },
+      "review": "sources/artwork/reviews/4903e7e41feb.json"
+    },
+    {
+      "key": "raw-shiitake",
+      "name": "香菇",
+      "aliases": [
+        "鲜香菇"
+      ],
+      "recipe_id": "catalog-raw-shiitake",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: three fresh raw shiitake mushrooms, rounded brown caps with subtle cracks, one tilted to show pale gills and a short thick stem. One small white ceramic plate with a pale sky-blue rim. Show the complete plate and food, centered, three-quarter overhead view, square framing, clear space around every edge. Crisp dark navy outlines, round Q-style silhouettes, gentle hand-painted color and highlights, few clean shapes legible at 44px, similar to an illustrated Chinese food sticker. Genuine transparent RGBA around the plate. No typography, watermark, cutlery, person, extra dish, checkerboard or ground shadow.",
+      "original": "sources/artwork/originals/raw-shiitake.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食材外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "生食材外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "a3380a10855135690521a7dee39d27f55f04a09ecd6c825448b0d27208f9fbc5"
+      },
+      "review": "sources/artwork/reviews/4903e7e41feb.json"
+    },
+    {
+      "key": "raw-king-oyster-mushroom",
+      "name": "杏鲍菇",
+      "aliases": [],
+      "recipe_id": "catalog-raw-king-oyster-mushroom",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: two fresh raw king oyster mushrooms with thick ivory stems and small rounded tan caps, one long halved piece. One small white ceramic plate with a pale sky-blue rim. Show the complete plate and food, centered, three-quarter overhead view, square framing, clear space around every edge. Crisp dark navy outlines, round Q-style silhouettes, gentle hand-painted color and highlights, few clean shapes legible at 44px, similar to an illustrated Chinese food sticker. Genuine transparent RGBA around the plate. No typography, watermark, cutlery, person, extra dish, checkerboard or ground shadow.",
+      "original": "sources/artwork/originals/raw-king-oyster-mushroom.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食材外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "生食材外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "eef691732c093b317d02b825660cc7273f2c4ffe167a96e10461afcda08c81e8"
+      },
+      "review": "sources/artwork/reviews/4903e7e41feb.json"
+    },
+    {
+      "key": "raw-enoki",
+      "name": "金针菇",
+      "aliases": [],
+      "recipe_id": "catalog-raw-enoki",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: one tight bunch of raw enoki mushrooms, slender white stems and tiny rounded ivory caps, neatly trimmed roots. One small white ceramic plate with a pale sky-blue rim. Show the complete plate and food, centered, three-quarter overhead view, square framing, clear space around every edge. Crisp dark navy outlines, round Q-style silhouettes, gentle hand-painted color and highlights, few clean shapes legible at 44px, similar to an illustrated Chinese food sticker. Genuine transparent RGBA around the plate. No typography, watermark, cutlery, person, extra dish, checkerboard or ground shadow.",
+      "original": "sources/artwork/originals/raw-enoki.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食材外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "生食材外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "98c46af1ffe8542f6b87e59e5d4952612aa6db2864a60c589bc688cfbe3e7173"
+      },
+      "review": "sources/artwork/reviews/4903e7e41feb.json"
+    },
+    {
+      "key": "raw-mung-bean-sprouts",
+      "name": "绿豆芽",
+      "aliases": [],
+      "recipe_id": "catalog-raw-mung-bean-sprouts",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: a tidy small mound of raw mung bean sprouts with crisp slender ivory stems, fine tails and tiny pale yellow cotyledons. One small white ceramic plate with a pale sky-blue rim. Show the complete plate and food, centered, three-quarter overhead view, square framing, clear space around every edge. Crisp dark navy outlines, round Q-style silhouettes, gentle hand-painted color and highlights, few clean shapes legible at 44px, similar to an illustrated Chinese food sticker. Genuine transparent RGBA around the plate. No typography, watermark, cutlery, person, extra dish, checkerboard or ground shadow.",
+      "original": "sources/artwork/originals/raw-mung-bean-sprouts.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食材外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "生食材外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "2bc2a83681c2fc423f1da6c1250f046139c5a031959ae085c9f79108dfee528f"
+      },
+      "review": "sources/artwork/reviews/4903e7e41feb.json"
+    },
+    {
+      "key": "raw-soybean-sprouts",
+      "name": "黄豆芽",
+      "aliases": [],
+      "recipe_id": "catalog-raw-soybean-sprouts",
+      "prompt": "Use case: stylized-concept. Create one independent transparent food icon for Recipe Art Catalog. Subject: a tidy small mound of raw soybean sprouts with thick ivory stems and conspicuously large bright-yellow split soybean heads, easy to distinguish from mung bean sprouts. One small white ceramic plate with a pale sky-blue rim. Show the complete plate and food, centered, three-quarter overhead view, square framing, clear space around every edge. Crisp dark navy outlines, round Q-style silhouettes, gentle hand-painted color and highlights, few clean shapes legible at 44px, similar to an illustrated Chinese food sticker. Genuine transparent RGBA around the plate. No typography, watermark, cutlery, person, extra dish, checkerboard or ground shadow.",
+      "original": "sources/artwork/originals/raw-soybean-sprouts.png",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": [
+          "逐图查看原稿预览及 44px 缩略图，食材外形清楚",
+          "统一深蓝轮廓、Q 版食材与浅蓝边餐具",
+          "原图具有 RGBA 透明背景，主体完整",
+          "生食材外观用于识别，画面分量不用于营养换算"
+        ],
+        "original_sha256": "eabff659062624bcd3cf084b395e825b6cc6a618caac04233772efa4a1943e58"
+      },
+      "review": "sources/artwork/reviews/4903e7e41feb.json"
+    }
+  ]
+}

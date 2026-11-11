@@ -249,6 +249,8 @@ export function compileNutrition({
         rules: RULES_VERSION,
       }),
     ).slice(0, 16);
+    const compositionReference =
+      profile.process?.method === "edible_weight_normalization";
     const summary = {
       id: profile.id,
       recipe_id: profile.recipe_id,
@@ -262,6 +264,9 @@ export function compileNutrition({
       status: "reference",
       review_status: "approved",
       method: profile.method,
+      ...(compositionReference
+        ? { reference_kind: "single_food_composition" }
+        : {}),
       ...(profile.estimation_level
         ? { estimation_level: profile.estimation_level }
         : {}),
@@ -307,9 +312,9 @@ export function compileNutrition({
           : {}),
       },
       rules_version: RULES_VERSION,
-      is_estimate: ["usda_recipe_estimate", "recipe_estimate"].includes(
-        profile.method,
-      ),
+      is_estimate:
+        !compositionReference &&
+        ["usda_recipe_estimate", "recipe_estimate"].includes(profile.method),
       requires_independent_match: true,
     };
     const content = {
@@ -368,12 +373,17 @@ export function compileNutrition({
         recipe_id: profile.recipe_id,
         review_status: "approved",
         method: profile.method,
+        ...(compositionReference
+          ? { reference_kind: "single_food_composition" }
+          : {}),
         ...(profile.recipe_basis
           ? {
               recipe_basis: profile.recipe_basis,
-              is_estimate: ["usda_recipe_estimate", "recipe_estimate"].includes(
-                profile.method,
-              ),
+              is_estimate:
+                !compositionReference &&
+                ["usda_recipe_estimate", "recipe_estimate"].includes(
+                  profile.method,
+                ),
             }
           : {}),
         match: profile.match,

@@ -110477,6 +110477,4568 @@
           }
         ]
       }
+    },
+    {
+      "id": "raw-bok-choy-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-bok-choy",
+      "recipe_blob_sha": "7e5c9d0f4b778c480daf09ac11ec351ec2f08ed6",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 170390,
+        "description": "Cabbage, chinese (pak-choi), raw",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "f97a2a4156f9a654ee4fd3be41cba31b83c6142500df5153cf479189ee072bb7"
+      },
+      "scope": "每 100 克生小白菜的叶和叶柄，无油、糖或酱料。",
+      "match": {
+        "food_identity": "生小白菜的叶和叶柄",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "生小白菜的叶和叶柄",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "油炒、焯水及调味小白菜"
+        ]
+      },
+      "assumptions": [
+        "以实称生可食重量换算，单独计算后续添加的油和调味料。"
+      ],
+      "uncertainty": [
+        "食材的品种、成熟度及含水量会使实际成分有差异。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "生小白菜的叶和叶柄",
+          "state_and_cooking": "生可食原料",
+          "edible_part": "生小白菜的叶和叶柄",
+          "additions": "无油、糖或酱料",
+          "brand": "通用食材",
+          "recipe_version": "7e5c9d0f4b778c480daf09ac11ec351ec2f08ed6"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-bok-choy.md",
+            "note": "项目食品范围与可食重量口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170390/nutrients",
+            "note": "已核对原始成分表食物描述、数据版本、部位和生重口径。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-spinach-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-spinach",
+      "recipe_blob_sha": "3084ea09d9471c2f75144d07a07417907d9ce41e",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 168462,
+        "description": "Spinach, raw",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "2ee228b8ca0414df850277df97149478d56f9885e38003f50bfc9868f9ed6b7b"
+      },
+      "scope": "每 100 克生菠菜的叶和嫩茎，无油、糖或酱料。",
+      "match": {
+        "food_identity": "生菠菜的叶和嫩茎",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "生菠菜的叶和嫩茎",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "焯水、清炒及冷冻菠菜"
+        ]
+      },
+      "assumptions": [
+        "以实称生可食重量换算，单独计算后续添加的油和调味料。"
+      ],
+      "uncertainty": [
+        "食材的品种、成熟度及含水量会使实际成分有差异。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "生菠菜的叶和嫩茎",
+          "state_and_cooking": "生可食原料",
+          "edible_part": "生菠菜的叶和嫩茎",
+          "additions": "无油、糖或酱料",
+          "brand": "通用食材",
+          "recipe_version": "3084ea09d9471c2f75144d07a07417907d9ce41e"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-spinach.md",
+            "note": "项目食品范围与可食重量口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168462/nutrients",
+            "note": "已核对原始成分表食物描述、数据版本、部位和生重口径。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-leaf-lettuce-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-leaf-lettuce",
+      "recipe_blob_sha": "a0bb76c99b553f84cd2d9f7fb7149f94c93df2b9",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 169249,
+        "description": "Lettuce, green leaf, raw",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "f43b29f47af06d2143a4f97c320cdeb20e42abfdaeed6536e8582c0897c00484"
+      },
+      "scope": "每 100 克生绿叶散叶生菜的可食叶片，无油、糖或酱料。",
+      "match": {
+        "food_identity": "生绿叶散叶生菜的可食叶片",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "生绿叶散叶生菜的可食叶片",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "结球生菜、罗马生菜及加酱沙拉"
+        ]
+      },
+      "assumptions": [
+        "以实称生可食重量换算，单独计算后续添加的油和调味料。"
+      ],
+      "uncertainty": [
+        "食材的品种、成熟度及含水量会使实际成分有差异。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "生绿叶散叶生菜的可食叶片",
+          "state_and_cooking": "生可食原料",
+          "edible_part": "生绿叶散叶生菜的可食叶片",
+          "additions": "无油、糖或酱料",
+          "brand": "通用食材",
+          "recipe_version": "a0bb76c99b553f84cd2d9f7fb7149f94c93df2b9"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-leaf-lettuce.md",
+            "note": "项目食品范围与可食重量口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169249/nutrients",
+            "note": "已核对原始成分表食物描述、数据版本、部位和生重口径。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-broccoli-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-broccoli",
+      "recipe_blob_sha": "abb549468d293cc997c5aa5cbb5e0a8453285bad",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 170379,
+        "description": "Broccoli, raw",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "8484641106cf413061a8bf74dea69cfc6058c55f0628446c0a6f99d1ada0060b"
+      },
+      "scope": "每 100 克生西兰花的花球和可食嫩茎，无油、糖或酱料。",
+      "match": {
+        "food_identity": "生西兰花的花球和可食嫩茎",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "生西兰花的花球和可食嫩茎",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "焯水、清炒及调味西兰花"
+        ]
+      },
+      "assumptions": [
+        "以实称生可食重量换算，单独计算后续添加的油和调味料。"
+      ],
+      "uncertainty": [
+        "食材的品种、成熟度及含水量会使实际成分有差异。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "生西兰花的花球和可食嫩茎",
+          "state_and_cooking": "生可食原料",
+          "edible_part": "生西兰花的花球和可食嫩茎",
+          "additions": "无油、糖或酱料",
+          "brand": "通用食材",
+          "recipe_version": "abb549468d293cc997c5aa5cbb5e0a8453285bad"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-broccoli.md",
+            "note": "项目食品范围与可食重量口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170379/nutrients",
+            "note": "已核对原始成分表食物描述、数据版本、部位和生重口径。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-cauliflower-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-cauliflower",
+      "recipe_blob_sha": "6678f306f8ca4c4604955506c1790a0414819f10",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 169986,
+        "description": "Cauliflower, raw",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "f77eb527be9914893ca3697cb7973ca0e10b0d30a689926d8359275c6614cf3e"
+      },
+      "scope": "每 100 克生白花菜的花球和可食嫩茎，无油、糖或酱料。",
+      "match": {
+        "food_identity": "生白花菜的花球和可食嫩茎",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "生白花菜的花球和可食嫩茎",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "西兰花、清炒及调味花菜"
+        ]
+      },
+      "assumptions": [
+        "以实称生可食重量换算，单独计算后续添加的油和调味料。"
+      ],
+      "uncertainty": [
+        "食材的品种、成熟度及含水量会使实际成分有差异。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "生白花菜的花球和可食嫩茎",
+          "state_and_cooking": "生可食原料",
+          "edible_part": "生白花菜的花球和可食嫩茎",
+          "additions": "无油、糖或酱料",
+          "brand": "通用食材",
+          "recipe_version": "6678f306f8ca4c4604955506c1790a0414819f10"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-cauliflower.md",
+            "note": "项目食品范围与可食重量口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169986/nutrients",
+            "note": "已核对原始成分表食物描述、数据版本、部位和生重口径。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-cucumber-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-cucumber",
+      "recipe_blob_sha": "7dcc93b9dc98c5c7f6921cf45826244f3c606c7e",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 168409,
+        "description": "Cucumber, with peel, raw",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "5b2f14993c985d167d196fe527257c5d64d0560545de642606ced194a6303f1b"
+      },
+      "scope": "每 100 克生带皮黄瓜的可食部分，无油、糖或酱料。",
+      "match": {
+        "food_identity": "生带皮黄瓜的可食部分",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "生带皮黄瓜的可食部分",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "去皮黄瓜、腌黄瓜及调味凉拌黄瓜"
+        ]
+      },
+      "assumptions": [
+        "以实称生可食重量换算，单独计算后续添加的油和调味料。"
+      ],
+      "uncertainty": [
+        "食材的品种、成熟度及含水量会使实际成分有差异。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "生带皮黄瓜的可食部分",
+          "state_and_cooking": "生可食原料",
+          "edible_part": "生带皮黄瓜的可食部分",
+          "additions": "无油、糖或酱料",
+          "brand": "通用食材",
+          "recipe_version": "7dcc93b9dc98c5c7f6921cf45826244f3c606c7e"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-cucumber.md",
+            "note": "项目食品范围与可食重量口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168409/nutrients",
+            "note": "已核对原始成分表食物描述、数据版本、部位和生重口径。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-tomato-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-tomato",
+      "recipe_blob_sha": "26ec23d0f6d75b5b6fb056d6c51170982bf462c8",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 170457,
+        "description": "Tomatoes, red, ripe, raw, year round average",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "7a6f6fda4ed26d644a4028cec1e4deb52bcd7fb31f563559468b93b55a02cf71"
+      },
+      "scope": "每 100 克生红熟番茄的可食部分，无油、糖或酱料。",
+      "match": {
+        "food_identity": "生红熟番茄的可食部分",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "生红熟番茄的可食部分",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "青番茄、糖拌、炒制及浓缩番茄酱"
+        ]
+      },
+      "assumptions": [
+        "以实称生可食重量换算，单独计算后续添加的油和调味料。"
+      ],
+      "uncertainty": [
+        "食材的品种、成熟度及含水量会使实际成分有差异。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "生红熟番茄的可食部分",
+          "state_and_cooking": "生可食原料",
+          "edible_part": "生红熟番茄的可食部分",
+          "additions": "无油、糖或酱料",
+          "brand": "通用食材",
+          "recipe_version": "26ec23d0f6d75b5b6fb056d6c51170982bf462c8"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-tomato.md",
+            "note": "项目食品范围与可食重量口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170457/nutrients",
+            "note": "已核对原始成分表食物描述、数据版本、部位和生重口径。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-carrot-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-carrot",
+      "recipe_blob_sha": "f77f19a41b8ae6efd8c1a9f6865e79938de2d4ed",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 170393,
+        "description": "Carrots, raw",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "5d6fcdd9d5d95e0bfa63b73b2846130a0ed9247a6a6699fbec87d3dd10cf843b"
+      },
+      "scope": "每 100 克生胡萝卜去蒂后的可食根，无油、糖或酱料。",
+      "match": {
+        "food_identity": "生胡萝卜去蒂后的可食根",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "生胡萝卜去蒂后的可食根",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "熟胡萝卜、萝卜和加糖胡萝卜汁"
+        ]
+      },
+      "assumptions": [
+        "以实称生可食重量换算，单独计算后续添加的油和调味料。"
+      ],
+      "uncertainty": [
+        "食材的品种、成熟度及含水量会使实际成分有差异。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "生胡萝卜去蒂后的可食根",
+          "state_and_cooking": "生可食原料",
+          "edible_part": "生胡萝卜去蒂后的可食根",
+          "additions": "无油、糖或酱料",
+          "brand": "通用食材",
+          "recipe_version": "f77f19a41b8ae6efd8c1a9f6865e79938de2d4ed"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-carrot.md",
+            "note": "项目食品范围与可食重量口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170393/nutrients",
+            "note": "已核对原始成分表食物描述、数据版本、部位和生重口径。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-winter-melon-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-winter-melon",
+      "recipe_blob_sha": "dffa7380d859ba3a92070a7aff5c5f6f0a85d973",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 170069,
+        "description": "Waxgourd, (chinese preserving melon), raw",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "5e51649d41e422559c751707f7c9fea466fd3c745794ce091b5b837c3b60e75b"
+      },
+      "scope": "每 100 克生冬瓜去皮去籽的可食瓜肉，无油、糖或酱料。",
+      "match": {
+        "food_identity": "生冬瓜去皮去籽的可食瓜肉",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "生冬瓜去皮去籽的可食瓜肉",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "冬瓜汤、红烧冬瓜及冬瓜糖"
+        ]
+      },
+      "assumptions": [
+        "以实称生可食重量换算，单独计算后续添加的油和调味料。"
+      ],
+      "uncertainty": [
+        "食材的品种、成熟度及含水量会使实际成分有差异。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "生冬瓜去皮去籽的可食瓜肉",
+          "state_and_cooking": "生可食原料",
+          "edible_part": "生冬瓜去皮去籽的可食瓜肉",
+          "additions": "无油、糖或酱料",
+          "brand": "通用食材",
+          "recipe_version": "dffa7380d859ba3a92070a7aff5c5f6f0a85d973"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-winter-melon.md",
+            "note": "项目食品范围与可食重量口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170069/nutrients",
+            "note": "已核对原始成分表食物描述、数据版本、部位和生重口径。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-pumpkin-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-pumpkin",
+      "recipe_blob_sha": "43a96fb8d5f2509e1145b010a80de6f832c72561",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 168448,
+        "description": "Pumpkin, raw",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "cb8fba49a6ff4c60f75968522beb3230676a8a957471cb770313eef20b90f69c"
+      },
+      "scope": "每 100 克通用生南瓜去皮去籽的可食瓜肉，无油、糖或酱料。",
+      "match": {
+        "food_identity": "通用生南瓜去皮去籽的可食瓜肉",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "通用生南瓜去皮去籽的可食瓜肉",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "蒸南瓜、南瓜籽及其他特定品种"
+        ]
+      },
+      "assumptions": [
+        "以实称生可食重量换算，单独计算后续添加的油和调味料。"
+      ],
+      "uncertainty": [
+        "食材的品种、成熟度及含水量会使实际成分有差异。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "通用生南瓜去皮去籽的可食瓜肉",
+          "state_and_cooking": "生可食原料",
+          "edible_part": "通用生南瓜去皮去籽的可食瓜肉",
+          "additions": "无油、糖或酱料",
+          "brand": "通用食材",
+          "recipe_version": "43a96fb8d5f2509e1145b010a80de6f832c72561"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-pumpkin.md",
+            "note": "项目食品范围与可食重量口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168448/nutrients",
+            "note": "已核对原始成分表食物描述、数据版本、部位和生重口径。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-lotus-root-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-lotus-root",
+      "recipe_blob_sha": "dac18dfd9c087bd303d9e2d0ef1d5244563b960c",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 169250,
+        "description": "Lotus root, raw",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "3d683dc96d6b517f428cc1e39b1190a8f0e7ff1b979f5a3b34f9c31e7f8f897d"
+      },
+      "scope": "每 100 克生莲藕的可食地下茎，无油、糖或酱料。",
+      "match": {
+        "food_identity": "生莲藕的可食地下茎",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "生莲藕的可食地下茎",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "焯水藕片、炒藕及藕粉"
+        ]
+      },
+      "assumptions": [
+        "以实称生可食重量换算，单独计算后续添加的油和调味料。"
+      ],
+      "uncertainty": [
+        "食材的品种、成熟度及含水量会使实际成分有差异。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "生莲藕的可食地下茎",
+          "state_and_cooking": "生可食原料",
+          "edible_part": "生莲藕的可食地下茎",
+          "additions": "无油、糖或酱料",
+          "brand": "通用食材",
+          "recipe_version": "dac18dfd9c087bd303d9e2d0ef1d5244563b960c"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-lotus-root.md",
+            "note": "项目食品范围与可食重量口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169250/nutrients",
+            "note": "已核对原始成分表食物描述、数据版本、部位和生重口径。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-chinese-yam-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-chinese-yam",
+      "recipe_blob_sha": "089321f8b642b496c8d73a7e99064ba6fa6fb828",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "ingredients": [
+        {
+          "key": "raw-chinese-yam",
+          "name": "生长山药去皮后的可食块根",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "官方成分表每 100 克生可食部分的统一基准。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "02023",
+            "description": "＜いも類＞　（やまのいも類）　ながいも　ながいも　塊根　生",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "55b544052e696b54271d5987f462eddfb8c8d611b38e31b14afb7dd03c68086c"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "已去除不可食部分后，以 100 克为计算基准，全量计入。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "scope": "每 100 克生长山药去皮后的可食块根，无油、糖或酱料。",
+      "match": {
+        "food_identity": "生长山药去皮后的可食块根",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "生长山药去皮后的可食块根",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "铁棍山药等未核对品种、蒸煮山药及山药粉"
+        ]
+      },
+      "assumptions": [
+        "以实称生可食重量换算，单独计算后续添加的油和调味料。"
+      ],
+      "uncertainty": [
+        "食材的品种、成熟度及含水量会使实际成分有差异。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "生长山药去皮后的可食块根",
+          "state_and_cooking": "生可食原料",
+          "edible_part": "生长山药去皮后的可食块根",
+          "additions": "无油、糖或酱料",
+          "brand": "通用食材",
+          "recipe_version": "089321f8b642b496c8d73a7e99064ba6fa6fb828"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-chinese-yam.md",
+            "note": "项目食品范围与可食重量口径。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02023_7",
+            "note": "已核对原始成分表食物描述、数据版本、部位和生重口径。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-shiitake-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-shiitake",
+      "recipe_blob_sha": "b00597fa2b27af307248a27634f9ac098c02a7c1",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 169242,
+        "description": "Mushrooms, shiitake, raw",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "c2accfdea48e68173ab7c41722c8f3a0fe3223d962f1a874da59f9ab3dabb69e"
+      },
+      "scope": "每 100 克鲜香菇去硬根后的生可食部分，无油、糖或酱料。",
+      "match": {
+        "food_identity": "鲜香菇去硬根后的生可食部分",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "鲜香菇去硬根后的生可食部分",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "干香菇、泡发干香菇及调味香菇"
+        ]
+      },
+      "assumptions": [
+        "以实称生可食重量换算，单独计算后续添加的油和调味料。"
+      ],
+      "uncertainty": [
+        "食材的品种、成熟度及含水量会使实际成分有差异。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "鲜香菇去硬根后的生可食部分",
+          "state_and_cooking": "生可食原料",
+          "edible_part": "鲜香菇去硬根后的生可食部分",
+          "additions": "无油、糖或酱料",
+          "brand": "通用食材",
+          "recipe_version": "b00597fa2b27af307248a27634f9ac098c02a7c1"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-shiitake.md",
+            "note": "项目食品范围与可食重量口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169242/nutrients",
+            "note": "已核对原始成分表食物描述、数据版本、部位和生重口径。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-king-oyster-mushroom-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-king-oyster-mushroom",
+      "recipe_blob_sha": "9c8a9adb8e67b8466872b3672f3fee2549d25969",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "ingredients": [
+        {
+          "key": "raw-king-oyster-mushroom",
+          "name": "鲜杏鲍菇去硬根后的生可食部分",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "官方成分表每 100 克生可食部分的统一基准。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "08025",
+            "description": "（ひらたけ類）　エリンギ　生",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "0dde00e64bfb798f35f40873792dddb0b21ebccb785c1ca6b8c27c67fac219bf"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "已去除不可食部分后，以 100 克为计算基准，全量计入。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "scope": "每 100 克鲜杏鲍菇去硬根后的生可食部分，无油、糖或酱料。",
+      "match": {
+        "food_identity": "鲜杏鲍菇去硬根后的生可食部分",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "鲜杏鲍菇去硬根后的生可食部分",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "其他平菇、干制及熟制杏鲍菇"
+        ]
+      },
+      "assumptions": [
+        "以实称生可食重量换算，单独计算后续添加的油和调味料。"
+      ],
+      "uncertainty": [
+        "食材的品种、成熟度及含水量会使实际成分有差异。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "鲜杏鲍菇去硬根后的生可食部分",
+          "state_and_cooking": "生可食原料",
+          "edible_part": "鲜杏鲍菇去硬根后的生可食部分",
+          "additions": "无油、糖或酱料",
+          "brand": "通用食材",
+          "recipe_version": "9c8a9adb8e67b8466872b3672f3fee2549d25969"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-king-oyster-mushroom.md",
+            "note": "项目食品范围与可食重量口径。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08025_7",
+            "note": "已核对原始成分表食物描述、数据版本、部位和生重口径。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-enoki-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-enoki",
+      "recipe_blob_sha": "4cca9ab9319d44c14c356b453a44a5e7b77a80c3",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 169382,
+        "description": "Mushrooms, enoki, raw",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "54d3b1a4a0025f7370119ac10cbbc796af2eba0b438cb50a4d60cbdb54e98ff2"
+      },
+      "scope": "每 100 克鲜金针菇去根后的生可食部分，无油、糖或酱料。",
+      "match": {
+        "food_identity": "鲜金针菇去根后的生可食部分",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "鲜金针菇去根后的生可食部分",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "熟金针菇、腌制及调味成品"
+        ]
+      },
+      "assumptions": [
+        "以实称生可食重量换算，单独计算后续添加的油和调味料。"
+      ],
+      "uncertainty": [
+        "食材的品种、成熟度及含水量会使实际成分有差异。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "鲜金针菇去根后的生可食部分",
+          "state_and_cooking": "生可食原料",
+          "edible_part": "鲜金针菇去根后的生可食部分",
+          "additions": "无油、糖或酱料",
+          "brand": "通用食材",
+          "recipe_version": "4cca9ab9319d44c14c356b453a44a5e7b77a80c3"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-enoki.md",
+            "note": "项目食品范围与可食重量口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169382/nutrients",
+            "note": "已核对原始成分表食物描述、数据版本、部位和生重口径。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-mung-bean-sprouts-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-mung-bean-sprouts",
+      "recipe_blob_sha": "41029fc17f1e288c3d1e5e52389407ccd25f0040",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 169957,
+        "description": "Mung beans, mature seeds, sprouted, raw",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "2542c59488d51825e6c4f0b023bc0eb276bdbb4ab5c93d4fe72e0d38ac7ea15d"
+      },
+      "scope": "每 100 克生绿豆芽的可食部分，无油、糖或酱料。",
+      "match": {
+        "food_identity": "生绿豆芽的可食部分",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "生绿豆芽的可食部分",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "黄豆芽、熟豆芽和调味豆芽"
+        ]
+      },
+      "assumptions": [
+        "以实称生可食重量换算，单独计算后续添加的油和调味料。"
+      ],
+      "uncertainty": [
+        "食材的品种、成熟度及含水量会使实际成分有差异。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "生绿豆芽的可食部分",
+          "state_and_cooking": "生可食原料",
+          "edible_part": "生绿豆芽的可食部分",
+          "additions": "无油、糖或酱料",
+          "brand": "通用食材",
+          "recipe_version": "41029fc17f1e288c3d1e5e52389407ccd25f0040"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-mung-bean-sprouts.md",
+            "note": "项目食品范围与可食重量口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169957/nutrients",
+            "note": "已核对原始成分表食物描述、数据版本、部位和生重口径。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-soybean-sprouts-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-soybean-sprouts",
+      "recipe_blob_sha": "6b923a3449a9971ae0406bd7cbd23a5c814ca294",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 169284,
+        "description": "Soybeans, mature seeds, sprouted, raw",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "21a331de0ff8abc733aee9ab28bc17c99a89fe0d7328b1d9a1304230b8757a10"
+      },
+      "scope": "每 100 克带黄色豆瓣的生黄豆芽可食部分，无油、糖或酱料。",
+      "match": {
+        "food_identity": "带黄色豆瓣的生黄豆芽可食部分",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "带黄色豆瓣的生黄豆芽可食部分",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "绿豆芽、熟豆芽和调味豆芽"
+        ]
+      },
+      "assumptions": [
+        "以实称生可食重量换算，单独计算后续添加的油和调味料。"
+      ],
+      "uncertainty": [
+        "食材的品种、成熟度及含水量会使实际成分有差异。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "带黄色豆瓣的生黄豆芽可食部分",
+          "state_and_cooking": "生可食原料",
+          "edible_part": "带黄色豆瓣的生黄豆芽可食部分",
+          "additions": "无油、糖或酱料",
+          "brand": "通用食材",
+          "recipe_version": "6b923a3449a9971ae0406bd7cbd23a5c814ca294"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-soybean-sprouts.md",
+            "note": "项目食品范围与可食重量口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169284/nutrients",
+            "note": "已核对原始成分表食物描述、数据版本、部位和生重口径。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plain-boiled-broccoli-v1",
+      "version": "1",
+      "recipe_id": "catalog-plain-boiled-broccoli",
+      "recipe_blob_sha": "7a35ab294161f784b9e221e1249dfdcd872387e8",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 169967,
+        "description": "Broccoli, cooked, boiled, drained, without salt",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "11c0f8ddfd91f662dedd647f5ae21d153d9b0115d46344e3c95d148c45df2fa8"
+      },
+      "scope": "每 100 克熟西兰花花球及嫩茎。",
+      "match": {
+        "food_identity": "熟西兰花花球及嫩茎",
+        "state": "cooked",
+        "cooking_method": "boiled_unsalted",
+        "edible_part": "熟西兰花花球及嫩茎",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同生熟状态、部位或品种"
+        ]
+      },
+      "assumptions": [
+        "按上述可食部分实际称重。调味和用油按实际用量单独计算。"
+      ],
+      "uncertainty": [
+        "品种、部位、加工和含水量会改变实际成分。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "熟西兰花花球及嫩茎",
+          "state_and_cooking": "boiled_unsalted",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "按上述可食部分实际称重。调味和用油按实际用量单独计算。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "7a35ab294161f784b9e221e1249dfdcd872387e8"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-boiled-broccoli.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169967/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "stir-fried-spinach-v1",
+      "version": "1",
+      "recipe_id": "catalog-stir-fried-spinach",
+      "recipe_blob_sha": "77d69bb329131c594f8e3f6b1e7fc330b364eb82",
+      "recipe_basis": "standardized_assumptions",
+      "default_for_artwork": true,
+      "method": "usda_recipe_estimate",
+      "estimate_confidence": "low",
+      "ingredients": [
+        {
+          "key": "spinach",
+          "name": "菠菜",
+          "food": {
+            "fdc_id": 168462,
+            "description": "Spinach, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2ee228b8ca0414df850277df97149478d56f9885e38003f50bfc9868f9ed6b7b"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 400,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "garlic",
+          "name": "去皮大蒜",
+          "food": {
+            "fdc_id": 169230,
+            "description": "Garlic, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "7ad29963a8d95feb5fd761577cabf9eab47fad6040084b28d0865865918c4eb2"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 8,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "oil",
+          "name": "大豆食用油",
+          "food": {
+            "fdc_id": 171411,
+            "description": "Oil, soybean, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 12,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "以本份成品实际食用油量作为家庭估算输入。"
+          }
+        },
+        {
+          "key": "salt",
+          "name": "食盐",
+          "food": {
+            "fdc_id": 173468,
+            "description": "Salt, table",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 2,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 310,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "项目家庭份的成品可食重量假设，未实测。"
+      },
+      "process": {
+        "method": "stir_fry",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "家庭配方，菠菜400克、去皮大蒜8克、大豆食用油12克、食盐2克。假设成品可食重310克。",
+      "match": {
+        "food_identity": "清炒菠菜家庭做法",
+        "state": "cooked",
+        "cooking_method": "stir_fry",
+        "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "未食用的油、汤底和不可食部分",
+          "改配、加料及未注明份量"
+        ]
+      },
+      "assumptions": [
+        "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。"
+      ],
+      "uncertainty": [
+        "成品净重与实际保留的油汁会改变每 100 克结果。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "清炒菠菜",
+          "state_and_cooking": "stir_fry",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "77d69bb329131c594f8e3f6b1e7fc330b364eb82"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/stir-fried-spinach.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168462/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "stir-fried-shanghai-bok-choy-v1",
+      "version": "1",
+      "recipe_id": "catalog-stir-fried-shanghai-bok-choy",
+      "recipe_blob_sha": "7fbe5be7f8467df6a64686aca0ad54277d90e260",
+      "recipe_basis": "standardized_assumptions",
+      "default_for_artwork": false,
+      "method": "usda_recipe_estimate",
+      "estimate_confidence": "low",
+      "estimation_level": "food_group_proxy",
+      "ingredients": [
+        {
+          "key": "bok_choy",
+          "name": "小白菜",
+          "food": {
+            "fdc_id": 170390,
+            "description": "Cabbage, chinese (pak-choi), raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "f97a2a4156f9a654ee4fd3be41cba31b83c6142500df5153cf479189ee072bb7"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 400,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "garlic",
+          "name": "去皮大蒜",
+          "food": {
+            "fdc_id": 169230,
+            "description": "Garlic, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "7ad29963a8d95feb5fd761577cabf9eab47fad6040084b28d0865865918c4eb2"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 8,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "oil",
+          "name": "大豆食用油",
+          "food": {
+            "fdc_id": 171411,
+            "description": "Oil, soybean, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 12,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "以本份成品实际食用油量作为家庭估算输入。"
+          }
+        },
+        {
+          "key": "salt",
+          "name": "食盐",
+          "food": {
+            "fdc_id": 173468,
+            "description": "Salt, table",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 2,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 355,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "项目家庭份的成品可食重量假设，未实测。"
+      },
+      "process": {
+        "method": "stir_fry",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "同类食物代理粗估。家庭配方，小白菜400克、去皮大蒜8克、大豆食用油12克、食盐2克。假设成品可食重355克。",
+      "match": {
+        "food_identity": "清炒上海青家庭做法",
+        "state": "cooked",
+        "cooking_method": "stir_fry",
+        "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "未食用的油、汤底和不可食部分",
+          "改配、加料及未注明份量"
+        ],
+        "identity_precision": "food_group_proxy",
+        "food_proxies": [
+          {
+            "target": "上海青",
+            "reference_name": "小白菜",
+            "reason": "用 USDA 生小白菜（pak-choi）作为同类青梗菜代理，未核对上海青栽培品种。",
+            "food": {
+              "fdc_id": 170390,
+              "description": "Cabbage, chinese (pak-choi), raw",
+              "data_type": "SR Legacy",
+              "snapshot_sha256": "f97a2a4156f9a654ee4fd3be41cba31b83c6142500df5153cf479189ee072bb7"
+            }
+          }
+        ]
+      },
+      "assumptions": [
+        "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。用 USDA 生小白菜（pak-choi）作为同类青梗菜代理，未核对上海青栽培品种。 只计上表的食用油，锅中余油另行排除。"
+      ],
+      "uncertainty": [
+        "成品净重与实际保留的油汁会改变每 100 克结果。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "清炒上海青",
+          "state_and_cooking": "stir_fry",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。用 USDA 生小白菜（pak-choi）作为同类青梗菜代理，未核对上海青栽培品种。 只计上表的食用油，锅中余油另行排除。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "7fbe5be7f8467df6a64686aca0ad54277d90e260",
+          "proxy_policy": "用 USDA 生小白菜（pak-choi）作为同类青梗菜代理，未核对上海青栽培品种。"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/stir-fried-shanghai-bok-choy.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170390/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "stir-fried-chinese-lettuce-v1",
+      "version": "1",
+      "recipe_id": "catalog-stir-fried-chinese-lettuce",
+      "recipe_blob_sha": "61eb18c77f40e0a5801cd84b7e07bb62968c818d",
+      "recipe_basis": "standardized_assumptions",
+      "default_for_artwork": false,
+      "method": "recipe_estimate",
+      "estimate_confidence": "low",
+      "estimation_level": "food_group_proxy",
+      "ingredients": [
+        {
+          "key": "mext_romaine",
+          "name": "长叶莴苣净叶",
+          "food": {
+            "provider": "mext",
+            "food_id": "06316",
+            "description": "（レタス類）　コスレタス　葉　生",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "925ca0eed3b1e6ba12f9568222b99daf0d485bdafea9ccfa88f2ddbe1f32f421"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 400,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "garlic",
+          "name": "去皮大蒜",
+          "food": {
+            "fdc_id": 169230,
+            "description": "Garlic, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "7ad29963a8d95feb5fd761577cabf9eab47fad6040084b28d0865865918c4eb2"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 8,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "oil",
+          "name": "大豆食用油",
+          "food": {
+            "fdc_id": 171411,
+            "description": "Oil, soybean, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 12,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "以本份成品实际食用油量作为家庭估算输入。"
+          }
+        },
+        {
+          "key": "salt",
+          "name": "食盐",
+          "food": {
+            "fdc_id": 173468,
+            "description": "Salt, table",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 2,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 330,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "项目家庭份的成品可食重量假设，未实测。"
+      },
+      "process": {
+        "method": "stir_fry",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "同类食物代理粗估。家庭配方，长叶莴苣净叶400克、去皮大蒜8克、大豆食用油12克、食盐2克。假设成品可食重330克。",
+      "match": {
+        "food_identity": "清炒油麦菜家庭做法",
+        "state": "cooked",
+        "cooking_method": "stir_fry",
+        "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "未食用的油、汤底和不可食部分",
+          "改配、加料及未注明份量"
+        ],
+        "identity_precision": "food_group_proxy",
+        "food_proxies": [
+          {
+            "target": "油麦菜",
+            "reference_name": "长叶莴苣",
+            "reason": "采用日本成分表生长叶莴苣净叶代理油麦菜，同属叶用莴苣，品种有差异。",
+            "food": {
+              "provider": "mext",
+              "food_id": "06316",
+              "description": "（レタス類）　コスレタス　葉　生",
+              "data_type": "MEXT Standard Tables",
+              "snapshot_sha256": "925ca0eed3b1e6ba12f9568222b99daf0d485bdafea9ccfa88f2ddbe1f32f421"
+            }
+          }
+        ]
+      },
+      "assumptions": [
+        "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。采用日本成分表生长叶莴苣净叶代理油麦菜，同属叶用莴苣，品种有差异。 只计上表的食用油，锅中余油另行排除。"
+      ],
+      "uncertainty": [
+        "成品净重与实际保留的油汁会改变每 100 克结果。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "清炒油麦菜",
+          "state_and_cooking": "stir_fry",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。采用日本成分表生长叶莴苣净叶代理油麦菜，同属叶用莴苣，品种有差异。 只计上表的食用油，锅中余油另行排除。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "61eb18c77f40e0a5801cd84b7e07bb62968c818d",
+          "proxy_policy": "采用日本成分表生长叶莴苣净叶代理油麦菜，同属叶用莴苣，品种有差异。"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/stir-fried-chinese-lettuce.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06316_7",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "vinegar-napa-cabbage-v1",
+      "version": "1",
+      "recipe_id": "catalog-vinegar-napa-cabbage",
+      "recipe_blob_sha": "809a4d48afcc63add58f90cf3aad2cbb81509e5f",
+      "recipe_basis": "standardized_assumptions",
+      "default_for_artwork": true,
+      "method": "usda_recipe_estimate",
+      "estimate_confidence": "low",
+      "ingredients": [
+        {
+          "key": "napa",
+          "name": "大白菜",
+          "food": {
+            "fdc_id": 169979,
+            "description": "Cabbage, chinese (pe-tsai), raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "468226740907eebf24e666ff99604376ebba34f70e4fcc0f7202caea8ab2c7f0"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 400,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "oil",
+          "name": "大豆食用油",
+          "food": {
+            "fdc_id": 171411,
+            "description": "Oil, soybean, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 12,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "以本份成品实际食用油量作为家庭估算输入。"
+          }
+        },
+        {
+          "key": "vinegar",
+          "name": "白醋",
+          "food": {
+            "fdc_id": 172237,
+            "description": "Vinegar, distilled",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "0af051d2e90836282f6b2b53e24830595706ebd304570d9690124fddeb679b4d"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 20,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "sugar",
+          "name": "白砂糖",
+          "food": {
+            "fdc_id": 169655,
+            "description": "Sugars, granulated",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 4,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "salt",
+          "name": "食盐",
+          "food": {
+            "fdc_id": 173468,
+            "description": "Salt, table",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 2,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "chili_dry",
+          "name": "干辣椒",
+          "food": {
+            "fdc_id": 170932,
+            "description": "Spices, pepper, red or cayenne",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "571f1aae4c88b5c9dfc5c54ef9153eafdace080b540146f2ea859b252e1e0dc2"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 1,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 380,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "项目家庭份的成品可食重量假设，未实测。"
+      },
+      "process": {
+        "method": "stir_fry",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "家庭配方，大白菜400克、大豆食用油12克、白醋20克、白砂糖4克、食盐2克、干辣椒1克。假设成品可食重380克。",
+      "match": {
+        "food_identity": "醋溜白菜家庭做法",
+        "state": "cooked",
+        "cooking_method": "stir_fry",
+        "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+        "oil_added": true,
+        "sugar_added": true,
+        "sauce_added": true,
+        "brand": null,
+        "excludes": [
+          "未食用的油、汤底和不可食部分",
+          "改配、加料及未注明份量"
+        ]
+      },
+      "assumptions": [
+        "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。"
+      ],
+      "uncertainty": [
+        "成品净重与实际保留的油汁会改变每 100 克结果。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "醋溜白菜",
+          "state_and_cooking": "stir_fry",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "809a4d48afcc63add58f90cf3aad2cbb81509e5f"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/vinegar-napa-cabbage.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169979/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/172237/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170932/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "garlic-crown-daisy-v1",
+      "version": "1",
+      "recipe_id": "catalog-garlic-crown-daisy",
+      "recipe_blob_sha": "3809b28501f0ebe482fa9d30e9a88150998bb3fe",
+      "recipe_basis": "standardized_assumptions",
+      "default_for_artwork": true,
+      "method": "usda_recipe_estimate",
+      "estimate_confidence": "low",
+      "ingredients": [
+        {
+          "key": "168491",
+          "name": "生茼蒿叶",
+          "food": {
+            "fdc_id": 168491,
+            "description": "Chrysanthemum leaves, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9580a47fadab618507ca944a0188488465f6cb48723e3eb14c4cdce9d4e5bdbe"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 400,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "garlic",
+          "name": "去皮大蒜",
+          "food": {
+            "fdc_id": 169230,
+            "description": "Garlic, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "7ad29963a8d95feb5fd761577cabf9eab47fad6040084b28d0865865918c4eb2"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 8,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "oil",
+          "name": "大豆食用油",
+          "food": {
+            "fdc_id": 171411,
+            "description": "Oil, soybean, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 12,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "以本份成品实际食用油量作为家庭估算输入。"
+          }
+        },
+        {
+          "key": "salt",
+          "name": "食盐",
+          "food": {
+            "fdc_id": 173468,
+            "description": "Salt, table",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 2,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 310,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "项目家庭份的成品可食重量假设，未实测。"
+      },
+      "process": {
+        "method": "stir_fry",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "家庭配方，生茼蒿叶400克、去皮大蒜8克、大豆食用油12克、食盐2克。假设成品可食重310克。",
+      "match": {
+        "food_identity": "蒜蓉茼蒿家庭做法",
+        "state": "cooked",
+        "cooking_method": "stir_fry",
+        "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "未食用的油、汤底和不可食部分",
+          "改配、加料及未注明份量"
+        ]
+      },
+      "assumptions": [
+        "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。"
+      ],
+      "uncertainty": [
+        "成品净重与实际保留的油汁会改变每 100 克结果。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "蒜蓉茼蒿",
+          "state_and_cooking": "stir_fry",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "3809b28501f0ebe482fa9d30e9a88150998bb3fe"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/garlic-crown-daisy.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168491/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "stir-fried-bitter-melon-v1",
+      "version": "1",
+      "recipe_id": "catalog-stir-fried-bitter-melon",
+      "recipe_blob_sha": "0b36bc327065109e375c4acb38c1a5fbb6a5460e",
+      "recipe_basis": "standardized_assumptions",
+      "default_for_artwork": true,
+      "method": "usda_recipe_estimate",
+      "estimate_confidence": "low",
+      "ingredients": [
+        {
+          "key": "bitter_melon",
+          "name": "苦瓜",
+          "food": {
+            "fdc_id": 168393,
+            "description": "Balsam-pear (bitter gourd), pods, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "01025a8dcd8a1ca27752acee2e2ae54277afc546b0647abaa835bbd31c64a6ed"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 400,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "garlic",
+          "name": "去皮大蒜",
+          "food": {
+            "fdc_id": 169230,
+            "description": "Garlic, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "7ad29963a8d95feb5fd761577cabf9eab47fad6040084b28d0865865918c4eb2"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 8,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "oil",
+          "name": "大豆食用油",
+          "food": {
+            "fdc_id": 171411,
+            "description": "Oil, soybean, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 12,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "以本份成品实际食用油量作为家庭估算输入。"
+          }
+        },
+        {
+          "key": "salt",
+          "name": "食盐",
+          "food": {
+            "fdc_id": 173468,
+            "description": "Salt, table",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 2,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 370,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "项目家庭份的成品可食重量假设，未实测。"
+      },
+      "process": {
+        "method": "stir_fry",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "家庭配方，苦瓜400克、去皮大蒜8克、大豆食用油12克、食盐2克。假设成品可食重370克。",
+      "match": {
+        "food_identity": "清炒苦瓜家庭做法",
+        "state": "cooked",
+        "cooking_method": "stir_fry",
+        "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "未食用的油、汤底和不可食部分",
+          "改配、加料及未注明份量"
+        ]
+      },
+      "assumptions": [
+        "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。"
+      ],
+      "uncertainty": [
+        "成品净重与实际保留的油汁会改变每 100 克结果。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "清炒苦瓜",
+          "state_and_cooking": "stir_fry",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "0b36bc327065109e375c4acb38c1a5fbb6a5460e"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/stir-fried-bitter-melon.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168393/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "stir-fried-loofah-v1",
+      "version": "1",
+      "recipe_id": "catalog-stir-fried-loofah",
+      "recipe_blob_sha": "73ff14f39dba103f03f3aaefe34bc1b723abccfb",
+      "recipe_basis": "standardized_assumptions",
+      "default_for_artwork": true,
+      "method": "usda_recipe_estimate",
+      "estimate_confidence": "low",
+      "ingredients": [
+        {
+          "key": "168414",
+          "name": "去皮生丝瓜",
+          "food": {
+            "fdc_id": 168414,
+            "description": "Gourd, dishcloth (towelgourd), raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "730f85bfeb03525a6b6f45dc42a57cd787b289cc83d73801c997c0ad5a66a874"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 400,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "garlic",
+          "name": "去皮大蒜",
+          "food": {
+            "fdc_id": 169230,
+            "description": "Garlic, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "7ad29963a8d95feb5fd761577cabf9eab47fad6040084b28d0865865918c4eb2"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 8,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "oil",
+          "name": "大豆食用油",
+          "food": {
+            "fdc_id": 171411,
+            "description": "Oil, soybean, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 12,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "以本份成品实际食用油量作为家庭估算输入。"
+          }
+        },
+        {
+          "key": "salt",
+          "name": "食盐",
+          "food": {
+            "fdc_id": 173468,
+            "description": "Salt, table",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 2,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 370,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "项目家庭份的成品可食重量假设，未实测。"
+      },
+      "process": {
+        "method": "stir_fry",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "家庭配方，去皮生丝瓜400克、去皮大蒜8克、大豆食用油12克、食盐2克。假设成品可食重370克。",
+      "match": {
+        "food_identity": "清炒丝瓜家庭做法",
+        "state": "cooked",
+        "cooking_method": "stir_fry",
+        "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "未食用的油、汤底和不可食部分",
+          "改配、加料及未注明份量"
+        ]
+      },
+      "assumptions": [
+        "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。"
+      ],
+      "uncertainty": [
+        "成品净重与实际保留的油汁会改变每 100 克结果。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "清炒丝瓜",
+          "state_and_cooking": "stir_fry",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "73ff14f39dba103f03f3aaefe34bc1b723abccfb"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/stir-fried-loofah.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168414/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "stir-fried-zucchini-v1",
+      "version": "1",
+      "recipe_id": "catalog-stir-fried-zucchini",
+      "recipe_blob_sha": "64a5d6f2465e0ab7e5a58854bb9fa4c9efc551e7",
+      "recipe_basis": "standardized_assumptions",
+      "default_for_artwork": true,
+      "method": "usda_recipe_estimate",
+      "estimate_confidence": "low",
+      "ingredients": [
+        {
+          "key": "zucchini",
+          "name": "西葫芦",
+          "food": {
+            "fdc_id": 169291,
+            "description": "Squash, summer, zucchini, includes skin, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "e905f8d803c9731a31d4df908237953b37b79dec5427b1f1fca1c44466fba49e"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 400,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "garlic",
+          "name": "去皮大蒜",
+          "food": {
+            "fdc_id": 169230,
+            "description": "Garlic, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "7ad29963a8d95feb5fd761577cabf9eab47fad6040084b28d0865865918c4eb2"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 8,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "oil",
+          "name": "大豆食用油",
+          "food": {
+            "fdc_id": 171411,
+            "description": "Oil, soybean, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 12,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "以本份成品实际食用油量作为家庭估算输入。"
+          }
+        },
+        {
+          "key": "salt",
+          "name": "食盐",
+          "food": {
+            "fdc_id": 173468,
+            "description": "Salt, table",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 2,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 365,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "项目家庭份的成品可食重量假设，未实测。"
+      },
+      "process": {
+        "method": "stir_fry",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "家庭配方，西葫芦400克、去皮大蒜8克、大豆食用油12克、食盐2克。假设成品可食重365克。",
+      "match": {
+        "food_identity": "清炒西葫芦家庭做法",
+        "state": "cooked",
+        "cooking_method": "stir_fry",
+        "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "未食用的油、汤底和不可食部分",
+          "改配、加料及未注明份量"
+        ]
+      },
+      "assumptions": [
+        "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。"
+      ],
+      "uncertainty": [
+        "成品净重与实际保留的油汁会改变每 100 克结果。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "清炒西葫芦",
+          "state_and_cooking": "stir_fry",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "64a5d6f2465e0ab7e5a58854bb9fa4c9efc551e7"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/stir-fried-zucchini.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169291/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "stir-fried-mung-bean-sprouts-v1",
+      "version": "1",
+      "recipe_id": "catalog-stir-fried-mung-bean-sprouts",
+      "recipe_blob_sha": "98ba421b0ef93ce9b04855d245bf5c90b357fe71",
+      "recipe_basis": "standardized_assumptions",
+      "default_for_artwork": true,
+      "method": "usda_recipe_estimate",
+      "estimate_confidence": "low",
+      "ingredients": [
+        {
+          "key": "mung_sprouts",
+          "name": "生绿豆芽",
+          "food": {
+            "fdc_id": 169957,
+            "description": "Mung beans, mature seeds, sprouted, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2542c59488d51825e6c4f0b023bc0eb276bdbb4ab5c93d4fe72e0d38ac7ea15d"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 400,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "scallion",
+          "name": "小葱",
+          "food": {
+            "fdc_id": 170005,
+            "description": "Onions, spring or scallions (includes tops and bulb), raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 8,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "oil",
+          "name": "大豆食用油",
+          "food": {
+            "fdc_id": 171411,
+            "description": "Oil, soybean, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 12,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "以本份成品实际食用油量作为家庭估算输入。"
+          }
+        },
+        {
+          "key": "salt",
+          "name": "食盐",
+          "food": {
+            "fdc_id": 173468,
+            "description": "Salt, table",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 2,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 365,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "项目家庭份的成品可食重量假设，未实测。"
+      },
+      "process": {
+        "method": "stir_fry",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "家庭配方，生绿豆芽400克、小葱8克、大豆食用油12克、食盐2克。假设成品可食重365克。",
+      "match": {
+        "food_identity": "清炒绿豆芽家庭做法",
+        "state": "cooked",
+        "cooking_method": "stir_fry",
+        "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "未食用的油、汤底和不可食部分",
+          "改配、加料及未注明份量"
+        ]
+      },
+      "assumptions": [
+        "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。"
+      ],
+      "uncertainty": [
+        "成品净重与实际保留的油汁会改变每 100 克结果。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "清炒绿豆芽",
+          "state_and_cooking": "stir_fry",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "98ba421b0ef93ce9b04855d245bf5c90b357fe71"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/stir-fried-mung-bean-sprouts.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169957/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "stir-fried-soybean-sprouts-v1",
+      "version": "1",
+      "recipe_id": "catalog-stir-fried-soybean-sprouts",
+      "recipe_blob_sha": "5f3b202435c9125f04dbbbbf42a97879cc17b3cb",
+      "recipe_basis": "standardized_assumptions",
+      "default_for_artwork": true,
+      "method": "usda_recipe_estimate",
+      "estimate_confidence": "low",
+      "ingredients": [
+        {
+          "key": "soybean_sprouts",
+          "name": "生黄豆芽",
+          "food": {
+            "fdc_id": 169284,
+            "description": "Soybeans, mature seeds, sprouted, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "21a331de0ff8abc733aee9ab28bc17c99a89fe0d7328b1d9a1304230b8757a10"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 400,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "scallion",
+          "name": "小葱",
+          "food": {
+            "fdc_id": 170005,
+            "description": "Onions, spring or scallions (includes tops and bulb), raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 8,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "oil",
+          "name": "大豆食用油",
+          "food": {
+            "fdc_id": 171411,
+            "description": "Oil, soybean, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 12,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "以本份成品实际食用油量作为家庭估算输入。"
+          }
+        },
+        {
+          "key": "salt",
+          "name": "食盐",
+          "food": {
+            "fdc_id": 173468,
+            "description": "Salt, table",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 2,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 380,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "项目家庭份的成品可食重量假设，未实测。"
+      },
+      "process": {
+        "method": "stir_fry",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "家庭配方，生黄豆芽400克、小葱8克、大豆食用油12克、食盐2克。假设成品可食重380克。",
+      "match": {
+        "food_identity": "清炒黄豆芽家庭做法",
+        "state": "cooked",
+        "cooking_method": "stir_fry",
+        "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "未食用的油、汤底和不可食部分",
+          "改配、加料及未注明份量"
+        ]
+      },
+      "assumptions": [
+        "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。"
+      ],
+      "uncertainty": [
+        "成品净重与实际保留的油汁会改变每 100 克结果。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "清炒黄豆芽",
+          "state_and_cooking": "stir_fry",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "5f3b202435c9125f04dbbbbf42a97879cc17b3cb"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/stir-fried-soybean-sprouts.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169284/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "steamed-chinese-yam-v1",
+      "version": "1",
+      "recipe_id": "catalog-steamed-chinese-yam",
+      "recipe_blob_sha": "da3bd1f22a183efbcfc79e50fa735c97983cd608",
+      "recipe_basis": "standardized_assumptions",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "estimate_confidence": "low",
+      "ingredients": [
+        {
+          "key": "mext_chinese_yam",
+          "name": "去皮长山药",
+          "food": {
+            "provider": "mext",
+            "food_id": "02023",
+            "description": "＜いも類＞　（やまのいも類）　ながいも　ながいも　塊根　生",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "55b544052e696b54271d5987f462eddfb8c8d611b38e31b14afb7dd03c68086c"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 400,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 400,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "项目家庭份的成品可食重量假设，未实测。"
+      },
+      "process": {
+        "method": "covered_steaming",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "家庭配方，去皮长山药400克。假设成品可食重400克。",
+      "match": {
+        "food_identity": "清蒸山药家庭做法",
+        "state": "cooked",
+        "cooking_method": "covered_steaming",
+        "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "未食用的油、汤底和不可食部分",
+          "改配、加料及未注明份量"
+        ]
+      },
+      "assumptions": [
+        "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。"
+      ],
+      "uncertainty": [
+        "成品净重与实际保留的油汁会改变每 100 克结果。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "清蒸山药",
+          "state_and_cooking": "covered_steaming",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "da3bd1f22a183efbcfc79e50fa735c97983cd608"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/steamed-chinese-yam.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02023_7",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-apple-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-apple",
+      "recipe_blob_sha": "a2521297985865f6f1fa93cf8520c329216ccb17",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "ingredients": [
+        {
+          "key": "raw-apple",
+          "name": "生带皮苹果果肉，去芯",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "来源表的每 100 克可食部分基准。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "07176",
+            "description": "りんご　皮つき　生",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "e4758060d157e1a1c4db23d941081395969661a03366c2df4ccc92669a7e05b2"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "同一食材按成分表 100 克可食口径归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "scope": "每 100 克生带皮苹果果肉，去芯。",
+      "match": {
+        "food_identity": "生带皮苹果果肉，去芯",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "生带皮苹果果肉，去芯",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同生熟状态、部位或品种"
+        ]
+      },
+      "assumptions": [
+        "按上述可食部分实际称重。调味和用油按实际用量单独计算。数值由官方成分表按每 100 克归一，沿用来源的能量与碳水口径。"
+      ],
+      "uncertainty": [
+        "品种、部位、加工和含水量会改变实际成分。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "生带皮苹果果肉，去芯",
+          "state_and_cooking": "uncooked",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "按上述可食部分实际称重。调味和用油按实际用量单独计算。数值由官方成分表按每 100 克归一，沿用来源的能量与碳水口径。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "a2521297985865f6f1fa93cf8520c329216ccb17"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-apple.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07176_7",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-banana-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-banana",
+      "recipe_blob_sha": "e316cac9fc2f257db9a056785c3c2f27da8ed115",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 173944,
+        "description": "Bananas, raw",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "6cfc23327807ef48446bdcc301220eca5cd37160a27bbbf51f68363377818551"
+      },
+      "scope": "每 100 克去皮生香蕉果肉。",
+      "match": {
+        "food_identity": "去皮生香蕉果肉",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "去皮生香蕉果肉",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同生熟状态、部位或品种"
+        ]
+      },
+      "assumptions": [
+        "按上述可食部分实际称重。调味和用油按实际用量单独计算。"
+      ],
+      "uncertainty": [
+        "品种、部位、加工和含水量会改变实际成分。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "去皮生香蕉果肉",
+          "state_and_cooking": "uncooked",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "按上述可食部分实际称重。调味和用油按实际用量单独计算。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "e316cac9fc2f257db9a056785c3c2f27da8ed115"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-banana.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173944/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-orange-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-orange",
+      "recipe_blob_sha": "1def08e09193b447f5501eabcac1e0261a6f7455",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 169097,
+        "description": "Oranges, raw, all commercial varieties",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "91e0f7d32160f9734aacd17ca03afc9057aa7f906ef02948b7285726a6e6be7c"
+      },
+      "scope": "每 100 克生橙子果肉，去皮和籽。",
+      "match": {
+        "food_identity": "生橙子果肉，去皮和籽",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "生橙子果肉，去皮和籽",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同生熟状态、部位或品种"
+        ]
+      },
+      "assumptions": [
+        "按上述可食部分实际称重。调味和用油按实际用量单独计算。"
+      ],
+      "uncertainty": [
+        "品种、部位、加工和含水量会改变实际成分。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "生橙子果肉，去皮和籽",
+          "state_and_cooking": "uncooked",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "按上述可食部分实际称重。调味和用油按实际用量单独计算。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "1def08e09193b447f5501eabcac1e0261a6f7455"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-orange.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169097/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-pear-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-pear",
+      "recipe_blob_sha": "21060be8703b3983faa8f85746574ca917eac1d3",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 169118,
+        "description": "Pears, raw",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "caf5e3cd2219c6e962ca061862d313f57ae1115f0acd9f5a92e6f3d15d02f0f8"
+      },
+      "scope": "每 100 克生梨可食部分，去芯。",
+      "match": {
+        "food_identity": "生梨可食部分，去芯",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "生梨可食部分，去芯",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同生熟状态、部位或品种"
+        ]
+      },
+      "assumptions": [
+        "按上述可食部分实际称重。调味和用油按实际用量单独计算。"
+      ],
+      "uncertainty": [
+        "品种、部位、加工和含水量会改变实际成分。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "生梨可食部分，去芯",
+          "state_and_cooking": "uncooked",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "按上述可食部分实际称重。调味和用油按实际用量单独计算。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "21060be8703b3983faa8f85746574ca917eac1d3"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-pear.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169118/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-grapes-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-grapes",
+      "recipe_blob_sha": "fc546dfddd81e82223ace426c867e5ec06f70387",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 174683,
+        "description": "Grapes, red or green (European type, such as Thompson seedless), raw",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "e8b4c1842529e5c035e3f83d2b93b1dab42334260020aee9809926c259c10e78"
+      },
+      "scope": "每 100 克生鲜葡萄果粒，去梗，参考欧美鲜食红绿葡萄。",
+      "match": {
+        "food_identity": "生鲜葡萄果粒，去梗，参考欧美鲜食红绿葡萄",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "生鲜葡萄果粒，去梗，参考欧美鲜食红绿葡萄",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同生熟状态、部位或品种"
+        ]
+      },
+      "assumptions": [
+        "按上述可食部分实际称重。调味和用油按实际用量单独计算。"
+      ],
+      "uncertainty": [
+        "品种、部位、加工和含水量会改变实际成分。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "生鲜葡萄果粒，去梗，参考欧美鲜食红绿葡萄",
+          "state_and_cooking": "uncooked",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "按上述可食部分实际称重。调味和用油按实际用量单独计算。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "fc546dfddd81e82223ace426c867e5ec06f70387"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-grapes.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/174683/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-strawberry-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-strawberry",
+      "recipe_blob_sha": "1e6c5e209e101a577deed79839fd04f36a7ac57f",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 167762,
+        "description": "Strawberries, raw",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "57d65cba9de1caac92f5db5d472531d1033f5def0bb782b12116a32dc71e87b8"
+      },
+      "scope": "每 100 克去蒂生草莓。",
+      "match": {
+        "food_identity": "去蒂生草莓",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "去蒂生草莓",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同生熟状态、部位或品种"
+        ]
+      },
+      "assumptions": [
+        "按上述可食部分实际称重。调味和用油按实际用量单独计算。"
+      ],
+      "uncertainty": [
+        "品种、部位、加工和含水量会改变实际成分。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "去蒂生草莓",
+          "state_and_cooking": "uncooked",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "按上述可食部分实际称重。调味和用油按实际用量单独计算。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "1e6c5e209e101a577deed79839fd04f36a7ac57f"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-strawberry.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/167762/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plain-mantou-v1",
+      "version": "1",
+      "recipe_id": "catalog-plain-mantou",
+      "recipe_blob_sha": "7a647b0ac66e64981ea6c4946c5cc6e0a63966fb",
+      "recipe_basis": "standardized_assumptions",
+      "default_for_artwork": true,
+      "method": "usda_recipe_estimate",
+      "estimate_confidence": "low",
+      "ingredients": [
+        {
+          "key": "flour",
+          "name": "通用小麦面粉",
+          "food": {
+            "fdc_id": 169761,
+            "description": "Wheat flour, white, all-purpose, unenriched",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9529ab04b7250be51b5c0c07f0d2d05640567e599995014ea39182b5ea0641d7"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 300,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "175043",
+          "name": "干酵母",
+          "food": {
+            "fdc_id": 175043,
+            "description": "Leavening agents, yeast, baker's, active dry",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "25040227b967dc0e7bf81470b74785c63c8f072e51768cdbe633f8f7b93b3c6c"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 3,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "173647",
+          "name": "清水",
+          "food": {
+            "fdc_id": 173647,
+            "description": "Beverages, water, tap, drinking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 155,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 450,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "项目家庭份的成品可食重量假设，未实测。"
+      },
+      "process": {
+        "method": "covered_steaming",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "家庭配方，通用小麦面粉300克、干酵母3克、清水155克。假设成品可食重450克。",
+      "match": {
+        "food_identity": "馒头家庭做法",
+        "state": "cooked",
+        "cooking_method": "covered_steaming",
+        "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "未食用的油、汤底和不可食部分",
+          "改配、加料及未注明份量"
+        ]
+      },
+      "assumptions": [
+        "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。"
+      ],
+      "uncertainty": [
+        "成品净重与实际保留的油汁会改变每 100 克结果。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "馒头",
+          "state_and_cooking": "covered_steaming",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "7a647b0ac66e64981ea6c4946c5cc6e0a63966fb"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-mantou.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/175043/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "steamed-sweet-potato-v1",
+      "version": "1",
+      "recipe_id": "catalog-steamed-sweet-potato",
+      "recipe_blob_sha": "71cfdcae7fd75430b0ccef9c9d9608b9a0f03d56",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "ingredients": [
+        {
+          "key": "steamed-sweet-potato",
+          "name": "清蒸红薯去皮后的熟薯肉",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "来源表的每 100 克可食部分基准。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "02007",
+            "description": "＜いも類＞　（さつまいも類）　さつまいも　塊根　皮なし　蒸し",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "78b91db5fb5900dd6e7ccc33465f0e7efbb367b87d25edba1c37b2367aee9395"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "同一食材按成分表 100 克可食口径归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "scope": "每 100 克清蒸红薯去皮后的熟薯肉。",
+      "match": {
+        "food_identity": "清蒸红薯去皮后的熟薯肉",
+        "state": "cooked",
+        "cooking_method": "plain_steamed",
+        "edible_part": "清蒸红薯去皮后的熟薯肉",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同生熟状态、部位或品种"
+        ]
+      },
+      "assumptions": [
+        "按上述可食部分实际称重。调味和用油按实际用量单独计算。数值由官方成分表按每 100 克归一，沿用来源的能量与碳水口径。"
+      ],
+      "uncertainty": [
+        "品种、部位、加工和含水量会改变实际成分。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "清蒸红薯去皮后的熟薯肉",
+          "state_and_cooking": "plain_steamed",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "按上述可食部分实际称重。调味和用油按实际用量单独计算。数值由官方成分表按每 100 克归一，沿用来源的能量与碳水口径。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "71cfdcae7fd75430b0ccef9c9d9608b9a0f03d56"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/steamed-sweet-potato.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02007_7",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "steamed-purple-sweet-potato-v1",
+      "version": "1",
+      "recipe_id": "catalog-steamed-purple-sweet-potato",
+      "recipe_blob_sha": "fb93e6cf8956b298c0eb694ffb8a205330f047f3",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "ingredients": [
+        {
+          "key": "steamed-purple-sweet-potato",
+          "name": "清蒸紫薯去皮后的熟薯肉",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "来源表的每 100 克可食部分基准。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "02049",
+            "description": "＜いも類＞　（さつまいも類）　むらさきいも　塊根　皮なし　蒸し",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "dd7e6f076f8ea349aca69409ca1c20d9648007c6ba59bc1151bede1d1ed0ee5a"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "同一食材按成分表 100 克可食口径归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "scope": "每 100 克清蒸紫薯去皮后的熟薯肉。",
+      "match": {
+        "food_identity": "清蒸紫薯去皮后的熟薯肉",
+        "state": "cooked",
+        "cooking_method": "plain_steamed",
+        "edible_part": "清蒸紫薯去皮后的熟薯肉",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同生熟状态、部位或品种"
+        ]
+      },
+      "assumptions": [
+        "按上述可食部分实际称重。调味和用油按实际用量单独计算。数值由官方成分表按每 100 克归一，沿用来源的能量与碳水口径。"
+      ],
+      "uncertainty": [
+        "品种、部位、加工和含水量会改变实际成分。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "清蒸紫薯去皮后的熟薯肉",
+          "state_and_cooking": "plain_steamed",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "按上述可食部分实际称重。调味和用油按实际用量单独计算。数值由官方成分表按每 100 克归一，沿用来源的能量与碳水口径。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "fb93e6cf8956b298c0eb694ffb8a205330f047f3"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/steamed-purple-sweet-potato.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02049_7",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-chicken-breast-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-chicken-breast",
+      "recipe_blob_sha": "30b3808008e4fca4db5286be9f701246e6dd7c9f",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 171077,
+        "description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "98ecd7042137b9f64797233cdf363cfaeba735ac9342fc43cc7245a65bff0394"
+      },
+      "scope": "每 100 克生鸡胸肉，去骨去皮。",
+      "match": {
+        "food_identity": "生鸡胸肉，去骨去皮",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "生鸡胸肉，去骨去皮",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同生熟状态、部位或品种"
+        ]
+      },
+      "assumptions": [
+        "按上述可食部分实际称重。调味和用油按实际用量单独计算。"
+      ],
+      "uncertainty": [
+        "品种、部位、加工和含水量会改变实际成分。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "生鸡胸肉，去骨去皮",
+          "state_and_cooking": "uncooked",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "按上述可食部分实际称重。调味和用油按实际用量单独计算。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "30b3808008e4fca4db5286be9f701246e6dd7c9f"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-chicken-breast.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171077/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-lean-pork-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-lean-pork",
+      "recipe_blob_sha": "5fe764e81d6469b4e07b465205d5d78b9a53adef",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 168249,
+        "description": "Pork, fresh, loin, tenderloin, separable lean only, raw",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "b04c119ef19e062456cc68c825a6c375ad4862756630d29e55cce535c18175e7"
+      },
+      "scope": "每 100 克去骨生猪里脊瘦肉。",
+      "match": {
+        "food_identity": "去骨生猪里脊瘦肉",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "去骨生猪里脊瘦肉",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同生熟状态、部位或品种"
+        ]
+      },
+      "assumptions": [
+        "按上述可食部分实际称重。调味和用油按实际用量单独计算。"
+      ],
+      "uncertainty": [
+        "品种、部位、加工和含水量会改变实际成分。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "去骨生猪里脊瘦肉",
+          "state_and_cooking": "uncooked",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "按上述可食部分实际称重。调味和用油按实际用量单独计算。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "5fe764e81d6469b4e07b465205d5d78b9a53adef"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-lean-pork.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168249/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "pan-fried-small-yellow-croaker-v1",
+      "version": "1",
+      "recipe_id": "catalog-pan-fried-small-yellow-croaker",
+      "recipe_blob_sha": "3366db82825469f9cd8c68f5c769ecbbf2569783",
+      "recipe_basis": "standardized_assumptions",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "estimate_confidence": "low",
+      "ingredients": [
+        {
+          "key": "krda-K1620000000a",
+          "name": "小黄鱼去头、内脏及骨后的可食鱼肉",
+          "food": {
+            "provider": "krda",
+            "food_id": "K1620000000a",
+            "description": "조기(참조기), 생것",
+            "data_type": "KRDA Standard Food Composition DB",
+            "snapshot_sha256": "f66b2f7bc4bab461e6465b5fdce093aa568f701f75d77b58b53f8366a5804418"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 320,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "oil",
+          "name": "大豆食用油",
+          "food": {
+            "fdc_id": 171411,
+            "description": "Oil, soybean, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 12,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "以本份成品实际食用油量作为家庭估算输入。"
+          }
+        },
+        {
+          "key": "salt",
+          "name": "食盐",
+          "food": {
+            "fdc_id": 173468,
+            "description": "Salt, table",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 2,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 285,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "项目家庭份的成品可食重量假设，未实测。"
+      },
+      "process": {
+        "method": "pan_fry",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "家庭配方，小黄鱼去头、内脏及骨后的可食鱼肉320克、大豆食用油12克、食盐2克。假设成品可食重285克。",
+      "match": {
+        "food_identity": "煎小黄鱼家庭做法",
+        "state": "cooked",
+        "cooking_method": "pan_fry",
+        "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "未食用的油、汤底和不可食部分",
+          "改配、加料及未注明份量"
+        ]
+      },
+      "assumptions": [
+        "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。"
+      ],
+      "uncertainty": [
+        "成品净重与实际保留的油汁会改变每 100 克结果。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "煎小黄鱼",
+          "state_and_cooking": "pan_fry",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "3366db82825469f9cd8c68f5c769ecbbf2569783"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/pan-fried-small-yellow-croaker.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "steamed-small-yellow-croaker-v1",
+      "version": "1",
+      "recipe_id": "catalog-steamed-small-yellow-croaker",
+      "recipe_blob_sha": "b50238ae4794ed7b3c5ed68880b43b0db53d376b",
+      "recipe_basis": "standardized_assumptions",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "estimate_confidence": "low",
+      "ingredients": [
+        {
+          "key": "krda-K1620000000a",
+          "name": "小黄鱼去头、内脏及骨后的可食鱼肉",
+          "food": {
+            "provider": "krda",
+            "food_id": "K1620000000a",
+            "description": "조기(참조기), 생것",
+            "data_type": "KRDA Standard Food Composition DB",
+            "snapshot_sha256": "f66b2f7bc4bab461e6465b5fdce093aa568f701f75d77b58b53f8366a5804418"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 320,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "ginger",
+          "name": "姜",
+          "food": {
+            "fdc_id": 169231,
+            "description": "Ginger root, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "f8c5161cfeef99a8d4c84d13680d5758a3a6bddebbe993dbc39b45364c5ae677"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 8,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "scallion",
+          "name": "小葱",
+          "food": {
+            "fdc_id": 170005,
+            "description": "Onions, spring or scallions (includes tops and bulb), raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 8,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "salt",
+          "name": "食盐",
+          "food": {
+            "fdc_id": 173468,
+            "description": "Salt, table",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 2,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 315,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "项目家庭份的成品可食重量假设，未实测。"
+      },
+      "process": {
+        "method": "covered_steaming",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "家庭配方，小黄鱼去头、内脏及骨后的可食鱼肉320克、姜8克、小葱8克、食盐2克。假设成品可食重315克。",
+      "match": {
+        "food_identity": "清蒸小黄鱼家庭做法",
+        "state": "cooked",
+        "cooking_method": "covered_steaming",
+        "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "未食用的油、汤底和不可食部分",
+          "改配、加料及未注明份量"
+        ]
+      },
+      "assumptions": [
+        "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。"
+      ],
+      "uncertainty": [
+        "成品净重与实际保留的油汁会改变每 100 克结果。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "清蒸小黄鱼",
+          "state_and_cooking": "covered_steaming",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "b50238ae4794ed7b3c5ed68880b43b0db53d376b"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/steamed-small-yellow-croaker.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169231/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "braised-hairtail-v1",
+      "version": "1",
+      "recipe_id": "catalog-braised-hairtail",
+      "recipe_blob_sha": "48bdbe8646a264961ca21826f8b13b3780179cff",
+      "recipe_basis": "standardized_assumptions",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "estimate_confidence": "low",
+      "ingredients": [
+        {
+          "key": "mext-10198",
+          "name": "生带鱼去头、骨和内脏后的鱼肉",
+          "food": {
+            "provider": "mext",
+            "food_id": "10198",
+            "description": "＜魚類＞　たちうお　生",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "7ffbfa9472a85788266b8db9bc993c6c2ac3ccdf0140ad5b2be53a5afbf6ab90"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 350,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "oil",
+          "name": "大豆食用油",
+          "food": {
+            "fdc_id": 171411,
+            "description": "Oil, soybean, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 12,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "以本份成品实际食用油量作为家庭估算输入。"
+          }
+        },
+        {
+          "key": "soy",
+          "name": "通用酱油（shoyu近似）",
+          "food": {
+            "fdc_id": 174277,
+            "description": "Soy sauce made from soy and wheat (shoyu)",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 16,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "sugar",
+          "name": "白砂糖",
+          "food": {
+            "fdc_id": 169655,
+            "description": "Sugars, granulated",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 6,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "ginger",
+          "name": "姜",
+          "food": {
+            "fdc_id": 169231,
+            "description": "Ginger root, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "f8c5161cfeef99a8d4c84d13680d5758a3a6bddebbe993dbc39b45364c5ae677"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 8,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "scallion",
+          "name": "小葱",
+          "food": {
+            "fdc_id": 170005,
+            "description": "Onions, spring or scallions (includes tops and bulb), raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 8,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "173647",
+          "name": "清水",
+          "food": {
+            "fdc_id": 173647,
+            "description": "Beverages, water, tap, drinking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 80,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 405,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "项目家庭份的成品可食重量假设，未实测。"
+      },
+      "process": {
+        "method": "braise",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "家庭配方，生带鱼去头、骨和内脏后的鱼肉350克、大豆食用油12克、通用酱油（shoyu近似）16克、白砂糖6克、姜8克、小葱8克、清水80克。假设成品可食重405克。",
+      "match": {
+        "food_identity": "红烧带鱼家庭做法",
+        "state": "cooked",
+        "cooking_method": "braise",
+        "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+        "oil_added": true,
+        "sugar_added": true,
+        "sauce_added": true,
+        "brand": null,
+        "excludes": [
+          "未食用的油、汤底和不可食部分",
+          "改配、加料及未注明份量"
+        ]
+      },
+      "assumptions": [
+        "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。 酱油按来源所列的 shoyu 配方计算，换用其他酱油时会有差异。"
+      ],
+      "uncertainty": [
+        "成品净重与实际保留的油汁会改变每 100 克结果。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "红烧带鱼",
+          "state_and_cooking": "braise",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。 酱油按来源所列的 shoyu 配方计算，换用其他酱油时会有差异。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "48bdbe8646a264961ca21826f8b13b3780179cff"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/braised-hairtail.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10198_7",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169231/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shrimp-scrambled-eggs-v1",
+      "version": "1",
+      "recipe_id": "catalog-shrimp-scrambled-eggs",
+      "recipe_blob_sha": "c5e1deffca6582d8582fa9ab025d6a54debec81d",
+      "recipe_basis": "standardized_assumptions",
+      "default_for_artwork": true,
+      "method": "usda_recipe_estimate",
+      "estimate_confidence": "low",
+      "ingredients": [
+        {
+          "key": "shrimp",
+          "name": "去壳生虾仁",
+          "food": {
+            "fdc_id": 175179,
+            "description": "Crustaceans, shrimp, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "7adce367871bf8418863b3d1ff0f42d32598a098f9a4a2ae6876d11597639721"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 160,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "egg",
+          "name": "净全鸡蛋液",
+          "food": {
+            "fdc_id": 171287,
+            "description": "Egg, whole, raw, fresh",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "f778a47f0b7d8141722f13a081115104573512342cd09521168eed671c2db251"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 200,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "oil",
+          "name": "大豆食用油",
+          "food": {
+            "fdc_id": 171411,
+            "description": "Oil, soybean, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 12,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "以本份成品实际食用油量作为家庭估算输入。"
+          }
+        },
+        {
+          "key": "salt",
+          "name": "食盐",
+          "food": {
+            "fdc_id": 173468,
+            "description": "Salt, table",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 2,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "scallion",
+          "name": "小葱",
+          "food": {
+            "fdc_id": 170005,
+            "description": "Onions, spring or scallions (includes tops and bulb), raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec"
+          },
+          "source_state": "raw",
+          "quantity": {
+            "value": 6,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 335,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "项目家庭份的成品可食重量假设，未实测。"
+      },
+      "process": {
+        "method": "stir_fry",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "家庭配方，去壳生虾仁160克、净全鸡蛋液200克、大豆食用油12克、食盐2克、小葱6克。假设成品可食重335克。",
+      "match": {
+        "food_identity": "虾仁炒蛋家庭做法",
+        "state": "cooked",
+        "cooking_method": "stir_fry",
+        "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "未食用的油、汤底和不可食部分",
+          "改配、加料及未注明份量"
+        ]
+      },
+      "assumptions": [
+        "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。"
+      ],
+      "uncertainty": [
+        "成品净重与实际保留的油汁会改变每 100 克结果。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "虾仁炒蛋",
+          "state_and_cooking": "stir_fry",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "c5e1deffca6582d8582fa9ab025d6a54debec81d"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shrimp-scrambled-eggs.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/175179/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171287/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "white-cut-chicken-v1",
+      "version": "1",
+      "recipe_id": "catalog-white-cut-chicken",
+      "recipe_blob_sha": "eb438664cd7aa2bf83d661d404d88bc5991ba83c",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 171051,
+        "description": "Chicken, broilers or fryers, meat and skin, cooked, stewed",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "25fb51d60d72b1cbaa1ad41844539458e498fb3d568420ea88165978193e722c"
+      },
+      "scope": "每 100 克清水慢煮的带皮鸡肉，去骨，不含蘸汁。",
+      "match": {
+        "food_identity": "清水慢煮的带皮鸡肉，去骨，不含蘸汁",
+        "state": "cooked",
+        "cooking_method": "poached",
+        "edible_part": "清水慢煮的带皮鸡肉，去骨，不含蘸汁",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同生熟状态、部位或品种"
+        ]
+      },
+      "assumptions": [
+        "按上述可食部分实际称重。调味和用油按实际用量单独计算。"
+      ],
+      "uncertainty": [
+        "品种、部位、加工和含水量会改变实际成分。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "清水慢煮的带皮鸡肉，去骨，不含蘸汁",
+          "state_and_cooking": "poached",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "按上述可食部分实际称重。调味和用油按实际用量单独计算。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "eb438664cd7aa2bf83d661d404d88bc5991ba83c"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/white-cut-chicken.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171051/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "soy-braised-beef-shank-v1",
+      "version": "1",
+      "recipe_id": "catalog-soy-braised-beef-shank",
+      "recipe_blob_sha": "1266727861c96df3475a1b7d0ff449b5fde8441b",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_recipe_estimate",
+      "ingredients": [
+        {
+          "key": "beef_shank_cooked",
+          "name": "煮熟沥水牛腱瘦肉",
+          "food": {
+            "fdc_id": 169442,
+            "description": "Beef, shank crosscuts, separable lean only, trimmed to 1/4\" fat, choice, cooked, simmered",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "19ab59b3dac00632f3fd78e3f1306507bbd1037e1c0e8a714c4dad48b2755a21"
+          },
+          "source_state": "cooked",
+          "quantity": {
+            "value": 320,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "soy",
+          "name": "通用酱油（shoyu近似）",
+          "food": {
+            "fdc_id": 174277,
+            "description": "Soy sauce made from soy and wheat (shoyu)",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 12,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "sugar",
+          "name": "白砂糖",
+          "food": {
+            "fdc_id": 169655,
+            "description": "Sugars, granulated",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 3,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        },
+        {
+          "key": "173647",
+          "name": "清水",
+          "food": {
+            "fdc_id": 173647,
+            "description": "Beverages, water, tap, drinking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+          },
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 5,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "项目约 2–3 人份配方的可食克数。"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 340,
+        "method": "cold_mix_mass_balance",
+        "evidence": "熟食与实际食用的料汁称量后装盘。"
+      },
+      "process": {
+        "method": "assemble_after_cooking",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "scope": "家庭配方，煮熟沥水牛腱瘦肉320克、通用酱油（shoyu近似）12克、白砂糖3克、清水5克。称取熟食与食用料汁340克。",
+      "match": {
+        "food_identity": "卤牛肉家庭做法",
+        "state": "cooked",
+        "cooking_method": "assemble_after_cooking",
+        "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+        "oil_added": false,
+        "sugar_added": true,
+        "sauce_added": true,
+        "brand": null,
+        "excludes": [
+          "未食用的油、汤底和不可食部分",
+          "改配、加料及未注明份量"
+        ]
+      },
+      "assumptions": [
+        "称量熟食后装盘，食用料汁单列。 姜和香料用于煮卤后弃去，少量溶出成分未量化。 酱油按来源所列的 shoyu 配方计算，换用其他酱油时会有差异。"
+      ],
+      "uncertainty": [
+        "品种、部位、加工和含水量会改变实际成分。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "checks": {
+          "food_identity": "卤牛肉",
+          "state_and_cooking": "assemble_after_cooking",
+          "edible_part": "已核对生熟及可食克数",
+          "additions": "称量熟食后装盘，食用料汁单列。 姜和香料用于煮卤后弃去，少量溶出成分未量化。 酱油按来源所列的 shoyu 配方计算，换用其他酱油时会有差异。",
+          "brand": "通用来源，具体品牌另行核对",
+          "recipe_version": "1266727861c96df3475a1b7d0ff449b5fde8441b"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/soy-braised-beef-shank.md",
+            "note": "对应项目食品范围或家庭配方。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169442/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+          }
+        ]
+      }
     }
   ]
 }

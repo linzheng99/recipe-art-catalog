@@ -78,6 +78,7 @@ export interface NutritionProfile {
   serving_g?: number;
   method: "usda_direct" | "usda_recipe_estimate" | "recipe_estimate";
   recipe_basis?: "source_recipe" | "standardized_assumptions";
+  reference_kind?: "single_food_composition";
   data_version: string;
   is_estimate: boolean;
   estimation_level?: "food_group_proxy";

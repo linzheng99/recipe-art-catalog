@@ -13,6 +13,7 @@ export function nutritionSummary(nutrition) {
       "profile_id",
       "review_status",
       "method",
+      "reference_kind",
       "estimation_level",
       "is_estimate",
       "id",

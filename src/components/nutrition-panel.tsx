@@ -26,9 +26,11 @@ function ReferenceValues({
   recipeName?: string;
   grams: number;
 }) {
-  const estimated = ["usda_recipe_estimate", "recipe_estimate"].includes(
-    nutrition.method ?? "",
-  );
+  const estimated =
+    nutrition.reference_kind !== "single_food_composition" &&
+    ["usda_recipe_estimate", "recipe_estimate"].includes(
+      nutrition.method ?? "",
+    );
   const title =
     nutrition.estimation_level === "food_group_proxy"
       ? "营养参考（同类食物估算）"

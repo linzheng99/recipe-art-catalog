@@ -1,6 +1,6 @@
 # 菜谱插画覆盖进度
 
-插画 378 张，覆盖 379 道菜，待生成 0 道。
+插画 426 张，覆盖 427 道菜，待生成 0 道。
 
 | 菜名 | 分类 | 状态 | 来源 |
 | --- | --- | --- | --- |
@@ -384,3 +384,51 @@
 | 酥脆鸡肉汉堡 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/crispy-chicken-burger.md) |
 | 鸡块 | meat_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/chicken-nuggets.md) |
 | 韩式麻辣烫 | soup | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/korean-malatang.md) |
+| 小白菜 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-bok-choy.md) |
+| 上海青 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-shanghai-bok-choy.md) |
+| 菠菜 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-spinach.md) |
+| 生菜 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-leaf-lettuce.md) |
+| 油麦菜 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-chinese-lettuce.md) |
+| 西兰花 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-broccoli.md) |
+| 花菜 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-cauliflower.md) |
+| 黄瓜 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-cucumber.md) |
+| 番茄 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-tomato.md) |
+| 胡萝卜 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-carrot.md) |
+| 冬瓜 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-winter-melon.md) |
+| 南瓜 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-pumpkin.md) |
+| 莲藕 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-lotus-root.md) |
+| 山药 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-chinese-yam.md) |
+| 香菇 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-shiitake.md) |
+| 杏鲍菇 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-king-oyster-mushroom.md) |
+| 金针菇 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-enoki.md) |
+| 绿豆芽 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-mung-bean-sprouts.md) |
+| 黄豆芽 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-soybean-sprouts.md) |
+| 清水煮西兰花 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-boiled-broccoli.md) |
+| 清炒菠菜 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/stir-fried-spinach.md) |
+| 清炒上海青 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/stir-fried-shanghai-bok-choy.md) |
+| 清炒油麦菜 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/stir-fried-chinese-lettuce.md) |
+| 醋溜白菜 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/vinegar-napa-cabbage.md) |
+| 蒜蓉茼蒿 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/garlic-crown-daisy.md) |
+| 清炒苦瓜 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/stir-fried-bitter-melon.md) |
+| 清炒丝瓜 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/stir-fried-loofah.md) |
+| 清炒西葫芦 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/stir-fried-zucchini.md) |
+| 清炒绿豆芽 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/stir-fried-mung-bean-sprouts.md) |
+| 清炒黄豆芽 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/stir-fried-soybean-sprouts.md) |
+| 清蒸山药 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/steamed-chinese-yam.md) |
+| 苹果 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-apple.md) |
+| 香蕉 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-banana.md) |
+| 橙子 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-orange.md) |
+| 梨 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-pear.md) |
+| 葡萄 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-grapes.md) |
+| 草莓 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-strawberry.md) |
+| 馒头 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-mantou.md) |
+| 蒸红薯 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/steamed-sweet-potato.md) |
+| 蒸紫薯 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/steamed-purple-sweet-potato.md) |
+| 鸡胸肉 | meat_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-chicken-breast.md) |
+| 瘦猪肉 | meat_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-lean-pork.md) |
+| 煎小黄鱼 | aquatic | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/pan-fried-small-yellow-croaker.md) |
+| 清蒸小黄鱼 | aquatic | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/steamed-small-yellow-croaker.md) |
+| 红烧带鱼 | aquatic | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/braised-hairtail.md) |
+| 虾仁炒蛋 | meat_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shrimp-scrambled-eggs.md) |
+| 白切鸡 | meat_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/white-cut-chicken.md) |
+| 卤牛肉 | meat_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/soy-braised-beef-shank.md) |

@@ -15,7 +15,7 @@
 
 ## 素材、来源与营养
 
-- 当前378张独立插画覆盖379条菜谱与通用食品参考，其中HowToCook为371张/372篇，项目补充7张/7条（3篇菜谱、4个通用食品）；0篇待生成，1篇模板不生成。以 catalog/COVERAGE.md 及 sources/prompts/ 下的审核队列为准，不将pending算作完成。项目新增菜谱与食品资料维护在 catalog/project-recipes.json 和 sources/recipes/，不修改上游归档。品牌食品单独维护在 catalog/nutrition/foods.json，生成到营养索引 foods 数组，不编造品牌配方或烹饪难度。
+- 当前426张独立插画覆盖427条菜谱与通用食品参考，其中HowToCook为371张/372篇，项目补充55张/55条（24篇菜谱、31个通用食品）；0篇待生成，1篇模板不生成。以 catalog/COVERAGE.md 及 sources/prompts/ 下的审核队列为准，不将pending算作完成。项目新增菜谱与食品资料维护在 catalog/project-recipes.json 和 sources/recipes/，不修改上游归档。品牌食品单独维护在 catalog/nutrition/foods.json，生成到营养索引 foods 数组，不编造品牌配方或烹饪难度。
 - HowToCook固定提交与上游Unlicense必须保留，更新目录前审阅差异；不得下载网站照片冒充独立插画。
 - 原始生成提示词、审核记录与摘要属于历史证据，不因为项目更名而篡改。新提示词用通用菜谱图鉴语境。
 - 统一深蓝轮廓、圆润Q版食材、浅蓝边餐具和真实透明背景；逐菜独立生成，不裁切整页图。查看原稿/44px预览后显式审核，再压图发布。

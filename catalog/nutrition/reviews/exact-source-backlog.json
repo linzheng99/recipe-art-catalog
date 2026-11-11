@@ -268,6 +268,26 @@
       "refinement": "以熟花蕾和茎替换小白菜叶，细化部位及熟态，但仍保留栽培群代理限制。",
       "latest_review_status": "source_refined",
       "last_reviewed_at": "2026-10-29T01:31:29.658Z"
+    },
+    {
+      "recipe_id": "catalog-stir-fried-shanghai-bok-choy",
+      "name": "清炒上海青",
+      "status": "proxy_available_exact_source_not_verified",
+      "profile_id": "stir-fried-shanghai-bok-choy-v1",
+      "previous_status": "missing_evidence",
+      "original_gap": "用 USDA 生小白菜（pak-choi）作为同类青梗菜代理，未核对上海青栽培品种。",
+      "improvement": "补充上海青可食叶柄和叶片的对应成分表。",
+      "last_reviewed_at": "2026-11-11"
+    },
+    {
+      "recipe_id": "catalog-stir-fried-chinese-lettuce",
+      "name": "清炒油麦菜",
+      "status": "proxy_available_exact_source_not_verified",
+      "profile_id": "stir-fried-chinese-lettuce-v1",
+      "previous_status": "missing_evidence",
+      "original_gap": "采用日本成分表生长叶莴苣净叶代理油麦菜，同属叶用莴苣，品种有差异。",
+      "improvement": "补充油麦菜品种和可食净叶的成分数据。",
+      "last_reviewed_at": "2026-11-11"
     }
   ]
 }
