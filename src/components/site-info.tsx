@@ -56,6 +56,12 @@ export function SiteInfo() {
               aria-label="完整 JSON 目录下载"
             >
               <Button variant="link" size="sm" asChild>
+                <a href="./meals/index.json" download="meal-plans.json">
+                  <FileJson aria-hidden="true" />
+                  下载日常餐食搭配
+                </a>
+              </Button>
+              <Button variant="link" size="sm" asChild>
                 <a href="./manifest.json" download="manifest.json">
                   <FileJson aria-hidden="true" />
                   下载完整图片目录

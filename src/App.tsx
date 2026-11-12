@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Hero } from "@/components/hero";
 import { PromptSection } from "@/components/prompt-section";
 import { CatalogSection } from "@/components/catalog-section";
+import { MealPlans } from "@/components/meal-plans";
 import { SiteInfo } from "@/components/site-info";
 import { useCatalogStore } from "@/stores/catalog-store";
 import { useTheme } from "@/hooks/use-theme";
@@ -38,6 +39,7 @@ export function App() {
         </a>
         <nav aria-label="主导航">
           <a href="#catalog">插画图鉴</a>
+          <a href="#meals">餐食搭配</a>
           <a href="#prompt">生成 Prompt</a>
           <a className="nav-secondary" href="#connect">
             数据接入
@@ -51,6 +53,7 @@ export function App() {
       <main>
         <Hero />
         <CatalogSection />
+        <MealPlans />
         <PromptSection />
         <SiteInfo />
       </main>

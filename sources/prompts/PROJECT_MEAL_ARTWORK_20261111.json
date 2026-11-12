@@ -1,0 +1,293 @@
+{
+  "schema_version": 1,
+  "batch_id": "meal-plan-artwork-20261111",
+  "tool": "image_gen",
+  "style_reference": "Recipe Art Catalog：深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和真实透明背景。",
+  "artworks": [
+    {
+      "key": "oats-yogurt-strawberries",
+      "meal_id": "oats-yogurt-strawberries",
+      "name": "燕麦酸奶草莓",
+      "original": "sources/artwork/originals/meals/oats-yogurt-strawberries.png",
+      "status": "approved",
+      "prompt": "Use case: stylized-concept. An independent transparent illustrated food sticker of one complete meal for Recipe Art Catalog. Subject: Western-style breakfast tray: one blue-rim bowl of creamy plain cooked oatmeal, a separate small white bowl with a swirl of thick Greek yogurt, and four strawberries on the same tray. Clean rounded Q-style food shapes, crisp dark navy outlines, soft warm illustrated highlights. Use pale blue ceramic edging where relevant. Keep the foods large and individually identifiable at 44px. Center the complete meal as one composition, three-quarter overhead, square framing with clear margins on every edge. Genuine RGBA transparency around the outside of the complete composition. No people, detached objects, type, logos, watermark, cutlery, flat backing, or ground shadow.",
+      "review": "sources/artwork/reviews/e8c4fa6d1bfd.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "original_sha256": "29af45071c31d6e293eb2f525e38ffd54a521fb9fc865142f429a05f9bed7cbf",
+        "checks": [
+          "默认搭配食材可辨认，已查看原稿和 44px 预览",
+          "真实透明背景，主体完整，品牌搭配无标识"
+        ]
+      }
+    },
+    {
+      "key": "mantou-egg-soy-milk",
+      "meal_id": "mantou-egg-soy-milk",
+      "name": "馒头水煮蛋无糖豆浆",
+      "original": "sources/artwork/originals/meals/mantou-egg-soy-milk.png",
+      "status": "approved",
+      "prompt": "Use case: stylized-concept. An independent transparent illustrated food sticker of one complete meal for Recipe Art Catalog. Subject: Chinese breakfast tray: two smooth white steamed mantou buns, one halved fully cooked egg with golden solid yolk, and a small clear glass of warm ivory soy milk. Clean rounded Q-style food shapes, crisp dark navy outlines, soft warm illustrated highlights. Use pale blue ceramic edging where relevant. Keep the foods large and individually identifiable at 44px. Center the complete meal as one composition, three-quarter overhead, square framing with clear margins on every edge. Genuine RGBA transparency around the outside of the complete composition. No people, detached objects, type, logos, watermark, cutlery, flat backing, or ground shadow.",
+      "review": "sources/artwork/reviews/e8c4fa6d1bfd.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "original_sha256": "f937493347d04e48dac6744960872d3cb21d68e132872de79c97043724b8ea3d",
+        "checks": [
+          "默认搭配食材可辨认，已查看原稿和 44px 预览",
+          "真实透明背景，主体完整，品牌搭配无标识"
+        ]
+      }
+    },
+    {
+      "key": "sweet-potato-egg-yogurt",
+      "meal_id": "sweet-potato-egg-yogurt",
+      "name": "红薯鸡蛋酸奶",
+      "original": "sources/artwork/originals/meals/sweet-potato-egg-yogurt.png",
+      "status": "approved",
+      "prompt": "Use case: stylized-concept. An independent transparent illustrated food sticker of one complete meal for Recipe Art Catalog. Subject: breakfast plate with orange chunks of steamed peeled sweet potato, two halves of a hard boiled egg, and a small blue-edged bowl of plain thick yogurt. Clean rounded Q-style food shapes, crisp dark navy outlines, soft warm illustrated highlights. Use pale blue ceramic edging where relevant. Keep the foods large and individually identifiable at 44px. Center the complete meal as one composition, three-quarter overhead, square framing with clear margins on every edge. Genuine RGBA transparency around the outside of the complete composition. No people, detached objects, type, logos, watermark, cutlery, flat backing, or ground shadow.",
+      "review": "sources/artwork/reviews/e8c4fa6d1bfd.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "original_sha256": "4c8052630fe7cb1137f348685684303095efcb98db4e8e8f94b7c432bb84a363",
+        "checks": [
+          "默认搭配食材可辨认，已查看原稿和 44px 预览",
+          "真实透明背景，主体完整，品牌搭配无标识"
+        ]
+      }
+    },
+    {
+      "key": "canteen-chicken-rice",
+      "meal_id": "canteen-chicken-rice",
+      "name": "食堂鸡胸西兰花饭",
+      "original": "sources/artwork/originals/meals/canteen-chicken-rice.png",
+      "status": "approved",
+      "prompt": "Use case: stylized-concept. An independent transparent illustrated food sticker of one complete meal for Recipe Art Catalog. Subject: Chinese canteen stainless steel compartment tray with sliced pale poached chicken breast, white steamed rice, bright green broccoli florets and a tiny separate cup of dark soy sauce. Clean rounded Q-style food shapes, crisp dark navy outlines, soft warm illustrated highlights. Use pale blue ceramic edging where relevant. Keep the foods large and individually identifiable at 44px. Center the complete meal as one composition, three-quarter overhead, square framing with clear margins on every edge. Genuine RGBA transparency around the outside of the complete composition. No people, detached objects, type, logos, watermark, cutlery, flat backing, or ground shadow.",
+      "review": "sources/artwork/reviews/20d0e12b02cd.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "original_sha256": "00362f36854b5e4ca0799b6df37527a73f160d9b902c9689d51effe71fac6ca4",
+        "checks": [
+          "默认搭配食材可辨认，已查看原稿和 44px 预览",
+          "真实透明背景，主体完整，品牌搭配无标识"
+        ]
+      }
+    },
+    {
+      "key": "canteen-tomato-egg-tofu",
+      "meal_id": "canteen-tomato-egg-tofu",
+      "name": "食堂番茄炒蛋豆腐饭",
+      "original": "sources/artwork/originals/meals/canteen-tomato-egg-tofu.png",
+      "status": "approved",
+      "prompt": "Use case: stylized-concept. An independent transparent illustrated food sticker of one complete meal for Recipe Art Catalog. Subject: Chinese canteen stainless steel compartment tray with bright red tomato wedges and scrambled yellow egg, white rice, cubed firm tofu, and a small section of boiled broccoli. Clean rounded Q-style food shapes, crisp dark navy outlines, soft warm illustrated highlights. Use pale blue ceramic edging where relevant. Keep the foods large and individually identifiable at 44px. Center the complete meal as one composition, three-quarter overhead, square framing with clear margins on every edge. Genuine RGBA transparency around the outside of the complete composition. No people, detached objects, type, logos, watermark, cutlery, flat backing, or ground shadow.",
+      "review": "sources/artwork/reviews/20d0e12b02cd.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "original_sha256": "1c9fd86a11a93d2748bef5be37b6894c8adb7869de68bbba26ba5a3124886d8f",
+        "checks": [
+          "默认搭配食材可辨认，已查看原稿和 44px 预览",
+          "真实透明背景，主体完整，品牌搭配无标识"
+        ]
+      }
+    },
+    {
+      "key": "canteen-beef-rice",
+      "meal_id": "canteen-beef-rice",
+      "name": "食堂卤牛肉糙米饭",
+      "original": "sources/artwork/originals/meals/canteen-beef-rice.png",
+      "status": "approved",
+      "prompt": "Use case: stylized-concept. An independent transparent illustrated food sticker of one complete meal for Recipe Art Catalog. Subject: Chinese canteen stainless steel compartment tray with thin dark braised beef slices, brown rice, cucumber slices and peeled green edamame beans. Clean rounded Q-style food shapes, crisp dark navy outlines, soft warm illustrated highlights. Use pale blue ceramic edging where relevant. Keep the foods large and individually identifiable at 44px. Center the complete meal as one composition, three-quarter overhead, square framing with clear margins on every edge. Genuine RGBA transparency around the outside of the complete composition. No people, detached objects, type, logos, watermark, cutlery, flat backing, or ground shadow.",
+      "review": "sources/artwork/reviews/20d0e12b02cd.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "original_sha256": "1ab526ba9951c88c149744f785105e3c4bc6e497fb1ec0c510acaccc2519daec",
+        "checks": [
+          "默认搭配食材可辨认，已查看原稿和 44px 预览",
+          "真实透明背景，主体完整，品牌搭配无标识"
+        ]
+      }
+    },
+    {
+      "key": "delivery-kung-pao-rice",
+      "meal_id": "delivery-kung-pao-rice",
+      "name": "外卖宫保鸡丁米饭",
+      "original": "sources/artwork/originals/meals/delivery-kung-pao-rice.png",
+      "status": "approved",
+      "prompt": "Use case: stylized-concept. An independent transparent illustrated food sticker of one complete meal for Recipe Art Catalog. Subject: one open kraft Chinese takeout box with Kung Pao chicken cubes, red dried chilies and peanuts, white rice and a distinct side of broccoli. Clean rounded Q-style food shapes, crisp dark navy outlines, soft warm illustrated highlights. Use pale blue ceramic edging where relevant. Keep the foods large and individually identifiable at 44px. Center the complete meal as one composition, three-quarter overhead, square framing with clear margins on every edge. Genuine RGBA transparency around the outside of the complete composition. No people, detached objects, type, logos, watermark, cutlery, flat backing, or ground shadow.",
+      "review": "sources/artwork/reviews/9ff794b6aafa.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "original_sha256": "8801e7322c625d38bc6c014cc3677c36b490a1aca043f86d4956c10b9b8c1921",
+        "checks": [
+          "默认搭配食材可辨认，已查看原稿和 44px 预览",
+          "真实透明背景，主体完整，品牌搭配无标识"
+        ]
+      }
+    },
+    {
+      "key": "delivery-beef-rice",
+      "meal_id": "delivery-beef-rice",
+      "name": "外卖卤牛肉饭",
+      "original": "sources/artwork/originals/meals/delivery-beef-rice.png",
+      "status": "approved",
+      "prompt": "Use case: stylized-concept. An independent transparent illustrated food sticker of one complete meal for Recipe Art Catalog. Subject: one open kraft takeout box with braised beef shank slices, a separate section of white rice, broccoli florets and a tiny separate sauce cup. Clean rounded Q-style food shapes, crisp dark navy outlines, soft warm illustrated highlights. Use pale blue ceramic edging where relevant. Keep the foods large and individually identifiable at 44px. Center the complete meal as one composition, three-quarter overhead, square framing with clear margins on every edge. Genuine RGBA transparency around the outside of the complete composition. No people, detached objects, type, logos, watermark, cutlery, flat backing, or ground shadow.",
+      "review": "sources/artwork/reviews/9ff794b6aafa.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "original_sha256": "f6538a93f913bd905b9fe8560117d694146ee37ae3668cc3e01456aa7fe77859",
+        "checks": [
+          "默认搭配食材可辨认，已查看原稿和 44px 预览",
+          "真实透明背景，主体完整，品牌搭配无标识"
+        ]
+      }
+    },
+    {
+      "key": "delivery-mcd-burger-nuggets",
+      "meal_id": "delivery-mcd-burger-nuggets",
+      "name": "麦当劳汉堡包与麦乐鸡",
+      "original": "sources/artwork/originals/meals/delivery-mcd-burger-nuggets.png",
+      "status": "approved",
+      "prompt": "Use case: stylized-concept. An independent transparent illustrated food sticker of one complete meal for Recipe Art Catalog. Subject: fast food tray with one simple small beef hamburger in a plain bun, five golden breaded chicken nuggets in a plain paper tray, and one small peeled or sliced banana; no fries, no branding, no packaging text. Clean rounded Q-style food shapes, crisp dark navy outlines, soft warm illustrated highlights. Use pale blue ceramic edging where relevant. Keep the foods large and individually identifiable at 44px. Center the complete meal as one composition, three-quarter overhead, square framing with clear margins on every edge. Genuine RGBA transparency around the outside of the complete composition. No people, detached objects, type, logos, watermark, cutlery, flat backing, or ground shadow.",
+      "review": "sources/artwork/reviews/9ff794b6aafa.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "original_sha256": "3b323ddf8532871db4c2cd1779ee9a9896be8ba2c9be54b520167f5c5ece0465",
+        "checks": [
+          "默认搭配食材可辨认，已查看原稿和 44px 预览",
+          "真实透明背景，主体完整，品牌搭配无标识"
+        ]
+      }
+    },
+    {
+      "key": "convenience-tuna-corn",
+      "meal_id": "convenience-tuna-corn",
+      "name": "水浸金枪鱼玉米黄瓜",
+      "original": "sources/artwork/originals/meals/convenience-tuna-corn.png",
+      "status": "approved",
+      "prompt": "Use case: stylized-concept. An independent transparent illustrated food sticker of one complete meal for Recipe Art Catalog. Subject: convenience-store ready-to-eat meal with drained flaky canned tuna from a short open plain silver tin, a cluster of yellow sweet corn kernels and cucumber slices, all arranged on one pale blue-edged dish. Clean rounded Q-style food shapes, crisp dark navy outlines, soft warm illustrated highlights. Use pale blue ceramic edging where relevant. Keep the foods large and individually identifiable at 44px. Center the complete meal as one composition, three-quarter overhead, square framing with clear margins on every edge. Genuine RGBA transparency around the outside of the complete composition. No people, detached objects, type, logos, watermark, cutlery, flat backing, or ground shadow.",
+      "review": "sources/artwork/reviews/652905a6179c.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "original_sha256": "b8f5fd437076d55303acd7fef531db1d198391ba2bdeebcb9d1bbe482342fd5d",
+        "checks": [
+          "默认搭配食材可辨认，已查看原稿和 44px 预览",
+          "真实透明背景，主体完整，品牌搭配无标识"
+        ]
+      }
+    },
+    {
+      "key": "convenience-egg-sweet-potato",
+      "meal_id": "convenience-egg-sweet-potato",
+      "name": "便利店鸡蛋红薯豆浆",
+      "original": "sources/artwork/originals/meals/convenience-egg-sweet-potato.png",
+      "status": "approved",
+      "prompt": "Use case: stylized-concept. An independent transparent illustrated food sticker of one complete meal for Recipe Art Catalog. Subject: convenience-store breakfast with two halved hard boiled eggs and orange chunks of steamed peeled sweet potato on a small blue-edged tray beside a plain unlabeled ivory soy milk carton. Clean rounded Q-style food shapes, crisp dark navy outlines, soft warm illustrated highlights. Use pale blue ceramic edging where relevant. Keep the foods large and individually identifiable at 44px. Center the complete meal as one composition, three-quarter overhead, square framing with clear margins on every edge. Genuine RGBA transparency around the outside of the complete composition. No people, detached objects, type, logos, watermark, cutlery, flat backing, or ground shadow.",
+      "review": "sources/artwork/reviews/652905a6179c.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "original_sha256": "e3ae65b418a5e2af097d900310e57bbd81e99b0cb92f7b317d388f6f30c03192",
+        "checks": [
+          "默认搭配食材可辨认，已查看原稿和 44px 预览",
+          "真实透明背景，主体完整，品牌搭配无标识"
+        ]
+      }
+    },
+    {
+      "key": "convenience-yogurt-mantou",
+      "meal_id": "convenience-yogurt-mantou",
+      "name": "无糖酸奶馒头香蕉",
+      "original": "sources/artwork/originals/meals/convenience-yogurt-mantou.png",
+      "status": "approved",
+      "prompt": "Use case: stylized-concept. An independent transparent illustrated food sticker of one complete meal for Recipe Art Catalog. Subject: convenience-store snack tray with a small plain unlabeled cup of thick yogurt, white steamed mantou and a single sliced yellow banana. Clean rounded Q-style food shapes, crisp dark navy outlines, soft warm illustrated highlights. Use pale blue ceramic edging where relevant. Keep the foods large and individually identifiable at 44px. Center the complete meal as one composition, three-quarter overhead, square framing with clear margins on every edge. Genuine RGBA transparency around the outside of the complete composition. No people, detached objects, type, logos, watermark, cutlery, flat backing, or ground shadow.",
+      "review": "sources/artwork/reviews/652905a6179c.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "original_sha256": "bcf91bd300b6a76e9ba7aab1c0cbd83ad0d2f891541f87981f5ed9ece1376a45",
+        "checks": [
+          "默认搭配食材可辨认，已查看原稿和 44px 预览",
+          "真实透明背景，主体完整，品牌搭配无标识"
+        ]
+      }
+    },
+    {
+      "key": "quick-chicken-rice",
+      "meal_id": "quick-chicken-rice",
+      "name": "鸡胸西兰花糙米盘",
+      "original": "sources/artwork/originals/meals/quick-chicken-rice.png",
+      "status": "approved",
+      "prompt": "Use case: stylized-concept. An independent transparent illustrated food sticker of one complete meal for Recipe Art Catalog. Subject: home dinner on a round pale-blue-rim plate: sliced pale poached chicken breast, broccoli florets, a separate mound of brown rice and a small cup of dark soy sauce. Clean rounded Q-style food shapes, crisp dark navy outlines, soft warm illustrated highlights. Use pale blue ceramic edging where relevant. Keep the foods large and individually identifiable at 44px. Center the complete meal as one composition, three-quarter overhead, square framing with clear margins on every edge. Genuine RGBA transparency around the outside of the complete composition. No people, detached objects, type, logos, watermark, cutlery, flat backing, or ground shadow.",
+      "review": "sources/artwork/reviews/0df1f04f238c.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "original_sha256": "c3b2fb207bd8366c130e6642529431a4cbf58b9c79219c29fb0568788cd9e182",
+        "checks": [
+          "默认搭配食材可辨认，已查看原稿和 44px 预览",
+          "真实透明背景，主体完整，品牌搭配无标识"
+        ]
+      }
+    },
+    {
+      "key": "quick-fish-sweet-potato",
+      "meal_id": "quick-fish-sweet-potato",
+      "name": "清蒸鳕鱼红薯配青菜",
+      "original": "sources/artwork/originals/meals/quick-fish-sweet-potato.png",
+      "status": "approved",
+      "prompt": "Use case: stylized-concept. An independent transparent illustrated food sticker of one complete meal for Recipe Art Catalog. Subject: home dinner on a round pale-blue-rim plate: a skinless white steamed cod fillet, orange peeled steamed sweet potato chunks and broccoli florets with a separate small cup of soy sauce. Clean rounded Q-style food shapes, crisp dark navy outlines, soft warm illustrated highlights. Use pale blue ceramic edging where relevant. Keep the foods large and individually identifiable at 44px. Center the complete meal as one composition, three-quarter overhead, square framing with clear margins on every edge. Genuine RGBA transparency around the outside of the complete composition. No people, detached objects, type, logos, watermark, cutlery, flat backing, or ground shadow.",
+      "review": "sources/artwork/reviews/0df1f04f238c.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "original_sha256": "2bb249e36652ca3ea70061f919dd9a08e649294722114fbb9ea59bc1eac99883",
+        "checks": [
+          "默认搭配食材可辨认，已查看原稿和 44px 预览",
+          "真实透明背景，主体完整，品牌搭配无标识"
+        ]
+      }
+    },
+    {
+      "key": "quick-tofu-edamame-rice",
+      "meal_id": "quick-tofu-edamame-rice",
+      "name": "北豆腐毛豆糙米碗",
+      "original": "sources/artwork/originals/meals/quick-tofu-edamame-rice.png",
+      "status": "approved",
+      "prompt": "Use case: stylized-concept. An independent transparent illustrated food sticker of one complete meal for Recipe Art Catalog. Subject: home-style pale-blue-rim rice bowl with four visible separate sections of tan brown rice, firm ivory tofu cubes, shelled green edamame and bright red tomato wedges, tiny cup of soy sauce alongside. Clean rounded Q-style food shapes, crisp dark navy outlines, soft warm illustrated highlights. Use pale blue ceramic edging where relevant. Keep the foods large and individually identifiable at 44px. Center the complete meal as one composition, three-quarter overhead, square framing with clear margins on every edge. Genuine RGBA transparency around the outside of the complete composition. No people, detached objects, type, logos, watermark, cutlery, flat backing, or ground shadow.",
+      "review": "sources/artwork/reviews/0df1f04f238c.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-11",
+        "original_sha256": "8255e7e9fdbcc0bbc56fdf99a9d760f869443001d486e51f723db251082b9a88",
+        "checks": [
+          "默认搭配食材可辨认，已查看原稿和 44px 预览",
+          "真实透明背景，主体完整，品牌搭配无标识"
+        ]
+      }
+    }
+  ]
+}

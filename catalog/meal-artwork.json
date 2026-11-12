@@ -1,0 +1,290 @@
+{
+  "schema_version": 1,
+  "artworks": {
+    "oats-yogurt-strawberries": {
+      "original_sha256": "29af45071c31d6e293eb2f525e38ffd54a521fb9fc865142f429a05f9bed7cbf",
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/meal-oats-yogurt-strawberries.4310d7924b493cbb.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 18700,
+          "sha256": "4310d7924b493cbbf467b58c39d8e25a0c4bcde7a65f5bb0da7d42cdd641acd6"
+        },
+        "512": {
+          "path": "assets/food-artwork/meal-oats-yogurt-strawberries.bb3f531293aae0b2.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 50100,
+          "sha256": "bb3f531293aae0b29044e293346bf830173cf511f797afbb74478c88d40c4342"
+        }
+      }
+    },
+    "mantou-egg-soy-milk": {
+      "original_sha256": "f937493347d04e48dac6744960872d3cb21d68e132872de79c97043724b8ea3d",
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/meal-mantou-egg-soy-milk.df570da2fb9789d1.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 16808,
+          "sha256": "df570da2fb9789d19109c147d14cce31b856c80f5068071e673a217f37b1d8d5"
+        },
+        "512": {
+          "path": "assets/food-artwork/meal-mantou-egg-soy-milk.c978036f60537a5f.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 41628,
+          "sha256": "c978036f60537a5f3ff3ef076f7d0d799415132cb4759369fa5e4a40dfa84d66"
+        }
+      }
+    },
+    "sweet-potato-egg-yogurt": {
+      "original_sha256": "4c8052630fe7cb1137f348685684303095efcb98db4e8e8f94b7c432bb84a363",
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/meal-sweet-potato-egg-yogurt.9d94acb597247274.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 16670,
+          "sha256": "9d94acb59724727457c71c42c82fcb7cbf67a933f4962b0f59f4970f9cc90702"
+        },
+        "512": {
+          "path": "assets/food-artwork/meal-sweet-potato-egg-yogurt.6ed8f96840db6115.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 42170,
+          "sha256": "6ed8f96840db6115fde884b23e4c38972e3c38b8d8cd16a16b1cae0aa7039a33"
+        }
+      }
+    },
+    "canteen-chicken-rice": {
+      "original_sha256": "00362f36854b5e4ca0799b6df37527a73f160d9b902c9689d51effe71fac6ca4",
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/meal-canteen-chicken-rice.c546969d1bdab736.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 22288,
+          "sha256": "c546969d1bdab73640d9f1e4685e59165e09892daa760e13b0614568a32e4e37"
+        },
+        "512": {
+          "path": "assets/food-artwork/meal-canteen-chicken-rice.629866d13fcd866d.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 61298,
+          "sha256": "629866d13fcd866d4485a07f4e4e5d0613397d2cd8a845cfe4247dd9e93103e6"
+        }
+      }
+    },
+    "canteen-tomato-egg-tofu": {
+      "original_sha256": "1c9fd86a11a93d2748bef5be37b6894c8adb7869de68bbba26ba5a3124886d8f",
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/meal-canteen-tomato-egg-tofu.d37ccf18c0e0a81f.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 24288,
+          "sha256": "d37ccf18c0e0a81ffe581e6b1752157a5c7c4a45346cffe986c3671e9c79b80a"
+        },
+        "512": {
+          "path": "assets/food-artwork/meal-canteen-tomato-egg-tofu.f46fb8662e7e8288.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 59826,
+          "sha256": "f46fb8662e7e82885c62fbc3980fd36517abb23209f077956ee9291b874907b8"
+        }
+      }
+    },
+    "canteen-beef-rice": {
+      "original_sha256": "1ab526ba9951c88c149744f785105e3c4bc6e497fb1ec0c510acaccc2519daec",
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/meal-canteen-beef-rice.9cffe7e715f53f66.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 23336,
+          "sha256": "9cffe7e715f53f663a4b09c48ea33dd679c8c96a29d926d5dba1a87bdfa3d502"
+        },
+        "512": {
+          "path": "assets/food-artwork/meal-canteen-beef-rice.091eda738542158a.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 65102,
+          "sha256": "091eda738542158ae254463ccda7a188baa6c97fa3aae6369e3c43b9caebaf4f"
+        }
+      }
+    },
+    "delivery-kung-pao-rice": {
+      "original_sha256": "8801e7322c625d38bc6c014cc3677c36b490a1aca043f86d4956c10b9b8c1921",
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/meal-delivery-kung-pao-rice.0d79265fd78dba92.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 22058,
+          "sha256": "0d79265fd78dba92b5b079629c74ec8077cdb55a7e96ca7b0375297d80cfb7a6"
+        },
+        "512": {
+          "path": "assets/food-artwork/meal-delivery-kung-pao-rice.c7cac37a163f7b6c.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 60768,
+          "sha256": "c7cac37a163f7b6c7cd5ecce2b6f58a9a0c9bdb6de83f8477d4b8dbdc62a3abf"
+        }
+      }
+    },
+    "delivery-beef-rice": {
+      "original_sha256": "f6538a93f913bd905b9fe8560117d694146ee37ae3668cc3e01456aa7fe77859",
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/meal-delivery-beef-rice.4640ee39dc41ac5d.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 22536,
+          "sha256": "4640ee39dc41ac5d414dda963b418d21623661805324cd5c94de25dee9cc5442"
+        },
+        "512": {
+          "path": "assets/food-artwork/meal-delivery-beef-rice.54f9b840831307c3.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 63760,
+          "sha256": "54f9b840831307c31d4948117f959b208a8b54712e20487fd8de40d38908b5af"
+        }
+      }
+    },
+    "delivery-mcd-burger-nuggets": {
+      "original_sha256": "3b323ddf8532871db4c2cd1779ee9a9896be8ba2c9be54b520167f5c5ece0465",
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/meal-delivery-mcd-burger-nuggets.739d76ef2086bfd7.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17964,
+          "sha256": "739d76ef2086bfd70805518a7cea0af6e0a11f99750ae01f35d08bba0dc90b32"
+        },
+        "512": {
+          "path": "assets/food-artwork/meal-delivery-mcd-burger-nuggets.560d90c1e61098f9.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 47394,
+          "sha256": "560d90c1e61098f9b92a03917a97a48211bfacf5e855122edf9596d140bc07c3"
+        }
+      }
+    },
+    "convenience-tuna-corn": {
+      "original_sha256": "b8f5fd437076d55303acd7fef531db1d198391ba2bdeebcb9d1bbe482342fd5d",
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/meal-convenience-tuna-corn.17585b5c350d7165.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 20114,
+          "sha256": "17585b5c350d7165349a1ed1e840965405b9dad4983665b3bbae7ea66e46ce0f"
+        },
+        "512": {
+          "path": "assets/food-artwork/meal-convenience-tuna-corn.8d1e60bbc8732174.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 52570,
+          "sha256": "8d1e60bbc8732174a391fc0a7356ea0781a09aee6388f0b59373e3da2d771b97"
+        }
+      }
+    },
+    "convenience-egg-sweet-potato": {
+      "original_sha256": "e3ae65b418a5e2af097d900310e57bbd81e99b0cb92f7b317d388f6f30c03192",
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/meal-convenience-egg-sweet-potato.845c4a5b8fde6f2b.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 15894,
+          "sha256": "845c4a5b8fde6f2b878c49d2d188b3a146c74f82572305cc1722dae4adca02e0"
+        },
+        "512": {
+          "path": "assets/food-artwork/meal-convenience-egg-sweet-potato.6dbacd231f8ff53f.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 38570,
+          "sha256": "6dbacd231f8ff53f1c286bd49c79291362723059b7530e9d666f2534facc6d4d"
+        }
+      }
+    },
+    "convenience-yogurt-mantou": {
+      "original_sha256": "bcf91bd300b6a76e9ba7aab1c0cbd83ad0d2f891541f87981f5ed9ece1376a45",
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/meal-convenience-yogurt-mantou.38325541d52c6d2c.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 16456,
+          "sha256": "38325541d52c6d2c9ab3e93ae20674a8cc39d35958b91612ba33396d7a0689dc"
+        },
+        "512": {
+          "path": "assets/food-artwork/meal-convenience-yogurt-mantou.7c21e8d8d9e6d7b8.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 40590,
+          "sha256": "7c21e8d8d9e6d7b8575b7b50d07592e27b161a8b6503dd532ef2fd2e3c0ac386"
+        }
+      }
+    },
+    "quick-chicken-rice": {
+      "original_sha256": "c3b2fb207bd8366c130e6642529431a4cbf58b9c79219c29fb0568788cd9e182",
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/meal-quick-chicken-rice.9f82e18ea2553fa0.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 20996,
+          "sha256": "9f82e18ea2553fa04d9db7fddf1e4423945adb5d2f624b81ec0561bc24b0ac9b"
+        },
+        "512": {
+          "path": "assets/food-artwork/meal-quick-chicken-rice.33c9c01bf30819eb.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 55482,
+          "sha256": "33c9c01bf30819eb72e99bb341533245fa68738c97762f11a74c83199e25edcb"
+        }
+      }
+    },
+    "quick-fish-sweet-potato": {
+      "original_sha256": "2bb249e36652ca3ea70061f919dd9a08e649294722114fbb9ea59bc1eac99883",
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/meal-quick-fish-sweet-potato.a0c39ffde173993c.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 21618,
+          "sha256": "a0c39ffde173993c66f4b499697a09abd69b0414e9bbf612b245e27f6a926e62"
+        },
+        "512": {
+          "path": "assets/food-artwork/meal-quick-fish-sweet-potato.285e0fbe4f9a8a3d.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 59048,
+          "sha256": "285e0fbe4f9a8a3daddbcd2909ce19cb8c73476d2d61649f50cd511552c6015a"
+        }
+      }
+    },
+    "quick-tofu-edamame-rice": {
+      "original_sha256": "8255e7e9fdbcc0bbc56fdf99a9d760f869443001d486e51f723db251082b9a88",
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/meal-quick-tofu-edamame-rice.8a92cb5c141501ad.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 20748,
+          "sha256": "8a92cb5c141501ad2ee9ce21ab5fa8fa8d07f57e09c8a3450ee6479c571df2b4"
+        },
+        "512": {
+          "path": "assets/food-artwork/meal-quick-tofu-edamame-rice.6c479cb05fce49b7.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 54236,
+          "sha256": "6c479cb05fce49b7ef8fc49e15af5702f0b88daa4acd4b7a75eadf4b8bb3434f"
+        }
+      }
+    }
+  }
+}

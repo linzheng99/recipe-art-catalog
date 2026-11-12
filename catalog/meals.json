@@ -1,0 +1,1176 @@
+{
+  "schema_version": 1,
+  "scenes": {
+    "weekday-breakfast": "工作日早餐",
+    "canteen-lunch": "食堂午餐",
+    "overtime-delivery": "加班外卖",
+    "convenience": "便利店应急",
+    "quick-dinner": "回家快手饭"
+  },
+  "items": {
+    "oats": {
+      "source": {
+        "recipe_id": "catalog-plain-oatmeal"
+      },
+      "ingredients": [
+        "燕麦",
+        "水"
+      ],
+      "contains": [
+        "oats"
+      ],
+      "ingredient_status": "listed"
+    },
+    "egg": {
+      "source": {
+        "recipe_id": "howtocook-2a9c58483b71"
+      },
+      "ingredients": [
+        "鸡蛋"
+      ],
+      "contains": [
+        "egg"
+      ],
+      "ingredient_status": "listed"
+    },
+    "banana": {
+      "source": {
+        "recipe_id": "catalog-raw-banana"
+      },
+      "ingredients": [
+        "香蕉果肉"
+      ],
+      "contains": [],
+      "ingredient_status": "listed"
+    },
+    "strawberries": {
+      "source": {
+        "recipe_id": "catalog-raw-strawberry"
+      },
+      "ingredients": [
+        "草莓"
+      ],
+      "contains": [],
+      "ingredient_status": "listed"
+    },
+    "mantou": {
+      "source": {
+        "recipe_id": "catalog-plain-mantou"
+      },
+      "ingredients": [
+        "小麦面粉",
+        "酵母",
+        "水"
+      ],
+      "contains": [
+        "wheat"
+      ],
+      "ingredient_status": "listed"
+    },
+    "soy-milk": {
+      "source": {
+        "recipe_id": "catalog-unsweetened-soy-milk"
+      },
+      "ingredients": [
+        "大豆",
+        "水"
+      ],
+      "contains": [
+        "soy"
+      ],
+      "ingredient_status": "unknown"
+    },
+    "yogurt": {
+      "source": {
+        "recipe_id": "catalog-plain-unsweetened-greek-yogurt"
+      },
+      "ingredients": [
+        "牛乳"
+      ],
+      "contains": [
+        "milk"
+      ],
+      "ingredient_status": "unknown"
+    },
+    "rice": {
+      "source": {
+        "recipe_id": "howtocook-cf3dabc066de"
+      },
+      "ingredients": [
+        "白米",
+        "水"
+      ],
+      "contains": [],
+      "ingredient_status": "listed"
+    },
+    "brown-rice": {
+      "source": {
+        "recipe_id": "catalog-cooked-brown-rice"
+      },
+      "ingredients": [
+        "糙米",
+        "水"
+      ],
+      "contains": [],
+      "ingredient_status": "listed"
+    },
+    "corn": {
+      "source": {
+        "recipe_id": "howtocook-853f4dcc16af"
+      },
+      "ingredients": [
+        "煮熟沥水的黄色甜玉米粒"
+      ],
+      "contains": [],
+      "ingredient_status": "listed"
+    },
+    "sweet-potato": {
+      "source": {
+        "recipe_id": "catalog-steamed-sweet-potato"
+      },
+      "ingredients": [
+        "去皮熟红薯"
+      ],
+      "contains": [],
+      "ingredient_status": "listed"
+    },
+    "broccoli": {
+      "source": {
+        "recipe_id": "catalog-plain-boiled-broccoli"
+      },
+      "ingredients": [
+        "西兰花",
+        "水"
+      ],
+      "contains": [],
+      "ingredient_status": "listed"
+    },
+    "cucumber": {
+      "source": {
+        "recipe_id": "catalog-raw-cucumber"
+      },
+      "ingredients": [
+        "黄瓜"
+      ],
+      "contains": [],
+      "ingredient_status": "listed"
+    },
+    "tomato": {
+      "source": {
+        "recipe_id": "catalog-raw-tomato"
+      },
+      "ingredients": [
+        "番茄"
+      ],
+      "contains": [],
+      "ingredient_status": "listed"
+    },
+    "chicken": {
+      "source": {
+        "recipe_id": "catalog-poached-chicken-breast"
+      },
+      "ingredients": [
+        "去皮去骨鸡胸肉",
+        "水"
+      ],
+      "contains": [],
+      "ingredient_status": "listed"
+    },
+    "seared-chicken": {
+      "source": {
+        "recipe_id": "catalog-pan-seared-chicken-breast"
+      },
+      "ingredients": [
+        "鸡胸肉",
+        "大豆油"
+      ],
+      "contains": [],
+      "ingredient_status": "unknown"
+    },
+    "edamame": {
+      "source": {
+        "recipe_id": "catalog-plain-boiled-edamame"
+      },
+      "ingredients": [
+        "熟毛豆仁"
+      ],
+      "contains": [
+        "soy"
+      ],
+      "ingredient_status": "listed"
+    },
+    "tofu": {
+      "source": {
+        "recipe_id": "catalog-plain-firm-tofu"
+      },
+      "ingredients": [
+        "大豆",
+        "水",
+        "硫酸钙"
+      ],
+      "contains": [
+        "soy"
+      ],
+      "ingredient_status": "listed"
+    },
+    "beef": {
+      "source": {
+        "recipe_id": "catalog-soy-braised-beef-shank"
+      },
+      "ingredients": [
+        "熟牛腱",
+        "酱油",
+        "糖",
+        "水"
+      ],
+      "contains": [
+        "soy",
+        "wheat"
+      ],
+      "ingredient_status": "unknown"
+    },
+    "tomato-egg": {
+      "source": {
+        "recipe_id": "howtocook-2130948c0fd2"
+      },
+      "ingredients": [
+        "番茄",
+        "鸡蛋",
+        "食用油",
+        "盐",
+        "糖",
+        "葱"
+      ],
+      "contains": [
+        "egg"
+      ],
+      "ingredient_status": "listed"
+    },
+    "kung-pao": {
+      "source": {
+        "recipe_id": "howtocook-f727a804d318"
+      },
+      "ingredients": [
+        "鸡胸肉",
+        "小葱",
+        "花生",
+        "姜",
+        "干辣椒",
+        "酱油",
+        "糖",
+        "醋",
+        "盐",
+        "玉米淀粉",
+        "大豆油"
+      ],
+      "contains": [
+        "peanut",
+        "soy",
+        "wheat"
+      ],
+      "ingredient_status": "listed"
+    },
+    "fish": {
+      "source": {
+        "recipe_id": "catalog-plain-steamed-cod"
+      },
+      "ingredients": [
+        "太平洋真鳕"
+      ],
+      "contains": [
+        "fish"
+      ],
+      "ingredient_status": "listed"
+    },
+    "shrimp": {
+      "source": {
+        "recipe_id": "howtocook-61ffbcb05ceb"
+      },
+      "ingredients": [
+        "虾"
+      ],
+      "contains": [
+        "crustacean"
+      ],
+      "ingredient_status": "listed"
+    },
+    "soy-sauce": {
+      "source": {
+        "fdc_id": 174277
+      },
+      "name": "普通小麦酿造酱油",
+      "scope": "仅适用含小麦的普通酿造酱油，克重为实际食用量。",
+      "kind": "ingredient",
+      "ingredients": [
+        "大豆",
+        "小麦",
+        "盐"
+      ],
+      "contains": [
+        "soy",
+        "wheat"
+      ],
+      "ingredient_status": "unknown",
+      "fdc_evidence": {
+        "description": "Soy sauce made from soy and wheat (shoyu)",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+      }
+    },
+    "oil": {
+      "source": {
+        "fdc_id": 171411
+      },
+      "name": "大豆食用油",
+      "scope": "计实际拌入或保留食用的油。",
+      "kind": "ingredient",
+      "ingredients": [
+        "大豆油"
+      ],
+      "contains": [],
+      "ingredient_status": "unknown",
+      "fdc_evidence": {
+        "description": "Oil, soybean, salad or cooking",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+      }
+    },
+    "canned-tuna": {
+      "source": {
+        "fdc_id": 171986
+      },
+      "name": "水浸淡色金枪鱼罐头",
+      "scope": "通用包装食品参考；无添加盐水浸型，称沥干鱼肉。换品牌按包装标签确认。",
+      "kind": "packaged_reference",
+      "ingredients": [
+        "金枪鱼",
+        "水"
+      ],
+      "contains": [
+        "fish"
+      ],
+      "ingredient_status": "unknown",
+      "fdc_evidence": {
+        "description": "Fish, tuna, light, canned in water, without salt, drained solids",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "397ada49bff0c9370361f75ec0f4d2d13b73a41e69572f336e0becc149811d15"
+      }
+    },
+    "mcd-burger": {
+      "source": {
+        "food_id": "food-mcd-cn-42-1"
+      },
+      "ingredients": [],
+      "contains": [],
+      "ingredient_status": "unknown"
+    },
+    "mcd-nuggets": {
+      "source": {
+        "food_id": "food-mcd-cn-23-15"
+      },
+      "ingredients": [],
+      "contains": [],
+      "ingredient_status": "unknown"
+    },
+    "mcd-fries": {
+      "source": {
+        "food_id": "food-mcd-cn-21-11"
+      },
+      "ingredients": [],
+      "contains": [],
+      "ingredient_status": "unknown"
+    },
+    "canned-sardines": {
+      "source": {
+        "fdc_id": 175139
+      },
+      "name": "油浸沙丁鱼罐头",
+      "scope": "通用包装食品参考，适用沥去罐液、含软鱼骨的油浸大西洋沙丁鱼；不计倒掉的罐油。换品牌按包装标签核对。",
+      "kind": "packaged_reference",
+      "ingredients": [
+        "沙丁鱼",
+        "食用油"
+      ],
+      "contains": [
+        "fish"
+      ],
+      "ingredient_status": "unknown",
+      "fdc_evidence": {
+        "description": "Fish, sardine, Atlantic, canned in oil, drained solids with bone",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "0f5d7f8a59d3709d8f3a75ab96c450a7f2cece8c889c1166c2efb7ce14f18d5c"
+      }
+    },
+    "whole-milk": {
+      "source": {
+        "fdc_id": 172217
+      },
+      "name": "原味全脂牛奶",
+      "scope": "通用食品参考，适用约 3.25% 乳脂的原味牛奶，按实际饮用克重记录。以购买包装标签为准。",
+      "kind": "packaged_reference",
+      "ingredients": [
+        "牛乳"
+      ],
+      "contains": [
+        "milk"
+      ],
+      "ingredient_status": "unknown",
+      "fdc_evidence": {
+        "description": "Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "815f14b67231b3f25cb49a2517d554d4dd14348ba47f98c2d411222d497e505f"
+      }
+    }
+  },
+  "meals": [
+    {
+      "id": "oats-yogurt-strawberries",
+      "name": "燕麦酸奶草莓",
+      "scene": "weekday-breakfast",
+      "method": "home_recipe",
+      "heat": "none",
+      "prep_minutes": 5,
+      "channel": "家中备餐／超市",
+      "member_note": "用提前煮好的原味燕麦粥，水果按可食净重。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "oats",
+          "amount": 180,
+          "alternatives": [
+            {
+              "item_id": "sweet-potato",
+              "amount": 100
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "yogurt",
+          "amount": 150,
+          "alternatives": [
+            {
+              "item_id": "soy-milk",
+              "amount": 220
+            }
+          ],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "produce",
+          "item_id": "strawberries",
+          "amount": 100,
+          "alternatives": [
+            {
+              "item_id": "banana",
+              "amount": 90
+            }
+          ],
+          "optional": false,
+          "id": "produce"
+        }
+      ]
+    },
+    {
+      "id": "mantou-egg-soy-milk",
+      "name": "馒头水煮蛋无糖豆浆",
+      "scene": "weekday-breakfast",
+      "method": "home_recipe",
+      "heat": "none",
+      "prep_minutes": 4,
+      "channel": "早餐铺／超市",
+      "member_note": "按已经煮熟的鸡蛋和原味馒头搭配，购买时确认豆浆无加糖。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "mantou",
+          "amount": 90,
+          "alternatives": [
+            {
+              "item_id": "corn",
+              "amount": 120
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "egg",
+          "amount": 55,
+          "alternatives": [],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "drink",
+          "item_id": "soy-milk",
+          "amount": 250,
+          "alternatives": [],
+          "optional": false,
+          "id": "drink"
+        }
+      ]
+    },
+    {
+      "id": "sweet-potato-egg-yogurt",
+      "name": "红薯鸡蛋酸奶",
+      "scene": "weekday-breakfast",
+      "method": "home_recipe",
+      "heat": "microwave",
+      "prep_minutes": 5,
+      "channel": "家中备餐／超市",
+      "member_note": "复热预先蒸熟的红薯，鸡蛋和酸奶分开。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "sweet-potato",
+          "amount": 150,
+          "alternatives": [
+            {
+              "item_id": "corn",
+              "amount": 130
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "egg",
+          "amount": 55,
+          "alternatives": [],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "dairy",
+          "item_id": "yogurt",
+          "amount": 120,
+          "alternatives": [],
+          "optional": false,
+          "id": "dairy"
+        }
+      ]
+    },
+    {
+      "id": "canteen-chicken-rice",
+      "name": "食堂鸡胸西兰花饭",
+      "scene": "canteen-lunch",
+      "method": "canteen_estimate",
+      "heat": "none",
+      "prep_minutes": 5,
+      "channel": "食堂自选窗口",
+      "member_note": "选原味鸡胸和蔬菜；酱汁单独拿，熟饭可换玉米。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "rice",
+          "amount": 150,
+          "alternatives": [
+            {
+              "item_id": "corn",
+              "amount": 130
+            },
+            {
+              "item_id": "brown-rice",
+              "amount": 150
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "chicken",
+          "amount": 120,
+          "alternatives": [
+            {
+              "item_id": "fish",
+              "amount": 120
+            }
+          ],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "produce",
+          "item_id": "broccoli",
+          "amount": 140,
+          "alternatives": [],
+          "optional": false,
+          "id": "produce"
+        },
+        {
+          "role": "sauce",
+          "item_id": "soy-sauce",
+          "amount": 6,
+          "alternatives": [],
+          "optional": true,
+          "id": "sauce"
+        }
+      ]
+    },
+    {
+      "id": "canteen-tomato-egg-tofu",
+      "name": "食堂番茄炒蛋豆腐饭",
+      "scene": "canteen-lunch",
+      "method": "canteen_estimate",
+      "heat": "none",
+      "prep_minutes": 5,
+      "channel": "食堂自选窗口",
+      "member_note": "番茄炒蛋本身含油、糖和盐；替换蛋白质食物会换掉整道菜。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "rice",
+          "amount": 140,
+          "alternatives": [
+            {
+              "item_id": "corn",
+              "amount": 130
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "tomato-egg",
+          "amount": 150,
+          "alternatives": [
+            {
+              "item_id": "chicken",
+              "amount": 105
+            }
+          ],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "produce",
+          "item_id": "broccoli",
+          "amount": 110,
+          "alternatives": [],
+          "optional": false,
+          "id": "produce"
+        },
+        {
+          "role": "side",
+          "item_id": "tofu",
+          "amount": 90,
+          "alternatives": [],
+          "optional": false,
+          "id": "side"
+        }
+      ]
+    },
+    {
+      "id": "canteen-beef-rice",
+      "name": "食堂卤牛肉糙米饭",
+      "scene": "canteen-lunch",
+      "method": "canteen_estimate",
+      "heat": "none",
+      "prep_minutes": 5,
+      "channel": "食堂卤味／自选窗口",
+      "member_note": "卤牛肉条目含随肉食用的调味；去掉额外配酱不会去掉卤味。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "brown-rice",
+          "amount": 150,
+          "alternatives": [
+            {
+              "item_id": "rice",
+              "amount": 150
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "beef",
+          "amount": 105,
+          "alternatives": [],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "produce",
+          "item_id": "cucumber",
+          "amount": 130,
+          "alternatives": [],
+          "optional": false,
+          "id": "produce"
+        },
+        {
+          "role": "side",
+          "item_id": "edamame",
+          "amount": 70,
+          "alternatives": [],
+          "optional": false,
+          "id": "side"
+        }
+      ]
+    },
+    {
+      "id": "delivery-kung-pao-rice",
+      "name": "外卖宫保鸡丁米饭",
+      "scene": "overtime-delivery",
+      "method": "takeaway_estimate",
+      "heat": "none",
+      "prep_minutes": 3,
+      "channel": "中式盖饭外卖",
+      "member_note": "宫保鸡丁按家庭参考配方近似，默认配菜清淡；商家油量、盐和配料以实物为准。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "rice",
+          "amount": 150,
+          "alternatives": [
+            {
+              "item_id": "corn",
+              "amount": 130
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "kung-pao",
+          "amount": 140,
+          "alternatives": [],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "produce",
+          "item_id": "broccoli",
+          "amount": 120,
+          "alternatives": [
+            {
+              "item_id": "cucumber",
+              "amount": 120
+            }
+          ],
+          "optional": false,
+          "id": "produce"
+        }
+      ]
+    },
+    {
+      "id": "delivery-beef-rice",
+      "name": "外卖卤牛肉饭",
+      "scene": "overtime-delivery",
+      "method": "takeaway_estimate",
+      "heat": "none",
+      "prep_minutes": 3,
+      "channel": "卤味饭／中式简餐外卖",
+      "member_note": "卤牛肉用项目熟牛腱与卤汁参考近似，可请商家把额外酱汁分装。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "rice",
+          "amount": 150,
+          "alternatives": [
+            {
+              "item_id": "brown-rice",
+              "amount": 150
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "beef",
+          "amount": 130,
+          "alternatives": [],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "produce",
+          "item_id": "broccoli",
+          "amount": 120,
+          "alternatives": [],
+          "optional": false,
+          "id": "produce"
+        },
+        {
+          "role": "sauce",
+          "item_id": "soy-sauce",
+          "amount": 5,
+          "alternatives": [],
+          "optional": true,
+          "id": "sauce"
+        }
+      ]
+    },
+    {
+      "id": "delivery-mcd-burger-nuggets",
+      "name": "麦当劳汉堡包与麦乐鸡",
+      "scene": "overtime-delivery",
+      "method": "brand_serving_mix",
+      "heat": "none",
+      "prep_minutes": 2,
+      "channel": "中国大陆麦当劳门店／外卖",
+      "member_note": "只包含所列官方规格和额外搭配的香蕉。不计额外蘸酱和饮料，改配需另核对。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "mcd-burger",
+          "amount": 1,
+          "alternatives": [],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "mcd-nuggets",
+          "amount": 1,
+          "alternatives": [],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "produce",
+          "item_id": "banana",
+          "amount": 90,
+          "alternatives": [],
+          "optional": false,
+          "id": "produce"
+        },
+        {
+          "role": "side",
+          "item_id": "mcd-fries",
+          "amount": 0,
+          "alternatives": [],
+          "optional": true,
+          "id": "side"
+        }
+      ]
+    },
+    {
+      "id": "convenience-tuna-corn",
+      "name": "水浸金枪鱼玉米黄瓜",
+      "scene": "convenience",
+      "method": "packaged_estimate",
+      "heat": "none",
+      "prep_minutes": 4,
+      "channel": "便利店／超市",
+      "member_note": "确认罐头为无添加盐水浸型，称沥干鱼肉。玉米按可食粒计。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "corn",
+          "amount": 150,
+          "alternatives": [
+            {
+              "item_id": "sweet-potato",
+              "amount": 150
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "canned-tuna",
+          "amount": 100,
+          "alternatives": [
+            {
+              "item_id": "canned-sardines",
+              "amount": 90
+            }
+          ],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "produce",
+          "item_id": "cucumber",
+          "amount": 140,
+          "alternatives": [],
+          "optional": false,
+          "id": "produce"
+        }
+      ]
+    },
+    {
+      "id": "convenience-egg-sweet-potato",
+      "name": "便利店鸡蛋红薯豆浆",
+      "scene": "convenience",
+      "method": "packaged_estimate",
+      "heat": "none",
+      "prep_minutes": 3,
+      "channel": "便利店即食柜／饮品柜",
+      "member_note": "鸡蛋按原味全熟水煮蛋，茶叶蛋和其他调味蛋应重新匹配。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "sweet-potato",
+          "amount": 170,
+          "alternatives": [
+            {
+              "item_id": "corn",
+              "amount": 150
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "egg",
+          "amount": 100,
+          "alternatives": [],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "drink",
+          "item_id": "soy-milk",
+          "amount": 250,
+          "alternatives": [
+            {
+              "item_id": "whole-milk",
+              "amount": 250
+            }
+          ],
+          "optional": false,
+          "id": "drink"
+        }
+      ]
+    },
+    {
+      "id": "convenience-yogurt-mantou",
+      "name": "无糖酸奶馒头香蕉",
+      "scene": "convenience",
+      "method": "packaged_estimate",
+      "heat": "none",
+      "prep_minutes": 3,
+      "channel": "便利店冷柜／主食柜",
+      "member_note": "酸奶用原味脱脂希腊酸奶参考，购买时核对营养标签与实际净重。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "mantou",
+          "amount": 95,
+          "alternatives": [],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "yogurt",
+          "amount": 170,
+          "alternatives": [
+            {
+              "item_id": "soy-milk",
+              "amount": 250
+            }
+          ],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "produce",
+          "item_id": "banana",
+          "amount": 100,
+          "alternatives": [],
+          "optional": false,
+          "id": "produce"
+        }
+      ]
+    },
+    {
+      "id": "quick-chicken-rice",
+      "name": "鸡胸西兰花糙米盘",
+      "scene": "quick-dinner",
+      "method": "home_recipe",
+      "heat": "microwave",
+      "prep_minutes": 8,
+      "channel": "家中冷藏备菜／超市",
+      "member_note": "复热已煮熟的鸡胸、米饭和西兰花，按熟重装盘。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "brown-rice",
+          "amount": 130,
+          "alternatives": [
+            {
+              "item_id": "corn",
+              "amount": 140
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "chicken",
+          "amount": 130,
+          "alternatives": [
+            {
+              "item_id": "seared-chicken",
+              "amount": 130
+            }
+          ],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "produce",
+          "item_id": "broccoli",
+          "amount": 150,
+          "alternatives": [],
+          "optional": false,
+          "id": "produce"
+        },
+        {
+          "role": "sauce",
+          "item_id": "soy-sauce",
+          "amount": 6,
+          "alternatives": [],
+          "optional": true,
+          "id": "sauce"
+        },
+        {
+          "role": "oil",
+          "item_id": "oil",
+          "amount": 4,
+          "alternatives": [],
+          "optional": true,
+          "id": "oil"
+        }
+      ]
+    },
+    {
+      "id": "quick-fish-sweet-potato",
+      "name": "清蒸鳕鱼红薯配青菜",
+      "scene": "quick-dinner",
+      "method": "home_recipe",
+      "heat": "stove",
+      "prep_minutes": 18,
+      "channel": "家中／生鲜超市",
+      "member_note": "用太平洋真鳕净肉。默认已有蒸熟红薯，蒸汁随鱼食用。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "sweet-potato",
+          "amount": 150,
+          "alternatives": [
+            {
+              "item_id": "brown-rice",
+              "amount": 130
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "fish",
+          "amount": 145,
+          "alternatives": [
+            {
+              "item_id": "shrimp",
+              "amount": 125
+            }
+          ],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "produce",
+          "item_id": "broccoli",
+          "amount": 150,
+          "alternatives": [],
+          "optional": false,
+          "id": "produce"
+        },
+        {
+          "role": "sauce",
+          "item_id": "soy-sauce",
+          "amount": 5,
+          "alternatives": [],
+          "optional": true,
+          "id": "sauce"
+        }
+      ]
+    },
+    {
+      "id": "quick-tofu-edamame-rice",
+      "name": "北豆腐毛豆糙米碗",
+      "scene": "quick-dinner",
+      "method": "home_recipe",
+      "heat": "microwave",
+      "prep_minutes": 8,
+      "channel": "家中冷藏备菜／超市",
+      "member_note": "用已煮熟的毛豆、米饭和可直接加热的北豆腐，番茄另配；默认无额外食用油。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "brown-rice",
+          "amount": 135,
+          "alternatives": [
+            {
+              "item_id": "rice",
+              "amount": 135
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "tofu",
+          "amount": 140,
+          "alternatives": [
+            {
+              "item_id": "edamame",
+              "amount": 110
+            }
+          ],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "produce",
+          "item_id": "tomato",
+          "amount": 150,
+          "alternatives": [],
+          "optional": false,
+          "id": "produce"
+        },
+        {
+          "role": "side",
+          "item_id": "edamame",
+          "amount": 65,
+          "alternatives": [
+            {
+              "item_id": "cucumber",
+              "amount": 100
+            }
+          ],
+          "optional": false,
+          "id": "side"
+        },
+        {
+          "role": "sauce",
+          "item_id": "soy-sauce",
+          "amount": 6,
+          "alternatives": [],
+          "optional": true,
+          "id": "sauce"
+        }
+      ]
+    }
+  ]
+}

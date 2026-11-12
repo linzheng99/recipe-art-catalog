@@ -1,0 +1,42 @@
+# 日常餐食搭配
+
+部署后，从站点根路径读取 `meals/index.json`。目录记录示例搭配，不保存会员输入。首批覆盖工作日早餐、食堂午餐、加班外卖、便利店应急和回家快手饭，每个场景三套。
+
+## 会员选餐
+
+`meals[]` 包含购买渠道 `channel`、到手后的估计准备时间 `prep_minutes`、加热方式 `heat` 和具体点餐或备餐条件 `member_note`。准备时间以已注明的预制或熟食条件为准，不包含排队、配送、采购或前一天备餐。
+
+`artwork.variants` 提供默认整餐的 256 和 512 px 透明 WebP。以站点根地址解析 `path`，例如 `new URL(plan.artwork.variants["256"].path, siteRoot)`。更换食材或克数后，插画仍示意默认搭配；品牌相关搭配采用通用无标识插画。
+
+`slots` 描述主食、蛋白质食物、蔬果、饮品、配菜和油酱。每项有默认用量和可选替换，切换时应采用替换项自己的建议量。油酱只有独立且标为 `optional` 时可省略。卤牛肉、宫保鸡丁等成品配方中的油酱已经计入成品，省略额外蘸酱不会从成品里扣除它们。
+
+## 教练核对
+
+- `method` 区分家庭参考、食堂或外卖估算、通用包装食品和品牌官方规格搭配。实际门店的做法、份重和配料需独立核对。
+- `items` 为每项保留来源、适用范围、配料和已识别的过敏原。外购食物的配料不全或未核实则标为 `ingredient_status: "unknown"`。过敏原数组仅列已有记录，空数组不能据此判断安全；交叉接触保留为未知。教练筛选会排除配料未知的模板，但仍需核对实物标签与制作环境。
+- 钠的单位为 mg，纤维为 g。仅在匹配的来源有数据时填值；任一实际使用项的某个营养素未知时，整餐该项也为 `null`。另配食材设为 0 时不参与计算。
+- `default_portion` 是整份估算。按克录入的食材以当前来源所述可食状态为准，品牌官方规格使用份数。如果任何采用的规格没有已核实克重，整餐的 `grams` 保留为 `null`。
+
+## 接入示例
+
+```js
+import { calculateMeal, matchesMeal } from "./meals/client.js";
+
+const catalog = await fetch(new URL("meals/index.json", siteRoot)).then(r => r.json());
+const plan = catalog.meals.find(p => p.id === "canteen-chicken-rice");
+const result = calculateMeal(plan, catalog.items, {
+  staple: { item_id: "corn", amount: 130 },
+  protein: { amount: 150 },
+  sauce: { amount: 0 },
+});
+const half = calculateMeal(plan, catalog.items, {}, 0.5);
+const fits = matchesMeal(plan, result, { maxMinutes: 10, minProtein: 30 });
+```
+
+每项克重乘其每 100 克值再除以 100；官方规格则按选定的份数乘标签值。整餐份量缩放使用最后一个参数，改配方使用逐项变更。组件来源里的 `recipe_id`、`profile_id`、`food_id` 可用于追溯，`nutrition_version` 对应构建时的营养索引版本。
+
+Mealora 单独记品牌食品时，可直接读取现有 `nutrition/index-lite.json` 的 `foods[]`。用具体 `food_id`、`brand`、`market` 及 `nutrition.per_serving.label` 核对规格，再调用 `nutrition/client.js` 的 `calculateFoodServings`。肯德基等尚无已审核官方标签的条目仍会返回待补充，通用代理须显式确认。详情见 [品牌食品目录](FAST_FOOD.md)。
+
+源数据维护在 `catalog/meals.json`，构建从已审核营养索引和固定成分表快照解析食材。修改组成、可替换项、品牌规格或配料范围时，重新审核源数据并运行 `npm run build`。
+
+整餐插画的提示词和审核状态记录在 `sources/prompts/PROJECT_MEAL_ARTWORK_20261111.json`，PNG 原稿保存在 `sources/artwork/originals/meals/`。使用 `scripts/food-artwork/review.py --queue <队列> sheet` 查看原稿和 44px 预览。通过后，用 `scripts/food-artwork/publish-meals.py <队列> <审核 JSON> --reviewed-at YYYY-MM-DD` 登记和压图，再运行 `npm run build`。发布时保留已有摘要图片。

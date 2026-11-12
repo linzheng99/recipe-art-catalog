@@ -10,6 +10,7 @@ import { loadNutritionCatalog } from "./nutrition-catalog.mjs";
 import { createNutritionLite } from "./nutrition-lite.mjs";
 import { loadRecipeSources } from "./recipe-sources.mjs";
 import { loadFoodCatalog, FOOD_RULES_VERSION } from "./food-catalog.mjs";
+import { buildMealCatalog } from "./meal-catalog.mjs";
 
 export const root = fileURLToPath(new URL("../", import.meta.url));
 const readJSON = async (filename) =>
@@ -278,8 +279,20 @@ export async function build({ check = false } = {}) {
     nutritionCatalog,
     foodCatalog,
   );
+  const meals = await buildMealCatalog(
+    root,
+    await readJSON("catalog/meals.json"),
+    nutritionCatalog.index,
+    await readJSON("catalog/meal-artwork.json"),
+  );
   // Git checkout只需要压缩成品；不依赖未提交的PNG原稿、Python或其他应用仓库。
-  for (const artwork of manifest.artworks) {
+  const mealArtworks = meals.meals
+    .filter((plan) => plan.artwork)
+    .map((plan) => ({
+      key: `meal-${plan.id}`,
+      variants: plan.artwork.variants,
+    }));
+  for (const artwork of [...manifest.artworks, ...mealArtworks]) {
     for (const size of [256, 512]) {
       const variant = artwork.variants[String(size)];
       const expected = `assets/food-artwork/${artwork.key}.${variant?.sha256?.slice(0, 16)}.${size}.webp`;
@@ -302,6 +315,8 @@ export async function build({ check = false } = {}) {
   const publications = [
     ["src/lib/nutrition-client.mjs", "nutrition/client.js"],
     ["src/lib/nutrition-client.d.mts", "nutrition/client.d.ts"],
+    ["src/lib/meal-planner.mjs", "meals/client.js"],
+    ["src/lib/meal-planner.d.mts", "meals/client.d.ts"],
     ["LICENSE", "licenses/PROJECT-REUSE.txt"],
     ["THIRD_PARTY_NOTICES.md", "THIRD_PARTY_NOTICES.md"],
     ["catalog/HOWTOCOOK-LICENSE", "licenses/HOWTOCOOK-LICENSE.txt"],
@@ -323,6 +338,7 @@ export async function build({ check = false } = {}) {
   const runtime = createRuntimeCatalog(manifest);
   // 先写内容寻址的正文，再更新入口；旧摘要文件保留，已打开的页面仍能读取旧版本。
   const runtimeFiles = [
+    ["meals/index.json", JSON.stringify(meals, null, 2) + "\n"],
     [
       "nutrition/index-lite.json",
       createNutritionLite(nutritionCatalog.index).text,

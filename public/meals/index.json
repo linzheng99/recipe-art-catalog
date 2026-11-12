@@ -1,0 +1,2891 @@
+{
+  "schema_version": 1,
+  "nutrition_version": "2ec4a9caf4879458",
+  "scenes": {
+    "weekday-breakfast": "工作日早餐",
+    "canteen-lunch": "食堂午餐",
+    "overtime-delivery": "加班外卖",
+    "convenience": "便利店应急",
+    "quick-dinner": "回家快手饭"
+  },
+  "items": {
+    "oats": {
+      "name": "原味燕麦粥",
+      "scope": "无盐清水煮熟的普通燕麦粥，每100g熟可食部分；不含牛奶、糖、油或配料，浓稠度不同会改变营养。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 71,
+        "protein_g": 2.54,
+        "carbohydrate_g": 12,
+        "fat_g": 1.52,
+        "sodium_mg": 4,
+        "fiber_g": 1.7
+      },
+      "serving_g": null,
+      "artwork_key": "plain-oatmeal",
+      "ingredients": [
+        "燕麦",
+        "水"
+      ],
+      "contains": [
+        "oats"
+      ],
+      "ingredient_status": "listed",
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/173905/nutrients",
+        "version": "498553a9c15a175f",
+        "fdc_ids": [
+          173905
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "catalog-plain-oatmeal",
+        "profile_id": "plain-oatmeal-usda-v1",
+        "match": {
+          "food_identity": "regular_and_quick_oats_cooked_with_water_without_salt",
+          "state": "cooked",
+          "cooking_method": "cooked_with_water",
+          "edible_part": "cooked_oatmeal_without_additions",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "variant": "plain_water_cooked_oats",
+          "excludes": [
+            "牛奶、糖、油或额外配料",
+            "燕麦麸、调味即食燕麦、干料重量或不同浓稠度的精确配方"
+          ]
+        }
+      }
+    },
+    "egg": {
+      "name": "完美水煮蛋",
+      "scope": "选择全熟去壳鸡蛋，无油糖酱，不适用流心分支。USDA通用熟食每100g参考，非原菜谱实测。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 155,
+        "protein_g": 12.58,
+        "carbohydrate_g": 1.12,
+        "fat_g": 10.61,
+        "sodium_mg": 124,
+        "fiber_g": 0
+      },
+      "serving_g": null,
+      "artwork_key": "dish-2a9c58483b71",
+      "ingredients": [
+        "鸡蛋"
+      ],
+      "contains": [
+        "egg"
+      ],
+      "ingredient_status": "listed",
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/173424/nutrients",
+        "version": "ff3f3065b9800055",
+        "fdc_ids": [
+          173424
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "howtocook-2a9c58483b71",
+        "profile_id": "family-2a9c58483b71-v1",
+        "match": {
+          "food_identity": "howtocook-2a9c58483b71",
+          "state": "cooked",
+          "cooking_method": "direct",
+          "edible_part": "explicit_net_edible_ingredients_without_bones_shells_or_discarded_parts",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "variant": "family-2a9c58483b71-v1",
+          "standard_ingredients": [
+            {
+              "key": "egg_boiled",
+              "grams": 100
+            }
+          ],
+          "excludes": [
+            "不同主料、品种、品牌、用量、含水量或额外配料",
+            "带骨带壳毛重、丢弃汤汁或锅中残油的实际摄入计算",
+            "将家庭份成品重量假设当作实测或USDA出成率"
+          ]
+        }
+      }
+    },
+    "banana": {
+      "name": "香蕉",
+      "scope": "每 100 克去皮生香蕉果肉。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 89,
+        "protein_g": 1.09,
+        "carbohydrate_g": 22.8,
+        "fat_g": 0.33,
+        "sodium_mg": 1,
+        "fiber_g": 2.6
+      },
+      "serving_g": null,
+      "artwork_key": "raw-banana",
+      "ingredients": [
+        "香蕉果肉"
+      ],
+      "contains": [],
+      "ingredient_status": "listed",
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/173944/nutrients",
+        "version": "cb1d503fa1a69b82",
+        "fdc_ids": [
+          173944
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "catalog-raw-banana",
+        "profile_id": "raw-banana-v1",
+        "match": {
+          "food_identity": "去皮生香蕉果肉",
+          "state": "raw",
+          "cooking_method": "uncooked",
+          "edible_part": "去皮生香蕉果肉",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "额外油、糖和酱料",
+            "不同生熟状态、部位或品种"
+          ]
+        }
+      }
+    },
+    "strawberries": {
+      "name": "草莓",
+      "scope": "每 100 克去蒂生草莓。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 32,
+        "protein_g": 0.67,
+        "carbohydrate_g": 7.68,
+        "fat_g": 0.3,
+        "sodium_mg": 1,
+        "fiber_g": 2
+      },
+      "serving_g": null,
+      "artwork_key": "raw-strawberry",
+      "ingredients": [
+        "草莓"
+      ],
+      "contains": [],
+      "ingredient_status": "listed",
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/167762/nutrients",
+        "version": "26ae532d3c32f2fa",
+        "fdc_ids": [
+          167762
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "catalog-raw-strawberry",
+        "profile_id": "raw-strawberry-v1",
+        "match": {
+          "food_identity": "去蒂生草莓",
+          "state": "raw",
+          "cooking_method": "uncooked",
+          "edible_part": "去蒂生草莓",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "额外油、糖和酱料",
+            "不同生熟状态、部位或品种"
+          ]
+        }
+      }
+    },
+    "mantou": {
+      "name": "馒头",
+      "scope": "家庭配方，通用小麦面粉300克、干酵母3克、清水155克。假设成品可食重450克。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 244.833333,
+        "protein_g": 7.136,
+        "carbohydrate_g": 51.141333,
+        "fat_g": 0.704067,
+        "sodium_mg": null,
+        "fiber_g": null
+      },
+      "serving_g": null,
+      "artwork_key": "plain-mantou",
+      "ingredients": [
+        "小麦面粉",
+        "酵母",
+        "水"
+      ],
+      "contains": [
+        "wheat"
+      ],
+      "ingredient_status": "listed",
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+        "version": "fa34f9b9a5390263",
+        "fdc_ids": [
+          169761,
+          175043,
+          173647
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "catalog-plain-mantou",
+        "profile_id": "plain-mantou-v1",
+        "match": {
+          "food_identity": "馒头家庭做法",
+          "state": "cooked",
+          "cooking_method": "covered_steaming",
+          "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "未食用的油、汤底和不可食部分",
+            "改配、加料及未注明份量"
+          ]
+        }
+      }
+    },
+    "soy-milk": {
+      "name": "无糖豆浆",
+      "scope": "每 100 克原味无糖常温豆浆，按实际饮用重量计。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 38.5,
+        "protein_g": 3.55,
+        "carbohydrate_g": 1.29,
+        "fat_g": 2.12,
+        "sodium_mg": 34.3,
+        "fiber_g": 0
+      },
+      "serving_g": null,
+      "artwork_key": "unsweetened-soy-milk",
+      "ingredients": [
+        "大豆",
+        "水"
+      ],
+      "contains": [
+        "soy"
+      ],
+      "ingredient_status": "unknown",
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/1999630/nutrients",
+        "version": "362551dd69f943d3",
+        "fdc_ids": [
+          1999630
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "catalog-unsweetened-soy-milk",
+        "profile_id": "unsweetened-soy-milk-v1",
+        "match": {
+          "food_identity": "原味无糖常温豆浆，按实际饮用重量计",
+          "state": "ready_to_eat",
+          "cooking_method": "plain_unseasoned",
+          "edible_part": "原味无糖常温豆浆，按实际饮用重量计",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "额外油、糖和酱料",
+            "不同生熟状态、部位或品种"
+          ]
+        }
+      }
+    },
+    "yogurt": {
+      "name": "原味无糖希腊酸奶",
+      "scope": "每 100 克原味、脱脂且无额外添加糖的希腊酸奶，含乳中天然糖。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 61,
+        "protein_g": 10.3,
+        "carbohydrate_g": 3.64,
+        "fat_g": 0.37,
+        "sodium_mg": 36,
+        "fiber_g": null
+      },
+      "serving_g": null,
+      "artwork_key": "plain-unsweetened-greek-yogurt",
+      "ingredients": [
+        "牛乳"
+      ],
+      "contains": [
+        "milk"
+      ],
+      "ingredient_status": "unknown",
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/330137/nutrients",
+        "version": "5e1621fd4bdfa7b1",
+        "fdc_ids": [
+          330137
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "catalog-plain-unsweetened-greek-yogurt",
+        "profile_id": "plain-unsweetened-greek-yogurt-v1",
+        "match": {
+          "food_identity": "原味、脱脂且无额外添加糖的希腊酸奶，含乳中天然糖",
+          "state": "ready_to_eat",
+          "cooking_method": "plain_unseasoned",
+          "edible_part": "原味、脱脂且无额外添加糖的希腊酸奶，含乳中天然糖",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "额外油、糖和酱料",
+            "不同生熟状态、部位或品种"
+          ]
+        }
+      }
+    },
+    "rice": {
+      "name": "电饭煲蒸米饭",
+      "scope": "短粒、非强化白米饭通用参考：已煮熟的可食米饭，不加油、糖或酱料，每100g熟重；不适用于糯米、糙米、长粒米、粥或生米。采用USDA熟饭参考含水量，非此锅米饭实测。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 130,
+        "protein_g": 2.36,
+        "carbohydrate_g": 28.7,
+        "fat_g": 0.19,
+        "sodium_mg": 0,
+        "fiber_g": null
+      },
+      "serving_g": null,
+      "artwork_key": "dish-cf3dabc066de",
+      "ingredients": [
+        "白米",
+        "水"
+      ],
+      "contains": [],
+      "ingredient_status": "listed",
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+        "version": "c101fc44e43054d4",
+        "fdc_ids": [
+          168932
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "howtocook-cf3dabc066de",
+        "profile_id": "rice-short-grain-cooked-v1",
+        "match": {
+          "food_identity": "white_short_grain_unenriched_rice",
+          "state": "cooked",
+          "cooking_method": "cooked_with_water",
+          "edible_part": "cooked_edible_rice",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "variant": "plain_short_grain_cooked",
+          "excludes": [
+            "糯米、糙米、长粒米、强化米或米种不明",
+            "粥、汤饭、生米重量",
+            "含油糖酱料或明显不同含水量的米饭"
+          ]
+        }
+      }
+    },
+    "brown-rice": {
+      "name": "熟糙米饭",
+      "scope": "每 100 克清水煮熟的长粒糙米饭。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 123,
+        "protein_g": 2.74,
+        "carbohydrate_g": 25.58,
+        "fat_g": 0.97,
+        "sodium_mg": 4,
+        "fiber_g": 1.6
+      },
+      "serving_g": null,
+      "artwork_key": "cooked-brown-rice",
+      "ingredients": [
+        "糙米",
+        "水"
+      ],
+      "contains": [],
+      "ingredient_status": "listed",
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/169704/nutrients",
+        "version": "42fd5a8820721d3e",
+        "fdc_ids": [
+          169704
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "catalog-cooked-brown-rice",
+        "profile_id": "cooked-brown-rice-v1",
+        "match": {
+          "food_identity": "清水煮熟的长粒糙米饭",
+          "state": "cooked",
+          "cooking_method": "cooked_in_water",
+          "edible_part": "清水煮熟的长粒糙米饭",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "额外油、糖和酱料",
+            "不同生熟状态、部位或品种"
+          ]
+        }
+      }
+    },
+    "corn": {
+      "name": "水煮玉米",
+      "scope": "水煮黄色甜玉米的熟可食玉米粒，每100g沥水后重量；不含玉米芯、外皮、盐糖及油酱。仅在这些条件相符时使用。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 96,
+        "protein_g": 3.41,
+        "carbohydrate_g": 20.98,
+        "fat_g": 1.5,
+        "sodium_mg": 1,
+        "fiber_g": 2.4
+      },
+      "serving_g": null,
+      "artwork_key": "dish-853f4dcc16af",
+      "ingredients": [
+        "煮熟沥水的黄色甜玉米粒"
+      ],
+      "contains": [],
+      "ingredient_status": "listed",
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/169999/nutrients",
+        "version": "11733c29f9eac874",
+        "fdc_ids": [
+          169999
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "howtocook-853f4dcc16af",
+        "profile_id": "corn-yellow-boiled-v1",
+        "match": {
+          "food_identity": "yellow_sweet_corn",
+          "state": "cooked",
+          "cooking_method": "boiled_drained",
+          "edible_part": "kernels_without_cob_or_husk",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "variant": "plain_without_salt",
+          "excludes": [
+            "糯玉米、紫玉米或品种不明的玉米",
+            "生玉米、整根含芯称重",
+            "加糖、油、酱或其他配料的成品"
+          ]
+        }
+      }
+    },
+    "sweet-potato": {
+      "name": "蒸红薯",
+      "scope": "每 100 克清蒸红薯去皮后的熟薯肉。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 131,
+        "protein_g": 1.2,
+        "carbohydrate_g": 31.9,
+        "fat_g": 0.2,
+        "sodium_mg": 11,
+        "fiber_g": 2.3
+      },
+      "serving_g": null,
+      "artwork_key": "steamed-sweet-potato",
+      "ingredients": [
+        "去皮熟红薯"
+      ],
+      "contains": [],
+      "ingredient_status": "listed",
+      "source": {
+        "name": "MEXT 日本食品標準成分表",
+        "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02007_7",
+        "version": "f3999c631063270e",
+        "fdc_ids": [],
+        "providers": [
+          "mext"
+        ],
+        "food_ids": [
+          {
+            "provider": "mext",
+            "id": "02007"
+          }
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "catalog-steamed-sweet-potato",
+        "profile_id": "steamed-sweet-potato-v1",
+        "match": {
+          "food_identity": "清蒸红薯去皮后的熟薯肉",
+          "state": "cooked",
+          "cooking_method": "plain_steamed",
+          "edible_part": "清蒸红薯去皮后的熟薯肉",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "额外油、糖和酱料",
+            "不同生熟状态、部位或品种"
+          ]
+        }
+      }
+    },
+    "broccoli": {
+      "name": "清水煮西兰花",
+      "scope": "每 100 克熟西兰花花球及嫩茎。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 35,
+        "protein_g": 2.38,
+        "carbohydrate_g": 7.18,
+        "fat_g": 0.41,
+        "sodium_mg": 41,
+        "fiber_g": 3.3
+      },
+      "serving_g": null,
+      "artwork_key": "plain-boiled-broccoli",
+      "ingredients": [
+        "西兰花",
+        "水"
+      ],
+      "contains": [],
+      "ingredient_status": "listed",
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/169967/nutrients",
+        "version": "e24fe5136c2c8b5d",
+        "fdc_ids": [
+          169967
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "catalog-plain-boiled-broccoli",
+        "profile_id": "plain-boiled-broccoli-v1",
+        "match": {
+          "food_identity": "熟西兰花花球及嫩茎",
+          "state": "cooked",
+          "cooking_method": "boiled_unsalted",
+          "edible_part": "熟西兰花花球及嫩茎",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "额外油、糖和酱料",
+            "不同生熟状态、部位或品种"
+          ]
+        }
+      }
+    },
+    "cucumber": {
+      "name": "黄瓜",
+      "scope": "每 100 克生带皮黄瓜的可食部分，无油、糖或酱料。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 15,
+        "protein_g": 0.65,
+        "carbohydrate_g": 3.63,
+        "fat_g": 0.11,
+        "sodium_mg": 2,
+        "fiber_g": 0.5
+      },
+      "serving_g": null,
+      "artwork_key": "raw-cucumber",
+      "ingredients": [
+        "黄瓜"
+      ],
+      "contains": [],
+      "ingredient_status": "listed",
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/168409/nutrients",
+        "version": "61aed78634e4f1bf",
+        "fdc_ids": [
+          168409
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "catalog-raw-cucumber",
+        "profile_id": "raw-cucumber-v1",
+        "match": {
+          "food_identity": "生带皮黄瓜的可食部分",
+          "state": "raw",
+          "cooking_method": "uncooked",
+          "edible_part": "生带皮黄瓜的可食部分",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "去皮黄瓜、腌黄瓜及调味凉拌黄瓜"
+          ]
+        }
+      }
+    },
+    "tomato": {
+      "name": "番茄",
+      "scope": "每 100 克生红熟番茄的可食部分，无油、糖或酱料。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 18,
+        "protein_g": 0.88,
+        "carbohydrate_g": 3.89,
+        "fat_g": 0.2,
+        "sodium_mg": 5,
+        "fiber_g": 1.2
+      },
+      "serving_g": null,
+      "artwork_key": "raw-tomato",
+      "ingredients": [
+        "番茄"
+      ],
+      "contains": [],
+      "ingredient_status": "listed",
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/170457/nutrients",
+        "version": "7e4b0f2c257de214",
+        "fdc_ids": [
+          170457
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "catalog-raw-tomato",
+        "profile_id": "raw-tomato-v1",
+        "match": {
+          "food_identity": "生红熟番茄的可食部分",
+          "state": "raw",
+          "cooking_method": "uncooked",
+          "edible_part": "生红熟番茄的可食部分",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "青番茄、糖拌、炒制及浓缩番茄酱"
+          ]
+        }
+      }
+    },
+    "chicken": {
+      "name": "清水煮鸡胸肉",
+      "scope": "每 100 克清水慢煮、去皮去骨的鸡胸净肉。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 151,
+        "protein_g": 29,
+        "carbohydrate_g": 0,
+        "fat_g": 3.03,
+        "sodium_mg": 63,
+        "fiber_g": 0
+      },
+      "serving_g": null,
+      "artwork_key": "poached-chicken-breast",
+      "ingredients": [
+        "去皮去骨鸡胸肉",
+        "水"
+      ],
+      "contains": [],
+      "ingredient_status": "listed",
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/171478/nutrients",
+        "version": "8207923ec6aefbbd",
+        "fdc_ids": [
+          171478
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "catalog-poached-chicken-breast",
+        "profile_id": "poached-chicken-breast-v1",
+        "match": {
+          "food_identity": "清水慢煮、去皮去骨的鸡胸净肉",
+          "state": "cooked",
+          "cooking_method": "poached",
+          "edible_part": "清水慢煮、去皮去骨的鸡胸净肉",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "额外油、糖和酱料",
+            "不同生熟状态、部位或品种"
+          ]
+        }
+      }
+    },
+    "seared-chicken": {
+      "name": "少油煎鸡胸肉",
+      "scope": "家庭配方，去皮去骨生鸡胸肉300克、实际吃到的油6克。假设成品可食重230克。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 179.582609,
+        "protein_g": 29.347826,
+        "carbohydrate_g": 0,
+        "fat_g": 6.026087,
+        "sodium_mg": null,
+        "fiber_g": null
+      },
+      "serving_g": null,
+      "artwork_key": "pan-seared-chicken-breast",
+      "ingredients": [
+        "鸡胸肉",
+        "大豆油"
+      ],
+      "contains": [],
+      "ingredient_status": "unknown",
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/171077/nutrients",
+        "version": "4b8f279b418755fd",
+        "fdc_ids": [
+          171077,
+          171411
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "catalog-pan-seared-chicken-breast",
+        "profile_id": "family-pan-seared-chicken-breast-v1",
+        "match": {
+          "food_identity": "少油煎鸡胸肉家庭做法",
+          "state": "cooked",
+          "cooking_method": "pan_fry",
+          "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+          "oil_added": true,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "未食用的油、汤底和不可食部分",
+            "改配、加料及未注明份量"
+          ]
+        }
+      }
+    },
+    "edamame": {
+      "name": "清水煮毛豆",
+      "scope": "每 100 克清水煮熟沥水后的毛豆仁，去豆荚。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 118,
+        "protein_g": 11.5,
+        "carbohydrate_g": 8.9,
+        "fat_g": 6.1,
+        "sodium_mg": 2,
+        "fiber_g": 4.6
+      },
+      "serving_g": null,
+      "artwork_key": "plain-boiled-edamame",
+      "ingredients": [
+        "熟毛豆仁"
+      ],
+      "contains": [
+        "soy"
+      ],
+      "ingredient_status": "listed",
+      "source": {
+        "name": "MEXT 日本食品標準成分表",
+        "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06016_7",
+        "version": "4e2bfcc4b2ccd500",
+        "fdc_ids": [],
+        "providers": [
+          "mext"
+        ],
+        "food_ids": [
+          {
+            "provider": "mext",
+            "id": "06016"
+          }
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "catalog-plain-boiled-edamame",
+        "profile_id": "plain-boiled-edamame-v1",
+        "match": {
+          "food_identity": "清水煮熟沥水后的毛豆仁，去豆荚",
+          "state": "cooked",
+          "cooking_method": "boiled_unsalted",
+          "edible_part": "清水煮熟沥水后的毛豆仁，去豆荚",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "额外油、糖和酱料",
+            "不同生熟状态、部位或品种"
+          ]
+        }
+      }
+    },
+    "tofu": {
+      "name": "原味北豆腐",
+      "scope": "每 100 克以硫酸钙凝固的原味硬豆腐，烹调前沥水。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 144,
+        "protein_g": 17.3,
+        "carbohydrate_g": 2.78,
+        "fat_g": 8.72,
+        "sodium_mg": 14,
+        "fiber_g": 2.3
+      },
+      "serving_g": null,
+      "artwork_key": "plain-firm-tofu",
+      "ingredients": [
+        "大豆",
+        "水",
+        "硫酸钙"
+      ],
+      "contains": [
+        "soy"
+      ],
+      "ingredient_status": "listed",
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/172475/nutrients",
+        "version": "ac6a41b1e91a31fe",
+        "fdc_ids": [
+          172475
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "catalog-plain-firm-tofu",
+        "profile_id": "plain-firm-tofu-v1",
+        "match": {
+          "food_identity": "以硫酸钙凝固的原味硬豆腐，烹调前沥水",
+          "state": "raw",
+          "cooking_method": "plain_unseasoned",
+          "edible_part": "以硫酸钙凝固的原味硬豆腐，烹调前沥水",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "额外油、糖和酱料",
+            "不同生熟状态、部位或品种"
+          ]
+        }
+      }
+    },
+    "beef": {
+      "name": "卤牛肉",
+      "scope": "家庭配方，煮熟沥水牛腱瘦肉320克、通用酱油（shoyu近似）12克、白砂糖3克、清水5克。称取熟食与食用料汁340克。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 194.461765,
+        "protein_g": 32.004941,
+        "carbohydrate_g": 1.056353,
+        "fat_g": 6.006,
+        "sodium_mg": null,
+        "fiber_g": null
+      },
+      "serving_g": null,
+      "artwork_key": "soy-braised-beef-shank",
+      "ingredients": [
+        "熟牛腱",
+        "酱油",
+        "糖",
+        "水"
+      ],
+      "contains": [
+        "soy",
+        "wheat"
+      ],
+      "ingredient_status": "unknown",
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/169442/nutrients",
+        "version": "552ad861f5c383e9",
+        "fdc_ids": [
+          169442,
+          174277,
+          169655,
+          173647
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "catalog-soy-braised-beef-shank",
+        "profile_id": "soy-braised-beef-shank-v1",
+        "match": {
+          "food_identity": "卤牛肉家庭做法",
+          "state": "cooked",
+          "cooking_method": "assemble_after_cooking",
+          "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+          "oil_added": false,
+          "sugar_added": true,
+          "sauce_added": true,
+          "brand": null,
+          "excludes": [
+            "未食用的油、汤底和不可食部分",
+            "改配、加料及未注明份量"
+          ]
+        }
+      }
+    },
+    "tomato-egg": {
+      "name": "西红柿炒鸡蛋",
+      "scope": "2–3人家庭标准配方估算：红熟番茄400g、净全鸡蛋液150g、大豆食用油12g、食盐3g、白砂糖4g、小葱6g；整份约500g。带皮红熟番茄，少糖葱花版；不加醋、番茄酱及额外肉料。净量及成品重为明确标准假设，非实测；未做烹饪损失校正，所有列入的油糖酱均计入。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 81.996,
+        "protein_g": 4.50596,
+        "carbohydrate_g": 4.21608,
+        "fat_g": 5.41528,
+        "sodium_mg": null,
+        "fiber_g": null
+      },
+      "serving_g": null,
+      "artwork_key": "tomato-egg",
+      "ingredients": [
+        "番茄",
+        "鸡蛋",
+        "食用油",
+        "盐",
+        "糖",
+        "葱"
+      ],
+      "contains": [
+        "egg"
+      ],
+      "ingredient_status": "listed",
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/170457/nutrients",
+        "version": "828c1d73588f1d8f",
+        "fdc_ids": [
+          170457,
+          171287,
+          171411,
+          173468,
+          169655,
+          170005
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "howtocook-2130948c0fd2",
+        "profile_id": "family-2130948c0fd2-v1",
+        "match": {
+          "food_identity": "howtocook-2130948c0fd2",
+          "state": "ready_to_eat",
+          "cooking_method": "stir_fry",
+          "edible_part": "explicit_net_edible_ingredients_without_bones_shells_or_discarded_parts",
+          "oil_added": true,
+          "sugar_added": true,
+          "sauce_added": false,
+          "brand": null,
+          "variant": "family-2130948c0fd2-v1",
+          "standard_ingredients": [
+            {
+              "key": "tomato",
+              "grams": 400
+            },
+            {
+              "key": "egg",
+              "grams": 150
+            },
+            {
+              "key": "oil",
+              "grams": 12
+            },
+            {
+              "key": "salt",
+              "grams": 3
+            },
+            {
+              "key": "sugar",
+              "grams": 4
+            },
+            {
+              "key": "scallion",
+              "grams": 6
+            }
+          ],
+          "excludes": [
+            "不同主料、品种、品牌、用量、含水量或额外配料",
+            "带骨带壳毛重、丢弃汤汁或锅中残油的实际摄入计算",
+            "将家庭份成品重量假设当作实测或USDA出成率"
+          ]
+        }
+      }
+    },
+    "kung-pao": {
+      "name": "宫保鸡丁",
+      "scope": "2–3人家庭标准配方估算：鸡胸肉（去骨去皮）350g、小葱100g、烤花生仁70g、姜10g、干辣椒8g、通用酱油（shoyu近似）20g、白砂糖10g、白醋15g、食盐3g、玉米淀粉15g、大豆食用油25g；整份约600g。按原文允许选鸡胸肉；不加料酒及进阶豆瓣酱、花椒、鸡精；白醋为香醋宏量近似。净量及成品重为明确标准假设，非实测；未做烹饪损失校正，所有列入的油糖酱均计入。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 204.415,
+        "protein_g": 16.744833,
+        "carbohydrate_g": 8.874167,
+        "fat_g": 11.788417,
+        "sodium_mg": null,
+        "fiber_g": null
+      },
+      "serving_g": null,
+      "artwork_key": "kung-pao-chicken",
+      "ingredients": [
+        "鸡胸肉",
+        "小葱",
+        "花生",
+        "姜",
+        "干辣椒",
+        "酱油",
+        "糖",
+        "醋",
+        "盐",
+        "玉米淀粉",
+        "大豆油"
+      ],
+      "contains": [
+        "peanut",
+        "soy",
+        "wheat"
+      ],
+      "ingredient_status": "listed",
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/171077/nutrients",
+        "version": "7e5a47da0047d5e7",
+        "fdc_ids": [
+          171077,
+          170005,
+          173806,
+          169231,
+          170932,
+          174277,
+          169655,
+          172237,
+          173468,
+          169698,
+          171411
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "howtocook-f727a804d318",
+        "profile_id": "family-f727a804d318-v1",
+        "match": {
+          "food_identity": "howtocook-f727a804d318",
+          "state": "ready_to_eat",
+          "cooking_method": "stir_fry",
+          "edible_part": "explicit_net_edible_ingredients_without_bones_shells_or_discarded_parts",
+          "oil_added": true,
+          "sugar_added": true,
+          "sauce_added": true,
+          "brand": null,
+          "variant": "family-f727a804d318-v1",
+          "standard_ingredients": [
+            {
+              "key": "chicken_breast",
+              "grams": 350
+            },
+            {
+              "key": "scallion",
+              "grams": 100
+            },
+            {
+              "key": "peanut",
+              "grams": 70
+            },
+            {
+              "key": "ginger",
+              "grams": 10
+            },
+            {
+              "key": "chili_dry",
+              "grams": 8
+            },
+            {
+              "key": "soy",
+              "grams": 20
+            },
+            {
+              "key": "sugar",
+              "grams": 10
+            },
+            {
+              "key": "vinegar",
+              "grams": 15
+            },
+            {
+              "key": "salt",
+              "grams": 3
+            },
+            {
+              "key": "starch",
+              "grams": 15
+            },
+            {
+              "key": "oil",
+              "grams": 25
+            }
+          ],
+          "excludes": [
+            "不同主料、品种、品牌、用量、含水量或额外配料",
+            "带骨带壳毛重、丢弃汤汁或锅中残油的实际摄入计算",
+            "将家庭份成品重量假设当作实测或USDA出成率"
+          ]
+        }
+      }
+    },
+    "fish": {
+      "name": "清蒸鳕鱼",
+      "scope": "家庭配方，生太平洋真鳕鱼净肉350克。假设成品可食重300克。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 84,
+        "protein_g": 20.533333,
+        "carbohydrate_g": 0.116667,
+        "fat_g": 0.233333,
+        "sodium_mg": null,
+        "fiber_g": null
+      },
+      "serving_g": null,
+      "artwork_key": "plain-steamed-cod",
+      "ingredients": [
+        "太平洋真鳕"
+      ],
+      "contains": [
+        "fish"
+      ],
+      "ingredient_status": "listed",
+      "source": {
+        "name": "MEXT 日本食品標準成分表",
+        "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10205_7",
+        "version": "b61fe71e1ad7dc44",
+        "fdc_ids": [],
+        "providers": [
+          "mext"
+        ],
+        "food_ids": [
+          {
+            "provider": "mext",
+            "id": "10205"
+          }
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "catalog-plain-steamed-cod",
+        "profile_id": "family-plain-steamed-cod-v1",
+        "match": {
+          "food_identity": "清蒸鳕鱼家庭做法",
+          "state": "cooked",
+          "cooking_method": "covered_steaming",
+          "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "未食用的油、汤底和不可食部分",
+            "改配、加料及未注明份量"
+          ]
+        }
+      }
+    },
+    "shrimp": {
+      "name": "白灼虾",
+      "scope": "煮熟去头壳可食虾肉，USDA通用熟虾参考，不含蘸料，不按生虾或头壳重量计算。USDA通用熟食每100g参考，非原菜谱实测。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 99,
+        "protein_g": 24,
+        "carbohydrate_g": 0.2,
+        "fat_g": 0.28,
+        "sodium_mg": 111,
+        "fiber_g": null
+      },
+      "serving_g": null,
+      "artwork_key": "dish-61ffbcb05ceb",
+      "ingredients": [
+        "虾"
+      ],
+      "contains": [
+        "crustacean"
+      ],
+      "ingredient_status": "listed",
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/175180/nutrients",
+        "version": "700f8d3a23245f1b",
+        "fdc_ids": [
+          175180
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "howtocook-61ffbcb05ceb",
+        "profile_id": "family-61ffbcb05ceb-v2",
+        "match": {
+          "food_identity": "howtocook-61ffbcb05ceb",
+          "state": "cooked",
+          "cooking_method": "direct",
+          "edible_part": "explicit_net_edible_ingredients_without_bones_shells_or_discarded_parts",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "variant": "family-61ffbcb05ceb-v2",
+          "standard_ingredients": [
+            {
+              "key": "shrimp_cooked",
+              "grams": 100
+            }
+          ],
+          "excludes": [
+            "不同主料、品种、品牌、用量、含水量或额外配料",
+            "带骨带壳毛重、丢弃汤汁或锅中残油的实际摄入计算",
+            "将家庭份成品重量假设当作实测或USDA出成率"
+          ]
+        }
+      }
+    },
+    "soy-sauce": {
+      "name": "普通小麦酿造酱油",
+      "scope": "仅适用含小麦的普通酿造酱油，克重为实际食用量。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 53,
+        "protein_g": 8.14,
+        "carbohydrate_g": 4.93,
+        "fat_g": 0.57,
+        "sodium_mg": 5490,
+        "fiber_g": 0.8
+      },
+      "serving_g": null,
+      "ingredients": [
+        "大豆",
+        "小麦",
+        "盐"
+      ],
+      "contains": [
+        "soy",
+        "wheat"
+      ],
+      "ingredient_status": "unknown",
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 174277,
+        "description": "Soy sauce made from soy and wheat (shoyu)",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:05:13.868Z",
+        "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 2f447d1325755a78",
+        "raw_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330",
+        "transport": "api_search_snapshot",
+        "query_sha256": "c3c53d6c22e3b94c55453de004da9da67f117c3128f034754e3135f8d2f4520a"
+      },
+      "reference": {
+        "kind": "ingredient",
+        "fdc_id": 174277
+      }
+    },
+    "oil": {
+      "name": "大豆食用油",
+      "scope": "计实际拌入或保留食用的油。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 884,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 100,
+        "sodium_mg": 0,
+        "fiber_g": 0
+      },
+      "serving_g": null,
+      "ingredients": [
+        "大豆油"
+      ],
+      "contains": [],
+      "ingredient_status": "unknown",
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 171411,
+        "description": "Oil, soybean, salad or cooking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T02:58:38.318Z",
+        "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 423fa32257e06f85",
+        "raw_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a",
+        "transport": "api_search_snapshot",
+        "query_sha256": "96c9e56e7b079c64bac9405209c4b4264e9d118e15026454759231ddc475aeba"
+      },
+      "reference": {
+        "kind": "ingredient",
+        "fdc_id": 171411
+      }
+    },
+    "canned-tuna": {
+      "name": "水浸淡色金枪鱼罐头",
+      "scope": "通用包装食品参考；无添加盐水浸型，称沥干鱼肉。换品牌按包装标签确认。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 116,
+        "protein_g": 25.5,
+        "carbohydrate_g": 0,
+        "fat_g": 0.82,
+        "sodium_mg": 50,
+        "fiber_g": 0
+      },
+      "serving_g": null,
+      "ingredients": [
+        "金枪鱼",
+        "水"
+      ],
+      "contains": [
+        "fish"
+      ],
+      "ingredient_status": "unknown",
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 171986,
+        "description": "Fish, tuna, light, canned in water, without salt, drained solids",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:06:36.419Z",
+        "url": "https://fdc.nal.usda.gov/food-details/171986/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 397ada49bff0c937",
+        "raw_sha256": "397ada49bff0c9370361f75ec0f4d2d13b73a41e69572f336e0becc149811d15",
+        "transport": "api_search_snapshot",
+        "query_sha256": "d7fa9626de1ba1e939dc30fbd0fdb271649a23707577d085441b3345b605330e"
+      },
+      "reference": {
+        "kind": "packaged_reference",
+        "fdc_id": 171986
+      }
+    },
+    "mcd-burger": {
+      "name": "麦当劳 汉堡包",
+      "scope": "仅适用中国大陆麦当劳 汉堡包，官网标准1个；不含套餐饮料、配菜、额外蘸酱或改配。单份克数未核实，不能按克换算。",
+      "unit": "serving",
+      "nutrients": {
+        "energy_kcal": 248,
+        "protein_g": 13,
+        "carbohydrate_g": 29,
+        "fat_g": 8,
+        "sodium_mg": null,
+        "fiber_g": null
+      },
+      "serving_g": null,
+      "serving_label": "1个",
+      "artwork_key": "beef-burger",
+      "ingredients": [],
+      "contains": [],
+      "ingredient_status": "unknown",
+      "source": {
+        "name": "麦当劳中国官网营养计算器",
+        "url": "https://www.mcdonalds.com.cn/nutrition_calculator",
+        "version": "2025-04 / 18f03c5df2972cd5",
+        "publication_date": "2025-04",
+        "retrieved_at": "2026-11-06T14:22:03.746Z",
+        "raw_sha256": "18f03c5df2972cd5c4fd4b9392ccde0fe3d84ad0d074a1e0a2b702c960583d61",
+        "product_id": "42",
+        "type_id": "1"
+      },
+      "reference": {
+        "kind": "brand_official",
+        "food_id": "food-mcd-cn-42-1",
+        "brand": "McDonald’s 麦当劳",
+        "market": "CN-mainland"
+      }
+    },
+    "mcd-nuggets": {
+      "name": "麦当劳 麦乐鸡 (5块)",
+      "scope": "仅适用中国大陆麦当劳 麦乐鸡 (5块)，官网标准5块；不含套餐饮料、配菜、额外蘸酱或改配。单份克数未核实，不能按克换算。",
+      "unit": "serving",
+      "nutrients": {
+        "energy_kcal": 213,
+        "protein_g": 12,
+        "carbohydrate_g": 13,
+        "fat_g": 12,
+        "sodium_mg": null,
+        "fiber_g": null
+      },
+      "serving_g": null,
+      "serving_label": "5块",
+      "artwork_key": "chicken-nuggets",
+      "ingredients": [],
+      "contains": [],
+      "ingredient_status": "unknown",
+      "source": {
+        "name": "麦当劳中国官网营养计算器",
+        "url": "https://www.mcdonalds.com.cn/nutrition_calculator",
+        "version": "2025-04 / 18f03c5df2972cd5",
+        "publication_date": "2025-04",
+        "retrieved_at": "2026-11-06T14:22:03.746Z",
+        "raw_sha256": "18f03c5df2972cd5c4fd4b9392ccde0fe3d84ad0d074a1e0a2b702c960583d61",
+        "product_id": "23",
+        "type_id": "15"
+      },
+      "reference": {
+        "kind": "brand_official",
+        "food_id": "food-mcd-cn-23-15",
+        "brand": "McDonald’s 麦当劳",
+        "market": "CN-mainland"
+      }
+    },
+    "mcd-fries": {
+      "name": "麦当劳 薯条（小）",
+      "scope": "仅适用中国大陆麦当劳 薯条（小），官网标准小；不含套餐饮料、配菜、额外蘸酱或改配。单份克数未核实，不能按克换算。",
+      "unit": "serving",
+      "nutrients": {
+        "energy_kcal": 210,
+        "protein_g": 3,
+        "carbohydrate_g": 28,
+        "fat_g": 9,
+        "sodium_mg": null,
+        "fiber_g": null
+      },
+      "serving_g": null,
+      "serving_label": "小",
+      "artwork_key": "dish-f3e472bcc3e6",
+      "ingredients": [],
+      "contains": [],
+      "ingredient_status": "unknown",
+      "source": {
+        "name": "麦当劳中国官网营养计算器",
+        "url": "https://www.mcdonalds.com.cn/nutrition_calculator",
+        "version": "2025-04 / 18f03c5df2972cd5",
+        "publication_date": "2025-04",
+        "retrieved_at": "2026-11-06T14:22:03.746Z",
+        "raw_sha256": "18f03c5df2972cd5c4fd4b9392ccde0fe3d84ad0d074a1e0a2b702c960583d61",
+        "product_id": "21",
+        "type_id": "11"
+      },
+      "reference": {
+        "kind": "brand_official",
+        "food_id": "food-mcd-cn-21-11",
+        "brand": "McDonald’s 麦当劳",
+        "market": "CN-mainland"
+      }
+    },
+    "canned-sardines": {
+      "name": "油浸沙丁鱼罐头",
+      "scope": "通用包装食品参考，适用沥去罐液、含软鱼骨的油浸大西洋沙丁鱼；不计倒掉的罐油。换品牌按包装标签核对。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 208,
+        "protein_g": 24.6,
+        "carbohydrate_g": 0,
+        "fat_g": 11.4,
+        "sodium_mg": 307,
+        "fiber_g": 0
+      },
+      "serving_g": null,
+      "ingredients": [
+        "沙丁鱼",
+        "食用油"
+      ],
+      "contains": [
+        "fish"
+      ],
+      "ingredient_status": "unknown",
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 175139,
+        "description": "Fish, sardine, Atlantic, canned in oil, drained solids with bone",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T15:22:19.760Z",
+        "url": "https://fdc.nal.usda.gov/food-details/175139/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 0f5d7f8a59d3709d",
+        "raw_sha256": "0f5d7f8a59d3709d8f3a75ab96c450a7f2cece8c889c1166c2efb7ce14f18d5c",
+        "transport": "api_search_snapshot",
+        "query_sha256": "ad81e88207f3800244244de4a305b7c951fcd553e4456da6d74c0b1b50e49736"
+      },
+      "reference": {
+        "kind": "packaged_reference",
+        "fdc_id": 175139
+      }
+    },
+    "whole-milk": {
+      "name": "原味全脂牛奶",
+      "scope": "通用食品参考，适用约 3.25% 乳脂的原味牛奶，按实际饮用克重记录。以购买包装标签为准。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 61,
+        "protein_g": 3.15,
+        "carbohydrate_g": 4.78,
+        "fat_g": 3.27,
+        "sodium_mg": 43,
+        "fiber_g": 0
+      },
+      "serving_g": null,
+      "ingredients": [
+        "牛乳"
+      ],
+      "contains": [
+        "milk"
+      ],
+      "ingredient_status": "unknown",
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 172217,
+        "description": "Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:05:25.785Z",
+        "url": "https://fdc.nal.usda.gov/food-details/172217/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 815f14b67231b3f2",
+        "raw_sha256": "815f14b67231b3f25cb49a2517d554d4dd14348ba47f98c2d411222d497e505f",
+        "transport": "api_search_snapshot",
+        "query_sha256": "fc598dbff21afe1348a1b23e5977c2974d48369f7891c90cfcf7751bed6cae07"
+      },
+      "reference": {
+        "kind": "packaged_reference",
+        "fdc_id": 172217
+      }
+    }
+  },
+  "meals": [
+    {
+      "id": "oats-yogurt-strawberries",
+      "name": "燕麦酸奶草莓",
+      "scene": "weekday-breakfast",
+      "method": "home_recipe",
+      "heat": "none",
+      "prep_minutes": 5,
+      "channel": "家中备餐／超市",
+      "member_note": "用提前煮好的原味燕麦粥，水果按可食净重。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "oats",
+          "amount": 180,
+          "alternatives": [
+            {
+              "item_id": "sweet-potato",
+              "amount": 100
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "yogurt",
+          "amount": 150,
+          "alternatives": [
+            {
+              "item_id": "soy-milk",
+              "amount": 220
+            }
+          ],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "produce",
+          "item_id": "strawberries",
+          "amount": 100,
+          "alternatives": [
+            {
+              "item_id": "banana",
+              "amount": 90
+            }
+          ],
+          "optional": false,
+          "id": "produce"
+        }
+      ],
+      "artwork": {
+        "variants": {
+          "256": {
+            "path": "assets/food-artwork/meal-oats-yogurt-strawberries.4310d7924b493cbb.256.webp",
+            "width": 256,
+            "height": 256,
+            "bytes": 18700,
+            "sha256": "4310d7924b493cbbf467b58c39d8e25a0c4bcde7a65f5bb0da7d42cdd641acd6"
+          },
+          "512": {
+            "path": "assets/food-artwork/meal-oats-yogurt-strawberries.bb3f531293aae0b2.512.webp",
+            "width": 512,
+            "height": 512,
+            "bytes": 50100,
+            "sha256": "bb3f531293aae0b29044e293346bf830173cf511f797afbb74478c88d40c4342"
+          }
+        }
+      },
+      "default_portion": {
+        "grams": 430,
+        "nutrients": {
+          "energy_kcal": 251.3,
+          "protein_g": 20.692,
+          "carbohydrate_g": 34.74,
+          "fat_g": 3.591,
+          "sodium_mg": 62.2,
+          "fiber_g": null
+        },
+        "allergens": {
+          "contains": [
+            "milk",
+            "oats"
+          ],
+          "ingredient_status": "unknown",
+          "cross_contact": "unknown"
+        }
+      }
+    },
+    {
+      "id": "mantou-egg-soy-milk",
+      "name": "馒头水煮蛋无糖豆浆",
+      "scene": "weekday-breakfast",
+      "method": "home_recipe",
+      "heat": "none",
+      "prep_minutes": 4,
+      "channel": "早餐铺／超市",
+      "member_note": "按已经煮熟的鸡蛋和原味馒头搭配，购买时确认豆浆无加糖。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "mantou",
+          "amount": 90,
+          "alternatives": [
+            {
+              "item_id": "corn",
+              "amount": 120
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "egg",
+          "amount": 55,
+          "alternatives": [],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "drink",
+          "item_id": "soy-milk",
+          "amount": 250,
+          "alternatives": [],
+          "optional": false,
+          "id": "drink"
+        }
+      ],
+      "artwork": {
+        "variants": {
+          "256": {
+            "path": "assets/food-artwork/meal-mantou-egg-soy-milk.df570da2fb9789d1.256.webp",
+            "width": 256,
+            "height": 256,
+            "bytes": 16808,
+            "sha256": "df570da2fb9789d19109c147d14cce31b856c80f5068071e673a217f37b1d8d5"
+          },
+          "512": {
+            "path": "assets/food-artwork/meal-mantou-egg-soy-milk.c978036f60537a5f.512.webp",
+            "width": 512,
+            "height": 512,
+            "bytes": 41628,
+            "sha256": "c978036f60537a5f3ff3ef076f7d0d799415132cb4759369fa5e4a40dfa84d66"
+          }
+        }
+      },
+      "default_portion": {
+        "grams": 395,
+        "nutrients": {
+          "energy_kcal": 401.85,
+          "protein_g": 22.2164,
+          "carbohydrate_g": 49.8682,
+          "fat_g": 11.76916,
+          "sodium_mg": null,
+          "fiber_g": null
+        },
+        "allergens": {
+          "contains": [
+            "egg",
+            "soy",
+            "wheat"
+          ],
+          "ingredient_status": "unknown",
+          "cross_contact": "unknown"
+        }
+      }
+    },
+    {
+      "id": "sweet-potato-egg-yogurt",
+      "name": "红薯鸡蛋酸奶",
+      "scene": "weekday-breakfast",
+      "method": "home_recipe",
+      "heat": "microwave",
+      "prep_minutes": 5,
+      "channel": "家中备餐／超市",
+      "member_note": "复热预先蒸熟的红薯，鸡蛋和酸奶分开。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "sweet-potato",
+          "amount": 150,
+          "alternatives": [
+            {
+              "item_id": "corn",
+              "amount": 130
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "egg",
+          "amount": 55,
+          "alternatives": [],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "dairy",
+          "item_id": "yogurt",
+          "amount": 120,
+          "alternatives": [],
+          "optional": false,
+          "id": "dairy"
+        }
+      ],
+      "artwork": {
+        "variants": {
+          "256": {
+            "path": "assets/food-artwork/meal-sweet-potato-egg-yogurt.9d94acb597247274.256.webp",
+            "width": 256,
+            "height": 256,
+            "bytes": 16670,
+            "sha256": "9d94acb59724727457c71c42c82fcb7cbf67a933f4962b0f59f4970f9cc90702"
+          },
+          "512": {
+            "path": "assets/food-artwork/meal-sweet-potato-egg-yogurt.6ed8f96840db6115.512.webp",
+            "width": 512,
+            "height": 512,
+            "bytes": 42170,
+            "sha256": "6ed8f96840db6115fde884b23e4c38972e3c38b8d8cd16a16b1cae0aa7039a33"
+          }
+        }
+      },
+      "default_portion": {
+        "grams": 325,
+        "nutrients": {
+          "energy_kcal": 354.95,
+          "protein_g": 21.079,
+          "carbohydrate_g": 52.834,
+          "fat_g": 6.5795,
+          "sodium_mg": 127.9,
+          "fiber_g": null
+        },
+        "allergens": {
+          "contains": [
+            "egg",
+            "milk"
+          ],
+          "ingredient_status": "unknown",
+          "cross_contact": "unknown"
+        }
+      }
+    },
+    {
+      "id": "canteen-chicken-rice",
+      "name": "食堂鸡胸西兰花饭",
+      "scene": "canteen-lunch",
+      "method": "canteen_estimate",
+      "heat": "none",
+      "prep_minutes": 5,
+      "channel": "食堂自选窗口",
+      "member_note": "选原味鸡胸和蔬菜；酱汁单独拿，熟饭可换玉米。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "rice",
+          "amount": 150,
+          "alternatives": [
+            {
+              "item_id": "corn",
+              "amount": 130
+            },
+            {
+              "item_id": "brown-rice",
+              "amount": 150
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "chicken",
+          "amount": 120,
+          "alternatives": [
+            {
+              "item_id": "fish",
+              "amount": 120
+            }
+          ],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "produce",
+          "item_id": "broccoli",
+          "amount": 140,
+          "alternatives": [],
+          "optional": false,
+          "id": "produce"
+        },
+        {
+          "role": "sauce",
+          "item_id": "soy-sauce",
+          "amount": 6,
+          "alternatives": [],
+          "optional": true,
+          "id": "sauce"
+        }
+      ],
+      "artwork": {
+        "variants": {
+          "256": {
+            "path": "assets/food-artwork/meal-canteen-chicken-rice.c546969d1bdab736.256.webp",
+            "width": 256,
+            "height": 256,
+            "bytes": 22288,
+            "sha256": "c546969d1bdab73640d9f1e4685e59165e09892daa760e13b0614568a32e4e37"
+          },
+          "512": {
+            "path": "assets/food-artwork/meal-canteen-chicken-rice.629866d13fcd866d.512.webp",
+            "width": 512,
+            "height": 512,
+            "bytes": 61298,
+            "sha256": "629866d13fcd866d4485a07f4e4e5d0613397d2cd8a845cfe4247dd9e93103e6"
+          }
+        }
+      },
+      "default_portion": {
+        "grams": 416,
+        "nutrients": {
+          "energy_kcal": 428.38,
+          "protein_g": 42.1604,
+          "carbohydrate_g": 53.3978,
+          "fat_g": 4.5292,
+          "sodium_mg": 462.4,
+          "fiber_g": null
+        },
+        "allergens": {
+          "contains": [
+            "soy",
+            "wheat"
+          ],
+          "ingredient_status": "unknown",
+          "cross_contact": "unknown"
+        }
+      }
+    },
+    {
+      "id": "canteen-tomato-egg-tofu",
+      "name": "食堂番茄炒蛋豆腐饭",
+      "scene": "canteen-lunch",
+      "method": "canteen_estimate",
+      "heat": "none",
+      "prep_minutes": 5,
+      "channel": "食堂自选窗口",
+      "member_note": "番茄炒蛋本身含油、糖和盐；替换蛋白质食物会换掉整道菜。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "rice",
+          "amount": 140,
+          "alternatives": [
+            {
+              "item_id": "corn",
+              "amount": 130
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "tomato-egg",
+          "amount": 150,
+          "alternatives": [
+            {
+              "item_id": "chicken",
+              "amount": 105
+            }
+          ],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "produce",
+          "item_id": "broccoli",
+          "amount": 110,
+          "alternatives": [],
+          "optional": false,
+          "id": "produce"
+        },
+        {
+          "role": "side",
+          "item_id": "tofu",
+          "amount": 90,
+          "alternatives": [],
+          "optional": false,
+          "id": "side"
+        }
+      ],
+      "artwork": {
+        "variants": {
+          "256": {
+            "path": "assets/food-artwork/meal-canteen-tomato-egg-tofu.d37ccf18c0e0a81f.256.webp",
+            "width": 256,
+            "height": 256,
+            "bytes": 24288,
+            "sha256": "d37ccf18c0e0a81ffe581e6b1752157a5c7c4a45346cffe986c3671e9c79b80a"
+          },
+          "512": {
+            "path": "assets/food-artwork/meal-canteen-tomato-egg-tofu.f46fb8662e7e8288.512.webp",
+            "width": 512,
+            "height": 512,
+            "bytes": 59826,
+            "sha256": "f46fb8662e7e82885c62fbc3980fd36517abb23209f077956ee9291b874907b8"
+          }
+        }
+      },
+      "default_portion": {
+        "grams": 490,
+        "nutrients": {
+          "energy_kcal": 473.094,
+          "protein_g": 28.25094,
+          "carbohydrate_g": 56.90412,
+          "fat_g": 16.68792,
+          "sodium_mg": null,
+          "fiber_g": null
+        },
+        "allergens": {
+          "contains": [
+            "egg",
+            "soy"
+          ],
+          "ingredient_status": "unknown",
+          "cross_contact": "unknown"
+        }
+      }
+    },
+    {
+      "id": "canteen-beef-rice",
+      "name": "食堂卤牛肉糙米饭",
+      "scene": "canteen-lunch",
+      "method": "canteen_estimate",
+      "heat": "none",
+      "prep_minutes": 5,
+      "channel": "食堂卤味／自选窗口",
+      "member_note": "卤牛肉条目含随肉食用的调味；去掉额外配酱不会去掉卤味。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "brown-rice",
+          "amount": 150,
+          "alternatives": [
+            {
+              "item_id": "rice",
+              "amount": 150
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "beef",
+          "amount": 105,
+          "alternatives": [],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "produce",
+          "item_id": "cucumber",
+          "amount": 130,
+          "alternatives": [],
+          "optional": false,
+          "id": "produce"
+        },
+        {
+          "role": "side",
+          "item_id": "edamame",
+          "amount": 70,
+          "alternatives": [],
+          "optional": false,
+          "id": "side"
+        }
+      ],
+      "artwork": {
+        "variants": {
+          "256": {
+            "path": "assets/food-artwork/meal-canteen-beef-rice.9cffe7e715f53f66.256.webp",
+            "width": 256,
+            "height": 256,
+            "bytes": 23336,
+            "sha256": "9cffe7e715f53f663a4b09c48ea33dd679c8c96a29d926d5dba1a87bdfa3d502"
+          },
+          "512": {
+            "path": "assets/food-artwork/meal-canteen-beef-rice.091eda738542158a.512.webp",
+            "width": 512,
+            "height": 512,
+            "bytes": 65102,
+            "sha256": "091eda738542158ae254463ccda7a188baa6c97fa3aae6369e3c43b9caebaf4f"
+          }
+        }
+      },
+      "default_portion": {
+        "grams": 455,
+        "nutrients": {
+          "energy_kcal": 490.784853,
+          "protein_g": 46.610188,
+          "carbohydrate_g": 50.428171,
+          "fat_g": 12.1743,
+          "sodium_mg": null,
+          "fiber_g": null
+        },
+        "allergens": {
+          "contains": [
+            "soy",
+            "wheat"
+          ],
+          "ingredient_status": "unknown",
+          "cross_contact": "unknown"
+        }
+      }
+    },
+    {
+      "id": "delivery-kung-pao-rice",
+      "name": "外卖宫保鸡丁米饭",
+      "scene": "overtime-delivery",
+      "method": "takeaway_estimate",
+      "heat": "none",
+      "prep_minutes": 3,
+      "channel": "中式盖饭外卖",
+      "member_note": "宫保鸡丁按家庭参考配方近似，默认配菜清淡；商家油量、盐和配料以实物为准。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "rice",
+          "amount": 150,
+          "alternatives": [
+            {
+              "item_id": "corn",
+              "amount": 130
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "kung-pao",
+          "amount": 140,
+          "alternatives": [],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "produce",
+          "item_id": "broccoli",
+          "amount": 120,
+          "alternatives": [
+            {
+              "item_id": "cucumber",
+              "amount": 120
+            }
+          ],
+          "optional": false,
+          "id": "produce"
+        }
+      ],
+      "artwork": {
+        "variants": {
+          "256": {
+            "path": "assets/food-artwork/meal-delivery-kung-pao-rice.0d79265fd78dba92.256.webp",
+            "width": 256,
+            "height": 256,
+            "bytes": 22058,
+            "sha256": "0d79265fd78dba92b5b079629c74ec8077cdb55a7e96ca7b0375297d80cfb7a6"
+          },
+          "512": {
+            "path": "assets/food-artwork/meal-delivery-kung-pao-rice.c7cac37a163f7b6c.512.webp",
+            "width": 512,
+            "height": 512,
+            "bytes": 60768,
+            "sha256": "c7cac37a163f7b6c7cd5ecce2b6f58a9a0c9bdb6de83f8477d4b8dbdc62a3abf"
+          }
+        }
+      },
+      "default_portion": {
+        "grams": 410,
+        "nutrients": {
+          "energy_kcal": 523.181,
+          "protein_g": 29.838766,
+          "carbohydrate_g": 64.089834,
+          "fat_g": 17.280784,
+          "sodium_mg": null,
+          "fiber_g": null
+        },
+        "allergens": {
+          "contains": [
+            "peanut",
+            "soy",
+            "wheat"
+          ],
+          "ingredient_status": "unknown",
+          "cross_contact": "unknown"
+        }
+      }
+    },
+    {
+      "id": "delivery-beef-rice",
+      "name": "外卖卤牛肉饭",
+      "scene": "overtime-delivery",
+      "method": "takeaway_estimate",
+      "heat": "none",
+      "prep_minutes": 3,
+      "channel": "卤味饭／中式简餐外卖",
+      "member_note": "卤牛肉用项目熟牛腱与卤汁参考近似，可请商家把额外酱汁分装。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "rice",
+          "amount": 150,
+          "alternatives": [
+            {
+              "item_id": "brown-rice",
+              "amount": 150
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "beef",
+          "amount": 130,
+          "alternatives": [],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "produce",
+          "item_id": "broccoli",
+          "amount": 120,
+          "alternatives": [],
+          "optional": false,
+          "id": "produce"
+        },
+        {
+          "role": "sauce",
+          "item_id": "soy-sauce",
+          "amount": 5,
+          "alternatives": [],
+          "optional": true,
+          "id": "sauce"
+        }
+      ],
+      "artwork": {
+        "variants": {
+          "256": {
+            "path": "assets/food-artwork/meal-delivery-beef-rice.4640ee39dc41ac5d.256.webp",
+            "width": 256,
+            "height": 256,
+            "bytes": 22536,
+            "sha256": "4640ee39dc41ac5d414dda963b418d21623661805324cd5c94de25dee9cc5442"
+          },
+          "512": {
+            "path": "assets/food-artwork/meal-delivery-beef-rice.54f9b840831307c3.512.webp",
+            "width": 512,
+            "height": 512,
+            "bytes": 63760,
+            "sha256": "54f9b840831307c31d4948117f959b208a8b54712e20487fd8de40d38908b5af"
+          }
+        }
+      },
+      "default_portion": {
+        "grams": 405,
+        "nutrients": {
+          "energy_kcal": 492.450295,
+          "protein_g": 48.409423,
+          "carbohydrate_g": 53.285759,
+          "fat_g": 8.6133,
+          "sodium_mg": null,
+          "fiber_g": null
+        },
+        "allergens": {
+          "contains": [
+            "soy",
+            "wheat"
+          ],
+          "ingredient_status": "unknown",
+          "cross_contact": "unknown"
+        }
+      }
+    },
+    {
+      "id": "delivery-mcd-burger-nuggets",
+      "name": "麦当劳汉堡包与麦乐鸡",
+      "scene": "overtime-delivery",
+      "method": "brand_serving_mix",
+      "heat": "none",
+      "prep_minutes": 2,
+      "channel": "中国大陆麦当劳门店／外卖",
+      "member_note": "只包含所列官方规格和额外搭配的香蕉。不计额外蘸酱和饮料，改配需另核对。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "mcd-burger",
+          "amount": 1,
+          "alternatives": [],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "mcd-nuggets",
+          "amount": 1,
+          "alternatives": [],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "produce",
+          "item_id": "banana",
+          "amount": 90,
+          "alternatives": [],
+          "optional": false,
+          "id": "produce"
+        },
+        {
+          "role": "side",
+          "item_id": "mcd-fries",
+          "amount": 0,
+          "alternatives": [],
+          "optional": true,
+          "id": "side"
+        }
+      ],
+      "artwork": {
+        "variants": {
+          "256": {
+            "path": "assets/food-artwork/meal-delivery-mcd-burger-nuggets.739d76ef2086bfd7.256.webp",
+            "width": 256,
+            "height": 256,
+            "bytes": 17964,
+            "sha256": "739d76ef2086bfd70805518a7cea0af6e0a11f99750ae01f35d08bba0dc90b32"
+          },
+          "512": {
+            "path": "assets/food-artwork/meal-delivery-mcd-burger-nuggets.560d90c1e61098f9.512.webp",
+            "width": 512,
+            "height": 512,
+            "bytes": 47394,
+            "sha256": "560d90c1e61098f9b92a03917a97a48211bfacf5e855122edf9596d140bc07c3"
+          }
+        }
+      },
+      "default_portion": {
+        "grams": null,
+        "nutrients": {
+          "energy_kcal": 541.1,
+          "protein_g": 25.981,
+          "carbohydrate_g": 62.52,
+          "fat_g": 20.297,
+          "sodium_mg": null,
+          "fiber_g": null
+        },
+        "allergens": {
+          "contains": [],
+          "ingredient_status": "unknown",
+          "cross_contact": "unknown"
+        }
+      }
+    },
+    {
+      "id": "convenience-tuna-corn",
+      "name": "水浸金枪鱼玉米黄瓜",
+      "scene": "convenience",
+      "method": "packaged_estimate",
+      "heat": "none",
+      "prep_minutes": 4,
+      "channel": "便利店／超市",
+      "member_note": "确认罐头为无添加盐水浸型，称沥干鱼肉。玉米按可食粒计。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "corn",
+          "amount": 150,
+          "alternatives": [
+            {
+              "item_id": "sweet-potato",
+              "amount": 150
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "canned-tuna",
+          "amount": 100,
+          "alternatives": [
+            {
+              "item_id": "canned-sardines",
+              "amount": 90
+            }
+          ],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "produce",
+          "item_id": "cucumber",
+          "amount": 140,
+          "alternatives": [],
+          "optional": false,
+          "id": "produce"
+        }
+      ],
+      "artwork": {
+        "variants": {
+          "256": {
+            "path": "assets/food-artwork/meal-convenience-tuna-corn.17585b5c350d7165.256.webp",
+            "width": 256,
+            "height": 256,
+            "bytes": 20114,
+            "sha256": "17585b5c350d7165349a1ed1e840965405b9dad4983665b3bbae7ea66e46ce0f"
+          },
+          "512": {
+            "path": "assets/food-artwork/meal-convenience-tuna-corn.8d1e60bbc8732174.512.webp",
+            "width": 512,
+            "height": 512,
+            "bytes": 52570,
+            "sha256": "8d1e60bbc8732174a391fc0a7356ea0781a09aee6388f0b59373e3da2d771b97"
+          }
+        }
+      },
+      "default_portion": {
+        "grams": 390,
+        "nutrients": {
+          "energy_kcal": 281,
+          "protein_g": 31.525,
+          "carbohydrate_g": 36.552,
+          "fat_g": 3.224,
+          "sodium_mg": 54.3,
+          "fiber_g": 4.3
+        },
+        "allergens": {
+          "contains": [
+            "fish"
+          ],
+          "ingredient_status": "unknown",
+          "cross_contact": "unknown"
+        }
+      }
+    },
+    {
+      "id": "convenience-egg-sweet-potato",
+      "name": "便利店鸡蛋红薯豆浆",
+      "scene": "convenience",
+      "method": "packaged_estimate",
+      "heat": "none",
+      "prep_minutes": 3,
+      "channel": "便利店即食柜／饮品柜",
+      "member_note": "鸡蛋按原味全熟水煮蛋，茶叶蛋和其他调味蛋应重新匹配。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "sweet-potato",
+          "amount": 170,
+          "alternatives": [
+            {
+              "item_id": "corn",
+              "amount": 150
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "egg",
+          "amount": 100,
+          "alternatives": [],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "drink",
+          "item_id": "soy-milk",
+          "amount": 250,
+          "alternatives": [
+            {
+              "item_id": "whole-milk",
+              "amount": 250
+            }
+          ],
+          "optional": false,
+          "id": "drink"
+        }
+      ],
+      "artwork": {
+        "variants": {
+          "256": {
+            "path": "assets/food-artwork/meal-convenience-egg-sweet-potato.845c4a5b8fde6f2b.256.webp",
+            "width": 256,
+            "height": 256,
+            "bytes": 15894,
+            "sha256": "845c4a5b8fde6f2b878c49d2d188b3a146c74f82572305cc1722dae4adca02e0"
+          },
+          "512": {
+            "path": "assets/food-artwork/meal-convenience-egg-sweet-potato.6dbacd231f8ff53f.512.webp",
+            "width": 512,
+            "height": 512,
+            "bytes": 38570,
+            "sha256": "6dbacd231f8ff53f1c286bd49c79291362723059b7530e9d666f2534facc6d4d"
+          }
+        }
+      },
+      "default_portion": {
+        "grams": 520,
+        "nutrients": {
+          "energy_kcal": 473.95,
+          "protein_g": 23.495,
+          "carbohydrate_g": 58.575,
+          "fat_g": 16.25,
+          "sodium_mg": 228.45,
+          "fiber_g": 3.91
+        },
+        "allergens": {
+          "contains": [
+            "egg",
+            "soy"
+          ],
+          "ingredient_status": "unknown",
+          "cross_contact": "unknown"
+        }
+      }
+    },
+    {
+      "id": "convenience-yogurt-mantou",
+      "name": "无糖酸奶馒头香蕉",
+      "scene": "convenience",
+      "method": "packaged_estimate",
+      "heat": "none",
+      "prep_minutes": 3,
+      "channel": "便利店冷柜／主食柜",
+      "member_note": "酸奶用原味脱脂希腊酸奶参考，购买时核对营养标签与实际净重。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "mantou",
+          "amount": 95,
+          "alternatives": [],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "yogurt",
+          "amount": 170,
+          "alternatives": [
+            {
+              "item_id": "soy-milk",
+              "amount": 250
+            }
+          ],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "produce",
+          "item_id": "banana",
+          "amount": 100,
+          "alternatives": [],
+          "optional": false,
+          "id": "produce"
+        }
+      ],
+      "artwork": {
+        "variants": {
+          "256": {
+            "path": "assets/food-artwork/meal-convenience-yogurt-mantou.38325541d52c6d2c.256.webp",
+            "width": 256,
+            "height": 256,
+            "bytes": 16456,
+            "sha256": "38325541d52c6d2c9ab3e93ae20674a8cc39d35958b91612ba33396d7a0689dc"
+          },
+          "512": {
+            "path": "assets/food-artwork/meal-convenience-yogurt-mantou.7c21e8d8d9e6d7b8.512.webp",
+            "width": 512,
+            "height": 512,
+            "bytes": 40590,
+            "sha256": "7c21e8d8d9e6d7b8575b7b50d07592e27b161a8b6503dd532ef2fd2e3c0ac386"
+          }
+        }
+      },
+      "default_portion": {
+        "grams": 365,
+        "nutrients": {
+          "energy_kcal": 425.291666,
+          "protein_g": 25.3792,
+          "carbohydrate_g": 77.572266,
+          "fat_g": 1.627864,
+          "sodium_mg": null,
+          "fiber_g": null
+        },
+        "allergens": {
+          "contains": [
+            "milk",
+            "wheat"
+          ],
+          "ingredient_status": "unknown",
+          "cross_contact": "unknown"
+        }
+      }
+    },
+    {
+      "id": "quick-chicken-rice",
+      "name": "鸡胸西兰花糙米盘",
+      "scene": "quick-dinner",
+      "method": "home_recipe",
+      "heat": "microwave",
+      "prep_minutes": 8,
+      "channel": "家中冷藏备菜／超市",
+      "member_note": "复热已煮熟的鸡胸、米饭和西兰花，按熟重装盘。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "brown-rice",
+          "amount": 130,
+          "alternatives": [
+            {
+              "item_id": "corn",
+              "amount": 140
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "chicken",
+          "amount": 130,
+          "alternatives": [
+            {
+              "item_id": "seared-chicken",
+              "amount": 130
+            }
+          ],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "produce",
+          "item_id": "broccoli",
+          "amount": 150,
+          "alternatives": [],
+          "optional": false,
+          "id": "produce"
+        },
+        {
+          "role": "sauce",
+          "item_id": "soy-sauce",
+          "amount": 6,
+          "alternatives": [],
+          "optional": true,
+          "id": "sauce"
+        },
+        {
+          "role": "oil",
+          "item_id": "oil",
+          "amount": 4,
+          "alternatives": [],
+          "optional": true,
+          "id": "oil"
+        }
+      ],
+      "artwork": {
+        "variants": {
+          "256": {
+            "path": "assets/food-artwork/meal-quick-chicken-rice.9f82e18ea2553fa0.256.webp",
+            "width": 256,
+            "height": 256,
+            "bytes": 20996,
+            "sha256": "9f82e18ea2553fa04d9db7fddf1e4423945adb5d2f624b81ec0561bc24b0ac9b"
+          },
+          "512": {
+            "path": "assets/food-artwork/meal-quick-chicken-rice.33c9c01bf30819eb.512.webp",
+            "width": 512,
+            "height": 512,
+            "bytes": 55482,
+            "sha256": "33c9c01bf30819eb72e99bb341533245fa68738c97762f11a74c83199e25edcb"
+          }
+        }
+      },
+      "default_portion": {
+        "grams": 420,
+        "nutrients": {
+          "energy_kcal": 447.24,
+          "protein_g": 45.3204,
+          "carbohydrate_g": 44.3198,
+          "fat_g": 9.8492,
+          "sodium_mg": 478,
+          "fiber_g": 7.078
+        },
+        "allergens": {
+          "contains": [
+            "soy",
+            "wheat"
+          ],
+          "ingredient_status": "unknown",
+          "cross_contact": "unknown"
+        }
+      }
+    },
+    {
+      "id": "quick-fish-sweet-potato",
+      "name": "清蒸鳕鱼红薯配青菜",
+      "scene": "quick-dinner",
+      "method": "home_recipe",
+      "heat": "stove",
+      "prep_minutes": 18,
+      "channel": "家中／生鲜超市",
+      "member_note": "用太平洋真鳕净肉。默认已有蒸熟红薯，蒸汁随鱼食用。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "sweet-potato",
+          "amount": 150,
+          "alternatives": [
+            {
+              "item_id": "brown-rice",
+              "amount": 130
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "fish",
+          "amount": 145,
+          "alternatives": [
+            {
+              "item_id": "shrimp",
+              "amount": 125
+            }
+          ],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "produce",
+          "item_id": "broccoli",
+          "amount": 150,
+          "alternatives": [],
+          "optional": false,
+          "id": "produce"
+        },
+        {
+          "role": "sauce",
+          "item_id": "soy-sauce",
+          "amount": 5,
+          "alternatives": [],
+          "optional": true,
+          "id": "sauce"
+        }
+      ],
+      "artwork": {
+        "variants": {
+          "256": {
+            "path": "assets/food-artwork/meal-quick-fish-sweet-potato.a0c39ffde173993c.256.webp",
+            "width": 256,
+            "height": 256,
+            "bytes": 21618,
+            "sha256": "a0c39ffde173993c66f4b499697a09abd69b0414e9bbf612b245e27f6a926e62"
+          },
+          "512": {
+            "path": "assets/food-artwork/meal-quick-fish-sweet-potato.285e0fbe4f9a8a3d.512.webp",
+            "width": 512,
+            "height": 512,
+            "bytes": 59048,
+            "sha256": "285e0fbe4f9a8a3daddbcd2909ce19cb8c73476d2d61649f50cd511552c6015a"
+          }
+        }
+      },
+      "default_portion": {
+        "grams": 450,
+        "nutrients": {
+          "energy_kcal": 373.45,
+          "protein_g": 35.550333,
+          "carbohydrate_g": 59.035667,
+          "fat_g": 1.281833,
+          "sodium_mg": null,
+          "fiber_g": null
+        },
+        "allergens": {
+          "contains": [
+            "fish",
+            "soy",
+            "wheat"
+          ],
+          "ingredient_status": "unknown",
+          "cross_contact": "unknown"
+        }
+      }
+    },
+    {
+      "id": "quick-tofu-edamame-rice",
+      "name": "北豆腐毛豆糙米碗",
+      "scene": "quick-dinner",
+      "method": "home_recipe",
+      "heat": "microwave",
+      "prep_minutes": 8,
+      "channel": "家中冷藏备菜／超市",
+      "member_note": "用已煮熟的毛豆、米饭和可直接加热的北豆腐，番茄另配；默认无额外食用油。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "brown-rice",
+          "amount": 135,
+          "alternatives": [
+            {
+              "item_id": "rice",
+              "amount": 135
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "tofu",
+          "amount": 140,
+          "alternatives": [
+            {
+              "item_id": "edamame",
+              "amount": 110
+            }
+          ],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "produce",
+          "item_id": "tomato",
+          "amount": 150,
+          "alternatives": [],
+          "optional": false,
+          "id": "produce"
+        },
+        {
+          "role": "side",
+          "item_id": "edamame",
+          "amount": 65,
+          "alternatives": [
+            {
+              "item_id": "cucumber",
+              "amount": 100
+            }
+          ],
+          "optional": false,
+          "id": "side"
+        },
+        {
+          "role": "sauce",
+          "item_id": "soy-sauce",
+          "amount": 6,
+          "alternatives": [],
+          "optional": true,
+          "id": "sauce"
+        }
+      ],
+      "artwork": {
+        "variants": {
+          "256": {
+            "path": "assets/food-artwork/meal-quick-tofu-edamame-rice.8a92cb5c141501ad.256.webp",
+            "width": 256,
+            "height": 256,
+            "bytes": 20748,
+            "sha256": "8a92cb5c141501ad2ee9ce21ab5fa8fa8d07f57e09c8a3450ee6479c571df2b4"
+          },
+          "512": {
+            "path": "assets/food-artwork/meal-quick-tofu-edamame-rice.6c479cb05fce49b7.512.webp",
+            "width": 512,
+            "height": 512,
+            "bytes": 54236,
+            "sha256": "6c479cb05fce49b7ef8fc49e15af5702f0b88daa4acd4b7a75eadf4b8bb3434f"
+          }
+        }
+      },
+      "default_portion": {
+        "grams": 496,
+        "nutrients": {
+          "energy_kcal": 474.53,
+          "protein_g": 37.2024,
+          "carbohydrate_g": 50.3408,
+          "fat_g": 17.8167,
+          "sodium_mg": 363.2,
+          "fiber_g": 10.218
+        },
+        "allergens": {
+          "contains": [
+            "soy",
+            "wheat"
+          ],
+          "ingredient_status": "unknown",
+          "cross_contact": "unknown"
+        }
+      }
+    }
+  ],
+  "version": "b38570667c2f76f8"
+}

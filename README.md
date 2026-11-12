@@ -2,7 +2,7 @@
 
 一个 Q 版菜谱插画图鉴，提供透明插画下载、菜谱查阅和有来源的营养参考，也可作为其他应用的图片与数据源。
 
-目前收录 **439 张独立插画，覆盖 440 条菜谱与通用食品参考**，包括 HowToCook 菜谱及项目补充的基础蔬菜、水果、肉类、主食与家庭菜谱。另整理通用与品牌食品目录，图片可复用，营养分别核对。
+目前收录 **439 张菜谱与食品插画，覆盖 440 条参考**，包括 HowToCook 菜谱及项目补充的基础蔬菜、水果、肉类、主食与家庭菜谱。另有 **15 张独立整餐插画**及通用与品牌食品营养目录。
 
 [在线浏览](https://linzheng99.github.io/recipe-art-catalog/)
 
@@ -12,6 +12,7 @@
 - **查看做法**：展示菜品介绍、食材用量、制作步骤及原菜谱链接。
 - **下载插画**：提供 256 / 512 px 透明 WebP，支持分享具体菜品、复制公共生成 Prompt。
 - **查看营养**：展示每 100g 热量、蛋白质、碳水和脂肪，可按食用克数换算，并查看估算依据与来源。
+- **搭配整餐**：浏览独立整餐插画，按早餐、食堂、外卖、便利店和快手晚饭选餐。换食材、调克数或去掉另配酱汁后即时重算。
 - **跨设备使用**：适配手机浏览，支持键盘操作和深色模式。
 
 ## 本地运行
@@ -46,6 +47,7 @@ npm run preview
 | [nutrition/index-lite.json](public/nutrition/index-lite.json) | 推荐的营养目录，按 `recipe_id` 提供营养值、适用条件、来源版本和详情入口。 |
 | [manifest.json](public/manifest.json)                         | 完整图片目录，另含菜谱正文及历史生成 Prompt。                             |
 | [nutrition/index.json](public/nutrition/index.json)           | 完整营养目录，另含方案列表及评估记录。                                    |
+| [meals/index.json](public/meals/index.json)                   | 场景餐食搭配、默认用量、可选替换、配料、营养及出处。 |
 
 线上地址以站点根目录为基准，例如 [manifest-lite.json](https://linzheng99.github.io/recipe-art-catalog/manifest-lite.json)。图片及详情的相对路径使用 `new URL(path, manifestURL)` 解析。公开目录保持 `schema_version=1`，菜品 `key`、`recipe_ids` 和已有图片摘要地址保持稳定。
 
@@ -58,6 +60,7 @@ npm run preview
 Mealora 等应用推荐读取 `nutrition/index-lite.json`，按 `recipe_id` 查找 `recipes[].nutrition.per_100g`，无需拼接原始食材数据。营养匹配须独立核对做法和适用条件；默认方案为 `unknown` 时，可从 `nutrition_profiles` 选择适用方案，无法匹配时回退到其他来源。缺失营养素保留 `null`。生食材与熟菜使用各自的 `recipe_id`，可通过 `nutrition.match.state` 和 `nutrition.match.cooking_method` 核对。兼容字段 `reference_kind=single_food_composition` 表示以单项食品成分表为基准。一人餐同时提供 `nutrition.per_serving`，包含示例配方的整份克数和营养总量。
 
 - [应用接入与回退示例](docs/MEALORA_INTEGRATION.md)
+- [整餐搭配数据与调整方式](docs/MEAL_PLANS.md)
 - [数据生成、审核与发布流程](docs/NUTRITION.md)
 - [USDA Key 配置与调用工具](docs/USDA_CLIENT.md)
 - [营养覆盖报告](catalog/NUTRITION_COVERAGE.md)
