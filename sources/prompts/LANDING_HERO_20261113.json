@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "tool": "image_gen",
+  "style_reference": "首页右侧的斜向拼盘，Q版菜谱图鉴画风",
+  "artworks": [
+    {
+      "key": "landing-platter",
+      "original": "sources/artwork/originals/landing/balanced-platter.png",
+      "original_sha256": "676ed0618b9634ab0351009bd7e43d4af6edaed1945719ffe30ead6a955d9de6",
+      "prompt": "Transparent alpha background, isolated single polished chibi food illustration for right side of editorial recipe website. 3:2 landscape. A large diagonal rounded off-white ceramic serving platter, in clean oblique elevated 3/4 top-down isometric perspective rising from lower left to upper right, subtle blue/navy rim and cohesive soft shadow. On one half glossy sliced grilled salmon with lemon, broccoli, avocado, white rice and cherry tomatoes, on the other a mini double cheeseburger and a small handful of fries as a treat. Balanced composition, salmon and vegetables occupy most of platter. Warm orange-yellow accents, vivid leafy greens, rounded dimensional shapes, deep navy ink outline like high-end Q-style Japanese food illustrations, gentle highlights. Refined silhouette. Use 90% of canvas with 5% clear margin; all food and plate fully contained. No words, no text, no typography, no frame, no background, no extra objects outside the platter. Asset only, no UI.",
+      "variants": [
+        "assets/landing/platter.7b1b10068242127a.560.webp",
+        "assets/landing/platter.dcc1a0eabbad309e.1080.webp"
+      ]
+    }
+  ]
+}

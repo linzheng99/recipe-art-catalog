@@ -1,4 +1,4 @@
-import { useEffect, useSyncExternalStore } from "react";
+import { useLayoutEffect, useSyncExternalStore } from "react";
 import { useCatalogStore } from "@/stores/catalog-store";
 
 const subscribe = (callback: () => void) => {
@@ -14,7 +14,7 @@ export function useTheme() {
   const theme = useCatalogStore((state) => state.theme);
   const setTheme = useCatalogStore((state) => state.setTheme);
   const dark = theme === "system" ? systemDark : theme === "dark";
-  useEffect(() => {
+  useLayoutEffect(() => {
     document.documentElement.classList.toggle("dark", dark);
     document.documentElement.style.colorScheme = dark ? "dark" : "light";
   }, [dark]);

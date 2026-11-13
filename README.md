@@ -26,6 +26,8 @@ npm run dev
 
 打开 [http://127.0.0.1:4174](http://127.0.0.1:4174)。
 
+首页位于 `/`，菜谱图鉴位于 `/catalog/`，日常餐食搭配位于 `/meals/`。菜品可通过 `catalog/?dish=菜品key` 分享，三个页面都支持在 GitHub Pages 仓库子路径下直接打开。
+
 构建并预览：
 
 ```sh
@@ -39,7 +41,7 @@ npm run preview
 
 公开 JSON 随站点发布，无需 API Key。
 
-首页点击「下载 JSON 目录」可进入下载区域，分别下载轻量图片目录、轻量营养目录及对应的完整版本。
+点击页眉的「数据接入」可查看读取示例，下载轻量目录、完整目录和整餐搭配 JSON。
 
 | 文件                                                          | 用途                                                                      |
 | ------------------------------------------------------------- | ------------------------------------------------------------------------- |
@@ -57,7 +59,7 @@ npm run preview
 
 营养 JSON 的独立 `foods` 数组包含4个通用食品、7个麦当劳中国大陆产品及规格的官方每份参考，另有2个肯德基条目保留官方待补充状态，并提供需主动接受的通用粗估。品牌只公布或核实到每份数据时，读取 `nutrition.per_serving`；份重未确认时 `grams` 和每100g数值保持 `null`，不按图片估重。详见 [通用与品牌食品接入](docs/FAST_FOOD.md)。
 
-Mealora 等应用推荐读取 `nutrition/index-lite.json`，按 `recipe_id` 查找 `recipes[].nutrition.per_100g`，无需拼接原始食材数据。营养匹配须独立核对做法和适用条件；默认方案为 `unknown` 时，可从 `nutrition_profiles` 选择适用方案，无法匹配时回退到其他来源。缺失营养素保留 `null`。生食材与熟菜使用各自的 `recipe_id`，可通过 `nutrition.match.state` 和 `nutrition.match.cooking_method` 核对。兼容字段 `reference_kind=single_food_composition` 表示以单项食品成分表为基准。一人餐同时提供 `nutrition.per_serving`，包含示例配方的整份克数和营养总量。
+Mealora 服务端配置 `FOOD_ARTWORK_MANIFEST_URL` 和 `FOOD_NUTRITION_MANIFEST_URL` 指向 `manifest-lite.json`，再从清单的 `nutrition_catalog` 读取营养索引。其他应用也可以直接读取 `nutrition/index-lite.json`，按 `recipe_id` 查找 `recipes[].nutrition.per_100g`，无需拼接原始食材数据。营养匹配须独立核对做法和适用条件；默认方案为 `unknown` 时，可从 `nutrition_profiles` 选择适用方案，无法匹配时回退到其他来源。缺失营养素保留 `null`。生食材与熟菜使用各自的 `recipe_id`，可通过 `nutrition.match.state` 和 `nutrition.match.cooking_method` 核对。兼容字段 `reference_kind=single_food_composition` 表示以单项食品成分表为基准。一人餐同时提供 `nutrition.per_serving`，包含示例配方的整份克数和营养总量。
 
 - [应用接入与回退示例](docs/MEALORA_INTEGRATION.md)
 - [整餐搭配数据与调整方式](docs/MEAL_PLANS.md)

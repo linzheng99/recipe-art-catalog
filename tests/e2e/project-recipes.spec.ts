@@ -31,7 +31,7 @@ for (const sample of [
     await page.emulateMedia({
       colorScheme: sample.key === "fried-egg" ? "dark" : "light",
     });
-    await page.goto("./#catalog");
+    await page.goto("./catalog/");
     await page.getByRole("searchbox").fill(sample.query);
     await page
       .getByRole("button", { name: `查看${sample.name}插画详情`, exact: true })
@@ -82,7 +82,7 @@ for (const sample of [
 }
 
 test("韩式麻辣烫可用韩文查找，门店抽样与通用营养分开展示", async ({ page }) => {
-  await page.goto("./#catalog");
+  await page.goto("./catalog/");
   await page.getByRole("searchbox").fill("마라탕");
   await page
     .getByRole("button", { name: "查看韩式麻辣烫插画详情", exact: true })
@@ -104,7 +104,7 @@ test("韩式麻辣烫可用韩文查找，门店抽样与通用营养分开展�
 });
 
 test("水果可独立筛选，苹果显示单项食品成分表参考", async ({ page }) => {
-  await page.goto("./#catalog");
+  await page.goto("./catalog/");
   await page
     .getByRole("group", { name: "菜品分类" })
     .getByRole("button", { name: "水果", exact: true })
@@ -125,7 +125,7 @@ test("水果可独立筛选，苹果显示单项食品成分表参考", async ({
 });
 
 test("一人餐按每份热量与蛋白质排序，打开详情可切换份重", async ({ page }) => {
-  await page.goto("./#catalog");
+  await page.goto("./catalog/");
   const group = page.getByRole("group", { name: "一人餐" });
   await group.getByRole("button", { name: "一人餐", exact: true }).click();
   const cards = page.getByRole("button", { name: /^查看.+插画详情$/ });

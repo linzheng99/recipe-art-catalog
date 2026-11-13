@@ -4,9 +4,13 @@ Mealora读取本项目**按菜谱汇总、计算后的JSON**。不读取 `source
 
 营养数据由GitHub Actions随站点构建发布。请以实际部署的版本为准；未部署的新入口返回404时使用已有完整入口或其他来源，不将本地构建状态当作线上状态。
 
+## Mealora 服务端配置
+
+将 `FOOD_ARTWORK_MANIFEST_URL` 和 `FOOD_NUTRITION_MANIFEST_URL` 指向公开的 `manifest-lite.json`。省略营养配置时，Mealora 使用图片清单地址。它根据清单的 `nutrition_catalog.lite.path` 读取轻量营养索引并校验摘要与版本。旧清单未声明轻量版时，读取 `nutrition_catalog.path`。
+
 ## 直接读取一个汇总JSON
 
-新接入推荐 `https://linzheng99.github.io/recipe-art-catalog/nutrition/index-lite.json`，字段仍是 `recipes[].nutrition.per_100g`。轻量文件只存一份运行时方案，保留scope、match、来源版本、重量假设、代理精度和详情摘要，省略候选、处理历史和重复的profiles数组。多方案时nutrition为unknown，需从该行nutrition_profiles中独立选择，不以插画合并。完整入口继续兼容。
+其他应用也可直接读取 `https://linzheng99.github.io/recipe-art-catalog/nutrition/index-lite.json`，字段仍是 `recipes[].nutrition.per_100g`。轻量文件只存一份运行时方案，保留scope、match、来源版本、重量假设、代理精度和详情摘要，省略候选、处理历史和重复的profiles数组。多方案时nutrition为unknown，需从该行nutrition_profiles中独立选择，不以插画合并。完整入口继续兼容。
 
 `loadNutritionIndex` 默认从manifest的 `nutrition_catalog.lite` 获取轻量地址并验证字节数与SHA-256，然后在内存恢复原有profiles接口。旧manifest没有lite描述时读取完整入口；可传 `{ format: "full" }` 显式获取评估记录。轻量请求失败、摘要或版本不一致时返回fallback，不静默接受损坏数据。直接读取JSON的应用也应保存version并检查schema_version。
 

@@ -3,6 +3,12 @@ import { ChevronDown, ExternalLink } from "lucide-react";
 import { safeExternalURL } from "@/lib/catalog";
 import type { Artwork, NutritionReference } from "@/lib/catalog";
 import { Input } from "@/components/ui/input";
+import {
+  Collapsible,
+  CollapsibleContent,
+  CollapsibleTrigger,
+} from "@/components/ui/collapsible";
+import { Label } from "@/components/ui/label";
 import { Button } from "@/components/ui/button";
 import { nutritionForGrams } from "@/lib/nutrition-portion";
 
@@ -126,42 +132,44 @@ function ReferenceValues({
       ) : (
         nutrition.scope && <p className="detail-scope">{nutrition.scope}</p>
       )}
-      <details className="nutrition-explanation">
-        <summary>
+      <Collapsible className="nutrition-explanation">
+        <CollapsibleTrigger>
           数据与估算依据
           <ChevronDown aria-hidden="true" />
-        </summary>
-        {estimated && nutrition.scope && (
-          <p className="detail-scope">{nutrition.scope}</p>
-        )}
-        {nutrition.source && (
-          <p className="nutrition-version">
-            来源版本：{nutrition.source.version}
-          </p>
-        )}
-        {sourceURL && (
-          <a
-            className="nutrition-source"
-            href={sourceURL}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            营养参考来源
-            <ExternalLink aria-hidden="true" />
-          </a>
-        )}
-        {detailURL && (
-          <a
-            className="nutrition-source"
-            href={detailURL}
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            完整营养依据（JSON）
-            <ExternalLink aria-hidden="true" />
-          </a>
-        )}
-      </details>
+        </CollapsibleTrigger>
+        <CollapsibleContent forceMount className="data-[state=closed]:hidden">
+          {estimated && nutrition.scope && (
+            <p className="detail-scope">{nutrition.scope}</p>
+          )}
+          {nutrition.source && (
+            <p className="nutrition-version">
+              来源版本：{nutrition.source.version}
+            </p>
+          )}
+          {sourceURL && (
+            <a
+              className="nutrition-source"
+              href={sourceURL}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              营养参考来源
+              <ExternalLink aria-hidden="true" />
+            </a>
+          )}
+          {detailURL && (
+            <a
+              className="nutrition-source"
+              href={detailURL}
+              target="_blank"
+              rel="noopener noreferrer"
+            >
+              完整营养依据（JSON）
+              <ExternalLink aria-hidden="true" />
+            </a>
+          )}
+        </CollapsibleContent>
+      </Collapsible>
     </section>
   );
 }
@@ -202,7 +210,7 @@ export function NutritionPanel({ item }: { item: Artwork }) {
     <div className="nutrition-panel">
       {(defaultAvailable || profiles.length > 0) && (
         <div className="nutrition-amount">
-          <label htmlFor={inputId}>食用量</label>
+          <Label htmlFor={inputId}>食用量</Label>
           <div className="nutrition-amount-input">
             <Input
               id={inputId}

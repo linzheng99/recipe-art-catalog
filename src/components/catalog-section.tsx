@@ -3,6 +3,7 @@ import { motion } from "motion/react";
 import { ArrowDown, RefreshCw, Search, SearchX } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import { Label } from "@/components/ui/label";
 import { Badge } from "@/components/ui/badge";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Dialog } from "@/components/ui/dialog";
@@ -11,6 +12,8 @@ import { ArtworkDetail } from "@/components/artwork-detail";
 import { categories, filterArtworks } from "@/lib/catalog";
 import { useCatalogStore } from "@/stores/catalog-store";
 import { useDishNavigation } from "@/hooks/use-dish-navigation";
+
+const MotionButton = motion.create(Button);
 
 export function CatalogSection() {
   const catalog = useCatalogStore((state) => state.catalog);
@@ -74,117 +77,115 @@ export function CatalogSection() {
       id="catalog"
       aria-labelledby="catalog-title"
     >
-      <div className="section-heading">
-        <p className="eyebrow">熟悉的味道，可爱的模样</p>
-        <h2 id="catalog-title">今天，想看哪道菜？</h2>
-        <p>点击插画，查看大图、来源与可用的图片规格。</p>
-      </div>
-      <div className="catalog-toolbar">
-        <div className="search-field">
-          <label className="sr-only" htmlFor="search">
-            搜索菜名、别称、拼音或首字母
-          </label>
-          <Search aria-hidden="true" />
-          <Input
-            className="pl-10"
-            ref={search}
-            id="search"
-            type="search"
-            value={query}
-            placeholder="菜名、别称或拼音，如：番茄 / fqcd"
-            aria-describedby="search-help"
-            autoComplete="off"
-            onChange={(event) => setQuery(event.target.value)}
-            disabled={status !== "ready"}
-          />
+      <h1 id="catalog-title">菜谱图鉴</h1>
+      <div className="query-bar catalog-query">
+        <div className="catalog-toolbar">
+          <div className="search-field">
+            <Label className="sr-only" htmlFor="search">
+              搜索菜名、别称、拼音或首字母
+            </Label>
+            <Search aria-hidden="true" />
+            <Input
+              className="pl-10"
+              ref={search}
+              id="search"
+              type="search"
+              value={query}
+              placeholder="菜名、别称或拼音，如：番茄 / fqcd"
+              aria-describedby="search-help"
+              autoComplete="off"
+              onChange={(event) => setQuery(event.target.value)}
+              disabled={status !== "ready"}
+            />
+          </div>
+          <span className="result-count" role="status" aria-live="polite">
+            {loading
+              ? "正在打开图鉴…"
+              : status === "error"
+                ? "目录加载失败"
+                : `${matches.length} 道菜品`}
+          </span>
         </div>
-        <span className="result-count" role="status" aria-live="polite">
-          {loading
-            ? "正在打开图鉴…"
-            : status === "error"
-              ? "目录加载失败"
-              : `${matches.length} 道菜品`}
-        </span>
-      </div>
-      <p className="search-help" id="search-help">
-        支持全拼和首字母，多个关键词用空格分开。
-      </p>
-      <div className="filters" role="group" aria-label="菜品分类">
-        {catalog &&
-          filters.map(([key, label]) => (
-            <Button
-              key={key}
-              size="sm"
-              variant={category === key ? "default" : "ghost"}
-              aria-pressed={category === key}
-              onClick={() => setCategory(key)}
-            >
-              {label}
-            </Button>
-          ))}
-      </div>
-      {status === "ready" && (
-        <div className="difficulty-filters">
-          <div className="filters" role="group" aria-label="烹饪难度">
-            <span className="filter-label">烹饪难度</span>
-            {["all", "1", "2", "3", "4", "5"].map((level) => (
+        <p className="search-help" id="search-help">
+          支持全拼和首字母，多个关键词用空格分开。
+        </p>
+        <div className="filters" role="group" aria-label="菜品分类">
+          {catalog &&
+            filters.map(([key, label]) => (
               <Button
-                key={level}
+                key={key}
                 size="sm"
-                variant={difficulty === level ? "default" : "ghost"}
-                aria-pressed={difficulty === level}
-                onClick={() => setDifficulty(level)}
+                variant={category === key ? "default" : "ghost"}
+                aria-pressed={category === key}
+                onClick={() => setCategory(key)}
               >
-                {level === "all" ? "全部难度" : `${level} 星`}
+                {label}
               </Button>
             ))}
-          </div>
-          {hasFilters && (
-            <Button size="sm" variant="ghost" onClick={clearFilters}>
-              重置筛选
-            </Button>
-          )}
-          <p className="search-help">
-            难度取自原菜谱；同一插画对应多篇菜谱时，任一篇符合即可。
-          </p>
-          {catalog?.artworks.some((item) => item.nutrition.per_serving) && (
-            <div className="filters" role="group" aria-label="一人餐">
-              <Button
-                size="sm"
-                variant={servingSort ? "default" : "ghost"}
-                aria-pressed={servingSort !== null}
-                onClick={() => setServingSort(servingSort ? null : "catalog")}
-              >
-                一人餐
-              </Button>
-              {servingSort && (
-                <>
-                  <Button
-                    size="sm"
-                    variant={
-                      servingSort === "energy_kcal" ? "secondary" : "ghost"
-                    }
-                    aria-pressed={servingSort === "energy_kcal"}
-                    onClick={() => setServingSort("energy_kcal")}
-                  >
-                    每份热量从低到高
-                  </Button>
-                  <Button
-                    size="sm"
-                    variant={
-                      servingSort === "protein_g" ? "secondary" : "ghost"
-                    }
-                    aria-pressed={servingSort === "protein_g"}
-                    onClick={() => setServingSort("protein_g")}
-                  >
-                    每份蛋白质从高到低
-                  </Button>
-                </>
-              )}
-            </div>
-          )}
         </div>
-      )}
+        {status === "ready" && (
+          <div className="difficulty-filters">
+            <div className="filters" role="group" aria-label="烹饪难度">
+              <span className="filter-label">烹饪难度</span>
+              {["all", "1", "2", "3", "4", "5"].map((level) => (
+                <Button
+                  key={level}
+                  size="sm"
+                  variant={difficulty === level ? "default" : "ghost"}
+                  aria-pressed={difficulty === level}
+                  onClick={() => setDifficulty(level)}
+                >
+                  {level === "all" ? "全部难度" : `${level} 星`}
+                </Button>
+              ))}
+            </div>
+            {hasFilters && (
+              <Button size="sm" variant="ghost" onClick={clearFilters}>
+                重置筛选
+              </Button>
+            )}
+            <p className="search-help">
+              难度取自原菜谱；同一插画对应多篇菜谱时，任一篇符合即可。
+            </p>
+            {catalog?.artworks.some((item) => item.nutrition.per_serving) && (
+              <div className="filters" role="group" aria-label="一人餐">
+                <Button
+                  size="sm"
+                  variant={servingSort ? "default" : "ghost"}
+                  aria-pressed={servingSort !== null}
+                  onClick={() => setServingSort(servingSort ? null : "catalog")}
+                >
+                  一人餐
+                </Button>
+                {servingSort && (
+                  <>
+                    <Button
+                      size="sm"
+                      variant={
+                        servingSort === "energy_kcal" ? "secondary" : "ghost"
+                      }
+                      aria-pressed={servingSort === "energy_kcal"}
+                      onClick={() => setServingSort("energy_kcal")}
+                    >
+                      每份热量从低到高
+                    </Button>
+                    <Button
+                      size="sm"
+                      variant={
+                        servingSort === "protein_g" ? "secondary" : "ghost"
+                      }
+                      aria-pressed={servingSort === "protein_g"}
+                      onClick={() => setServingSort("protein_g")}
+                    >
+                      每份蛋白质从高到低
+                    </Button>
+                  </>
+                )}
+              </div>
+            )}
+          </div>
+        )}
+      </div>
       {loading && (
         <div className="gallery" aria-label="正在读取插画目录" aria-busy="true">
           {Array.from({ length: 8 }, (_, index) => (
@@ -224,10 +225,11 @@ export function CatalogSection() {
             {matches.slice(0, shown).map((item) => {
               const portion = item.nutrition.per_serving?.nutrients;
               return (
-                <motion.button
+                <MotionButton
                   key={item.key}
                   type="button"
-                  className="food-card"
+                  variant="ghost"
+                  className="food-card block h-auto w-full rounded-xl border-0 p-0 text-left font-normal whitespace-normal transition-none hover:bg-transparent dark:hover:bg-transparent"
                   aria-label={`查看${item.name}插画详情`}
                   aria-haspopup="dialog"
                   whileHover={{ y: -3 }}
@@ -253,7 +255,7 @@ export function CatalogSection() {
                         </span>
                       )}
                   </span>
-                </motion.button>
+                </MotionButton>
               );
             })}
           </div>

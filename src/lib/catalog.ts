@@ -1,3 +1,4 @@
+import { siteURL } from "@/lib/site-navigation";
 import type {
   FoodReference,
   NutritionProfile as PublishedNutritionProfile,
@@ -148,11 +149,11 @@ export function filterArtworks(
 }
 
 export function getManifestURL() {
-  return new URL("manifest.json", window.location.href);
+  return siteURL("manifest.json");
 }
 
 export function getCatalogURL() {
-  return new URL("manifest-lite.json", window.location.href);
+  return siteURL("manifest-lite.json");
 }
 
 export function imageURL(

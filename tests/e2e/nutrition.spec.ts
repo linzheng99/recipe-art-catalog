@@ -9,15 +9,11 @@ const fixture = JSON.parse(
 );
 
 async function openEvidence(scope: Locator) {
-  const summaries = scope.locator("details.nutrition-explanation > summary");
-  await expect(summaries.first()).toBeVisible();
-  for (const summary of await summaries.all()) {
-    if (
-      !(await summary.evaluate(
-        (el) => (el.parentElement as HTMLDetailsElement).open,
-      ))
-    )
-      await summary.click();
+  const triggers = scope.getByRole("button", { name: "数据与估算依据" });
+  await expect(triggers.first()).toBeVisible();
+  for (const trigger of await triggers.all()) {
+    if ((await trigger.getAttribute("aria-expanded")) === "false")
+      await trigger.click();
   }
 }
 
@@ -41,7 +37,7 @@ for (const sample of [
     await page.emulateMedia({
       colorScheme: sample.file === "fish-proxy" ? "dark" : "light",
     });
-    await page.goto(`./?dish=${sample.key}#catalog`);
+    await page.goto(`./catalog/?dish=${sample.key}`);
     const panel = page
       .getByRole("dialog")
       .getByRole("region", { name: "营养参考（同类食物估算）" });
@@ -107,7 +103,7 @@ test("韩国黄鳝来源的营养估算在详情中展示并保留家庭份范�
   page,
 }, testInfo) => {
   await page.emulateMedia({ colorScheme: "dark" });
-  await page.goto("./?dish=dish-b9a1d9770073#catalog");
+  await page.goto("./catalog/?dish=dish-b9a1d9770073");
   const panel = page
     .getByRole("dialog")
     .getByRole("region", { name: "营养参考（配方估算）" });
@@ -137,7 +133,7 @@ test("官方韭菜数据与USDA混合估算可展示，Mealora按原字段读取
   page,
 }, testInfo) => {
   await page.emulateMedia({ colorScheme: "dark" });
-  await page.goto("./?dish=dish-cf76d9b00d1d#catalog");
+  await page.goto("./catalog/?dish=dish-cf76d9b00d1d");
   const panel = page
     .getByRole("dialog")
     .getByRole("region", { name: "营养参考（配方估算）" });
@@ -151,10 +147,10 @@ test("官方韭菜数据与USDA混合估算可展示，Mealora按原字段读取
   ).toHaveAttribute("href", /fooddb\.mext\.go\.jp.*06207/);
   const result = await page.evaluate(async () => {
     const client = await import(
-      new URL("nutrition/client.js", location.href).href
+      new URL("../nutrition/client.js", location.href).href
     );
     const loaded = await client.loadNutritionIndex(
-      new URL("manifest-lite.json", location.href).href,
+      new URL("../manifest-lite.json", location.href).href,
     );
     const found = client.findNutritionProfiles(loaded, {
       recipeId: "howtocook-cf76d9b00d1d",
@@ -193,7 +189,7 @@ test("官方韭菜数据与USDA混合估算可展示，Mealora按原字段读取
 test("糖醋里脊显示家庭份估算和成品保留油，维持每100g基准", async ({
   page,
 }, testInfo) => {
-  await page.goto("./?dish=sweet-sour-pork#catalog");
+  await page.goto("./catalog/?dish=sweet-sour-pork");
   const dialog = page.getByRole("dialog");
   await openEvidence(dialog);
   const panel = dialog.getByRole("region", { name: "营养参考（配方估算）" });
@@ -255,7 +251,7 @@ test("Mealora浏览器接入：读取每篇菜谱的汇总字段及150g营养，
 test("同图蒸蛋按不同家庭份方案显示，保留每100g基准和非实测说明", async ({
   page,
 }, testInfo) => {
-  await page.goto("./?dish=steamed-egg#catalog");
+  await page.goto("./catalog/?dish=steamed-egg");
   const dialog = page.getByRole("dialog");
   await openEvidence(dialog);
   const panels = dialog.getByRole("region", { name: "营养参考（配方估算）" });
@@ -301,7 +297,7 @@ test("标准黄瓜及熟重燕麦展示完整营养和关键用量假设，米�
       /200g熟燕麦不声称等于原文40g干燕麦/,
     ],
   ] as const) {
-    await page.goto(`./?dish=${key}#catalog`);
+    await page.goto(`./catalog/?dish=${key}`);
     const dialog = page.getByRole("dialog");
     await openEvidence(dialog);
     await expect(
@@ -323,7 +319,7 @@ test("标准黄瓜及熟重燕麦展示完整营养和关键用量假设，米�
       ),
     ).toBe(true);
   }
-  await page.goto("./?dish=dish-cf3dabc066de#catalog");
+  await page.goto("./catalog/?dish=dish-cf3dabc066de");
   const dialog = page.getByRole("dialog");
   await openEvidence(dialog);
   await expect(
@@ -337,7 +333,7 @@ test("标准黄瓜及熟重燕麦展示完整营养和关键用量假设，米�
 test("标准配方的营养显示约数、默认用量和估算标记，来源与下载仍可用", async ({
   page,
 }, testInfo) => {
-  await page.goto("./?dish=dish-d051be3bc11e#catalog");
+  await page.goto("./catalog/?dish=dish-d051be3bc11e");
   const dialog = page.getByRole("dialog");
   await openEvidence(dialog);
   await expect(
@@ -382,7 +378,7 @@ test("标准配方的营养显示约数、默认用量和估算标记，来源�
 test("限定方案明确做法，部分已知不会被缺失热量隐藏，零不当成缺失", async ({
   page,
 }) => {
-  await page.goto("./?dish=dish-7a681fba9fd0#catalog");
+  await page.goto("./catalog/?dish=dish-7a681fba9fd0");
   const dialog = page.getByRole("dialog");
   await openEvidence(dialog);
   await expect(
@@ -410,7 +406,7 @@ test("限定方案明确做法，部分已知不会被缺失热量隐藏，零�
   await page.route("**/manifest-lite.json", (route) =>
     route.fulfill({ json: partial }),
   );
-  await page.goto("./?dish=dish-853f4dcc16af#catalog");
+  await page.goto("./catalog/?dish=dish-853f4dcc16af");
   await expect(dialog.getByText("3.41 g", { exact: true })).toBeVisible();
   await expect(dialog.getByText("0.00 g", { exact: true })).toBeVisible();
   await expect(dialog.getByText("暂无数据", { exact: true })).toHaveCount(2);
@@ -425,7 +421,7 @@ test("品牌配方打开详情后还原完整范围，保留未知默认与独�
   const item = fixture.artworks.find(
     (row: { name: string }) => row.name === "皮蛋豆腐",
   );
-  await page.goto(`./?dish=${item.key}#catalog`);
+  await page.goto(`./catalog/?dish=${item.key}`);
   const dialog = page.getByRole("dialog");
   await openEvidence(dialog);
   await expect(
@@ -461,14 +457,14 @@ test("食用克数换算保留每100g基准，支持自定义、小数、错误�
   await page.emulateMedia({
     colorScheme: testInfo.project.name === "mobile" ? "dark" : "light",
   });
-  await page.goto("./?dish=tomato-egg#catalog");
+  await page.goto("./catalog/?dish=tomato-egg");
   const dialog = page.getByRole("dialog");
   const panel = dialog.getByRole("region", { name: "营养参考（配方估算）" });
   await expect(
     panel.getByText("约 82.0 kcal / 100 g", { exact: true }),
   ).toBeVisible();
-  const evidence = panel.locator("details");
-  await expect(evidence).not.toHaveAttribute("open", "");
+  const evidence = panel.getByRole("button", { name: "数据与估算依据" });
+  await expect(evidence).toHaveAttribute("aria-expanded", "false");
   await dialog.getByRole("button", { name: "150g", exact: true }).click();
   const portion = panel.getByLabel("150g营养参考", { exact: true });
   await expect(
@@ -498,16 +494,18 @@ test("食用克数换算保留每100g基准，支持自定义、小数、错误�
       .getByLabel("200g营养参考")
       .getByText("约 164.0 kcal", { exact: true }),
   ).toBeVisible();
-  const summary = evidence.locator("summary");
-  await summary.focus();
+  await evidence.focus();
   await page.keyboard.press("Enter");
-  await expect(evidence).toHaveJSProperty("open", true);
+  await expect(evidence).toHaveAttribute("aria-expanded", "true");
   await expect(panel.getByText(/红熟番茄400g/)).toBeVisible();
   await expect(
     panel.getByRole("link", { name: "完整营养依据（JSON）" }),
   ).toHaveAttribute("href", /^assets\/nutrition\//);
   await page.keyboard.press("Space");
-  await expect(evidence).toHaveJSProperty("open", false);
+  await expect(evidence).toHaveAttribute("aria-expanded", "false");
+  await expect(
+    panel.getByRole("link", { name: "完整营养依据（JSON）" }),
+  ).toBeHidden();
   await expect(panel.getByText(/成品约500g（假设）/)).toBeVisible();
   await dialog.locator(".nutrition-amount").scrollIntoViewIfNeeded();
   await dialog.screenshot({
@@ -521,7 +519,7 @@ test("食用克数换算保留每100g基准，支持自定义、小数、错误�
 });
 
 test("同图两篇配方分别换算，切换菜品不沿用上一道的克数", async ({ page }) => {
-  await page.goto("./?dish=steamed-egg#catalog");
+  await page.goto("./catalog/?dish=steamed-egg");
   const dialog = page.getByRole("dialog");
   await expect(
     dialog.getByText("每100g可食部分 · 蒸水蛋", { exact: true }),
@@ -531,7 +529,7 @@ test("同图两篇配方分别换算，切换菜品不沿用上一道的克数",
   await expect(portions).toHaveCount(2);
   await expect(portions.nth(0)).toContainText("119.2 kcal");
   await expect(portions.nth(1)).toContainText("140.5 kcal");
-  await page.goto("./?dish=tomato-egg#catalog");
+  await page.goto("./catalog/?dish=tomato-egg");
   await expect(page.getByRole("spinbutton", { name: "食用量" })).toHaveValue(
     "100",
   );

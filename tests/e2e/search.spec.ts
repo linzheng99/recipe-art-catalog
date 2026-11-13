@@ -1,5 +1,22 @@
 import { test, expect } from "@playwright/test";
 
+test("滚动菜谱图鉴时查询栏吸顶，仍可修改筛选", async ({ page }) => {
+  await page.goto("./catalog/");
+  const search = page.getByRole("searchbox");
+  await expect(search).toBeEnabled();
+  await page.evaluate(() => window.scrollTo({ top: 400, behavior: "instant" }));
+  await expect(page.getByRole("banner")).not.toBeInViewport();
+  const queryBar = page.locator(".query-bar");
+  await expect
+    .poll(() => queryBar.evaluate((bar) => bar.getBoundingClientRect().top))
+    .toBeCloseTo(0);
+  await expect(search).toBeInViewport();
+  await search.fill("fqcd");
+  await expect(
+    page.getByRole("button", { name: "查看西红柿炒鸡蛋插画详情" }),
+  ).toBeVisible();
+});
+
 test("全拼、首字母、常用别称与关键词搜索，组合筛选后可键盘重置", async ({
   page,
 }, testInfo) => {
@@ -7,7 +24,7 @@ test("全拼、首字母、常用别称与关键词搜索，组合筛选后可�
   page.on("request", (request) => {
     if (request.url().includes("/recipe-details/")) details.push(request.url());
   });
-  await page.goto("./#catalog");
+  await page.goto("./catalog/");
   const search = page.getByRole("searchbox");
   const tomato = page.getByRole("button", { name: "查看西红柿炒鸡蛋插画详情" });
   for (const query of [

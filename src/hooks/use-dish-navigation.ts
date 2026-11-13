@@ -1,6 +1,8 @@
 import { useCallback, useEffect, useRef } from "react";
 import { useCatalogStore } from "@/stores/catalog-store";
 
+import { getPage } from "@/lib/site-navigation";
+
 const entryMarker = "recipe-art-catalog:dish";
 
 function historyState() {
@@ -20,6 +22,7 @@ export function useDishNavigation() {
     if (!catalog) return;
     const syncLocation = () => {
       closing.current = false;
+      if (getPage() !== "catalog") return;
       const url = new URL(window.location.href);
       const key = url.searchParams.get("dish");
       if (key !== null && !catalog.artworks.some((item) => item.key === key)) {

@@ -31,7 +31,7 @@ test("首屏只读取轻量目录，打开详情才并行加载正文和渲染�
     await route.continue();
   });
   try {
-    await page.goto("./");
+    await page.goto("./catalog/");
     await expect(page.getByRole("searchbox")).toBeEnabled();
     expect(requests.some((path) => path.endsWith("/manifest-lite.json"))).toBe(
       true,
@@ -97,7 +97,7 @@ test("正文请求失败不影响图片下载与来源，重试后恢复正文",
       else await route.continue();
     },
   );
-  await page.goto("./");
+  await page.goto("./catalog/");
   const search = page.getByRole("searchbox");
   await expect(search).toBeEnabled();
   await search.fill("番茄炒蛋");
@@ -115,7 +115,7 @@ test("正文请求失败不影响图片下载与来源，重试后恢复正文",
 
 test("详情代码加载失败仍保留图片、下载和原菜谱入口", async ({ page }) => {
   await page.route("**/assets/recipe-details-*.js", (route) => route.abort());
-  await page.goto("./");
+  await page.goto("./catalog/");
   const search = page.getByRole("searchbox");
   await expect(search).toBeEnabled();
   await search.fill("番茄炒蛋");
@@ -136,7 +136,7 @@ test("搜索、分类、键盘详情、下载和主题在仓库子路径可用",
 }, testInfo) => {
   const errors: string[] = [];
   page.on("pageerror", (error) => errors.push(error.message));
-  await page.goto("./");
+  await page.goto("./catalog/");
   await expect(
     page.getByRole("status").filter({
       hasText: `${fixture.artworks.length} 道菜品`,
@@ -223,7 +223,7 @@ test("搜索、分类、键盘详情、下载和主题在仓库子路径可用",
 test("蒸蛋的两篇原菜谱分别展示，旧目录缺少正文时仍可打开来源", async ({
   page,
 }) => {
-  await page.goto("./");
+  await page.goto("./catalog/");
   const search = page.getByRole("searchbox");
   await expect(search).toBeEnabled();
   await search.fill("蒸水蛋");
@@ -271,7 +271,7 @@ test("目录失败可重试，图片失败有可读回退", async ({ page }) => 
     else await route.continue();
   });
   await page.route("**/tomato-egg.*.webp", (route) => route.abort());
-  await page.goto("./");
+  await page.goto("./catalog/");
   await expect(page.getByRole("alert")).toContainText("图鉴暂时没有打开");
   await page.getByRole("button", { name: "重新加载" }).click();
   await expect(page.getByRole("searchbox")).toBeEnabled();
@@ -283,7 +283,7 @@ test("目录失败可重试，图片失败有可读回退", async ({ page }) => 
   ).toBeVisible();
 });
 
-test("首页直接展示并复制公共 Prompt，详情中不再重复", async ({
+test("页眉弹窗可复制公共 Prompt，详情中不再重复", async ({
   page,
 }, testInfo) => {
   await page.emulateMedia({ reducedMotion: "reduce" });
@@ -298,21 +298,15 @@ test("首页直接展示并复制公共 Prompt，详情中不再重复", async (
     });
   });
   await page.goto("./");
-  await page
-    .getByRole("navigation", { name: "主导航" })
-    .getByRole("link", { name: "生成 Prompt" })
-    .click();
-  const section = page.getByRole("region", {
-    name: "公共生成 Prompt",
+  const promptButton = page.getByRole("button", {
+    name: "Prompt",
     exact: true,
   });
+  const section = page.getByRole("dialog", { name: "公共生成 Prompt" });
   const prompt = section.getByLabel("公共生成 Prompt 模板", { exact: true });
+  await expect(section).toHaveCount(0);
+  await promptButton.click();
   await expect(prompt).toHaveText(COMMON_PROMPT);
-  expect(
-    await prompt.evaluate(
-      (element) => element.scrollHeight <= element.clientHeight,
-    ),
-  ).toBe(true);
   await section.getByRole("button", { name: "复制公共 Prompt" }).click();
   expect(
     await page.evaluate(
@@ -320,7 +314,7 @@ test("首页直接展示并复制公共 Prompt，详情中不再重复", async (
     ),
   ).toBe(COMMON_PROMPT);
   await expect(
-    page.getByRole("status").filter({ hasText: "Prompt 已复制" }),
+    section.getByRole("status").filter({ hasText: "Prompt 已复制" }),
   ).toBeVisible();
   expect(
     await section.evaluate(
@@ -336,6 +330,10 @@ test("首页直接展示并复制公共 Prompt，详情中不再重复", async (
   await section.screenshot({
     path: testInfo.outputPath("common-prompt-dark.png"),
   });
+  await page.keyboard.press("Escape");
+  await expect(promptButton).toBeFocused();
+  const nav = page.getByRole("navigation", { name: "主导航" });
+  await nav.getByRole("link", { name: "插画图鉴" }).click();
   await page.getByRole("searchbox").fill("糖醋里脊");
   await page.getByRole("button", { name: "查看糖醋里脊插画详情" }).click();
   const dialog = page.getByRole("dialog");
@@ -349,8 +347,83 @@ test("首页直接展示并复制公共 Prompt，详情中不再重复", async (
   );
   await page.reload();
   await expect(page.getByRole("alert")).toContainText("图鉴暂时没有打开");
+  await promptButton.click();
   await expect(prompt).toHaveText(COMMON_PROMPT);
   await expect(
     section.getByRole("button", { name: "复制公共 Prompt" }),
   ).toBeEnabled();
+});
+
+test("首页入口打开独立页面，分类和主题在刷新及跨页面时保持", async ({
+  page,
+}, testInfo) => {
+  await page.emulateMedia({ colorScheme: "light" });
+  const requests: string[] = [];
+  const documentRequests: string[] = [];
+  page.on("request", (request) =>
+    requests.push(new URL(request.url()).pathname),
+  );
+  page.on("request", (request) => {
+    if (request.resourceType() === "document")
+      documentRequests.push(new URL(request.url()).pathname);
+  });
+  await page.goto("./");
+  await expect(
+    page.getByRole("heading", { name: /好好吃饭.*尽兴生活/, level: 1 }),
+  ).toBeVisible();
+  await expect(
+    page.getByRole("img", { name: /Q 版拼盘/ }),
+  ).not.toHaveJSProperty("naturalWidth", 0);
+  await page.screenshot({ path: testInfo.outputPath("landing.png") });
+  const promptTop = await page
+    .locator("#source")
+    .evaluate(
+      (section) => section.getBoundingClientRect().top - window.innerHeight,
+    );
+  expect(promptTop).toBeGreaterThanOrEqual(-1);
+  await expect(page.getByRole("searchbox")).toHaveCount(0);
+  expect(
+    requests.some((path) => /\/(manifest-lite|meals\/index)\.json$/.test(path)),
+  ).toBe(false);
+
+  await page.getByRole("button", { name: "深色外观" }).click();
+  await page.getByRole("link", { name: "浏览菜谱", exact: true }).click();
+  await expect(page).toHaveURL(/\/catalog\/$/);
+  expect(documentRequests).toHaveLength(1);
+  await expect(
+    page.getByRole("heading", { name: "菜谱图鉴", level: 1 }),
+  ).toBeVisible();
+  const filters = page.getByRole("group", { name: "菜品分类" });
+  await filters.getByRole("button", { name: "早餐", exact: true }).click();
+  await expect(page).toHaveURL(/\/catalog\/\?category=breakfast$/);
+  await page.reload();
+  await expect(
+    filters.getByRole("button", { name: "早餐", exact: true }),
+  ).toHaveAttribute("aria-pressed", "true");
+  await expect(page.locator("html")).toHaveClass(/\bdark\b/);
+  await expect(page.getByRole("heading", { name: "日常餐食搭配" })).toHaveCount(
+    0,
+  );
+
+  const nav = page.getByRole("navigation", { name: "主导航" });
+  await nav.getByRole("link", { name: "餐食搭配" }).click();
+  await expect(page).toHaveURL(/\/meals\/$/);
+  await expect(nav.getByRole("link", { name: "餐食搭配" })).toHaveAttribute(
+    "aria-current",
+    "page",
+  );
+  await page.goBack();
+  await expect(page).toHaveURL(/\/catalog\/\?category=breakfast$/);
+  await expect(
+    filters.getByRole("button", { name: "早餐", exact: true }),
+  ).toHaveAttribute("aria-pressed", "true");
+  await page.goForward();
+  await expect(page).toHaveURL(/\/meals\/$/);
+  expect(documentRequests).toHaveLength(2);
+  await page.reload();
+  await expect(
+    page.getByRole("heading", { name: "日常餐食搭配", level: 1 }),
+  ).toBeVisible();
+  await expect(page.getByLabel("用餐场景")).toBeVisible();
+  await expect(page.getByRole("searchbox")).toHaveCount(0);
 });

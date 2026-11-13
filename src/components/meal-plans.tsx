@@ -1,7 +1,21 @@
 import { useEffect, useRef, useState } from "react";
-import { Copy } from "lucide-react";
+import { ChevronDown, Copy } from "lucide-react";
 import { ArtworkDialog, ArtworkDownloads } from "@/components/artwork-dialog";
 import { Badge } from "@/components/ui/badge";
+import {
+  Collapsible,
+  CollapsibleContent,
+  CollapsibleTrigger,
+} from "@/components/ui/collapsible";
+import { Label } from "@/components/ui/label";
+import {
+  Select,
+  SelectContent,
+  SelectGroup,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select";
 import { Dialog } from "@/components/ui/dialog";
 import { copyAddress } from "@/lib/clipboard";
 import { Button } from "@/components/ui/button";
@@ -41,8 +55,6 @@ const roles = {
   sauce: "另配酱汁",
   oil: "食用油",
 };
-const selectClass =
-  "min-h-9 rounded-md border border-input bg-background px-2 text-sm text-foreground";
 const nutrients = [
   ["energy_kcal", "热量", "kcal"],
   ["protein_g", "蛋白质", "g"],
@@ -75,10 +87,9 @@ function MealIllustration({ plan }: { plan: MealPlan }) {
   if (!urls) return null;
   return (
     <img
-      className="size-22 shrink-0 rounded-lg bg-muted object-contain p-1 sm:size-30"
       src={urls["256"]}
       srcSet={`${urls["256"]} 256w, ${urls["512"]} 512w`}
-      sizes="(min-width: 640px) 120px, 88px"
+      sizes="(min-width: 1280px) 282px, (min-width: 1100px) 25vw, (min-width: 768px) 33vw, 50vw"
       width={256}
       height={256}
       alt={`${plan.name}整餐插画`}
@@ -242,34 +253,51 @@ function MealDetail({
               >
                 <div className="flex flex-wrap items-center gap-2">
                   {choices.length > 1 ? (
-                    <label className="grid gap-1 text-sm">
-                      {roles[slot.role]}
-                      <select
-                        className={selectClass}
+                    <div className="grid min-w-0 gap-1">
+                      <Label htmlFor={`meal-item-${slot.id}`}>
+                        {roles[slot.role]}
+                      </Label>
+                      <Select
                         value={itemId}
-                        onChange={(event) =>
+                        onValueChange={(item_id) =>
                           setChanges({
                             ...changes,
-                            [slot.id]: { item_id: event.target.value },
+                            [slot.id]: { item_id },
                           })
                         }
                       >
-                        {choices.map((choice) => (
-                          <option key={choice.item_id} value={choice.item_id}>
-                            {items[choice.item_id].name}
-                          </option>
-                        ))}
-                      </select>
-                    </label>
+                        <SelectTrigger
+                          id={`meal-item-${slot.id}`}
+                          className="max-w-full"
+                        >
+                          <SelectValue />
+                        </SelectTrigger>
+                        <SelectContent position="popper">
+                          <SelectGroup>
+                            {choices.map((choice) => (
+                              <SelectItem
+                                key={choice.item_id}
+                                value={choice.item_id}
+                              >
+                                {items[choice.item_id].name}
+                              </SelectItem>
+                            ))}
+                          </SelectGroup>
+                        </SelectContent>
+                      </Select>
+                    </div>
                   ) : (
                     <p className="text-sm">
                       {roles[slot.role]} · {item.name}
                     </p>
                   )}
-                  <label className="grid gap-1 text-sm">
-                    {roles[slot.role]}
-                    {item.unit === "g" ? "克数" : "份数"}
+                  <div className="grid gap-1">
+                    <Label htmlFor={`meal-amount-${slot.id}`}>
+                      {roles[slot.role]}
+                      {item.unit === "g" ? "克数" : "份数"}
+                    </Label>
                     <Input
+                      id={`meal-amount-${slot.id}`}
                       className="w-24"
                       type="number"
                       min={slot.optional ? 0 : item.unit === "g" ? 0.1 : 1}
@@ -286,7 +314,7 @@ function MealDetail({
                         })
                       }
                     />
-                  </label>
+                  </div>
                   {slot.optional && amount !== 0 && (
                     <Button
                       variant="ghost"
@@ -310,25 +338,33 @@ function MealDetail({
                       : `${item.serving_g} g`}
                   </p>
                 )}
-                <details className="text-sm">
-                  <summary className="cursor-pointer">配料与营养来源</summary>
-                  <p>
-                    {item.ingredients.length
-                      ? item.ingredients.join("、")
-                      : "配料待核对"}
-                  </p>
-                  <p>{item.scope}</p>
-                  {safeExternalURL(item.source.url) && (
-                    <a
-                      href={item.source.url}
-                      className="underline"
-                      target="_blank"
-                      rel="noreferrer"
-                    >
-                      {item.source.name} · {item.source.version}
-                    </a>
-                  )}
-                </details>
+                <Collapsible className="text-sm">
+                  <CollapsibleTrigger className="group inline-flex items-center gap-1 hover:underline">
+                    配料与营养来源
+                    <ChevronDown
+                      className="size-3.5 group-data-[state=open]:rotate-180"
+                      aria-hidden="true"
+                    />
+                  </CollapsibleTrigger>
+                  <CollapsibleContent>
+                    <p>
+                      {item.ingredients.length
+                        ? item.ingredients.join("、")
+                        : "配料待核对"}
+                    </p>
+                    <p>{item.scope}</p>
+                    {safeExternalURL(item.source.url) && (
+                      <a
+                        href={item.source.url}
+                        className="underline"
+                        target="_blank"
+                        rel="noreferrer"
+                      >
+                        {item.source.name} · {item.source.version}
+                      </a>
+                    )}
+                  </CollapsibleContent>
+                </Collapsible>
               </li>
             );
           })}
@@ -338,8 +374,10 @@ function MealDetail({
   );
 }
 
+let cachedMealCatalog: MealCatalog | null = null;
+
 export function MealPlans() {
-  const [data, setData] = useState<MealCatalog | null>(null);
+  const [data, setData] = useState(cachedMealCatalog);
   const [failed, setFailed] = useState(false);
   const [requested, setRequested] = useState(false);
   const [scene, setScene] = useState("");
@@ -348,7 +386,6 @@ export function MealPlans() {
   const [protein, setProtein] = useState("");
   const [allergen, setAllergen] = useState<Allergen | "">("");
   const [active, setActive] = useState<string | null>(null);
-  const section = useRef<HTMLElement>(null);
   const trigger = useRef<HTMLButtonElement | null>(null);
   const activePlan = data?.meals.find((plan) => plan.id === active);
   const loading = useRef(false);
@@ -369,6 +406,7 @@ export function MealPlans() {
         !Array.isArray(catalog.meals)
       )
         throw new Error("Unsupported meal catalog");
+      cachedMealCatalog = catalog;
       setData(catalog);
     } catch {
       setFailed(true);
@@ -377,25 +415,7 @@ export function MealPlans() {
     }
   }
   useEffect(() => {
-    const element = section.current;
-    if (!element) return;
-    // React 挂载前浏览器可能已尝试定位片段，直达链接需主动打开目录。
-    if (location.hash === "#meals") {
-      element.scrollIntoView();
-      void load();
-      return;
-    }
-    const observer = new IntersectionObserver(
-      ([entry]) => {
-        if (entry.isIntersecting) {
-          observer.disconnect();
-          void load();
-        }
-      },
-      { rootMargin: "180px" },
-    );
-    observer.observe(element);
-    return () => observer.disconnect();
+    if (!cachedMealCatalog) void load();
   }, []);
   const matches = data?.meals.filter((plan) =>
     matchesMeal(plan, plan.default_portion, {
@@ -408,13 +428,12 @@ export function MealPlans() {
   );
   return (
     <section
-      ref={section}
       id="meals"
       aria-labelledby="meal-title"
       className="wrap grid gap-5 py-12"
     >
       <div className="section-heading">
-        <h2 id="meal-title">日常餐食搭配</h2>
+        <h1 id="meal-title">日常餐食搭配</h1>
         <p>
           按场景选餐，调整份量或换配菜。插画展示默认搭配，准备时间按食材到手后计算。
         </p>
@@ -430,79 +449,99 @@ export function MealPlans() {
       {requested && !failed && !data && <p role="status">正在加载餐食搭配…</p>}
       {data && (
         <>
-          <div
-            className="flex flex-wrap items-end gap-3"
-            role="group"
-            aria-label="餐食筛选"
-          >
-            <label className="grid gap-1 text-sm">
-              用餐场景
-              <select
-                className={selectClass}
-                value={scene}
-                onChange={(event) => setScene(event.target.value)}
-              >
-                <option value="">全部场景</option>
-                {Object.entries(data.scenes).map(([key, label]) => (
-                  <option key={key} value={key}>
-                    {label}
-                  </option>
-                ))}
-              </select>
-            </label>
-            <Button
-              size="sm"
-              variant={noHeat ? "secondary" : "outline"}
-              aria-pressed={noHeat}
-              onClick={() => setNoHeat(!noHeat)}
+          <div className="query-bar">
+            <div
+              className="flex flex-wrap items-center gap-x-4 gap-y-2"
+              role="group"
+              aria-label="餐食筛选"
             >
-              无需加热
-            </Button>
-            <label className="grid gap-1 text-sm">
-              最多准备分钟
-              <Input
-                className="w-28"
-                type="number"
-                min="0"
-                step="1"
-                value={minutes}
-                onChange={(event) => setMinutes(event.target.value)}
-              />
-            </label>
-            <label className="grid gap-1 text-sm">
-              每份最低蛋白质（g）
-              <Input
-                className="w-40"
-                type="number"
-                min="0"
-                step="any"
-                value={protein}
-                onChange={(event) => setProtein(event.target.value)}
-              />
-            </label>
-            <label className="grid gap-1 text-sm">
-              排除已列配方中的过敏原
-              <select
-                className={selectClass}
-                value={allergen}
-                onChange={(event) =>
-                  setAllergen(event.target.value as Allergen | "")
-                }
-              >
-                <option value="">不限</option>
-                {Object.entries(allergenLabels).map(([key, label]) => (
-                  <option key={key} value={key}>
-                    {label}
-                  </option>
-                ))}
-              </select>
-            </label>
+              <div className="inline-flex items-center gap-2">
+                <Label htmlFor="meal-scene">用餐场景</Label>
+                <Select
+                  value={scene || "all"}
+                  onValueChange={(value) =>
+                    setScene(value === "all" ? "" : value)
+                  }
+                >
+                  <SelectTrigger id="meal-scene" className="min-h-9">
+                    <SelectValue />
+                  </SelectTrigger>
+                  <SelectContent position="popper">
+                    <SelectGroup>
+                      <SelectItem value="all">全部场景</SelectItem>
+                      {Object.entries(data.scenes).map(([key, label]) => (
+                        <SelectItem key={key} value={key}>
+                          {label}
+                        </SelectItem>
+                      ))}
+                    </SelectGroup>
+                  </SelectContent>
+                </Select>
+              </div>
+              <div className="inline-flex items-center gap-2">
+                <Label htmlFor="meal-max-minutes">最多准备分钟</Label>
+                <Input
+                  id="meal-max-minutes"
+                  className="h-9 w-20"
+                  type="number"
+                  min="0"
+                  step="1"
+                  value={minutes}
+                  onChange={(event) => setMinutes(event.target.value)}
+                />
+              </div>
+              <div className="inline-flex items-center gap-2">
+                <Label htmlFor="meal-min-protein">每份最低蛋白质（g）</Label>
+                <Input
+                  id="meal-min-protein"
+                  className="h-9 w-20"
+                  type="number"
+                  min="0"
+                  step="any"
+                  value={protein}
+                  onChange={(event) => setProtein(event.target.value)}
+                />
+              </div>
+              <div className="inline-flex items-center gap-2">
+                <Label htmlFor="meal-allergen">排除已列配方中的过敏原</Label>
+                <Select
+                  value={allergen || "all"}
+                  onValueChange={(value) =>
+                    setAllergen(value === "all" ? "" : (value as Allergen))
+                  }
+                >
+                  <SelectTrigger id="meal-allergen" className="min-h-9">
+                    <SelectValue />
+                  </SelectTrigger>
+                  <SelectContent position="popper">
+                    <SelectGroup>
+                      <SelectItem value="all">不限</SelectItem>
+                      {Object.entries(allergenLabels).map(([key, label]) => (
+                        <SelectItem key={key} value={key}>
+                          {label}
+                        </SelectItem>
+                      ))}
+                    </SelectGroup>
+                  </SelectContent>
+                </Select>
+              </div>
+              <div className="basis-full">
+                <Button
+                  size="sm"
+                  variant={noHeat ? "secondary" : "outline"}
+                  aria-pressed={noHeat}
+                  onClick={() => setNoHeat(!noHeat)}
+                >
+                  无需加热
+                </Button>
+              </div>
+            </div>
+            {allergen && (
+              <p className="mt-2 text-sm text-muted-foreground">
+                此筛选排除实际配料待核对的餐食。交叉接触仍需确认。
+              </p>
+            )}
           </div>
-          {allergen && (
-            <p className="text-sm text-muted-foreground">
-              此筛选排除实际配料待核对的餐食。交叉接触仍需确认。
-            </p>
-          )}
           {matches?.length === 0 && (
             <p role="status">没有符合当前条件的餐食。</p>
           )}
@@ -512,47 +551,60 @@ export function MealPlans() {
               if (!open) setActive(null);
             }}
           >
-            <ul className="grid gap-3">
-              {matches?.map((plan) => (
-                <li
-                  key={plan.id}
-                  className="grid gap-3 rounded-lg border border-border p-4"
-                >
-                  <div className="flex flex-wrap items-center justify-between gap-2">
-                    <div className="flex min-w-0 flex-1 items-center gap-3">
+            <ul className="meal-grid" role="list" aria-label="餐食搭配">
+              {matches?.map((plan) => {
+                const { energy_kcal, protein_g } =
+                  plan.default_portion.nutrients;
+                return (
+                  <li key={plan.id} className="meal-card">
+                    <div className="meal-card-cover">
                       <MealIllustration plan={plan} />
-                      <div className="grid min-w-0 gap-1">
-                        <h3 className="font-semibold">{plan.name}</h3>
-                        <p className="text-sm text-muted-foreground">
-                          {data.scenes[plan.scene]} · {plan.channel} ·{" "}
-                          {heatLabels[plan.heat]} · 约 {plan.prep_minutes} 分钟
-                        </p>
-                        <p className="text-sm">
-                          {methods[plan.method]} ·{" "}
-                          {plan.default_portion.nutrients.energy_kcal === null
+                    </div>
+                    <div className="meal-card-body">
+                      <p className="meal-card-nutrition">
+                        <span>
+                          {energy_kcal === null
                             ? "热量未知"
-                            : `每份约 ${Math.round(plan.default_portion.nutrients.energy_kcal)} kcal`}{" "}
-                          · 蛋白质{" "}
-                          {plan.default_portion.nutrients.protein_g === null
+                            : `每份约 ${Math.round(energy_kcal)} kcal`}
+                        </span>
+                        <span>
+                          蛋白质{" "}
+                          {protein_g === null
                             ? "未知"
-                            : `${plan.default_portion.nutrients.protein_g.toFixed(1)} g`}
+                            : `${protein_g.toFixed(1)} g`}
+                        </span>
+                      </p>
+                      <h2 className="meal-card-title">{plan.name}</h2>
+                      <div className="meal-card-meta">
+                        <p>
+                          {data.scenes[plan.scene]} · 约 {plan.prep_minutes}{" "}
+                          分钟
+                        </p>
+                        <p>
+                          {plan.channel} · {heatLabels[plan.heat]}
                         </p>
                       </div>
+                      <div className="meal-card-footer">
+                        <p>{methods[plan.method]}</p>
+                        <Button
+                          className="meal-card-action"
+                          aria-label="查看餐食详情"
+                          aria-haspopup="dialog"
+                          onClick={(event) => {
+                            trigger.current = event.currentTarget;
+                            setActive(plan.id);
+                          }}
+                        >
+                          <span>
+                            <span className="hidden sm:inline">查看</span>
+                            餐食详情
+                          </span>
+                        </Button>
+                      </div>
                     </div>
-                    <Button
-                      variant="outline"
-                      size="sm"
-                      aria-haspopup="dialog"
-                      onClick={(event) => {
-                        trigger.current = event.currentTarget;
-                        setActive(plan.id);
-                      }}
-                    >
-                      查看餐食详情
-                    </Button>
-                  </div>
-                </li>
-              ))}
+                  </li>
+                );
+              })}
             </ul>
             {activePlan && (
               <MealDetail

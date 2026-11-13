@@ -10,6 +10,7 @@ const mimeTypes = {
   ".css": "text/css; charset=utf-8",
   ".mjs": "text/javascript; charset=utf-8",
   ".js": "text/javascript; charset=utf-8",
+  ".png": "image/png",
   ".webp": "image/webp",
   ".txt": "text/plain; charset=utf-8",
   ".md": "text/plain; charset=utf-8",
@@ -37,24 +38,36 @@ export function createStaticServer({
       return;
     }
     try {
-      let pathname = decodeURIComponent(
-        new URL(request.url, "http://localhost").pathname,
-      );
+      const requestURL = new URL(request.url, "http://localhost");
+      let pathname = decodeURIComponent(requestURL.pathname);
       if (prefix !== "/") {
         if (pathname === prefix) {
-          response.writeHead(302, { Location: prefix + "/" });
+          response.writeHead(302, {
+            Location: prefix + "/" + requestURL.search,
+          });
           response.end();
           return;
         }
         if (!pathname.startsWith(prefix + "/")) throw Error("outside site");
         pathname = pathname.slice(prefix.length);
       }
-      const target = path.resolve(
-        base,
-        "." + (pathname === "/" ? "/index.html" : pathname),
-      );
-      if (!target.startsWith(base + path.sep) || !(await stat(target)).isFile())
+      let target = path.resolve(base, "." + pathname);
+      if (target !== base && !target.startsWith(base + path.sep))
         throw Error("invalid path");
+      if ((await stat(target)).isDirectory()) {
+        target = path.join(target, "index.html");
+        if (
+          (await stat(target)).isFile() &&
+          !requestURL.pathname.endsWith("/")
+        ) {
+          response.writeHead(302, {
+            Location: requestURL.pathname + "/" + requestURL.search,
+          });
+          response.end();
+          return;
+        }
+      }
+      if (!(await stat(target)).isFile()) throw Error("invalid path");
       const data = await readFile(target);
       const etag = '"' + createHash("sha256").update(data).digest("hex") + '"';
       response.setHeader("ETag", etag);

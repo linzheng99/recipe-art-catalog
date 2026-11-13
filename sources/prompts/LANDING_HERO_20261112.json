@@ -1,0 +1,17 @@
+{
+  "schema_version": 1,
+  "tool": "image_gen",
+  "style_reference": "Recipe Art Catalog 首页食物海报，摄影质感，透明食物主图",
+  "artworks": [
+    {
+      "key": "landing-burger",
+      "original": "sources/artwork/originals/landing/burger.png",
+      "original_sha256": "bd2299d38493d3147bfb43b5e766d8d304dc57d9698ac4ec56d06a537903cdb5",
+      "prompt": "Single photorealistic editorial food image as a genuine transparent cutout for a punchy red restaurant-style website hero. Show an extremely appetizing tall American double smash cheeseburger, deep glossy golden sesame brioche, two charred patties, melted yellow American cheese, crinkle pickle slices and creamy burger sauce. Place burger centered slightly right, three-quarter front low angle, whole burger visible with clean silhouette, centered and large. A small compact tuft of crisp golden fries peeks out behind it to the right, no container. Straight appetizing editorial food photography; warm direct highlights and defined edges. Cut out the entire food group on real transparent RGBA background. No text, brand, packaging, plate, background, drop shadow outside the silhouette, hands, borders or UI. Leave only about 5% transparent margin. Landscape 4:3 image, ultra detailed, golden natural colors.",
+      "variants": [
+        "assets/landing/burger.917e4c8f0d21680f.560.webp",
+        "assets/landing/burger.315727b236e087cc.1000.webp"
+      ]
+    }
+  ]
+}

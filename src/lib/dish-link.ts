@@ -1,7 +1,5 @@
 export function getDishURL(key: string, currentURL = window.location.href) {
-  const url = new URL(currentURL);
-  url.search = "";
+  const url = new URL("./", currentURL);
   url.searchParams.set("dish", key);
-  url.hash = "catalog";
   return url.href;
 }

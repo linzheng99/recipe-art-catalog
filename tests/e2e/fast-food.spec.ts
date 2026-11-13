@@ -4,7 +4,7 @@ test("品牌搜索可定位共用插画，官方每份和通用每100g分别展�
   page,
 }, testInfo) => {
   await page.emulateMedia({ colorScheme: "dark" });
-  await page.goto("./#catalog");
+  await page.goto("./catalog/");
   await page.getByRole("searchbox").fill("巨无霸");
   const card = page.getByRole("button", {
     name: "查看牛肉汉堡插画详情",
@@ -23,9 +23,9 @@ test("品牌搜索可定位共用插画，官方每份和通用每100g分别展�
     name: "品牌产品营养",
     exact: true,
   });
-  await expect(brands.getByLabel("选择品牌产品")).toHaveValue(
-    "food-mcd-cn-49-28",
-  );
+  await expect(
+    brands.getByRole("combobox", { name: "选择品牌产品" }),
+  ).toContainText("巨无霸");
   await expect(brands.getByText("513.0 kcal", { exact: true })).toBeVisible();
   await expect(brands.getByText(/克数未核实，每100g暂无数据/)).toBeVisible();
   await brands.getByLabel("食用份数").fill("2");
@@ -39,6 +39,15 @@ test("品牌搜索可定位共用插画，官方每份和通用每100g分别展�
   ).toBeFocused();
   await brands.scrollIntoViewIfNeeded();
   await page.screenshot({ path: testInfo.outputPath("brand-official.png") });
+  const product = brands.getByRole("combobox", { name: "选择品牌产品" });
+  await product.click();
+  await page
+    .getByRole("option", { name: "麦当劳 汉堡包", exact: true })
+    .click();
+  await expect(product).toHaveText("麦当劳 汉堡包");
+  await expect(
+    brands.getByRole("heading", { name: "麦当劳 汉堡包", exact: true }),
+  ).toBeVisible();
   expect(
     await page.evaluate(
       () => document.documentElement.scrollWidth <= window.innerWidth,
@@ -55,7 +64,7 @@ test("品牌搜索可定位共用插画，官方每份和通用每100g分别展�
 test("肯德基缺少官方参考时保持未知，粗估必须主动展开接受", async ({
   page,
 }, testInfo) => {
-  await page.goto("./#catalog");
+  await page.goto("./catalog/");
   await page.getByRole("searchbox").fill("肯德基香辣鸡腿堡");
   await page
     .getByRole("button", { name: "查看酥脆鸡肉汉堡插画详情", exact: true })
@@ -65,14 +74,16 @@ test("肯德基缺少官方参考时保持未知，粗估必须主动展开接�
     name: "品牌产品营养",
     exact: true,
   });
-  await expect(brands.getByLabel("选择品牌产品")).toHaveValue(
-    "food-kfc-cn-spicy-chicken-burger",
-  );
+  await expect(
+    brands.getByRole("combobox", { name: "选择品牌产品" }),
+  ).toContainText("香辣鸡腿堡");
   await expect(
     brands.getByText("官方营养待补充", { exact: true }),
   ).toBeVisible();
   await expect(brands.getByText("276.0 kcal", { exact: true })).toHaveCount(0);
-  await brands.getByText("需要通用估算时", { exact: true }).click();
+  await brands
+    .getByRole("button", { name: "需要通用估算时", exact: true })
+    .click();
   await brands
     .getByRole("button", { name: "接受通用粗估", exact: true })
     .click();

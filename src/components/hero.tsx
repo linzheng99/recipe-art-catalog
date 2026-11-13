@@ -1,53 +1,45 @@
-import { ArrowDownRight, Download } from "lucide-react";
+import { ArrowUpRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
-import { ArtworkImage } from "@/components/artwork-image";
-import { useCatalogStore } from "@/stores/catalog-store";
-
-const featured = ["tomato-egg", "mapo-tofu", "egg-fried-rice", "steamed-egg"];
+import { siteURL } from "@/lib/site-navigation";
 
 export function Hero() {
-  const catalog = useCatalogStore((state) => state.catalog);
+  const small = siteURL(
+    "assets/landing/platter.7b1b10068242127a.560.webp",
+  ).href;
+  const large = siteURL(
+    "assets/landing/platter.dcc1a0eabbad309e.1080.webp",
+  ).href;
   return (
-    <section className="hero wrap" aria-labelledby="hero-title">
-      <div>
-        <p className="eyebrow">菜谱的另一种打开方式</p>
-        <h1 id="hero-title">
-          把每一道菜，<span>画得有滋有味。</span>
-        </h1>
-        <p className="hero-description">
-          从家常小炒到一碗甜汤，把熟悉的味道收进一份 Q
-          版插画图鉴。好看，也方便用起来。
-        </p>
-        <div className="actions">
-          <Button size="lg" asChild>
-            <a href="#catalog">
-              逛逛菜谱图鉴
-              <ArrowDownRight aria-hidden="true" />
-            </a>
-          </Button>
-          <Button variant="ghost" asChild>
-            <a href="#connect">
-              <Download aria-hidden="true" />
-              下载 JSON 目录
-            </a>
-          </Button>
-        </div>
-        <dl className="hero-stats" aria-label="已配图菜谱数量">
-          <div>
-            <dt>已配图菜谱</dt>
-            <dd>{catalog?.coverage.recipes ?? "…"}</dd>
+    <section className="landing-hero" aria-labelledby="hero-title">
+      <div className="wrap landing-stage">
+        <div className="landing-copy">
+          <h1 id="hero-title">
+            好好吃饭，<span>尽兴生活。</span>
+          </h1>
+          <p>
+            日常吃得均衡，也给喜欢的美味留个位置。今天可以是三文鱼和时蔬，偶尔也来一口汉堡和薯条。来图鉴找一道想做的菜，或挑一套适合今天的搭配。
+          </p>
+          <div className="landing-actions">
+            <Button className="landing-cta" asChild>
+              <a href={siteURL("catalog/").href}>
+                浏览菜谱 <ArrowUpRight aria-hidden="true" />
+              </a>
+            </Button>
+            <Button className="landing-cta" variant="outline" asChild>
+              <a href={siteURL("meals/").href}>查看餐食搭配</a>
+            </Button>
           </div>
-        </dl>
-      </div>
-      <div className="hero-art" aria-label="精选菜品插画">
-        {featured.map((key, index) => {
-          const item = catalog?.artworks.find((artwork) => artwork.key === key);
-          return (
-            <div className={`art-tile tile-${index}`} key={key}>
-              {item && <ArtworkImage item={item} eager />}
-            </div>
-          );
-        })}
+        </div>
+        <img
+          className="landing-art"
+          src={large}
+          srcSet={`${small} 560w, ${large} 1080w`}
+          sizes="(max-width: 700px) 92vw, (max-width: 1280px) 53vw, 680px"
+          alt="Q 版拼盘，摆着三文鱼、时蔬、米饭和一份迷你汉堡薯条"
+          width={1080}
+          height={720}
+          fetchPriority="high"
+        />
       </div>
     </section>
   );

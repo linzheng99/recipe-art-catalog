@@ -14,6 +14,9 @@ test("仓库子路径下首页、脚本、样式、JSON、图片和许可证可�
     assert.ok(stylesheet.startsWith("./assets/"), "构建样式必须使用相对路径");
     for (const [file, type] of [
       ["", "text/html"],
+      ["catalog/", "text/html"],
+      ["meals/", "text/html"],
+      ["meals/index.json", "application/json"],
       [script, "text/javascript"],
       [stylesheet, "text/css"],
       ["THIRD_PARTY_NOTICES.md", "text/plain"],
@@ -27,6 +30,15 @@ test("仓库子路径下首页、脚本、样式、JSON、图片和许可证可�
       assert.equal(response.status, 200, file);
       assert.ok(response.headers.get("content-type").startsWith(type), file);
     }
+    const directoryRedirect = await fetch(
+      new URL("catalog?dish=tomato-egg", base),
+      { redirect: "manual" },
+    );
+    assert.equal(directoryRedirect.status, 302);
+    assert.equal(
+      directoryRedirect.headers.get("location"),
+      "/recipe-art-catalog/catalog/?dish=tomato-egg",
+    );
     const response = await fetch(new URL("manifest.json", base));
     const catalog = await response.json();
     const liteResponse = await fetch(new URL("manifest-lite.json", base));

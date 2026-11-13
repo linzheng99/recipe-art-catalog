@@ -1,7 +1,21 @@
 import { useId, useState } from "react";
-import { ExternalLink } from "lucide-react";
+import { ChevronDown, ExternalLink } from "lucide-react";
+import {
+  Collapsible,
+  CollapsibleContent,
+  CollapsibleTrigger,
+} from "@/components/ui/collapsible";
+import { Label } from "@/components/ui/label";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
+import {
+  Select,
+  SelectContent,
+  SelectGroup,
+  SelectItem,
+  SelectTrigger,
+  SelectValue,
+} from "@/components/ui/select";
 import { normalize, safeExternalURL } from "@/lib/catalog";
 import { calculateFoodServings } from "@/lib/nutrition-client.mjs";
 import type { FoodReference, NutrientValues } from "@/lib/nutrition-client.mjs";
@@ -57,8 +71,8 @@ function BrandValue({ food }: { food: FoodReference }) {
             官方每份参考 · {n.per_serving.label}
           </p>
           <Values values={n.per_serving.nutrients} />
-          <label className="flex items-center gap-3 text-sm" htmlFor={amountId}>
-            食用份数
+          <div className="flex items-center gap-3">
+            <Label htmlFor={amountId}>食用份数</Label>
             <Input
               id={amountId}
               type="number"
@@ -69,7 +83,7 @@ function BrandValue({ food }: { food: FoodReference }) {
               aria-invalid={!valid || result?.status === "fallback"}
               onChange={(e) => setAmount(e.target.value)}
             />
-          </label>
+          </div>
           {!valid || result?.status === "fallback" ? (
             <p role="alert" className="text-sm">
               请输入大于0且可计算的有效份数。
@@ -107,37 +121,42 @@ function BrandValue({ food }: { food: FoodReference }) {
         </>
       )}
       {food.fallback && (
-        <details className="nutrition-explanation">
-          <summary>需要通用估算时</summary>
-          <p className="detail-scope">{food.fallback.notice}</p>
-          <Button
-            size="sm"
-            variant="outline"
-            aria-pressed={acceptProxy}
-            onClick={() => setAcceptProxy(!acceptProxy)}
-          >
-            {acceptProxy ? "收起通用粗估" : "接受通用粗估"}
-          </Button>
-          {acceptProxy && (
-            <div className="space-y-2" aria-live="polite">
-              <p className="nutrition-basis">
-                同类食物粗估 · 每100g · 非该品牌官方数据
-              </p>
-              <Values values={food.fallback.per_100g} />
-              {safeExternalURL(food.fallback.source.url) && (
-                <a
-                  className="nutrition-source"
-                  href={food.fallback.source.url}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                >
-                  通用参考来源
-                  <ExternalLink aria-hidden="true" />
-                </a>
-              )}
-            </div>
-          )}
-        </details>
+        <Collapsible className="nutrition-explanation">
+          <CollapsibleTrigger>
+            需要通用估算时
+            <ChevronDown aria-hidden="true" />
+          </CollapsibleTrigger>
+          <CollapsibleContent className="space-y-2">
+            <p className="detail-scope">{food.fallback.notice}</p>
+            <Button
+              size="sm"
+              variant="outline"
+              aria-pressed={acceptProxy}
+              onClick={() => setAcceptProxy(!acceptProxy)}
+            >
+              {acceptProxy ? "收起通用粗估" : "接受通用粗估"}
+            </Button>
+            {acceptProxy && (
+              <div className="space-y-2" aria-live="polite">
+                <p className="nutrition-basis">
+                  同类食物粗估 · 每100g · 非该品牌官方数据
+                </p>
+                <Values values={food.fallback.per_100g} />
+                {safeExternalURL(food.fallback.source.url) && (
+                  <a
+                    className="nutrition-source"
+                    href={food.fallback.source.url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    通用参考来源
+                    <ExternalLink aria-hidden="true" />
+                  </a>
+                )}
+              </div>
+            )}
+          </CollapsibleContent>
+        </Collapsible>
       )}
     </div>
   );
@@ -166,21 +185,21 @@ export function FoodReferencesPanel({
         按品牌、地区和规格核对，以下数值独立于上方通用食品或家庭配方。
       </p>
       <div className="space-y-2">
-        <label className="text-sm font-medium" htmlFor={selectId}>
-          选择品牌产品
-        </label>
-        <select
-          id={selectId}
-          value={current.id}
-          onChange={(e) => setSelected(e.target.value)}
-          className="block h-10 w-full min-w-0 max-w-full rounded-lg border border-input bg-background px-3 text-sm outline-none focus-visible:ring-2 focus-visible:ring-ring"
-        >
-          {brands.map((food) => (
-            <option key={food.id} value={food.id}>
-              {food.name}
-            </option>
-          ))}
-        </select>
+        <Label htmlFor={selectId}>选择品牌产品</Label>
+        <Select value={current.id} onValueChange={setSelected}>
+          <SelectTrigger id={selectId} className="h-10 w-full min-w-0">
+            <SelectValue />
+          </SelectTrigger>
+          <SelectContent position="popper">
+            <SelectGroup>
+              {brands.map((food) => (
+                <SelectItem key={food.id} value={food.id}>
+                  {food.name}
+                </SelectItem>
+              ))}
+            </SelectGroup>
+          </SelectContent>
+        </Select>
       </div>
       <BrandValue key={current.id} food={current} />
     </section>
