@@ -1,0 +1,272 @@
+{
+  "schema_version": 1,
+  "id": "boiled-peas-v1",
+  "recipe_id": "catalog-boiled-peas",
+  "recipe_blob_sha": "8326c9b160c352fe4fd6e86cc76101051e469eda",
+  "version": "1",
+  "data_version": "1025a7b1c8b720d0",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "recipe_estimate",
+  "reference_kind": "single_food_composition",
+  "recipe_basis": "source_recipe",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "每100克清水煮青豌豆的可食熟重，沥水称量。仅计去荚青豌豆粒和清水。",
+  "match": {
+    "food_identity": "去荚青豌豆粒",
+    "state": "cooked",
+    "cooking_method": "boiled_drained",
+    "edible_part": "去荚青豌豆粒",
+    "oil_added": false,
+    "sugar_added": false,
+    "sauce_added": false,
+    "brand": null,
+    "excludes": [
+      "额外油、糖和酱料",
+      "不同加工或称重状态"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 99,
+    "protein_g": 8.3,
+    "carbohydrate_g": 18.5,
+    "fat_g": 0.2
+  },
+  "source": {
+    "name": "MEXT 日本食品標準成分表",
+    "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06024_7",
+    "version": "1025a7b1c8b720d0",
+    "fdc_ids": [],
+    "providers": [
+      "mext"
+    ],
+    "food_ids": [
+      {
+        "provider": "mext",
+        "id": "06024"
+      }
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": false,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-peas.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "8326c9b160c352fe4fd6e86cc76101051e469eda"
+  },
+  "profile": {
+    "id": "boiled-peas-v1",
+    "version": "1",
+    "recipe_id": "catalog-boiled-peas",
+    "recipe_blob_sha": "8326c9b160c352fe4fd6e86cc76101051e469eda",
+    "recipe_basis": "source_recipe",
+    "default_for_artwork": true,
+    "method": "recipe_estimate",
+    "scope": "每100克清水煮青豌豆的可食熟重，沥水称量。仅计去荚青豌豆粒和清水。",
+    "match": {
+      "food_identity": "去荚青豌豆粒",
+      "state": "cooked",
+      "cooking_method": "boiled_drained",
+      "edible_part": "去荚青豌豆粒",
+      "oil_added": false,
+      "sugar_added": false,
+      "sauce_added": false,
+      "brand": null,
+      "excludes": [
+        "额外油、糖和酱料",
+        "不同加工或称重状态"
+      ]
+    },
+    "assumptions": [
+      "出锅后沥水称重。食用油、盐和蘸汁按实际用量另计。",
+      "直接按成分表同状态的100克可食部分归一。"
+    ],
+    "uncertainty": [
+      "产地、品种和含水量会影响实际成分。"
+    ],
+    "ingredients": [
+      {
+        "key": "boiled-peas",
+        "name": "去荚青豌豆粒",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 100,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "采用成分表每100克可食部分口径。"
+        },
+        "food": {
+          "provider": "mext",
+          "food_id": "06024",
+          "description": "（えんどう類）　グリンピース　ゆで",
+          "data_type": "MEXT Standard Tables",
+          "snapshot_sha256": "c73412582fc87123d9629293749a95dee66be3a6ebbbc40cfc7bfbb455f83f91"
+        }
+      }
+    ],
+    "final_weight": {
+      "grams": 100,
+      "method": "cold_mix_mass_balance",
+      "evidence": "单项食物按官方成分表对应的可食重量归一。"
+    },
+    "process": {
+      "method": "edible_weight_normalization",
+      "retention_correction": "not_applied",
+      "no_heating_after_weighing": true,
+      "all_edible_material_retained": true
+    },
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-14",
+      "checks": {
+        "food_identity": "（えんどう類）　グリンピース　ゆで",
+        "state_and_cooking": "boiled_drained",
+        "edible_part": "去荚青豌豆粒",
+        "additions": "原味清水或鲜果，额外调料另计。",
+        "brand": "通用来源",
+        "recipe_version": "8326c9b160c352fe4fd6e86cc76101051e469eda"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-peas.md",
+          "note": "项目条目称重基准。"
+        },
+        {
+          "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06024_7",
+          "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 99,
+        "protein_g": 8.3,
+        "carbohydrate_g": 18.5,
+        "fat_g": 0.2
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "identifier": "ENERC_KCAL",
+          "column": "G",
+          "cell": "G511",
+          "unit": "kcal",
+          "raw_value": "99",
+          "amount_per_100g": 99,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "protein_g": {
+          "identifier": "PROT-",
+          "column": "J",
+          "cell": "J511",
+          "unit": "g",
+          "raw_value": "8.3000000000000007",
+          "amount_per_100g": 8.3,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "carbohydrate_g": {
+          "identifier": "CHOCDF-",
+          "column": "U",
+          "cell": "U511",
+          "unit": "g",
+          "raw_value": "18.5",
+          "amount_per_100g": 18.5,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "fat_g": {
+          "identifier": "FAT-",
+          "column": "M",
+          "cell": "M511",
+          "unit": "g",
+          "raw_value": "0.2",
+          "amount_per_100g": 0.2,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        }
+      },
+      "source": {
+        "provider": "mext",
+        "name": "MEXT 日本食品標準成分表",
+        "food_id": "06024",
+        "description": "（えんどう類）　グリンピース　ゆで",
+        "data_type": "MEXT Standard Tables",
+        "publication_date": "2026-03-27",
+        "retrieved_at": "2026-11-14T00:00:00.000Z",
+        "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06024_7",
+        "version": "日本食品標準成分表（八訂）増補2023年 / 正誤表2026-03-27 / c73412582fc87123",
+        "raw_sha256": "c73412582fc87123d9629293749a95dee66be3a6ebbbc40cfc7bfbb455f83f91",
+        "transport": "official_bulk_xlsx",
+        "dataset_url": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_02.xlsx",
+        "dataset_sha256": "0d5a77077dd6cd91cbc2e6e317b8b218a38728c409eed452f1c10635a0d3099c",
+        "sheet_name": "表全体",
+        "row_number": 511,
+        "license": {
+          "name": "MEXT food composition data reuse with attribution",
+          "url": "https://www.mext.go.jp/a_menu/syokuhinseibun/",
+          "attribution": "出典：日本食品標準成分表（八訂）増補2023年（文部科学省）。本项目加工计算。"
+        },
+        "nutrient_definition": {
+          "carbohydrate_g": "CHOCDF-: 差减法总碳水，保留来源口径，不替换为可利用碳水",
+          "energy_kcal": "保留日本成分表能量值，未按4/4/9改写"
+        }
+      }
+    }
+  ],
+  "calculation": {
+    "ingredients": [
+      {
+        "key": "boiled-peas",
+        "name": "去荚青豌豆粒",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 100,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "采用成分表每100克可食部分口径。"
+        },
+        "food": {
+          "provider": "mext",
+          "food_id": "06024",
+          "description": "（えんどう類）　グリンピース　ゆで",
+          "data_type": "MEXT Standard Tables",
+          "snapshot_sha256": "c73412582fc87123d9629293749a95dee66be3a6ebbbc40cfc7bfbb455f83f91"
+        },
+        "per_100g": {
+          "energy_kcal": 99,
+          "protein_g": 8.3,
+          "carbohydrate_g": 18.5,
+          "fat_g": 0.2
+        },
+        "edible_g": 100
+      }
+    ],
+    "total": {
+      "energy_kcal": 99,
+      "protein_g": 8.3,
+      "carbohydrate_g": 18.5,
+      "fat_g": 0.2
+    },
+    "final_edible_g": 100,
+    "per_100g": {
+      "energy_kcal": 99,
+      "protein_g": 8.3,
+      "carbohydrate_g": 18.5,
+      "fat_g": 0.2
+    }
+  },
+  "quality_checks": {
+    "energy_from_macros_kcal": 109,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

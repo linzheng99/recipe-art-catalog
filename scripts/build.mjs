@@ -103,6 +103,9 @@ export function assemble(
       name: artwork.name,
       aliases: artwork.aliases,
       category: references[0].category,
+      ...(references[0].preparation
+        ? { preparation: references[0].preparation }
+        : {}),
       recipe_ids: artwork.recipe_ids,
       illustration_only: true,
       reference_recipes: references.map(

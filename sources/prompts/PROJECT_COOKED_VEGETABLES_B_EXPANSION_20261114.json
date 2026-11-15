@@ -1,0 +1,316 @@
+{
+  "schema_version": 1,
+  "batch_id": "project-cooked-vegetables-b-expansion-20261114",
+  "tool": "image_gen",
+  "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和透明背景。",
+  "artworks": [
+    {
+      "key": "boiled-winter-melon",
+      "name": "清水煮冬瓜",
+      "category": "vegetable_dish",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: plain boiled translucent white peeled winter melon chunks.",
+      "original": "sources/artwork/originals/boiled-winter-melon.png",
+      "status": "approved",
+      "recipe_id": "catalog-boiled-winter-melon",
+      "aliases": [],
+      "review": "sources/artwork/reviews/8ba16685f171.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "600d8158e804330425499d04f0ea98e3e67045e0b8f3bdd58b5b5a260bbe897c",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "boiled-lotus-root",
+      "name": "清水煮莲藕",
+      "category": "vegetable_dish",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: plain boiled creamy lotus root slices with visible holes.",
+      "original": "sources/artwork/originals/boiled-lotus-root.png",
+      "status": "approved",
+      "recipe_id": "catalog-boiled-lotus-root",
+      "aliases": [],
+      "review": "sources/artwork/reviews/8ba16685f171.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "cf1f2f40c11ef4b025d71f193a077f90a1ae4e3a0d07a8b643415bca528552e6",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "steamed-eggplant",
+      "name": "清蒸茄子",
+      "category": "vegetable_dish",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: plain steamed strips of slender Asian purple eggplant.",
+      "original": "sources/artwork/originals/steamed-eggplant.png",
+      "status": "approved",
+      "recipe_id": "catalog-steamed-eggplant",
+      "aliases": [],
+      "review": "sources/artwork/reviews/8ba16685f171.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "036ce2308374ee6d61b394c0452c2a0b1391441ad046ca6bcb4732e846f08f2e",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "steamed-zucchini",
+      "name": "清蒸西葫芦",
+      "category": "vegetable_dish",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: plain steamed green zucchini rounds.",
+      "original": "sources/artwork/originals/steamed-zucchini.png",
+      "status": "approved",
+      "recipe_id": "catalog-steamed-zucchini",
+      "aliases": [],
+      "review": "sources/artwork/reviews/8ba16685f171.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "f39f84fed58037e0121460eb2f246b0c95cd8fac1daf0381eb6b849f77ea0a5c",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "steamed-loofah",
+      "name": "清蒸丝瓜",
+      "category": "vegetable_dish",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: plain steamed peeled pale green loofah rounds.",
+      "original": "sources/artwork/originals/steamed-loofah.png",
+      "status": "approved",
+      "recipe_id": "catalog-steamed-loofah",
+      "aliases": [],
+      "review": "sources/artwork/reviews/8ba16685f171.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "138c6344985726db809a9f8d8afc95c72fdb7b244ca9ea148d6f7d08205feb53",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "boiled-mung-sprouts",
+      "name": "清水煮绿豆芽",
+      "category": "vegetable_dish",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: thoroughly cooked plain mung bean sprouts with short tiny yellow tips.",
+      "original": "sources/artwork/originals/boiled-mung-sprouts.png",
+      "status": "approved",
+      "recipe_id": "catalog-boiled-mung-sprouts",
+      "aliases": [],
+      "review": "sources/artwork/reviews/8ba16685f171.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "270e8b8a0b1017157482012c978ea910150e501e856182703b6fe41d5a359516",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "boiled-soy-sprouts",
+      "name": "清水煮黄豆芽",
+      "category": "vegetable_dish",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: thoroughly cooked plain soybean sprouts with distinct large yellow beans.",
+      "original": "sources/artwork/originals/boiled-soy-sprouts.png",
+      "status": "approved",
+      "recipe_id": "catalog-boiled-soy-sprouts",
+      "aliases": [],
+      "review": "sources/artwork/reviews/8ba16685f171.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "ba2861fab6956c9a6301b159390b2b972ca14010f6b8f8feac6cb732cc5e94b0",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "boiled-shiitake",
+      "name": "清水煮香菇",
+      "category": "vegetable_dish",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: plain boiled brown shiitake caps and slices.",
+      "original": "sources/artwork/originals/boiled-shiitake.png",
+      "status": "approved",
+      "recipe_id": "catalog-boiled-shiitake",
+      "aliases": [],
+      "review": "sources/artwork/reviews/8ba16685f171.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "89ea48b495463ecfea4bb6f27f3f600f5e51702cfc5c6667bc6e0d7bcb0915c4",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "boiled-button-mushroom",
+      "name": "清水煮口蘑",
+      "category": "vegetable_dish",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: plain boiled white button mushrooms and cut halves.",
+      "original": "sources/artwork/originals/boiled-button-mushroom.png",
+      "status": "approved",
+      "recipe_id": "catalog-boiled-button-mushroom",
+      "aliases": [],
+      "review": "sources/artwork/reviews/8ba16685f171.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "1256fb954294fbe338f8de571340445616fba9edf3747a298aa6d9760192c77c",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "boiled-king-oyster",
+      "name": "清水煮杏鲍菇",
+      "category": "vegetable_dish",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: plain boiled king oyster mushroom slices.",
+      "original": "sources/artwork/originals/boiled-king-oyster.png",
+      "status": "approved",
+      "recipe_id": "catalog-boiled-king-oyster",
+      "aliases": [],
+      "review": "sources/artwork/reviews/8ba16685f171.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "89b261798f008e0145990cb762d69811db8a04a9440c9de1860121c8f97dfa94",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "boiled-enoki",
+      "name": "清水煮金针菇",
+      "category": "vegetable_dish",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: plain thoroughly boiled cream enoki mushroom bundles.",
+      "original": "sources/artwork/originals/boiled-enoki.png",
+      "status": "approved",
+      "recipe_id": "catalog-boiled-enoki",
+      "aliases": [],
+      "review": "sources/artwork/reviews/8ba16685f171.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "d1cf9dda990aa4ffd8ecbb16861b2fa1e3e61501318644be2ca0f4c6f0c6f12c",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "steamed-potato",
+      "name": "清蒸土豆",
+      "category": "staple",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: plain steamed chunks of peeled yellow potatoes.",
+      "original": "sources/artwork/originals/steamed-potato.png",
+      "status": "approved",
+      "recipe_id": "catalog-steamed-potato",
+      "aliases": [],
+      "review": "sources/artwork/reviews/8ba16685f171.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "129f37620dc47c568df26c14268a379ebd8fd5a7e0fa5633677060db81868cdd",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "steamed-taro",
+      "name": "清蒸芋头",
+      "category": "staple",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: plain steamed pale taro chunks with tiny purple flecks.",
+      "original": "sources/artwork/originals/steamed-taro.png",
+      "status": "approved",
+      "recipe_id": "catalog-steamed-taro",
+      "aliases": [],
+      "review": "sources/artwork/reviews/8ba16685f171.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "088e19f458a7759bb90c436c1779c41801c7e55e089c0938dd8c2aadc954af2c",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "boiled-peas",
+      "name": "清水煮青豌豆",
+      "category": "vegetable_dish",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: plain boiled bright green shelled peas in a shallow bowl.",
+      "original": "sources/artwork/originals/boiled-peas.png",
+      "status": "approved",
+      "recipe_id": "catalog-boiled-peas",
+      "aliases": [],
+      "review": "sources/artwork/reviews/8ba16685f171.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "dc79a2ebaa3354d6455ad2b72b78a755df4fc065918fe87a699e425e7e9f8a16",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    }
+  ]
+}

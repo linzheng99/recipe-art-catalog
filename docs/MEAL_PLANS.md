@@ -1,6 +1,6 @@
 # 日常餐食搭配
 
-部署后，从站点根路径读取 `meals/index.json`。目录记录示例搭配，不保存会员输入。首批覆盖工作日早餐、食堂午餐、加班外卖、便利店应急和回家快手饭，每个场景三套。
+部署后，从站点根路径读取 `meals/index.json`。目录记录示例搭配，不保存会员输入。覆盖工作日早餐、食堂午餐、加班外卖、便利店应急和回家快手饭。工作日早餐五套、回家快手饭七套，其余场景各三套。
 
 ## 会员选餐
 
@@ -39,4 +39,4 @@ Mealora 单独记品牌食品时，可直接读取现有 `nutrition/index-lite.j
 
 源数据维护在 `catalog/meals.json`，构建从已审核营养索引和固定成分表快照解析食材。修改组成、可替换项、品牌规格或配料范围时，重新审核源数据并运行 `npm run build`。
 
-整餐插画的提示词和审核状态记录在 `sources/prompts/PROJECT_MEAL_ARTWORK_20261111.json`，PNG 原稿保存在 `sources/artwork/originals/meals/`。使用 `scripts/food-artwork/review.py --queue <队列> sheet` 查看原稿和 44px 预览。通过后，用 `scripts/food-artwork/publish-meals.py <队列> <审核 JSON> --reviewed-at YYYY-MM-DD` 登记和压图，再运行 `npm run build`。发布时保留已有摘要图片。
+整餐插画的提示词和审核状态记录在 `sources/prompts/PROJECT_MEAL_ARTWORK_*.json`，PNG 原稿保存在 `sources/artwork/originals/meals/`。使用 `scripts/food-artwork/review.py --queue <队列> sheet` 查看原稿和 44px 预览。通过后，用 `scripts/food-artwork/publish-meals.py <队列> <审核 JSON> --reviewed-at YYYY-MM-DD` 登记和压图，再运行 `npm run build`。发布时保留已有摘要图片。

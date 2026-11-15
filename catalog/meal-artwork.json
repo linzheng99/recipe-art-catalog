@@ -285,6 +285,120 @@
           "sha256": "6c479cb05fce49b7ef8fc49e15af5702f0b88daa4acd4b7a75eadf4b8bb3434f"
         }
       }
+    },
+    "oats-yogurt-kiwi": {
+      "original_sha256": "dd7f3ef9f7d72b656895d48b8ecc66f04a348c1a13855b6e18f662ea0e699bec",
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/meal-oats-yogurt-kiwi.818deab22222f3f0.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17320,
+          "sha256": "818deab22222f3f08f6fff7665ba9e11385ac759462a860e2df8d4620d2cda0c"
+        },
+        "512": {
+          "path": "assets/food-artwork/meal-oats-yogurt-kiwi.566646408bae23c8.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 46514,
+          "sha256": "566646408bae23c853d3a00fdfc3862c4bf03b1311460af078f97e4a62c499c1"
+        }
+      }
+    },
+    "quick-tuna-broccoli-rice": {
+      "original_sha256": "2cd2ac1f28a5175d470f707746eba2f40e1741889b879ec5013dcc71abf16312",
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/meal-quick-tuna-broccoli-rice.c2574f4df00df37c.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 20066,
+          "sha256": "c2574f4df00df37c873a4fcb3ae3fd0ef0eb79b82feb2bd4537a9bc0789931dd"
+        },
+        "512": {
+          "path": "assets/food-artwork/meal-quick-tuna-broccoli-rice.186ac296459648d8.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 57798,
+          "sha256": "186ac296459648d885bf1731a158aaf9c193ed80608001e62032d67d15880037"
+        }
+      }
+    },
+    "meal-fresh-fruit-yogurt": {
+      "original_sha256": "1291dc1680a56caf9de712a554d4b8d06a00c1e502272d1bbb67aa6876ea01e6",
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/meal-meal-fresh-fruit-yogurt.76950c03b57c3c2f.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 16976,
+          "sha256": "76950c03b57c3c2f5f8fd2b4ba9765e31e3b57ad44c311e6df532ca769299ea3"
+        },
+        "512": {
+          "path": "assets/food-artwork/meal-meal-fresh-fruit-yogurt.e1785a74416ef916.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 44122,
+          "sha256": "e1785a74416ef916b350c22751033531bc333a5e17aee6008c5da1d19b131642"
+        }
+      }
+    },
+    "meal-chicken-cauliflower-rice": {
+      "original_sha256": "4b3b66e122d2aba4e62b0f18e769eae8fb451963616678c809062ea849ed9523",
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/meal-meal-chicken-cauliflower-rice.50d3e9c4c4f5bd05.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 22268,
+          "sha256": "50d3e9c4c4f5bd058097dd45066fb510313937d4cdbced1d3e64a4611eed5ed1"
+        },
+        "512": {
+          "path": "assets/food-artwork/meal-meal-chicken-cauliflower-rice.5b6b6d1989272eac.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 64072,
+          "sha256": "5b6b6d1989272eac8f97c3e00292572b27802d3a63022d7f698ef3ce67175afa"
+        }
+      }
+    },
+    "meal-cod-carrot-rice": {
+      "original_sha256": "20a1033e9106828042da23dd4156b90f15c621fe414f0ede7d83711d683f3521",
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/meal-meal-cod-carrot-rice.4faf0434eb45a510.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 16140,
+          "sha256": "4faf0434eb45a510d46cedae9fbb030720b8c6ea6394b20bed721ccbaeec8cad"
+        },
+        "512": {
+          "path": "assets/food-artwork/meal-meal-cod-carrot-rice.7a2762848167cb66.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 40724,
+          "sha256": "7a2762848167cb6696783518d5465f0bbfae3656afc65b235f734f2f2048c9ba"
+        }
+      }
+    },
+    "meal-egg-peas-sweet-potato": {
+      "original_sha256": "4aa33bf0b229410235a5bbb6ef407e08e02921065b256a8f945f4a464a94ee0b",
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/meal-meal-egg-peas-sweet-potato.6ddb3ec80f735de7.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17144,
+          "sha256": "6ddb3ec80f735de7a6f91b23aac3a6b01f77fd745df02e044c2465df6be9cfb5"
+        },
+        "512": {
+          "path": "assets/food-artwork/meal-meal-egg-peas-sweet-potato.5d70f315cf4856da.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 45514,
+          "sha256": "5d70f315cf4856da700604a0ace7bc27e526a432ec232116579450bddfd34e18"
+        }
+      }
     }
   }
 }

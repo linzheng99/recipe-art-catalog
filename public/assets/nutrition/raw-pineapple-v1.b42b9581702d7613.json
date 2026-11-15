@@ -1,0 +1,162 @@
+{
+  "schema_version": 1,
+  "id": "raw-pineapple-v1",
+  "recipe_id": "catalog-raw-pineapple",
+  "recipe_blob_sha": "b94c0d258956afdd4fb223f07bf61cec93a6239f",
+  "version": "1",
+  "data_version": "bef29f775a11aa0c",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "usda_direct",
+  "recipe_basis": "source_recipe",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "每 100 克去皮去眼的生菠萝果肉。",
+  "match": {
+    "food_identity": "去皮去眼的生菠萝果肉",
+    "state": "raw",
+    "cooking_method": "uncooked",
+    "edible_part": "去皮去眼的生菠萝果肉",
+    "oil_added": false,
+    "sugar_added": false,
+    "sauce_added": false,
+    "brand": null,
+    "excludes": [
+      "额外油、糖和酱料",
+      "熟食或不同加工状态"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 50,
+    "protein_g": 0.54,
+    "carbohydrate_g": 13.1,
+    "fat_g": 0.12
+  },
+  "source": {
+    "name": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/169124/nutrients",
+    "version": "bef29f775a11aa0c",
+    "fdc_ids": [
+      169124
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": false,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-pineapple.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "b94c0d258956afdd4fb223f07bf61cec93a6239f"
+  },
+  "profile": {
+    "id": "raw-pineapple-v1",
+    "version": "1",
+    "recipe_id": "catalog-raw-pineapple",
+    "recipe_blob_sha": "b94c0d258956afdd4fb223f07bf61cec93a6239f",
+    "recipe_basis": "source_recipe",
+    "default_for_artwork": true,
+    "method": "usda_direct",
+    "food": {
+      "fdc_id": 169124,
+      "description": "Pineapple, raw, all varieties",
+      "data_type": "SR Legacy",
+      "snapshot_sha256": "3247a27106bced56801bdebd6df7b347988c291e8f1f32c7a9561b831b9dab93"
+    },
+    "scope": "每 100 克去皮去眼的生菠萝果肉。",
+    "match": {
+      "food_identity": "去皮去眼的生菠萝果肉",
+      "state": "raw",
+      "cooking_method": "uncooked",
+      "edible_part": "去皮去眼的生菠萝果肉",
+      "oil_added": false,
+      "sugar_added": false,
+      "sauce_added": false,
+      "brand": null,
+      "excludes": [
+        "额外油、糖和酱料",
+        "熟食或不同加工状态"
+      ]
+    },
+    "assumptions": [
+      "去掉不可食部分后称重。糖水罐头、果干、果汁与额外加糖另行记录。"
+    ],
+    "uncertainty": [
+      "品种、成熟度及含水量会改变实际成分。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-14",
+      "checks": {
+        "food_identity": "Pineapple, raw, all varieties",
+        "state_and_cooking": "生食材基准",
+        "edible_part": "去皮去眼的生菠萝果肉",
+        "additions": "无额外配料",
+        "brand": "USDA 通用食物",
+        "recipe_version": "b94c0d258956afdd4fb223f07bf61cec93a6239f"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-pineapple.md",
+          "note": "项目条目定义可食部分和称重口径。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169124/nutrients",
+          "note": "核对 USDA 原始缓存的食物名称、生熟状态与营养基准。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 50,
+        "protein_g": 0.54,
+        "carbohydrate_g": 13.1,
+        "fat_g": 0.12
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 50
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0.54
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 13.1
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.12
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169124,
+        "description": "Pineapple, raw, all varieties",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:02:20.395Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169124/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 3247a27106bced56",
+        "raw_sha256": "3247a27106bced56801bdebd6df7b347988c291e8f1f32c7a9561b831b9dab93",
+        "transport": "api_search_snapshot",
+        "query_sha256": "56befb1009b650677df8d560b99c8eaa9196fa8306c8bcd5501c42a4b6b012ed"
+      }
+    }
+  ],
+  "calculation": null,
+  "quality_checks": {
+    "energy_from_macros_kcal": 55.64,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

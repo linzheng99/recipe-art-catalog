@@ -10,6 +10,7 @@ export const categories: Record<string, string> = {
   vegetable_dish: "清爽素菜",
   aquatic: "水产海鲜",
   fruit: "水果",
+  simple_vegetables: "简做蔬菜",
   breakfast: "早餐",
   staple: "主食",
   dessert: "甜点",
@@ -78,6 +79,7 @@ export interface Artwork {
   name: string;
   aliases: string[];
   category: string;
+  preparation?: "boiled" | "blanched" | "steamed";
   generation?: {
     prompt: string;
     correction: { prompt: string; reason: string } | null;
@@ -112,6 +114,15 @@ export interface Catalog {
 export const normalize = (text: string) =>
   text.normalize("NFKC").replace(/\s+/g, "").toLowerCase();
 
+export function matchesCategory(item: Artwork, category: string) {
+  if (category !== "simple_vegetables")
+    return category === "all" || item.category === category;
+  return (
+    item.category === "vegetable_dish" &&
+    (item.preparation !== undefined || /^(清水煮|白灼|清蒸)/.test(item.name))
+  );
+}
+
 export function filterArtworks(
   artworks: Artwork[],
   query: string,
@@ -134,7 +145,7 @@ export function filterArtworks(
           return stars && /^★{1,5}$/.test(stars) ? [stars.length] : [];
         });
       return (
-        (category === "all" || item.category === category) &&
+        matchesCategory(item, category) &&
         (difficulty === "all" || levels.includes(Number(difficulty))) &&
         (names.some((name) => name.includes(term)) ||
           tokens.every((token) => names.some((name) => name.includes(token))))
@@ -382,6 +393,10 @@ export function parseCatalog(value: unknown): Catalog {
       !Array.isArray(item.aliases) ||
       !item.aliases.every((name) => typeof name === "string") ||
       typeof item.category !== "string" ||
+      (item.preparation !== undefined &&
+        item.preparation !== "boiled" &&
+        item.preparation !== "blanched" &&
+        item.preparation !== "steamed") ||
       !record(item.variants) ||
       !Array.isArray(item.reference_recipes)
     ) {

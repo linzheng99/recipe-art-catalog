@@ -111,7 +111,14 @@ test("水果可独立筛选，苹果显示单项食品成分表参考", async ({
     .click();
   await expect(
     page.getByRole("button", { name: /^查看.+插画详情$/ }),
-  ).toHaveCount(6);
+  ).toHaveCount(24);
+  await page.getByRole("button", { name: "再看看更多菜品" }).click();
+  await expect(
+    page.getByRole("button", { name: /^查看.+插画详情$/ }),
+  ).toHaveCount(32);
+  await expect(
+    page.getByRole("button", { name: "查看牛油果插画详情" }),
+  ).toBeVisible();
   await page
     .getByRole("button", { name: "查看苹果插画详情", exact: true })
     .click();
@@ -122,6 +129,17 @@ test("水果可独立筛选，苹果显示单项食品成分表参考", async ({
   ).toBeVisible();
   await expect(dialog.getByText(/生带皮苹果果肉，去芯/).first()).toBeVisible();
   await expect(dialog.getByText("家庭配方估算，非实测")).toHaveCount(0);
+});
+
+test("简做蔬菜筛选区分同种食材的生重与熟重条目", async ({ page }) => {
+  await page.goto("./catalog/?category=simple_vegetables");
+  await page.getByRole("searchbox").fill("大白菜");
+  await expect(
+    page.getByRole("button", { name: "查看大白菜插画详情" }),
+  ).toHaveCount(0);
+  await page.getByRole("button", { name: "查看清水煮大白菜插画详情" }).click();
+  const dialog = page.getByRole("dialog");
+  await expect(dialog.getByText(/可食熟重，沥水称量/).first()).toBeVisible();
 });
 
 test("一人餐按每份热量与蛋白质排序，打开详情可切换份重", async ({ page }) => {

@@ -1,0 +1,88 @@
+{
+  "schema_version": 1,
+  "batch_id": "project-meal-artwork-expansion-20261114",
+  "tool": "image_gen",
+  "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和透明背景。",
+  "artworks": [
+    {
+      "key": "meal-fresh-fruit-yogurt",
+      "name": "蓝莓芒果酸奶燕麦",
+      "category": "meal",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: two bowls on a tray, one bowl of cooked oats and one bowl of plain white Greek yogurt topped with golden mango cubes and dark blueberries.",
+      "original": "sources/artwork/originals/meals/meal-fresh-fruit-yogurt.png",
+      "status": "approved",
+      "meal_id": "meal-fresh-fruit-yogurt",
+      "review": "sources/artwork/reviews/a0deedee98f8.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "1291dc1680a56caf9de712a554d4b8d06a00c1e502272d1bbb67aa6876ea01e6",
+        "checks": [
+          "默认搭配食材可辨认，已查看原稿和 44px 预览",
+          "真实透明背景，主体完整，品牌搭配无标识"
+        ]
+      }
+    },
+    {
+      "key": "meal-chicken-cauliflower-rice",
+      "name": "鸡胸花菜糙米饭",
+      "category": "meal",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: a balanced home lunch plate with sliced cooked chicken breast, boiled white cauliflower florets, and brown rice.",
+      "original": "sources/artwork/originals/meals/meal-chicken-cauliflower-rice.png",
+      "status": "approved",
+      "meal_id": "meal-chicken-cauliflower-rice",
+      "review": "sources/artwork/reviews/a0deedee98f8.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "4b3b66e122d2aba4e62b0f18e769eae8fb451963616678c809062ea849ed9523",
+        "checks": [
+          "默认搭配食材可辨认，已查看原稿和 44px 预览",
+          "真实透明背景，主体完整，品牌搭配无标识"
+        ]
+      }
+    },
+    {
+      "key": "meal-cod-carrot-rice",
+      "name": "鳕鱼胡萝卜米饭",
+      "category": "meal",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: a meal plate with one plain steamed white cod fillet, boiled orange carrot rounds, and plain white rice.",
+      "original": "sources/artwork/originals/meals/meal-cod-carrot-rice.png",
+      "status": "approved",
+      "meal_id": "meal-cod-carrot-rice",
+      "review": "sources/artwork/reviews/a0deedee98f8.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "20a1033e9106828042da23dd4156b90f15c621fe414f0ede7d83711d683f3521",
+        "checks": [
+          "默认搭配食材可辨认，已查看原稿和 44px 预览",
+          "真实透明背景，主体完整，品牌搭配无标识"
+        ]
+      }
+    },
+    {
+      "key": "meal-egg-peas-sweet-potato",
+      "name": "鸡蛋豌豆红薯便当",
+      "category": "meal",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: a bento tray with halved boiled eggs, shelled green peas, and steamed orange sweet potato chunks.",
+      "original": "sources/artwork/originals/meals/meal-egg-peas-sweet-potato.png",
+      "status": "approved",
+      "meal_id": "meal-egg-peas-sweet-potato",
+      "review": "sources/artwork/reviews/a0deedee98f8.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "4aa33bf0b229410235a5bbb6ef407e08e02921065b256a8f945f4a464a94ee0b",
+        "checks": [
+          "默认搭配食材可辨认，已查看原稿和 44px 预览",
+          "真实透明背景，主体完整，品牌搭配无标识"
+        ]
+      }
+    }
+  ]
+}

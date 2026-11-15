@@ -28,6 +28,8 @@ export async function loadRecipeSources(root) {
       !recipe.version ||
       (recipe.entry_type !== undefined &&
         recipe.entry_type !== "generic_food") ||
+      (recipe.preparation !== undefined &&
+        !["boiled", "blanched", "steamed"].includes(recipe.preparation)) ||
       !/^sources\/recipes\/[a-z0-9-]+\.md$/.test(recipe.path) ||
       !/^[a-f0-9]{40}$/.test(recipe.blob_sha) ||
       !/^https:\/\/github\.com\/linzheng99\/recipe-art-catalog\/blob\//.test(

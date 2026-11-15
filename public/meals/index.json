@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "nutrition_version": "2ec4a9caf4879458",
+  "nutrition_version": "2c9297abda7d4df6",
   "scenes": {
     "weekday-breakfast": "工作日早餐",
     "canteen-lunch": "食堂午餐",
@@ -1580,6 +1580,326 @@
         "kind": "packaged_reference",
         "fdc_id": 172217
       }
+    },
+    "kiwi": {
+      "name": "猕猴桃",
+      "scope": "每 100 克去皮生绿心猕猴桃果肉。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 61,
+        "protein_g": 1.14,
+        "carbohydrate_g": 14.7,
+        "fat_g": 0.52,
+        "sodium_mg": 3,
+        "fiber_g": 3
+      },
+      "serving_g": null,
+      "artwork_key": "raw-kiwi",
+      "ingredients": [
+        "猕猴桃"
+      ],
+      "contains": [],
+      "ingredient_status": "listed",
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/168153/nutrients",
+        "version": "6e87dd0ae9dcdcd8",
+        "fdc_ids": [
+          168153
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "catalog-raw-kiwi",
+        "profile_id": "raw-kiwi-v1",
+        "match": {
+          "food_identity": "去皮生绿心猕猴桃果肉",
+          "state": "raw",
+          "cooking_method": "uncooked",
+          "edible_part": "去皮生绿心猕猴桃果肉",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "额外油、糖和酱料",
+            "熟食或不同加工状态"
+          ]
+        }
+      }
+    },
+    "raw-blueberry": {
+      "name": "蓝莓",
+      "scope": "每100克去蒂的鲜蓝莓。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 48,
+        "protein_g": 0.5,
+        "carbohydrate_g": 12.9,
+        "fat_g": 0.1,
+        "sodium_mg": 1,
+        "fiber_g": 3.3
+      },
+      "serving_g": null,
+      "artwork_key": "raw-blueberry",
+      "ingredients": [
+        "蓝莓"
+      ],
+      "contains": [],
+      "ingredient_status": "listed",
+      "source": {
+        "name": "MEXT 日本食品標準成分表",
+        "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07124_7",
+        "version": "e5bfcfdd52d0a47c",
+        "fdc_ids": [],
+        "providers": [
+          "mext"
+        ],
+        "food_ids": [
+          {
+            "provider": "mext",
+            "id": "07124"
+          }
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "catalog-raw-blueberry",
+        "profile_id": "raw-blueberry-v1",
+        "match": {
+          "food_identity": "去蒂的鲜蓝莓",
+          "state": "raw",
+          "cooking_method": "uncooked",
+          "edible_part": "去蒂的鲜蓝莓",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "额外油、糖和酱料",
+            "不同加工或称重状态"
+          ]
+        }
+      }
+    },
+    "raw-mango": {
+      "name": "芒果",
+      "scope": "每100克去皮去核的鲜芒果果肉。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 68,
+        "protein_g": 0.6,
+        "carbohydrate_g": 16.9,
+        "fat_g": 0.1,
+        "sodium_mg": 1,
+        "fiber_g": 1.3
+      },
+      "serving_g": null,
+      "artwork_key": "raw-mango",
+      "ingredients": [
+        "芒果"
+      ],
+      "contains": [],
+      "ingredient_status": "listed",
+      "source": {
+        "name": "MEXT 日本食品標準成分表",
+        "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07132_7",
+        "version": "b029f06f646a6467",
+        "fdc_ids": [],
+        "providers": [
+          "mext"
+        ],
+        "food_ids": [
+          {
+            "provider": "mext",
+            "id": "07132"
+          }
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "catalog-raw-mango",
+        "profile_id": "raw-mango-v1",
+        "match": {
+          "food_identity": "去皮去核的鲜芒果果肉",
+          "state": "raw",
+          "cooking_method": "uncooked",
+          "edible_part": "去皮去核的鲜芒果果肉",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "额外油、糖和酱料",
+            "不同加工或称重状态"
+          ]
+        }
+      }
+    },
+    "boiled-cauliflower": {
+      "name": "清水煮花菜",
+      "scope": "每100克清水煮花菜的可食熟重，沥水称量。仅计白花菜花球和清水。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 26,
+        "protein_g": 2.7,
+        "carbohydrate_g": 5.1,
+        "fat_g": 0.1,
+        "sodium_mg": 8,
+        "fiber_g": 3.2
+      },
+      "serving_g": null,
+      "artwork_key": "boiled-cauliflower",
+      "ingredients": [
+        "花菜",
+        "水"
+      ],
+      "contains": [],
+      "ingredient_status": "listed",
+      "source": {
+        "name": "MEXT 日本食品標準成分表",
+        "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06055_7",
+        "version": "a2ff464b104127db",
+        "fdc_ids": [],
+        "providers": [
+          "mext"
+        ],
+        "food_ids": [
+          {
+            "provider": "mext",
+            "id": "06055"
+          }
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "catalog-boiled-cauliflower",
+        "profile_id": "boiled-cauliflower-v1",
+        "match": {
+          "food_identity": "白花菜花球",
+          "state": "cooked",
+          "cooking_method": "boiled_drained",
+          "edible_part": "白花菜花球",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "额外油、糖和酱料",
+            "不同加工或称重状态"
+          ]
+        }
+      }
+    },
+    "boiled-carrot": {
+      "name": "清水煮胡萝卜",
+      "scope": "每100克清水煮胡萝卜的可食熟重，沥水称量。仅计去皮胡萝卜和清水。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 28,
+        "protein_g": 0.7,
+        "carbohydrate_g": 8.5,
+        "fat_g": 0.1,
+        "sodium_mg": 27,
+        "fiber_g": 2.8
+      },
+      "serving_g": null,
+      "artwork_key": "boiled-carrot",
+      "ingredients": [
+        "胡萝卜",
+        "水"
+      ],
+      "contains": [],
+      "ingredient_status": "listed",
+      "source": {
+        "name": "MEXT 日本食品標準成分表",
+        "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06215_7",
+        "version": "cf296ab79263643d",
+        "fdc_ids": [],
+        "providers": [
+          "mext"
+        ],
+        "food_ids": [
+          {
+            "provider": "mext",
+            "id": "06215"
+          }
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "catalog-boiled-carrot",
+        "profile_id": "boiled-carrot-v1",
+        "match": {
+          "food_identity": "去皮胡萝卜",
+          "state": "cooked",
+          "cooking_method": "boiled_drained",
+          "edible_part": "去皮胡萝卜",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "额外油、糖和酱料",
+            "不同加工或称重状态"
+          ]
+        }
+      }
+    },
+    "boiled-peas": {
+      "name": "清水煮青豌豆",
+      "scope": "每100克清水煮青豌豆的可食熟重，沥水称量。仅计去荚青豌豆粒和清水。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 99,
+        "protein_g": 8.3,
+        "carbohydrate_g": 18.5,
+        "fat_g": 0.2,
+        "sodium_mg": 3,
+        "fiber_g": 8.6
+      },
+      "serving_g": null,
+      "artwork_key": "boiled-peas",
+      "ingredients": [
+        "青豌豆",
+        "水"
+      ],
+      "contains": [],
+      "ingredient_status": "listed",
+      "source": {
+        "name": "MEXT 日本食品標準成分表",
+        "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06024_7",
+        "version": "1025a7b1c8b720d0",
+        "fdc_ids": [],
+        "providers": [
+          "mext"
+        ],
+        "food_ids": [
+          {
+            "provider": "mext",
+            "id": "06024"
+          }
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "catalog-boiled-peas",
+        "profile_id": "boiled-peas-v1",
+        "match": {
+          "food_identity": "去荚青豌豆粒",
+          "state": "cooked",
+          "cooking_method": "boiled_drained",
+          "edible_part": "去荚青豌豆粒",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "额外油、糖和酱料",
+            "不同加工或称重状态"
+          ]
+        }
+      }
     }
   },
   "meals": [
@@ -2885,7 +3205,540 @@
           "cross_contact": "unknown"
         }
       }
+    },
+    {
+      "id": "oats-yogurt-kiwi",
+      "name": "燕麦酸奶猕猴桃",
+      "scene": "weekday-breakfast",
+      "method": "home_recipe",
+      "heat": "none",
+      "prep_minutes": 5,
+      "channel": "家中备餐／超市",
+      "member_note": "用提前煮好的原味燕麦粥，猕猴桃去皮称重。酸奶用原味无糖款。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "oats",
+          "amount": 180,
+          "alternatives": [
+            {
+              "item_id": "mantou",
+              "amount": 75
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "yogurt",
+          "amount": 170,
+          "alternatives": [
+            {
+              "item_id": "soy-milk",
+              "amount": 220
+            }
+          ],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "produce",
+          "item_id": "kiwi",
+          "amount": 120,
+          "alternatives": [
+            {
+              "item_id": "banana",
+              "amount": 90
+            }
+          ],
+          "optional": false,
+          "id": "produce"
+        }
+      ],
+      "artwork": {
+        "variants": {
+          "256": {
+            "path": "assets/food-artwork/meal-oats-yogurt-kiwi.818deab22222f3f0.256.webp",
+            "width": 256,
+            "height": 256,
+            "bytes": 17320,
+            "sha256": "818deab22222f3f08f6fff7665ba9e11385ac759462a860e2df8d4620d2cda0c"
+          },
+          "512": {
+            "path": "assets/food-artwork/meal-oats-yogurt-kiwi.566646408bae23c8.512.webp",
+            "width": 512,
+            "height": 512,
+            "bytes": 46514,
+            "sha256": "566646408bae23c853d3a00fdfc3862c4bf03b1311460af078f97e4a62c499c1"
+          }
+        }
+      },
+      "default_portion": {
+        "grams": 470,
+        "nutrients": {
+          "energy_kcal": 304.7,
+          "protein_g": 23.45,
+          "carbohydrate_g": 45.428,
+          "fat_g": 3.989,
+          "sodium_mg": 72,
+          "fiber_g": null
+        },
+        "allergens": {
+          "contains": [
+            "milk",
+            "oats"
+          ],
+          "ingredient_status": "unknown",
+          "cross_contact": "unknown"
+        }
+      }
+    },
+    {
+      "id": "quick-tuna-broccoli-rice",
+      "name": "金枪鱼西兰花饭",
+      "scene": "quick-dinner",
+      "method": "home_recipe",
+      "heat": "microwave",
+      "prep_minutes": 8,
+      "channel": "家中冷藏备菜／超市",
+      "member_note": "熟米饭和提前清水煮熟的西兰花复热，水浸金枪鱼沥干，黄瓜洗净后切丁另配。默认无额外油或酱汁。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "rice",
+          "amount": 150,
+          "alternatives": [
+            {
+              "item_id": "brown-rice",
+              "amount": 150
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "canned-tuna",
+          "amount": 95,
+          "alternatives": [
+            {
+              "item_id": "tofu",
+              "amount": 140
+            }
+          ],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "produce",
+          "item_id": "broccoli",
+          "amount": 120,
+          "alternatives": [],
+          "optional": false,
+          "id": "produce"
+        },
+        {
+          "role": "side",
+          "item_id": "cucumber",
+          "amount": 70,
+          "alternatives": [],
+          "optional": false,
+          "id": "side"
+        }
+      ],
+      "artwork": {
+        "variants": {
+          "256": {
+            "path": "assets/food-artwork/meal-quick-tuna-broccoli-rice.c2574f4df00df37c.256.webp",
+            "width": 256,
+            "height": 256,
+            "bytes": 20066,
+            "sha256": "c2574f4df00df37c873a4fcb3ae3fd0ef0eb79b82feb2bd4537a9bc0789931dd"
+          },
+          "512": {
+            "path": "assets/food-artwork/meal-quick-tuna-broccoli-rice.186ac296459648d8.512.webp",
+            "width": 512,
+            "height": 512,
+            "bytes": 57798,
+            "sha256": "186ac296459648d885bf1731a158aaf9c193ed80608001e62032d67d15880037"
+          }
+        }
+      },
+      "default_portion": {
+        "grams": 435,
+        "nutrients": {
+          "energy_kcal": 357.7,
+          "protein_g": 31.076,
+          "carbohydrate_g": 54.207,
+          "fat_g": 1.633,
+          "sodium_mg": 98.1,
+          "fiber_g": null
+        },
+        "allergens": {
+          "contains": [
+            "fish"
+          ],
+          "ingredient_status": "unknown",
+          "cross_contact": "unknown"
+        }
+      }
+    },
+    {
+      "id": "meal-fresh-fruit-yogurt",
+      "name": "蓝莓芒果酸奶燕麦",
+      "scene": "weekday-breakfast",
+      "method": "home_recipe",
+      "heat": "none",
+      "prep_minutes": 5,
+      "channel": "家中备餐／超市",
+      "member_note": "用提前煮好的原味燕麦粥和无糖酸奶。芒果、蓝莓都按可食净重称量。",
+      "slots": [
+        {
+          "id": "staple",
+          "role": "staple",
+          "item_id": "oats",
+          "amount": 150,
+          "alternatives": [],
+          "optional": false
+        },
+        {
+          "id": "protein",
+          "role": "protein",
+          "item_id": "yogurt",
+          "amount": 170,
+          "alternatives": [
+            {
+              "item_id": "soy-milk",
+              "amount": 220
+            }
+          ],
+          "optional": false
+        },
+        {
+          "id": "fruit",
+          "role": "produce",
+          "item_id": "raw-mango",
+          "amount": 80,
+          "alternatives": [
+            {
+              "item_id": "kiwi",
+              "amount": 90
+            }
+          ],
+          "optional": false
+        },
+        {
+          "id": "berries",
+          "role": "side",
+          "item_id": "raw-blueberry",
+          "amount": 50,
+          "alternatives": [
+            {
+              "item_id": "strawberries",
+              "amount": 70
+            }
+          ],
+          "optional": false
+        }
+      ],
+      "artwork": {
+        "variants": {
+          "256": {
+            "path": "assets/food-artwork/meal-meal-fresh-fruit-yogurt.76950c03b57c3c2f.256.webp",
+            "width": 256,
+            "height": 256,
+            "bytes": 16976,
+            "sha256": "76950c03b57c3c2f5f8fd2b4ba9765e31e3b57ad44c311e6df532ca769299ea3"
+          },
+          "512": {
+            "path": "assets/food-artwork/meal-meal-fresh-fruit-yogurt.e1785a74416ef916.512.webp",
+            "width": 512,
+            "height": 512,
+            "bytes": 44122,
+            "sha256": "e1785a74416ef916b350c22751033531bc333a5e17aee6008c5da1d19b131642"
+          }
+        }
+      },
+      "default_portion": {
+        "grams": 450,
+        "nutrients": {
+          "energy_kcal": 288.6,
+          "protein_g": 22.05,
+          "carbohydrate_g": 44.158,
+          "fat_g": 3.039,
+          "sodium_mg": 68.5,
+          "fiber_g": null
+        },
+        "allergens": {
+          "contains": [
+            "milk",
+            "oats"
+          ],
+          "ingredient_status": "unknown",
+          "cross_contact": "unknown"
+        }
+      }
+    },
+    {
+      "id": "meal-chicken-cauliflower-rice",
+      "name": "鸡胸花菜糙米饭",
+      "scene": "quick-dinner",
+      "method": "home_recipe",
+      "heat": "microwave",
+      "prep_minutes": 8,
+      "channel": "家中备餐／超市",
+      "member_note": "用备好的少油煎鸡胸、清水煮花菜和糙米饭复热。所有食材按可食熟重称量。",
+      "slots": [
+        {
+          "id": "staple",
+          "role": "staple",
+          "item_id": "brown-rice",
+          "amount": 150,
+          "alternatives": [
+            {
+              "item_id": "rice",
+              "amount": 150
+            }
+          ],
+          "optional": false
+        },
+        {
+          "id": "protein",
+          "role": "protein",
+          "item_id": "seared-chicken",
+          "amount": 130,
+          "alternatives": [
+            {
+              "item_id": "fish",
+              "amount": 130
+            }
+          ],
+          "optional": false
+        },
+        {
+          "id": "vegetable",
+          "role": "produce",
+          "item_id": "boiled-cauliflower",
+          "amount": 150,
+          "alternatives": [
+            {
+              "item_id": "broccoli",
+              "amount": 150
+            }
+          ],
+          "optional": false
+        }
+      ],
+      "artwork": {
+        "variants": {
+          "256": {
+            "path": "assets/food-artwork/meal-meal-chicken-cauliflower-rice.50d3e9c4c4f5bd05.256.webp",
+            "width": 256,
+            "height": 256,
+            "bytes": 22268,
+            "sha256": "50d3e9c4c4f5bd058097dd45066fb510313937d4cdbced1d3e64a4611eed5ed1"
+          },
+          "512": {
+            "path": "assets/food-artwork/meal-meal-chicken-cauliflower-rice.5b6b6d1989272eac.512.webp",
+            "width": 512,
+            "height": 512,
+            "bytes": 64072,
+            "sha256": "5b6b6d1989272eac8f97c3e00292572b27802d3a63022d7f698ef3ce67175afa"
+          }
+        }
+      },
+      "default_portion": {
+        "grams": 430,
+        "nutrients": {
+          "energy_kcal": 456.957392,
+          "protein_g": 46.312174,
+          "carbohydrate_g": 46.02,
+          "fat_g": 9.438913,
+          "sodium_mg": null,
+          "fiber_g": null
+        },
+        "allergens": {
+          "contains": [],
+          "ingredient_status": "unknown",
+          "cross_contact": "unknown"
+        }
+      }
+    },
+    {
+      "id": "meal-cod-carrot-rice",
+      "name": "鳕鱼胡萝卜米饭",
+      "scene": "quick-dinner",
+      "method": "home_recipe",
+      "heat": "microwave",
+      "prep_minutes": 8,
+      "channel": "家中备餐／超市",
+      "member_note": "用备好的清蒸鳕鱼、煮胡萝卜和熟米饭复热，鱼按去骨可食熟重称量。",
+      "slots": [
+        {
+          "id": "staple",
+          "role": "staple",
+          "item_id": "rice",
+          "amount": 150,
+          "alternatives": [
+            {
+              "item_id": "brown-rice",
+              "amount": 150
+            }
+          ],
+          "optional": false
+        },
+        {
+          "id": "protein",
+          "role": "protein",
+          "item_id": "fish",
+          "amount": 130,
+          "alternatives": [
+            {
+              "item_id": "chicken",
+              "amount": 130
+            }
+          ],
+          "optional": false
+        },
+        {
+          "id": "vegetable",
+          "role": "produce",
+          "item_id": "boiled-carrot",
+          "amount": 130,
+          "alternatives": [
+            {
+              "item_id": "boiled-cauliflower",
+              "amount": 130
+            }
+          ],
+          "optional": false
+        }
+      ],
+      "artwork": {
+        "variants": {
+          "256": {
+            "path": "assets/food-artwork/meal-meal-cod-carrot-rice.4faf0434eb45a510.256.webp",
+            "width": 256,
+            "height": 256,
+            "bytes": 16140,
+            "sha256": "4faf0434eb45a510d46cedae9fbb030720b8c6ea6394b20bed721ccbaeec8cad"
+          },
+          "512": {
+            "path": "assets/food-artwork/meal-meal-cod-carrot-rice.7a2762848167cb66.512.webp",
+            "width": 512,
+            "height": 512,
+            "bytes": 40724,
+            "sha256": "7a2762848167cb6696783518d5465f0bbfae3656afc65b235f734f2f2048c9ba"
+          }
+        }
+      },
+      "default_portion": {
+        "grams": 410,
+        "nutrients": {
+          "energy_kcal": 340.6,
+          "protein_g": 31.143333,
+          "carbohydrate_g": 54.251667,
+          "fat_g": 0.718333,
+          "sodium_mg": null,
+          "fiber_g": null
+        },
+        "allergens": {
+          "contains": [
+            "fish"
+          ],
+          "ingredient_status": "listed",
+          "cross_contact": "unknown"
+        }
+      }
+    },
+    {
+      "id": "meal-egg-peas-sweet-potato",
+      "name": "鸡蛋豌豆红薯便当",
+      "scene": "quick-dinner",
+      "method": "home_recipe",
+      "heat": "microwave",
+      "prep_minutes": 8,
+      "channel": "家中备餐／超市",
+      "member_note": "红薯、鸡蛋和青豌豆提前蒸煮。红薯去皮、鸡蛋去壳，青豌豆沥水后称重。微波复热时先取出鸡蛋。",
+      "slots": [
+        {
+          "id": "staple",
+          "role": "staple",
+          "item_id": "sweet-potato",
+          "amount": 160,
+          "alternatives": [
+            {
+              "item_id": "corn",
+              "amount": 130
+            }
+          ],
+          "optional": false
+        },
+        {
+          "id": "protein",
+          "role": "protein",
+          "item_id": "egg",
+          "amount": 100,
+          "alternatives": [
+            {
+              "item_id": "chicken",
+              "amount": 100
+            }
+          ],
+          "optional": false
+        },
+        {
+          "id": "vegetable",
+          "role": "produce",
+          "item_id": "boiled-peas",
+          "amount": 100,
+          "alternatives": [
+            {
+              "item_id": "edamame",
+              "amount": 100
+            }
+          ],
+          "optional": false
+        }
+      ],
+      "artwork": {
+        "variants": {
+          "256": {
+            "path": "assets/food-artwork/meal-meal-egg-peas-sweet-potato.6ddb3ec80f735de7.256.webp",
+            "width": 256,
+            "height": 256,
+            "bytes": 17144,
+            "sha256": "6ddb3ec80f735de7a6f91b23aac3a6b01f77fd745df02e044c2465df6be9cfb5"
+          },
+          "512": {
+            "path": "assets/food-artwork/meal-meal-egg-peas-sweet-potato.5d70f315cf4856da.512.webp",
+            "width": 512,
+            "height": 512,
+            "bytes": 45514,
+            "sha256": "5d70f315cf4856da700604a0ace7bc27e526a432ec232116579450bddfd34e18"
+          }
+        }
+      },
+      "default_portion": {
+        "grams": 360,
+        "nutrients": {
+          "energy_kcal": 463.6,
+          "protein_g": 22.8,
+          "carbohydrate_g": 70.66,
+          "fat_g": 11.13,
+          "sodium_mg": 144.6,
+          "fiber_g": 12.28
+        },
+        "allergens": {
+          "contains": [
+            "egg"
+          ],
+          "ingredient_status": "listed",
+          "cross_contact": "unknown"
+        }
+      }
     }
   ],
-  "version": "b38570667c2f76f8"
+  "version": "eb3ad1f0830f2144"
 }

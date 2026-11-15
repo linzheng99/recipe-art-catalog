@@ -9,7 +9,7 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { Dialog } from "@/components/ui/dialog";
 import { ArtworkImage } from "@/components/artwork-image";
 import { ArtworkDetail } from "@/components/artwork-detail";
-import { categories, filterArtworks } from "@/lib/catalog";
+import { categories, filterArtworks, matchesCategory } from "@/lib/catalog";
 import { useCatalogStore } from "@/stores/catalog-store";
 import { useDishNavigation } from "@/hooks/use-dish-navigation";
 
@@ -66,7 +66,7 @@ export function CatalogSection() {
   const filters = [
     ["all", "全部菜品"],
     ...Object.entries(categories).filter(([key]) =>
-      catalog?.artworks.some((item) => item.category === key),
+      catalog?.artworks.some((item) => matchesCategory(item, key)),
     ),
   ];
   const loading = status === "idle" || status === "loading";

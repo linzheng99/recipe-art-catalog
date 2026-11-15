@@ -1,0 +1,105 @@
+{
+  "schema_version": 1,
+  "batch_id": "project-everyday-foods-20261114",
+  "tool": "image_gen",
+  "style_reference": "Recipe Art Catalog：深蓝轮廓、圆润 Q 版食材、浅蓝边白色餐具、真实透明背景。",
+  "artworks": [
+    {
+      "key": "raw-kiwi",
+      "name": "猕猴桃",
+      "category": "fruit",
+      "aliases": [
+        "奇异果",
+        "绿心猕猴桃"
+      ],
+      "recipe_id": "catalog-raw-kiwi",
+      "original": "sources/artwork/originals/raw-kiwi.png",
+      "status": "approved",
+      "prompt": "One independent food icon for Recipe Art Catalog. Deep navy outlines, rounded hand-painted Q-style food shapes, pale-blue rim white ceramic plate or bowls, soft highlights. Entire dish centered, three-quarter overhead view, square composition, clearly identifiable at 44px. Genuine transparent RGBA outside the dish, ample margin on all sides. No words, people, logo, utensils, border, floor or exterior shadow. Subject: two green kiwifruits, one whole fuzzy brown and one cut in half with green flesh, plus a slice.",
+      "review": "sources/artwork/reviews/cd1cacec268c.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "42056fdca40e55a9c5000c264578c0c2880f6e227be80a81f152ac912cfd8366",
+        "checks": [
+          "已查看完整主体和 44px 缩略图，食材可辨认",
+          "保留透明背景、深蓝轮廓和浅蓝边白色餐具",
+          "可食重量按条目范围核算"
+        ]
+      }
+    },
+    {
+      "key": "raw-pineapple",
+      "name": "菠萝",
+      "category": "fruit",
+      "aliases": [
+        "凤梨"
+      ],
+      "recipe_id": "catalog-raw-pineapple",
+      "original": "sources/artwork/originals/raw-pineapple.png",
+      "status": "approved",
+      "prompt": "One independent food icon for Recipe Art Catalog. Deep navy outlines, rounded hand-painted Q-style food shapes, pale-blue rim white ceramic plate or bowls, soft highlights. Entire dish centered, three-quarter overhead view, square composition, clearly identifiable at 44px. Genuine transparent RGBA outside the dish, ample margin on all sides. No words, people, logo, utensils, border, floor or exterior shadow. Subject: one short wedge of yellow pineapple with its recognisable textured rind and a few fresh golden pineapple chunks.",
+      "review": "sources/artwork/reviews/cd1cacec268c.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "ba7ceba943b72672406303680c72aad00f2f97963c420846eafe6cd66735d553",
+        "checks": [
+          "已查看完整主体和 44px 缩略图，食材可辨认",
+          "保留透明背景、深蓝轮廓和浅蓝边白色餐具",
+          "可食重量按条目范围核算"
+        ]
+      }
+    },
+    {
+      "key": "raw-napa-cabbage",
+      "name": "大白菜",
+      "category": "vegetable_dish",
+      "aliases": [
+        "生大白菜"
+      ],
+      "recipe_id": "catalog-raw-napa-cabbage",
+      "original": "sources/artwork/originals/raw-napa-cabbage.png",
+      "status": "approved",
+      "prompt": "One independent food icon for Recipe Art Catalog. Deep navy outlines, rounded hand-painted Q-style food shapes, pale-blue rim white ceramic plate or bowls, soft highlights. Entire dish centered, three-quarter overhead view, square composition, clearly identifiable at 44px. Genuine transparent RGBA outside the dish, ample margin on all sides. No words, people, logo, utensils, border, floor or exterior shadow. Subject: one half of an elongated napa cabbage lengthwise, showing pale ivory white ribs and crinkled pale yellow-green leaves, with two separated raw cabbage leaves.",
+      "review": "sources/artwork/reviews/cd1cacec268c.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "3f1e004dc2f700500385588a1aca138fc60639e5d3e3460ed6f0255a3e2eefce",
+        "checks": [
+          "已查看完整主体和 44px 缩略图，食材可辨认",
+          "保留透明背景、深蓝轮廓和浅蓝边白色餐具",
+          "可食重量按条目范围核算"
+        ]
+      }
+    },
+    {
+      "key": "raw-eggplant",
+      "name": "茄子",
+      "category": "vegetable_dish",
+      "aliases": [
+        "生茄子"
+      ],
+      "recipe_id": "catalog-raw-eggplant",
+      "original": "sources/artwork/originals/raw-eggplant.png",
+      "status": "approved",
+      "prompt": "One independent food icon for Recipe Art Catalog. Deep navy outlines, rounded hand-painted Q-style food shapes, pale-blue rim white ceramic plate or bowls, soft highlights. Entire dish centered, three-quarter overhead view, square composition, clearly identifiable at 44px. Genuine transparent RGBA outside the dish, ample margin on all sides. No words, people, logo, utensils, border, floor or exterior shadow. Subject: two glossy long slender purple Asian eggplants with green caps and a few pale ivory cut slices.",
+      "review": "sources/artwork/reviews/cd1cacec268c.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "70420c7a0f215ccfb45e9bb85bcf0d763730207f584c6f2d5518c53dacc28d1f",
+        "checks": [
+          "已查看完整主体和 44px 缩略图，食材可辨认",
+          "保留透明背景、深蓝轮廓和浅蓝边白色餐具",
+          "可食重量按条目范围核算"
+        ]
+      }
+    }
+  ]
+}

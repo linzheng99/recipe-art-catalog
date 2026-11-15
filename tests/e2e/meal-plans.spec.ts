@@ -70,6 +70,8 @@ test("滚动餐食搭配时查询栏吸顶，仍可切换用餐场景", async ({
   await page.evaluate(() => window.scrollTo({ top: 400, behavior: "instant" }));
   await expect(page.getByRole("banner")).not.toBeInViewport();
   const queryBar = page.locator(".query-bar");
+  const count = queryBar.getByRole("status");
+  await expect(count).toHaveText("21 套餐食");
   await expect
     .poll(() => queryBar.evaluate((bar) => bar.getBoundingClientRect().top))
     .toBeCloseTo(0);
@@ -79,6 +81,7 @@ test("滚动餐食搭配时查询栏吸顶，仍可切换用餐场景", async ({
     .getByRole("option", { name: "工作日早餐", exact: true })
     .press("Enter");
   await expect(scene).toHaveText("工作日早餐");
+  await expect(count).toHaveText("5 套餐食");
   await expect(
     page.getByRole("heading", { name: "燕麦酸奶草莓" }),
   ).toBeVisible();

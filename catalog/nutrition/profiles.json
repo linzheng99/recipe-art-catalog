@@ -116534,6 +116534,4058 @@
           }
         ]
       }
+    },
+    {
+      "id": "raw-kiwi-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-kiwi",
+      "recipe_blob_sha": "4650a28c60a5c08b71c773e65f081786c196702e",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 168153,
+        "description": "Kiwifruit, green, raw",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "5221f6f0b098e80ee0117cfdb5e567bf229b1458f415bec8a24a127065ad14b8"
+      },
+      "scope": "每 100 克去皮生绿心猕猴桃果肉。",
+      "match": {
+        "food_identity": "去皮生绿心猕猴桃果肉",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "去皮生绿心猕猴桃果肉",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "熟食或不同加工状态"
+        ]
+      },
+      "assumptions": [
+        "去掉不可食部分后称重。糖水罐头、果干、果汁与额外加糖另行记录。"
+      ],
+      "uncertainty": [
+        "品种、成熟度及含水量会改变实际成分。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "Kiwifruit, green, raw",
+          "state_and_cooking": "生食材基准",
+          "edible_part": "去皮生绿心猕猴桃果肉",
+          "additions": "无额外配料",
+          "brand": "USDA 通用食物",
+          "recipe_version": "4650a28c60a5c08b71c773e65f081786c196702e"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-kiwi.md",
+            "note": "项目条目定义可食部分和称重口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168153/nutrients",
+            "note": "核对 USDA 原始缓存的食物名称、生熟状态与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-pineapple-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-pineapple",
+      "recipe_blob_sha": "b94c0d258956afdd4fb223f07bf61cec93a6239f",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 169124,
+        "description": "Pineapple, raw, all varieties",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "3247a27106bced56801bdebd6df7b347988c291e8f1f32c7a9561b831b9dab93"
+      },
+      "scope": "每 100 克去皮去眼的生菠萝果肉。",
+      "match": {
+        "food_identity": "去皮去眼的生菠萝果肉",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "去皮去眼的生菠萝果肉",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "熟食或不同加工状态"
+        ]
+      },
+      "assumptions": [
+        "去掉不可食部分后称重。糖水罐头、果干、果汁与额外加糖另行记录。"
+      ],
+      "uncertainty": [
+        "品种、成熟度及含水量会改变实际成分。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "Pineapple, raw, all varieties",
+          "state_and_cooking": "生食材基准",
+          "edible_part": "去皮去眼的生菠萝果肉",
+          "additions": "无额外配料",
+          "brand": "USDA 通用食物",
+          "recipe_version": "b94c0d258956afdd4fb223f07bf61cec93a6239f"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-pineapple.md",
+            "note": "项目条目定义可食部分和称重口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169124/nutrients",
+            "note": "核对 USDA 原始缓存的食物名称、生熟状态与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-napa-cabbage-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-napa-cabbage",
+      "recipe_blob_sha": "0498089b97ea678051c6d831219b8298006a1c84",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 169979,
+        "description": "Cabbage, chinese (pe-tsai), raw",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "468226740907eebf24e666ff99604376ebba34f70e4fcc0f7202caea8ab2c7f0"
+      },
+      "scope": "每 100 克去根及不可食外叶后的生大白菜叶和叶梗。",
+      "match": {
+        "food_identity": "去根及不可食外叶后的生大白菜叶和叶梗",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "去根及不可食外叶后的生大白菜叶和叶梗",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "熟食或不同加工状态"
+        ]
+      },
+      "assumptions": [
+        "下锅前称量净生重。成菜按具体配方记录，并另计烹调用油和调味料。"
+      ],
+      "uncertainty": [
+        "品种、成熟度及含水量会改变实际成分。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "Cabbage, chinese (pe-tsai), raw",
+          "state_and_cooking": "生食材基准",
+          "edible_part": "去根及不可食外叶后的生大白菜叶和叶梗",
+          "additions": "无额外配料",
+          "brand": "USDA 通用食物",
+          "recipe_version": "0498089b97ea678051c6d831219b8298006a1c84"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-napa-cabbage.md",
+            "note": "项目条目定义可食部分和称重口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169979/nutrients",
+            "note": "核对 USDA 原始缓存的食物名称、生熟状态与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-eggplant-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-eggplant",
+      "recipe_blob_sha": "e20ff902e63dc1ea0963ae82bfa9d1e2c57bd84e",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 169228,
+        "description": "Eggplant, raw",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "822f730a8187b1738b50a09abaa22eae5a1d6ec6ffe1b0b5d46ecce1627ca05a"
+      },
+      "scope": "每 100 克去蒂后的带皮生茄子。",
+      "match": {
+        "food_identity": "去蒂后的带皮生茄子",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "去蒂后的带皮生茄子",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "熟食或不同加工状态"
+        ]
+      },
+      "assumptions": [
+        "下锅前称量净生重。成菜按具体配方记录，并另计烹调用油和调味料。"
+      ],
+      "uncertainty": [
+        "品种、成熟度及含水量会改变实际成分。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "Eggplant, raw",
+          "state_and_cooking": "生食材基准",
+          "edible_part": "去蒂后的带皮生茄子",
+          "additions": "无额外配料",
+          "brand": "USDA 通用食物",
+          "recipe_version": "e20ff902e63dc1ea0963ae82bfa9d1e2c57bd84e"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-eggplant.md",
+            "note": "项目条目定义可食部分和称重口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169228/nutrients",
+            "note": "核对 USDA 原始缓存的食物名称、生熟状态与营养基准。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-mandarin-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-mandarin",
+      "recipe_blob_sha": "16cd7af8999a664afe635932a54c9034aba2ff11",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克温州蜜柑去皮去瓣膜的鲜果肉。",
+      "match": {
+        "food_identity": "温州蜜柑去皮去瓣膜的鲜果肉",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "温州蜜柑去皮去瓣膜的鲜果肉",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "剔除不可食部分后称重，糖水罐头、果汁和果干单独记录。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "raw-mandarin",
+          "name": "温州蜜柑去皮去瓣膜的鲜果肉",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "07029",
+            "description": "（かんきつ類）　うんしゅうみかん　砂じょう　普通　生",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "9ab9f4a2cad69fb46cfe52a6fa5cf9293d3a6917e796323c2d6b8964006e158d"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "（かんきつ類）　うんしゅうみかん　砂じょう　普通　生",
+          "state_and_cooking": "uncooked",
+          "edible_part": "温州蜜柑去皮去瓣膜的鲜果肉",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "16cd7af8999a664afe635932a54c9034aba2ff11"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-mandarin.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07029_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-pomelo-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-pomelo",
+      "recipe_blob_sha": "db66d29c25d486a3f511c9759e9d4ed53f2bbe49",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克去皮去膜的文旦柚鲜果肉。",
+      "match": {
+        "food_identity": "去皮去膜的文旦柚鲜果肉",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "去皮去膜的文旦柚鲜果肉",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "剔除不可食部分后称重，糖水罐头、果汁和果干单独记录。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "raw-pomelo",
+          "name": "去皮去膜的文旦柚鲜果肉",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "07126",
+            "description": "（かんきつ類）　ぶんたん　砂じょう　生",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "4d2e70576162c03ab89714e63a7111a9480e13091caec668ee25f8967a9e747f"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "（かんきつ類）　ぶんたん　砂じょう　生",
+          "state_and_cooking": "uncooked",
+          "edible_part": "去皮去膜的文旦柚鲜果肉",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "db66d29c25d486a3f511c9759e9d4ed53f2bbe49"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-pomelo.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07126_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-watermelon-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-watermelon",
+      "recipe_blob_sha": "c1753e3cca71a859273fa0900dd66c30209c2e24",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克去皮去籽的红瓤西瓜。",
+      "match": {
+        "food_identity": "去皮去籽的红瓤西瓜",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "去皮去籽的红瓤西瓜",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "剔除不可食部分后称重，糖水罐头、果汁和果干单独记录。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "raw-watermelon",
+          "name": "去皮去籽的红瓤西瓜",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "07077",
+            "description": "すいか　赤肉種　生",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "e06d0609fe4e97c349499670f103b37ef8b946256c8ff80e847e7d4abb6dbe30"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "すいか　赤肉種　生",
+          "state_and_cooking": "uncooked",
+          "edible_part": "去皮去籽的红瓤西瓜",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "c1753e3cca71a859273fa0900dd66c30209c2e24"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-watermelon.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07077_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-mango-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-mango",
+      "recipe_blob_sha": "172d54a3a1ebbc3d2535424b0f5249fa890098e5",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克去皮去核的鲜芒果果肉。",
+      "match": {
+        "food_identity": "去皮去核的鲜芒果果肉",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "去皮去核的鲜芒果果肉",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "剔除不可食部分后称重，糖水罐头、果汁和果干单独记录。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "raw-mango",
+          "name": "去皮去核的鲜芒果果肉",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "07132",
+            "description": "マンゴー　生",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "0ad5eab16a2258059497dc3b65c8115311524dae022703fd64d05ef9743d6fc4"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "マンゴー　生",
+          "state_and_cooking": "uncooked",
+          "edible_part": "去皮去核的鲜芒果果肉",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "172d54a3a1ebbc3d2535424b0f5249fa890098e5"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-mango.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07132_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-dragon-fruit-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-dragon-fruit",
+      "recipe_blob_sha": "c2ba29e69e11d4c92b304509760ebd10d4532f3e",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克去皮的鲜火龙果果肉。",
+      "match": {
+        "food_identity": "去皮的鲜火龙果果肉",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "去皮的鲜火龙果果肉",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "剔除不可食部分后称重，糖水罐头、果汁和果干单独记录。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "raw-dragon-fruit",
+          "name": "去皮的鲜火龙果果肉",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "07111",
+            "description": "ドラゴンフルーツ　生",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "930a9819d2d156c8801892ada45f54432e684327f2a86c89ea71893f0616ee58"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "ドラゴンフルーツ　生",
+          "state_and_cooking": "uncooked",
+          "edible_part": "去皮的鲜火龙果果肉",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "c2ba29e69e11d4c92b304509760ebd10d4532f3e"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-dragon-fruit.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07111_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-peach-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-peach",
+      "recipe_blob_sha": "7922d5464d38cfcbb570df048c9981b2c927c059",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克去皮去核的鲜白肉桃。",
+      "match": {
+        "food_identity": "去皮去核的鲜白肉桃",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "去皮去核的鲜白肉桃",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "剔除不可食部分后称重，糖水罐头、果汁和果干单独记录。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "raw-peach",
+          "name": "去皮去核的鲜白肉桃",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "07136",
+            "description": "（もも類）　もも　白肉種　生",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "3dd964f6287a1a10abf4bcad61784fabe937b71b5cdb7a223f36443e0f064cfa"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "（もも類）　もも　白肉種　生",
+          "state_and_cooking": "uncooked",
+          "edible_part": "去皮去核的鲜白肉桃",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "7922d5464d38cfcbb570df048c9981b2c927c059"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-peach.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07136_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-plum-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-plum",
+      "recipe_blob_sha": "8a9c4b2dce16d74b86c51865cd43495a09d40693",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克去核的鲜日本李果肉。",
+      "match": {
+        "food_identity": "去核的鲜日本李果肉",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "去核的鲜日本李果肉",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "剔除不可食部分后称重，糖水罐头、果汁和果干单独记录。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "raw-plum",
+          "name": "去核的鲜日本李果肉",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "07080",
+            "description": "（すもも類）　にほんすもも　生",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "16dba1e57460e143122ee2077522f9f8be577345e1877f81b54cfa78df13c88e"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "（すもも類）　にほんすもも　生",
+          "state_and_cooking": "uncooked",
+          "edible_part": "去核的鲜日本李果肉",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "8a9c4b2dce16d74b86c51865cd43495a09d40693"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-plum.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07080_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-apricot-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-apricot",
+      "recipe_blob_sha": "0feb765a38e750f48da48d193cf14f8b41b1cde6",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克去核的鲜杏可食部分。",
+      "match": {
+        "food_identity": "去核的鲜杏可食部分",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "去核的鲜杏可食部分",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "剔除不可食部分后称重，糖水罐头、果汁和果干单独记录。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "raw-apricot",
+          "name": "去核的鲜杏可食部分",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "07007",
+            "description": "あんず　生",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "5c41d90fe35959a8f0e6fd06685c3b9f21359a1256766fc3cd4b40c406ab5909"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "あんず　生",
+          "state_and_cooking": "uncooked",
+          "edible_part": "去核的鲜杏可食部分",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "0feb765a38e750f48da48d193cf14f8b41b1cde6"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-apricot.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07007_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-persimmon-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-persimmon",
+      "recipe_blob_sha": "ff7de1a3c384f08fe0e02121ba36040b321cb99c",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克鲜甜柿去蒂去核可食部分。",
+      "match": {
+        "food_identity": "鲜甜柿去蒂去核可食部分",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "鲜甜柿去蒂去核可食部分",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "剔除不可食部分后称重，糖水罐头、果汁和果干单独记录。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "raw-persimmon",
+          "name": "鲜甜柿去蒂去核可食部分",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "07049",
+            "description": "かき　甘がき　生",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "f5a740e0d0511f1e2f4f87aaa4639797e087d218c44eaf816f0f1d8bf342a862"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "かき　甘がき　生",
+          "state_and_cooking": "uncooked",
+          "edible_part": "鲜甜柿去蒂去核可食部分",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "ff7de1a3c384f08fe0e02121ba36040b321cb99c"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-persimmon.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07049_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-fresh-jujube-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-fresh-jujube",
+      "recipe_blob_sha": "82bfb263918394eb1aacd511d7f922892611b2a5",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克去核的鲜枣可食部分。",
+      "match": {
+        "food_identity": "去核的鲜枣可食部分",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "去核的鲜枣可食部分",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "剔除不可食部分后称重，糖水罐头、果汁和果干单独记录。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "raw-fresh-jujube",
+          "name": "去核的鲜枣可食部分",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "krda",
+            "food_id": "H0160000000a",
+            "description": "대추, 생것",
+            "data_type": "KRDA Standard Food Composition DB",
+            "snapshot_sha256": "eac0d3b7ebbc8ab6246da035d1211cdb8f672eab670fe8df1508adb2f236aa95"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "대추, 생것",
+          "state_and_cooking": "uncooked",
+          "edible_part": "去核的鲜枣可食部分",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "82bfb263918394eb1aacd511d7f922892611b2a5"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-fresh-jujube.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/downloadImg.do",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-pomegranate-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-pomegranate",
+      "recipe_blob_sha": "221b1d8c46740dbf5c04d79ca8edb6212e77f14f",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克去皮去隔膜的石榴鲜籽粒。",
+      "match": {
+        "food_identity": "去皮去隔膜的石榴鲜籽粒",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "去皮去隔膜的石榴鲜籽粒",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "剔除不可食部分后称重，糖水罐头、果汁和果干单独记录。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "raw-pomegranate",
+          "name": "去皮去隔膜的石榴鲜籽粒",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "07073",
+            "description": "ざくろ　生",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "5b2d77786e1ea30468de367c65ddee3a28e720f02d434277c123cb4f9552e2e3"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "ざくろ　生",
+          "state_and_cooking": "uncooked",
+          "edible_part": "去皮去隔膜的石榴鲜籽粒",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "221b1d8c46740dbf5c04d79ca8edb6212e77f14f"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-pomegranate.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07073_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-blueberry-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-blueberry",
+      "recipe_blob_sha": "cb9c90cf79e575ef1dd80529bab9b4b812e74d0d",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克去蒂的鲜蓝莓。",
+      "match": {
+        "food_identity": "去蒂的鲜蓝莓",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "去蒂的鲜蓝莓",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "剔除不可食部分后称重，糖水罐头、果汁和果干单独记录。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "raw-blueberry",
+          "name": "去蒂的鲜蓝莓",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "07124",
+            "description": "ブルーベリー　生",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "db1d30d6f76f0a8cb15bb4fa35f65b212188b0e67f876df07df30eec537d8a2b"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "ブルーベリー　生",
+          "state_and_cooking": "uncooked",
+          "edible_part": "去蒂的鲜蓝莓",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "cb9c90cf79e575ef1dd80529bab9b4b812e74d0d"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-blueberry.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07124_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-mulberry-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-mulberry",
+      "recipe_blob_sha": "a02d9ce6df0c5916ae1bbadd4d12012a533f90c2",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克鲜桑葚可食部分。",
+      "match": {
+        "food_identity": "鲜桑葚可食部分",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "鲜桑葚可食部分",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "剔除不可食部分后称重，糖水罐头、果汁和果干单独记录。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "raw-mulberry",
+          "name": "鲜桑葚可食部分",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "krda",
+            "food_id": "H0680000009a",
+            "description": "오디, 생것",
+            "data_type": "KRDA Standard Food Composition DB",
+            "snapshot_sha256": "4899e1afb9921f57766d214293b4dad5b9f9038f1588bc599fecc65a184a86a7"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "오디, 생것",
+          "state_and_cooking": "uncooked",
+          "edible_part": "鲜桑葚可食部分",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "a02d9ce6df0c5916ae1bbadd4d12012a533f90c2"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-mulberry.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/downloadImg.do",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-cherry-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-cherry",
+      "recipe_blob_sha": "5f9e4b0f9c720bc85937dd3eb30cff534ca25ddf",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克去核去梗的美国产鲜甜樱桃。",
+      "match": {
+        "food_identity": "去核去梗的美国产鲜甜樱桃",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "去核去梗的美国产鲜甜樱桃",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "剔除不可食部分后称重，糖水罐头、果汁和果干单独记录。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "raw-cherry",
+          "name": "去核去梗的美国产鲜甜樱桃",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "07071",
+            "description": "さくらんぼ　米国産　生",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "eb6b63989a5671fc4806563f9b1e043ce7a25676d051970ccb479394faf69c17"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "さくらんぼ　米国産　生",
+          "state_and_cooking": "uncooked",
+          "edible_part": "去核去梗的美国产鲜甜樱桃",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "5f9e4b0f9c720bc85937dd3eb30cff534ca25ddf"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-cherry.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07071_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-yangmei-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-yangmei",
+      "recipe_blob_sha": "fa7eaa9b4228e6f99fdbeabb726f6d3bcb59c758",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克去核的鲜杨梅果肉。",
+      "match": {
+        "food_identity": "去核的鲜杨梅果肉",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "去核的鲜杨梅果肉",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "剔除不可食部分后称重，糖水罐头、果汁和果干单独记录。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "raw-yangmei",
+          "name": "去核的鲜杨梅果肉",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "07141",
+            "description": "やまもも　生",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "524540d55e845c420c98081b22814887c660d1ac2d115e09cc5ff69dd7d20e3a"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "やまもも　生",
+          "state_and_cooking": "uncooked",
+          "edible_part": "去核的鲜杨梅果肉",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "fa7eaa9b4228e6f99fdbeabb726f6d3bcb59c758"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-yangmei.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07141_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-loquat-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-loquat",
+      "recipe_blob_sha": "1d1c90da503541078a3d91a7540d2bc9d1f536f6",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克去皮去核的鲜枇杷果肉。",
+      "match": {
+        "food_identity": "去皮去核的鲜枇杷果肉",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "去皮去核的鲜枇杷果肉",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "剔除不可食部分后称重，糖水罐头、果汁和果干单独记录。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "raw-loquat",
+          "name": "去皮去核的鲜枇杷果肉",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "07114",
+            "description": "びわ　生",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "ff1d28b213af8047b8553708ce1f11fe792cd44b009ddb2e4f859082c510274d"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "びわ　生",
+          "state_and_cooking": "uncooked",
+          "edible_part": "去皮去核的鲜枇杷果肉",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "1d1c90da503541078a3d91a7540d2bc9d1f536f6"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-loquat.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07114_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-cherry-tomato-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-cherry-tomato",
+      "recipe_blob_sha": "a689df6f27062932e3e3e4e6f0d39e4eeec54f9c",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克去蒂的红色鲜小番茄。",
+      "match": {
+        "food_identity": "去蒂的红色鲜小番茄",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "去蒂的红色鲜小番茄",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "剔除不可食部分后称重，糖水罐头、果汁和果干单独记录。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "raw-cherry-tomato",
+          "name": "去蒂的红色鲜小番茄",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "06183",
+            "description": "（トマト類）　赤色ミニトマト　果実　生",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "c261a86f45a4fcabd57bd525c3755b700a6d3e83c29bcb87f7d239f80ed0a4f4"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "（トマト類）　赤色ミニトマト　果実　生",
+          "state_and_cooking": "uncooked",
+          "edible_part": "去蒂的红色鲜小番茄",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "a689df6f27062932e3e3e4e6f0d39e4eeec54f9c"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-cherry-tomato.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06183_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-lychee-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-lychee",
+      "recipe_blob_sha": "3b57bfe54072fc61e1bee3f03cbd559f2e08bd60",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克去壳去核的鲜荔枝果肉。",
+      "match": {
+        "food_identity": "去壳去核的鲜荔枝果肉",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "去壳去核的鲜荔枝果肉",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "剔除不可食部分后称重，糖水罐头、果汁和果干单独记录。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "raw-lychee",
+          "name": "去壳去核的鲜荔枝果肉",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "07144",
+            "description": "ライチー　生",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "b8f73d4271317e5aabde1787abd9611579f1d5cdb0abafecab24bb1ce38ff4ea"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "ライチー　生",
+          "state_and_cooking": "uncooked",
+          "edible_part": "去壳去核的鲜荔枝果肉",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "3b57bfe54072fc61e1bee3f03cbd559f2e08bd60"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-lychee.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07144_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-longan-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-longan",
+      "recipe_blob_sha": "6edfc05db2caf745c01cb197f5464f6371119d21",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克去壳去核的鲜龙眼果肉。",
+      "match": {
+        "food_identity": "去壳去核的鲜龙眼果肉",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "去壳去核的鲜龙眼果肉",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "剔除不可食部分后称重，糖水罐头、果汁和果干单独记录。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "raw-longan",
+          "name": "去壳去核的鲜龙眼果肉",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "krda",
+            "food_id": "H0260000000a",
+            "description": "롱안, 생것",
+            "data_type": "KRDA Standard Food Composition DB",
+            "snapshot_sha256": "a884a1ab139b0f39b8a2d51d6f158545c8a5978bc3553a2adb7b310f8b339ead"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "롱안, 생것",
+          "state_and_cooking": "uncooked",
+          "edible_part": "去壳去核的鲜龙眼果肉",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "6edfc05db2caf745c01cb197f5464f6371119d21"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-longan.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/downloadImg.do",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-papaya-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-papaya",
+      "recipe_blob_sha": "d8ebd4905e5129cd66fcafd06869386e7a86f309",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克去皮去籽的成熟鲜木瓜。",
+      "match": {
+        "food_identity": "去皮去籽的成熟鲜木瓜",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "去皮去籽的成熟鲜木瓜",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "剔除不可食部分后称重，糖水罐头、果汁和果干单独记录。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "raw-papaya",
+          "name": "去皮去籽的成熟鲜木瓜",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "07109",
+            "description": "パパイア　完熟　生",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "6a93234c59a532be8a82bd86402f9a0aa09bd38f16b0a595840ce72d2e6c4ca0"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "パパイア　完熟　生",
+          "state_and_cooking": "uncooked",
+          "edible_part": "去皮去籽的成熟鲜木瓜",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "d8ebd4905e5129cd66fcafd06869386e7a86f309"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-papaya.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07109_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-guava-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-guava",
+      "recipe_blob_sha": "97d1a98694dd56fd20c9e786834b678c75ac9e4d",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克红肉鲜番石榴可食部分。",
+      "match": {
+        "food_identity": "红肉鲜番石榴可食部分",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "红肉鲜番石榴可食部分",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "剔除不可食部分后称重，糖水罐头、果汁和果干单独记录。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "raw-guava",
+          "name": "红肉鲜番石榴可食部分",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "07057",
+            "description": "グァバ　赤肉種　生",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "59710f343f8edd39c20c48b5f4046f2a5df876dffdf278872ff6df3b24e32086"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "グァバ　赤肉種　生",
+          "state_and_cooking": "uncooked",
+          "edible_part": "红肉鲜番石榴可食部分",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "97d1a98694dd56fd20c9e786834b678c75ac9e4d"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-guava.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07057_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-passion-fruit-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-passion-fruit",
+      "recipe_blob_sha": "2ad07aebe0fc3fe8fe4efa02dceeed62f0da26c4",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "scope": "每100克紫皮百香果的鲜果瓤及种子。",
+      "match": {
+        "food_identity": "紫皮百香果的鲜果瓤及种子",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "紫皮百香果的鲜果瓤及种子",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "剔除不可食部分后称重，糖水罐头、果汁和果干单独记录。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "food": {
+        "fdc_id": 169108,
+        "description": "Passion-fruit, (granadilla), purple, raw",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "f47a6d4421aece4354c7496b38cf59262d391d4c01b341ed48025d17dd8acf51"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "Passion-fruit, (granadilla), purple, raw",
+          "state_and_cooking": "uncooked",
+          "edible_part": "紫皮百香果的鲜果瓤及种子",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "2ad07aebe0fc3fe8fe4efa02dceeed62f0da26c4"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-passion-fruit.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169108/nutrients",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "raw-avocado-v1",
+      "version": "1",
+      "recipe_id": "catalog-raw-avocado",
+      "recipe_blob_sha": "2cbd21eeb91025230d2289d38be5b7a694ef83f2",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "scope": "每100克去皮去核的鲜牛油果果肉。",
+      "match": {
+        "food_identity": "去皮去核的鲜牛油果果肉",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "去皮去核的鲜牛油果果肉",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "剔除不可食部分后称重，糖水罐头、果汁和果干单独记录。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "food": {
+        "fdc_id": 171705,
+        "description": "Avocados, raw, all commercial varieties",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "443efe28dd64dceae7cb620cb736f7800be15bd5b4ba81500ad75df0b6b27bd3"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "Avocados, raw, all commercial varieties",
+          "state_and_cooking": "uncooked",
+          "edible_part": "去皮去核的鲜牛油果果肉",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "2cbd21eeb91025230d2289d38be5b7a694ef83f2"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-avocado.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171705/nutrients",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blanched-spinach-v1",
+      "version": "1",
+      "recipe_id": "catalog-blanched-spinach",
+      "recipe_blob_sha": "aaaff4fd0c208104c0d654f40bec1076a150f0e1",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克焯菠菜的可食熟重，沥水称量。仅计菠菜叶和嫩茎和清水。",
+      "match": {
+        "food_identity": "菠菜叶和嫩茎",
+        "state": "cooked",
+        "cooking_method": "blanched_drained",
+        "edible_part": "菠菜叶和嫩茎",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "出锅后沥水称重。食用油、盐和蘸汁按实际用量另计。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "blanched-spinach",
+          "name": "菠菜叶和嫩茎",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "krda",
+            "food_id": "F1150000009c",
+            "description": "시금치, 데친것",
+            "data_type": "KRDA Standard Food Composition DB",
+            "snapshot_sha256": "f0bd50868a6592026646600d1b31314212bc6fb9c2e8a9390becf1a9f4f77b7d"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "시금치, 데친것",
+          "state_and_cooking": "blanched_drained",
+          "edible_part": "菠菜叶和嫩茎",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "aaaff4fd0c208104c0d654f40bec1076a150f0e1"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/blanched-spinach.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/downloadImg.do",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blanched-shanghai-bok-choy-v1",
+      "version": "1",
+      "recipe_id": "catalog-blanched-shanghai-bok-choy",
+      "recipe_blob_sha": "9b1a52569daf97ed9720a2e6857ad4626b2755c2",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克白灼上海青的可食熟重，沥水称量。仅计青梗上海青（青梗菜）和清水。",
+      "match": {
+        "food_identity": "青梗上海青（青梗菜）",
+        "state": "cooked",
+        "cooking_method": "blanched_drained",
+        "edible_part": "青梗上海青（青梗菜）",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "出锅后沥水称重。食用油、盐和蘸汁按实际用量另计。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "blanched-shanghai-bok-choy",
+          "name": "青梗上海青（青梗菜）",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "06161",
+            "description": "チンゲンサイ　葉　ゆで",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "2e8533ddd04eb623b8e70188ad4d0d7b43cd6bc6cc3d1925c4900a3f537e9124"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "チンゲンサイ　葉　ゆで",
+          "state_and_cooking": "blanched_drained",
+          "edible_part": "青梗上海青（青梗菜）",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "9b1a52569daf97ed9720a2e6857ad4626b2755c2"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/blanched-shanghai-bok-choy.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06161_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blanched-bok-choy-v1",
+      "version": "1",
+      "recipe_id": "catalog-blanched-bok-choy",
+      "recipe_blob_sha": "98adb4ebfce8d4691a0e60a69e823f0317e6e6b2",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克白灼小白菜的可食熟重，沥水称量。仅计小白菜叶和嫩梗和清水。",
+      "match": {
+        "food_identity": "小白菜叶和嫩梗",
+        "state": "cooked",
+        "cooking_method": "blanched_drained",
+        "edible_part": "小白菜叶和嫩梗",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "出锅后沥水称重。食用油、盐和蘸汁按实际用量另计。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "blanched-bok-choy",
+          "name": "小白菜叶和嫩梗",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "krda",
+            "food_id": "F1750000009c",
+            "description": "청경채, 데친것",
+            "data_type": "KRDA Standard Food Composition DB",
+            "snapshot_sha256": "28ccacf0e300aa6e78e86f4bd097d709b8e288410c04f1d40f03e254b13597b2"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "청경채, 데친것",
+          "state_and_cooking": "blanched_drained",
+          "edible_part": "小白菜叶和嫩梗",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "98adb4ebfce8d4691a0e60a69e823f0317e6e6b2"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/blanched-bok-choy.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/downloadImg.do",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blanched-okra-v1",
+      "version": "1",
+      "recipe_id": "catalog-blanched-okra",
+      "recipe_blob_sha": "3d3b0e0bc8fbe486e33882918eb8e4885c04d637",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克白灼秋葵的可食熟重，沥水称量。仅计去蒂后的秋葵嫩荚和清水。",
+      "match": {
+        "food_identity": "去蒂后的秋葵嫩荚",
+        "state": "cooked",
+        "cooking_method": "blanched_drained",
+        "edible_part": "去蒂后的秋葵嫩荚",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "出锅后沥水称重。食用油、盐和蘸汁按实际用量另计。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "blanched-okra",
+          "name": "去蒂后的秋葵嫩荚",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "06033",
+            "description": "オクラ　果実　ゆで",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "6d4043281fa437adeffacd828c0ae57bae96ba07e5535d0e067db0138ba556d6"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "オクラ　果実　ゆで",
+          "state_and_cooking": "blanched_drained",
+          "edible_part": "去蒂后的秋葵嫩荚",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "3d3b0e0bc8fbe486e33882918eb8e4885c04d637"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/blanched-okra.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06033_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blanched-celery-v1",
+      "version": "1",
+      "recipe_id": "catalog-blanched-celery",
+      "recipe_blob_sha": "0b19b2da5c61cca9a49690f8d8958d2dfcea9bdc",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克焯西芹的可食熟重，沥水称量。仅计西芹叶柄和清水。",
+      "match": {
+        "food_identity": "西芹叶柄",
+        "state": "cooked",
+        "cooking_method": "blanched_drained",
+        "edible_part": "西芹叶柄",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "出锅后沥水称重。食用油、盐和蘸汁按实际用量另计。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "blanched-celery",
+          "name": "西芹叶柄",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "krda",
+            "food_id": "F1070000009c",
+            "description": "셀러리, 데친것",
+            "data_type": "KRDA Standard Food Composition DB",
+            "snapshot_sha256": "5aa589fd5c98b3db4e9f291a88330523f63920e0686ce8cc5120647512ef0818"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "셀러리, 데친것",
+          "state_and_cooking": "blanched_drained",
+          "edible_part": "西芹叶柄",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "0b19b2da5c61cca9a49690f8d8958d2dfcea9bdc"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/blanched-celery.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/downloadImg.do",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "boiled-cauliflower-v1",
+      "version": "1",
+      "recipe_id": "catalog-boiled-cauliflower",
+      "recipe_blob_sha": "0d767990e6dcf2061204544fc3d882009f5bfd47",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克清水煮花菜的可食熟重，沥水称量。仅计白花菜花球和清水。",
+      "match": {
+        "food_identity": "白花菜花球",
+        "state": "cooked",
+        "cooking_method": "boiled_drained",
+        "edible_part": "白花菜花球",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "出锅后沥水称重。食用油、盐和蘸汁按实际用量另计。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "boiled-cauliflower",
+          "name": "白花菜花球",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "06055",
+            "description": "カリフラワー　花序　ゆで",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "a789e6497509cb095d82acd9bec886e48fbb84200fa03a5decd35ab7772616d4"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "カリフラワー　花序　ゆで",
+          "state_and_cooking": "boiled_drained",
+          "edible_part": "白花菜花球",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "0d767990e6dcf2061204544fc3d882009f5bfd47"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-cauliflower.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06055_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "boiled-napa-cabbage-v1",
+      "version": "1",
+      "recipe_id": "catalog-boiled-napa-cabbage",
+      "recipe_blob_sha": "0ab1b6303385cd925ab69450d8c358e781fef545",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克清水煮大白菜的可食熟重，沥水称量。仅计大白菜结球叶和嫩梗和清水。",
+      "match": {
+        "food_identity": "大白菜结球叶和嫩梗",
+        "state": "cooked",
+        "cooking_method": "boiled_drained",
+        "edible_part": "大白菜结球叶和嫩梗",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "出锅后沥水称重。食用油、盐和蘸汁按实际用量另计。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "boiled-napa-cabbage",
+          "name": "大白菜结球叶和嫩梗",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "06234",
+            "description": "はくさい　結球葉　ゆで",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "e82f3d6c6a5b0259b508dafda0b211fb64f2e51455c9a0494415e1b4b1f9c401"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "はくさい　結球葉　ゆで",
+          "state_and_cooking": "boiled_drained",
+          "edible_part": "大白菜结球叶和嫩梗",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "0ab1b6303385cd925ab69450d8c358e781fef545"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-napa-cabbage.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06234_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "boiled-cabbage-v1",
+      "version": "1",
+      "recipe_id": "catalog-boiled-cabbage",
+      "recipe_blob_sha": "b52a06b90e7e53e48247262d3524b761627a68e8",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克清水煮包菜的可食熟重，沥水称量。仅计绿包菜结球叶和清水。",
+      "match": {
+        "food_identity": "绿包菜结球叶",
+        "state": "cooked",
+        "cooking_method": "boiled_drained",
+        "edible_part": "绿包菜结球叶",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "出锅后沥水称重。食用油、盐和蘸汁按实际用量另计。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "boiled-cabbage",
+          "name": "绿包菜结球叶",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "06062",
+            "description": "（キャベツ類）　キャベツ　結球葉　ゆで",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "78c363fb9412a6a6169b44d9cef094ab84ff9caf89e76fdf0a1e09bbfc1628f2"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "（キャベツ類）　キャベツ　結球葉　ゆで",
+          "state_and_cooking": "boiled_drained",
+          "edible_part": "绿包菜结球叶",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "b52a06b90e7e53e48247262d3524b761627a68e8"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-cabbage.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06062_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "boiled-daikon-v1",
+      "version": "1",
+      "recipe_id": "catalog-boiled-daikon",
+      "recipe_blob_sha": "419d9bd0eecef64135501602c2c99c28094fb094",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克清水煮白萝卜的可食熟重，沥水称量。仅计去皮白萝卜和清水。",
+      "match": {
+        "food_identity": "去皮白萝卜",
+        "state": "cooked",
+        "cooking_method": "boiled_drained",
+        "edible_part": "去皮白萝卜",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "出锅后沥水称重。食用油、盐和蘸汁按实际用量另计。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "boiled-daikon",
+          "name": "去皮白萝卜",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "06135",
+            "description": "（だいこん類）　だいこん　根　皮なし　ゆで",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "432da4b84f7de7cbb99d5b9d3d72af9b50914ff94908d292edc86663bca087cc"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "（だいこん類）　だいこん　根　皮なし　ゆで",
+          "state_and_cooking": "boiled_drained",
+          "edible_part": "去皮白萝卜",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "419d9bd0eecef64135501602c2c99c28094fb094"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-daikon.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06135_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "boiled-carrot-v1",
+      "version": "1",
+      "recipe_id": "catalog-boiled-carrot",
+      "recipe_blob_sha": "7640da786432bcfbaababd9868b9f39f01f4e291",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克清水煮胡萝卜的可食熟重，沥水称量。仅计去皮胡萝卜和清水。",
+      "match": {
+        "food_identity": "去皮胡萝卜",
+        "state": "cooked",
+        "cooking_method": "boiled_drained",
+        "edible_part": "去皮胡萝卜",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "出锅后沥水称重。食用油、盐和蘸汁按实际用量另计。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "boiled-carrot",
+          "name": "去皮胡萝卜",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "06215",
+            "description": "（にんじん類）　にんじん　根　皮なし　ゆで",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "3105f72104ca6d48a589e3f278d2eeb8a7cc3ff865301c37cabfe638898f567c"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "（にんじん類）　にんじん　根　皮なし　ゆで",
+          "state_and_cooking": "boiled_drained",
+          "edible_part": "去皮胡萝卜",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "7640da786432bcfbaababd9868b9f39f01f4e291"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-carrot.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06215_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "boiled-winter-melon-v1",
+      "version": "1",
+      "recipe_id": "catalog-boiled-winter-melon",
+      "recipe_blob_sha": "7388da1c3a2de577b12c66e3c97f87f6d10bb918",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克清水煮冬瓜的可食熟重，沥水称量。仅计去皮去籽冬瓜肉和清水。",
+      "match": {
+        "food_identity": "去皮去籽冬瓜肉",
+        "state": "cooked",
+        "cooking_method": "boiled_drained",
+        "edible_part": "去皮去籽冬瓜肉",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "出锅后沥水称重。食用油、盐和蘸汁按实际用量另计。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "boiled-winter-melon",
+          "name": "去皮去籽冬瓜肉",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "06174",
+            "description": "とうがん　果実　ゆで",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "4c059f1ecb9da57e8c56b271a0df3bb9442e18ab67752276ff5c11a6cde8b42e"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "とうがん　果実　ゆで",
+          "state_and_cooking": "boiled_drained",
+          "edible_part": "去皮去籽冬瓜肉",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "7388da1c3a2de577b12c66e3c97f87f6d10bb918"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-winter-melon.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06174_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "boiled-lotus-root-v1",
+      "version": "1",
+      "recipe_id": "catalog-boiled-lotus-root",
+      "recipe_blob_sha": "d2350efd12ed19788cf7480c94b27f42e98457ec",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克清水煮莲藕的可食熟重，沥水称量。仅计洗净去皮莲藕和清水。",
+      "match": {
+        "food_identity": "洗净去皮莲藕",
+        "state": "cooked",
+        "cooking_method": "boiled_drained",
+        "edible_part": "洗净去皮莲藕",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "出锅后沥水称重。食用油、盐和蘸汁按实际用量另计。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "boiled-lotus-root",
+          "name": "洗净去皮莲藕",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "06318",
+            "description": "れんこん　根茎　ゆで",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "0a90a5d0ecc4ee7290d1b646be430fc8f3e6a1d76cb109d4956b99aeb4b7a556"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "れんこん　根茎　ゆで",
+          "state_and_cooking": "boiled_drained",
+          "edible_part": "洗净去皮莲藕",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "d2350efd12ed19788cf7480c94b27f42e98457ec"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-lotus-root.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06318_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "blanched-asparagus-v1",
+      "version": "1",
+      "recipe_id": "catalog-blanched-asparagus",
+      "recipe_blob_sha": "9b9f6ae9f541cd0ed2220e1caf8aac98b4f22508",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克白灼芦笋的可食熟重，沥水称量。仅计绿色芦笋嫩茎和清水。",
+      "match": {
+        "food_identity": "绿色芦笋嫩茎",
+        "state": "cooked",
+        "cooking_method": "blanched_drained",
+        "edible_part": "绿色芦笋嫩茎",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "出锅后沥水称重。食用油、盐和蘸汁按实际用量另计。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "blanched-asparagus",
+          "name": "绿色芦笋嫩茎",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "krda",
+            "food_id": "F1220000009c",
+            "description": "아스파라거스, 데친것",
+            "data_type": "KRDA Standard Food Composition DB",
+            "snapshot_sha256": "48c8b7c242ea33a7fe9acc0e1a49633f8594097e69ccec641838e1aeb11cec12"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "아스파라거스, 데친것",
+          "state_and_cooking": "blanched_drained",
+          "edible_part": "绿色芦笋嫩茎",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "9b9f6ae9f541cd0ed2220e1caf8aac98b4f22508"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/blanched-asparagus.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/downloadImg.do",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "boiled-mung-sprouts-v1",
+      "version": "1",
+      "recipe_id": "catalog-boiled-mung-sprouts",
+      "recipe_blob_sha": "1f8c7838e89a9436a89c79bfa7ee8b1180d7cb4f",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克清水煮绿豆芽的可食熟重，沥水称量。仅计绿豆芽和清水。",
+      "match": {
+        "food_identity": "绿豆芽",
+        "state": "cooked",
+        "cooking_method": "boiled_drained",
+        "edible_part": "绿豆芽",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "出锅后沥水称重。食用油、盐和蘸汁按实际用量另计。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "boiled-mung-sprouts",
+          "name": "绿豆芽",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "06292",
+            "description": "（もやし類）　りょくとうもやし　ゆで",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "bf5e5b2fc9a3961c50b30bfaebf2d004e5c9d8ee1b5298291b485f34c00c8295"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "（もやし類）　りょくとうもやし　ゆで",
+          "state_and_cooking": "boiled_drained",
+          "edible_part": "绿豆芽",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "1f8c7838e89a9436a89c79bfa7ee8b1180d7cb4f"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-mung-sprouts.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06292_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "boiled-soy-sprouts-v1",
+      "version": "1",
+      "recipe_id": "catalog-boiled-soy-sprouts",
+      "recipe_blob_sha": "81a912dbdc19c50adb1ed1c8540c5965bbb3d754",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克清水煮黄豆芽的可食熟重，沥水称量。仅计黄豆芽和清水。",
+      "match": {
+        "food_identity": "黄豆芽",
+        "state": "cooked",
+        "cooking_method": "boiled_drained",
+        "edible_part": "黄豆芽",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "出锅后沥水称重。食用油、盐和蘸汁按实际用量另计。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "boiled-soy-sprouts",
+          "name": "黄豆芽",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "06288",
+            "description": "（もやし類）　だいずもやし　ゆで",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "70f9711cccde989d73bd1b426aa66744349127c82fdcc2bd014af2fcb4ad8b30"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "（もやし類）　だいずもやし　ゆで",
+          "state_and_cooking": "boiled_drained",
+          "edible_part": "黄豆芽",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "81a912dbdc19c50adb1ed1c8540c5965bbb3d754"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-soy-sprouts.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06288_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "boiled-shiitake-v1",
+      "version": "1",
+      "recipe_id": "catalog-boiled-shiitake",
+      "recipe_blob_sha": "2bfeba09b6512b2720c81a2d2d07a05b93732b10",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克清水煮香菇的可食熟重，沥水称量。仅计菌床栽培鲜香菇可食部分和清水。",
+      "match": {
+        "food_identity": "菌床栽培鲜香菇可食部分",
+        "state": "cooked",
+        "cooking_method": "boiled_drained",
+        "edible_part": "菌床栽培鲜香菇可食部分",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "出锅后沥水称重。食用油、盐和蘸汁按实际用量另计。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "boiled-shiitake",
+          "name": "菌床栽培鲜香菇可食部分",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "08040",
+            "description": "しいたけ　生しいたけ　菌床栽培　ゆで",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "a7f045b16d432567613670dbf5f1790ed57c1736cdcffcfb99647ebe18f8faab"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "しいたけ　生しいたけ　菌床栽培　ゆで",
+          "state_and_cooking": "boiled_drained",
+          "edible_part": "菌床栽培鲜香菇可食部分",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "2bfeba09b6512b2720c81a2d2d07a05b93732b10"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-shiitake.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08040_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "boiled-button-mushroom-v1",
+      "version": "1",
+      "recipe_id": "catalog-boiled-button-mushroom",
+      "recipe_blob_sha": "74e67af68695c54b84b285cc3ec2fbf3cf0933cf",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克清水煮口蘑的可食熟重，沥水称量。仅计鲜双孢蘑菇可食部分和清水。",
+      "match": {
+        "food_identity": "鲜双孢蘑菇可食部分",
+        "state": "cooked",
+        "cooking_method": "boiled_drained",
+        "edible_part": "鲜双孢蘑菇可食部分",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "出锅后沥水称重。食用油、盐和蘸汁按实际用量另计。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "boiled-button-mushroom",
+          "name": "鲜双孢蘑菇可食部分",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "08032",
+            "description": "マッシュルーム　ゆで",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "65dda184bcd205b3527bd75afaf73bfec6c531bfc61f6865b652e3cc5391ee87"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "マッシュルーム　ゆで",
+          "state_and_cooking": "boiled_drained",
+          "edible_part": "鲜双孢蘑菇可食部分",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "74e67af68695c54b84b285cc3ec2fbf3cf0933cf"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-button-mushroom.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08032_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "boiled-king-oyster-v1",
+      "version": "1",
+      "recipe_id": "catalog-boiled-king-oyster",
+      "recipe_blob_sha": "02a448deafb793aba75920df15ca272e8ac386c3",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克清水煮杏鲍菇的可食熟重，沥水称量。仅计鲜杏鲍菇可食部分和清水。",
+      "match": {
+        "food_identity": "鲜杏鲍菇可食部分",
+        "state": "cooked",
+        "cooking_method": "boiled_drained",
+        "edible_part": "鲜杏鲍菇可食部分",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "出锅后沥水称重。食用油、盐和蘸汁按实际用量另计。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "boiled-king-oyster",
+          "name": "鲜杏鲍菇可食部分",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "08048",
+            "description": "（ひらたけ類）　エリンギ　ゆで",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "0158e83e00d25f21d51af7b9e7460f4770b53f67a5fa45fc93a2217b3b57a8d0"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "（ひらたけ類）　エリンギ　ゆで",
+          "state_and_cooking": "boiled_drained",
+          "edible_part": "鲜杏鲍菇可食部分",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "02a448deafb793aba75920df15ca272e8ac386c3"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-king-oyster.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08048_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "boiled-enoki-v1",
+      "version": "1",
+      "recipe_id": "catalog-boiled-enoki",
+      "recipe_blob_sha": "8288ec5e078f3c96eb1a51f89b223b0093560e19",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克清水煮金针菇的可食熟重，沥水称量。仅计去根鲜金针菇和清水。",
+      "match": {
+        "food_identity": "去根鲜金针菇",
+        "state": "cooked",
+        "cooking_method": "boiled_drained",
+        "edible_part": "去根鲜金针菇",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "出锅后沥水称重。食用油、盐和蘸汁按实际用量另计。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "boiled-enoki",
+          "name": "去根鲜金针菇",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "08002",
+            "description": "えのきたけ　ゆで",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "b7af1dde449dddaa19f8b41eece56aa8a0937fb49086bccc99dbb034a515b492"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "えのきたけ　ゆで",
+          "state_and_cooking": "boiled_drained",
+          "edible_part": "去根鲜金针菇",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "8288ec5e078f3c96eb1a51f89b223b0093560e19"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-enoki.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08002_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "steamed-potato-v1",
+      "version": "1",
+      "recipe_id": "catalog-steamed-potato",
+      "recipe_blob_sha": "5b7c963383be811f444d544967ecc9b00ba82744",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克清蒸土豆的可食熟重，沥水称量。仅计去皮土豆和清水。",
+      "match": {
+        "food_identity": "去皮土豆",
+        "state": "cooked",
+        "cooking_method": "steamed",
+        "edible_part": "去皮土豆",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "出锅后沥水称重。食用油、盐和蘸汁按实际用量另计。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "steamed-potato",
+          "name": "去皮土豆",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "02018",
+            "description": "＜いも類＞　じゃがいも　塊茎　皮なし　蒸し",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "37b9f4965526bfca887996c40f3dde488966fd3ba77ac0d33bc53bb98166541c"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "＜いも類＞　じゃがいも　塊茎　皮なし　蒸し",
+          "state_and_cooking": "steamed",
+          "edible_part": "去皮土豆",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "5b7c963383be811f444d544967ecc9b00ba82744"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/steamed-potato.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02018_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "steamed-taro-v1",
+      "version": "1",
+      "recipe_id": "catalog-steamed-taro",
+      "recipe_blob_sha": "bc8f6698ff8335d0c922cf1df42a86ac27e44776",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克清蒸芋头的可食熟重，沥水称量。仅计去皮芋头球茎和清水。",
+      "match": {
+        "food_identity": "去皮芋头球茎",
+        "state": "cooked",
+        "cooking_method": "steamed",
+        "edible_part": "去皮芋头球茎",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "出锅后沥水称重。食用油、盐和蘸汁按实际用量另计。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "steamed-taro",
+          "name": "去皮芋头球茎",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "krda",
+            "food_id": "B0170000009e",
+            "description": "토란, 찐것",
+            "data_type": "KRDA Standard Food Composition DB",
+            "snapshot_sha256": "e06ed668580b7ca8f50de0a463c65907fe79c5f8532990bc032a3c874faed904"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "토란, 찐것",
+          "state_and_cooking": "steamed",
+          "edible_part": "去皮芋头球茎",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "bc8f6698ff8335d0c922cf1df42a86ac27e44776"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/steamed-taro.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/downloadImg.do",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "boiled-peas-v1",
+      "version": "1",
+      "recipe_id": "catalog-boiled-peas",
+      "recipe_blob_sha": "8326c9b160c352fe4fd6e86cc76101051e469eda",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每100克清水煮青豌豆的可食熟重，沥水称量。仅计去荚青豌豆粒和清水。",
+      "match": {
+        "food_identity": "去荚青豌豆粒",
+        "state": "cooked",
+        "cooking_method": "boiled_drained",
+        "edible_part": "去荚青豌豆粒",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外油、糖和酱料",
+          "不同加工或称重状态"
+        ]
+      },
+      "assumptions": [
+        "出锅后沥水称重。食用油、盐和蘸汁按实际用量另计。",
+        "直接按成分表同状态的100克可食部分归一。"
+      ],
+      "uncertainty": [
+        "产地、品种和含水量会影响实际成分。"
+      ],
+      "ingredients": [
+        {
+          "key": "boiled-peas",
+          "name": "去荚青豌豆粒",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "采用成分表每100克可食部分口径。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "06024",
+            "description": "（えんどう類）　グリンピース　ゆで",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "c73412582fc87123d9629293749a95dee66be3a6ebbbc40cfc7bfbb455f83f91"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "cold_mix_mass_balance",
+        "evidence": "单项食物按官方成分表对应的可食重量归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "checks": {
+          "food_identity": "（えんどう類）　グリンピース　ゆで",
+          "state_and_cooking": "boiled_drained",
+          "edible_part": "去荚青豌豆粒",
+          "additions": "原味清水或鲜果，额外调料另计。",
+          "brand": "通用来源",
+          "recipe_version": "8326c9b160c352fe4fd6e86cc76101051e469eda"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-peas.md",
+            "note": "项目条目称重基准。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06024_7",
+            "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+          }
+        ]
+      }
     }
   ]
 }

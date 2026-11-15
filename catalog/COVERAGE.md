@@ -1,6 +1,6 @@
 # 菜谱插画覆盖进度
 
-插画 439 张，覆盖 440 道菜，待生成 0 道。
+插画 496 张，覆盖 497 道菜，待生成 0 道。
 
 | 菜名 | 分类 | 状态 | 来源 |
 | --- | --- | --- | --- |
@@ -445,3 +445,60 @@
 | 虾仁蒸蛋配红薯 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shrimp-steamed-egg-sweet-potato-meal.md) |
 | 卤牛肉杂粮饭 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/braised-beef-mixed-grain-rice-bowl.md) |
 | 番茄豆腐菌菇饭 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/tomato-tofu-mushroom-rice-bowl.md) |
+| 猕猴桃 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-kiwi.md) |
+| 菠萝 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-pineapple.md) |
+| 大白菜 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-napa-cabbage.md) |
+| 茄子 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-eggplant.md) |
+| 橘子 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-mandarin.md) |
+| 柚子 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-pomelo.md) |
+| 西瓜 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-watermelon.md) |
+| 哈密瓜 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-hami-melon.md) |
+| 芒果 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-mango.md) |
+| 火龙果 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-dragon-fruit.md) |
+| 桃 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-peach.md) |
+| 李子 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-plum.md) |
+| 杏 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-apricot.md) |
+| 柿子 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-persimmon.md) |
+| 鲜枣 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-fresh-jujube.md) |
+| 石榴 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-pomegranate.md) |
+| 蓝莓 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-blueberry.md) |
+| 桑葚 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-mulberry.md) |
+| 樱桃 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-cherry.md) |
+| 杨梅 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-yangmei.md) |
+| 枇杷 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-loquat.md) |
+| 圣女果 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-cherry-tomato.md) |
+| 荔枝 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-lychee.md) |
+| 龙眼 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-longan.md) |
+| 木瓜 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-papaya.md) |
+| 番石榴 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-guava.md) |
+| 百香果 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-passion-fruit.md) |
+| 牛油果 | fruit | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-avocado.md) |
+| 焯菠菜 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/blanched-spinach.md) |
+| 白灼上海青 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/blanched-shanghai-bok-choy.md) |
+| 白灼小白菜 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/blanched-bok-choy.md) |
+| 白灼生菜 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/blanched-lettuce.md) |
+| 白灼油麦菜 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/blanched-you-mai.md) |
+| 白灼芥蓝 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/blanched-gai-lan.md) |
+| 白灼秋葵 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/blanched-okra.md) |
+| 焯西芹 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/blanched-celery.md) |
+| 清水煮花菜 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-cauliflower.md) |
+| 清水煮大白菜 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-napa-cabbage.md) |
+| 清水煮包菜 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-cabbage.md) |
+| 清水煮白萝卜 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-daikon.md) |
+| 清水煮胡萝卜 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-carrot.md) |
+| 清水煮冬瓜 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-winter-melon.md) |
+| 清水煮莲藕 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-lotus-root.md) |
+| 清蒸西葫芦 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/steamed-zucchini.md) |
+| 白灼芦笋 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/blanched-asparagus.md) |
+| 清水煮娃娃菜 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-baby-napa.md) |
+| 清蒸茄子 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/steamed-eggplant.md) |
+| 清蒸丝瓜 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/steamed-loofah.md) |
+| 清水煮绿豆芽 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-mung-sprouts.md) |
+| 清水煮黄豆芽 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-soy-sprouts.md) |
+| 清水煮香菇 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-shiitake.md) |
+| 清水煮口蘑 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-button-mushroom.md) |
+| 清水煮杏鲍菇 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-king-oyster.md) |
+| 清水煮金针菇 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-enoki.md) |
+| 清蒸土豆 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/steamed-potato.md) |
+| 清蒸芋头 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/steamed-taro.md) |
+| 清水煮青豌豆 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-peas.md) |

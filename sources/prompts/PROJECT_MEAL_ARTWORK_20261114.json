@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "batch_id": "meal-plan-artwork-20261114",
+  "tool": "image_gen",
+  "style_reference": "Recipe Art Catalog：深蓝轮廓、圆润 Q 版食材、浅蓝边白色餐具、真实透明背景。",
+  "artworks": [
+    {
+      "key": "oats-yogurt-kiwi",
+      "name": "燕麦酸奶猕猴桃",
+      "meal_id": "oats-yogurt-kiwi",
+      "original": "sources/artwork/originals/meals/oats-yogurt-kiwi.png",
+      "status": "approved",
+      "prompt": "One independent food icon for Recipe Art Catalog. Deep navy outlines, rounded hand-painted Q-style food shapes, pale-blue rim white ceramic plate or bowls, soft highlights. Entire dish centered, three-quarter overhead view, square composition, clearly identifiable at 44px. Genuine transparent RGBA outside the dish, ample margin on all sides. No words, people, logo, utensils, border, floor or exterior shadow. Subject: a breakfast of a small bowl of cooked plain oats, a second smaller bowl of thick plain Greek yogurt, and four peeled green kiwifruit slices together on one tray.",
+      "review": "sources/artwork/reviews/50b60322a0c8.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "dd7f3ef9f7d72b656895d48b8ecc66f04a348c1a13855b6e18f662ea0e699bec",
+        "checks": [
+          "默认搭配食材可辨认，已查看原稿和 44px 预览",
+          "真实透明背景，主体完整，品牌搭配无标识"
+        ]
+      }
+    },
+    {
+      "key": "quick-tuna-broccoli-rice",
+      "name": "金枪鱼西兰花饭",
+      "meal_id": "quick-tuna-broccoli-rice",
+      "original": "sources/artwork/originals/meals/quick-tuna-broccoli-rice.png",
+      "status": "approved",
+      "prompt": "One independent food icon for Recipe Art Catalog. Deep navy outlines, rounded hand-painted Q-style food shapes, pale-blue rim white ceramic plate or bowls, soft highlights. Entire dish centered, three-quarter overhead view, square composition, clearly identifiable at 44px. Genuine transparent RGBA outside the dish, ample margin on all sides. No words, people, logo, utensils, border, floor or exterior shadow. Subject: one complete quick rice bowl, cooked white rice topped with visible flaked water-packed canned tuna, bright green steamed broccoli florets and fresh diced cucumber, no sauce and no other ingredients.",
+      "review": "sources/artwork/reviews/50b60322a0c8.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "2cd2ac1f28a5175d470f707746eba2f40e1741889b879ec5013dcc71abf16312",
+        "checks": [
+          "默认搭配食材可辨认，已查看原稿和 44px 预览",
+          "真实透明背景，主体完整，品牌搭配无标识"
+        ]
+      }
+    }
+  ]
+}

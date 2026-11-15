@@ -420,6 +420,69 @@
         "data_type": "SR Legacy",
         "snapshot_sha256": "815f14b67231b3f25cb49a2517d554d4dd14348ba47f98c2d411222d497e505f"
       }
+    },
+    "kiwi": {
+      "source": {
+        "recipe_id": "catalog-raw-kiwi"
+      },
+      "ingredients": [
+        "猕猴桃"
+      ],
+      "contains": [],
+      "ingredient_status": "listed"
+    },
+    "raw-blueberry": {
+      "source": {
+        "recipe_id": "catalog-raw-blueberry"
+      },
+      "ingredients": [
+        "蓝莓"
+      ],
+      "contains": [],
+      "ingredient_status": "listed"
+    },
+    "raw-mango": {
+      "source": {
+        "recipe_id": "catalog-raw-mango"
+      },
+      "ingredients": [
+        "芒果"
+      ],
+      "contains": [],
+      "ingredient_status": "listed"
+    },
+    "boiled-cauliflower": {
+      "source": {
+        "recipe_id": "catalog-boiled-cauliflower"
+      },
+      "ingredients": [
+        "花菜",
+        "水"
+      ],
+      "contains": [],
+      "ingredient_status": "listed"
+    },
+    "boiled-carrot": {
+      "source": {
+        "recipe_id": "catalog-boiled-carrot"
+      },
+      "ingredients": [
+        "胡萝卜",
+        "水"
+      ],
+      "contains": [],
+      "ingredient_status": "listed"
+    },
+    "boiled-peas": {
+      "source": {
+        "recipe_id": "catalog-boiled-peas"
+      },
+      "ingredients": [
+        "青豌豆",
+        "水"
+      ],
+      "contains": [],
+      "ingredient_status": "listed"
     }
   },
   "meals": [
@@ -1169,6 +1232,323 @@
           "alternatives": [],
           "optional": true,
           "id": "sauce"
+        }
+      ]
+    },
+    {
+      "id": "oats-yogurt-kiwi",
+      "name": "燕麦酸奶猕猴桃",
+      "scene": "weekday-breakfast",
+      "method": "home_recipe",
+      "heat": "none",
+      "prep_minutes": 5,
+      "channel": "家中备餐／超市",
+      "member_note": "用提前煮好的原味燕麦粥，猕猴桃去皮称重。酸奶用原味无糖款。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "oats",
+          "amount": 180,
+          "alternatives": [
+            {
+              "item_id": "mantou",
+              "amount": 75
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "yogurt",
+          "amount": 170,
+          "alternatives": [
+            {
+              "item_id": "soy-milk",
+              "amount": 220
+            }
+          ],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "produce",
+          "item_id": "kiwi",
+          "amount": 120,
+          "alternatives": [
+            {
+              "item_id": "banana",
+              "amount": 90
+            }
+          ],
+          "optional": false,
+          "id": "produce"
+        }
+      ]
+    },
+    {
+      "id": "quick-tuna-broccoli-rice",
+      "name": "金枪鱼西兰花饭",
+      "scene": "quick-dinner",
+      "method": "home_recipe",
+      "heat": "microwave",
+      "prep_minutes": 8,
+      "channel": "家中冷藏备菜／超市",
+      "member_note": "熟米饭和提前清水煮熟的西兰花复热，水浸金枪鱼沥干，黄瓜洗净后切丁另配。默认无额外油或酱汁。",
+      "slots": [
+        {
+          "role": "staple",
+          "item_id": "rice",
+          "amount": 150,
+          "alternatives": [
+            {
+              "item_id": "brown-rice",
+              "amount": 150
+            }
+          ],
+          "optional": false,
+          "id": "staple"
+        },
+        {
+          "role": "protein",
+          "item_id": "canned-tuna",
+          "amount": 95,
+          "alternatives": [
+            {
+              "item_id": "tofu",
+              "amount": 140
+            }
+          ],
+          "optional": false,
+          "id": "protein"
+        },
+        {
+          "role": "produce",
+          "item_id": "broccoli",
+          "amount": 120,
+          "alternatives": [],
+          "optional": false,
+          "id": "produce"
+        },
+        {
+          "role": "side",
+          "item_id": "cucumber",
+          "amount": 70,
+          "alternatives": [],
+          "optional": false,
+          "id": "side"
+        }
+      ]
+    },
+    {
+      "id": "meal-fresh-fruit-yogurt",
+      "name": "蓝莓芒果酸奶燕麦",
+      "scene": "weekday-breakfast",
+      "method": "home_recipe",
+      "heat": "none",
+      "prep_minutes": 5,
+      "channel": "家中备餐／超市",
+      "member_note": "用提前煮好的原味燕麦粥和无糖酸奶。芒果、蓝莓都按可食净重称量。",
+      "slots": [
+        {
+          "id": "staple",
+          "role": "staple",
+          "item_id": "oats",
+          "amount": 150,
+          "alternatives": [],
+          "optional": false
+        },
+        {
+          "id": "protein",
+          "role": "protein",
+          "item_id": "yogurt",
+          "amount": 170,
+          "alternatives": [
+            {
+              "item_id": "soy-milk",
+              "amount": 220
+            }
+          ],
+          "optional": false
+        },
+        {
+          "id": "fruit",
+          "role": "produce",
+          "item_id": "raw-mango",
+          "amount": 80,
+          "alternatives": [
+            {
+              "item_id": "kiwi",
+              "amount": 90
+            }
+          ],
+          "optional": false
+        },
+        {
+          "id": "berries",
+          "role": "side",
+          "item_id": "raw-blueberry",
+          "amount": 50,
+          "alternatives": [
+            {
+              "item_id": "strawberries",
+              "amount": 70
+            }
+          ],
+          "optional": false
+        }
+      ]
+    },
+    {
+      "id": "meal-chicken-cauliflower-rice",
+      "name": "鸡胸花菜糙米饭",
+      "scene": "quick-dinner",
+      "method": "home_recipe",
+      "heat": "microwave",
+      "prep_minutes": 8,
+      "channel": "家中备餐／超市",
+      "member_note": "用备好的少油煎鸡胸、清水煮花菜和糙米饭复热。所有食材按可食熟重称量。",
+      "slots": [
+        {
+          "id": "staple",
+          "role": "staple",
+          "item_id": "brown-rice",
+          "amount": 150,
+          "alternatives": [
+            {
+              "item_id": "rice",
+              "amount": 150
+            }
+          ],
+          "optional": false
+        },
+        {
+          "id": "protein",
+          "role": "protein",
+          "item_id": "seared-chicken",
+          "amount": 130,
+          "alternatives": [
+            {
+              "item_id": "fish",
+              "amount": 130
+            }
+          ],
+          "optional": false
+        },
+        {
+          "id": "vegetable",
+          "role": "produce",
+          "item_id": "boiled-cauliflower",
+          "amount": 150,
+          "alternatives": [
+            {
+              "item_id": "broccoli",
+              "amount": 150
+            }
+          ],
+          "optional": false
+        }
+      ]
+    },
+    {
+      "id": "meal-cod-carrot-rice",
+      "name": "鳕鱼胡萝卜米饭",
+      "scene": "quick-dinner",
+      "method": "home_recipe",
+      "heat": "microwave",
+      "prep_minutes": 8,
+      "channel": "家中备餐／超市",
+      "member_note": "用备好的清蒸鳕鱼、煮胡萝卜和熟米饭复热，鱼按去骨可食熟重称量。",
+      "slots": [
+        {
+          "id": "staple",
+          "role": "staple",
+          "item_id": "rice",
+          "amount": 150,
+          "alternatives": [
+            {
+              "item_id": "brown-rice",
+              "amount": 150
+            }
+          ],
+          "optional": false
+        },
+        {
+          "id": "protein",
+          "role": "protein",
+          "item_id": "fish",
+          "amount": 130,
+          "alternatives": [
+            {
+              "item_id": "chicken",
+              "amount": 130
+            }
+          ],
+          "optional": false
+        },
+        {
+          "id": "vegetable",
+          "role": "produce",
+          "item_id": "boiled-carrot",
+          "amount": 130,
+          "alternatives": [
+            {
+              "item_id": "boiled-cauliflower",
+              "amount": 130
+            }
+          ],
+          "optional": false
+        }
+      ]
+    },
+    {
+      "id": "meal-egg-peas-sweet-potato",
+      "name": "鸡蛋豌豆红薯便当",
+      "scene": "quick-dinner",
+      "method": "home_recipe",
+      "heat": "microwave",
+      "prep_minutes": 8,
+      "channel": "家中备餐／超市",
+      "member_note": "红薯、鸡蛋和青豌豆提前蒸煮。红薯去皮、鸡蛋去壳，青豌豆沥水后称重。微波复热时先取出鸡蛋。",
+      "slots": [
+        {
+          "id": "staple",
+          "role": "staple",
+          "item_id": "sweet-potato",
+          "amount": 160,
+          "alternatives": [
+            {
+              "item_id": "corn",
+              "amount": 130
+            }
+          ],
+          "optional": false
+        },
+        {
+          "id": "protein",
+          "role": "protein",
+          "item_id": "egg",
+          "amount": 100,
+          "alternatives": [
+            {
+              "item_id": "chicken",
+              "amount": 100
+            }
+          ],
+          "optional": false
+        },
+        {
+          "id": "vegetable",
+          "role": "produce",
+          "item_id": "boiled-peas",
+          "amount": 100,
+          "alternatives": [
+            {
+              "item_id": "edamame",
+              "amount": 100
+            }
+          ],
+          "optional": false
         }
       ]
     }

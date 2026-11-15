@@ -1,0 +1,277 @@
+{
+  "schema_version": 1,
+  "id": "raw-longan-v1",
+  "recipe_id": "catalog-raw-longan",
+  "recipe_blob_sha": "6edfc05db2caf745c01cb197f5464f6371119d21",
+  "version": "1",
+  "data_version": "f7c7800c49a9275b",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "recipe_estimate",
+  "reference_kind": "single_food_composition",
+  "recipe_basis": "source_recipe",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "每100克去壳去核的鲜龙眼果肉。",
+  "match": {
+    "food_identity": "去壳去核的鲜龙眼果肉",
+    "state": "raw",
+    "cooking_method": "uncooked",
+    "edible_part": "去壳去核的鲜龙眼果肉",
+    "oil_added": false,
+    "sugar_added": false,
+    "sauce_added": false,
+    "brand": null,
+    "excludes": [
+      "额外油、糖和酱料",
+      "不同加工或称重状态"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 60,
+    "protein_g": 1.31,
+    "carbohydrate_g": 15.14,
+    "fat_g": 0.1
+  },
+  "source": {
+    "name": "韩国 RDA 国家标准食物成分 DB",
+    "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+    "version": "f7c7800c49a9275b",
+    "fdc_ids": [],
+    "providers": [
+      "krda"
+    ],
+    "food_ids": [
+      {
+        "provider": "krda",
+        "id": "H0260000000a"
+      }
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": false,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-longan.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "6edfc05db2caf745c01cb197f5464f6371119d21"
+  },
+  "profile": {
+    "id": "raw-longan-v1",
+    "version": "1",
+    "recipe_id": "catalog-raw-longan",
+    "recipe_blob_sha": "6edfc05db2caf745c01cb197f5464f6371119d21",
+    "recipe_basis": "source_recipe",
+    "default_for_artwork": true,
+    "method": "recipe_estimate",
+    "scope": "每100克去壳去核的鲜龙眼果肉。",
+    "match": {
+      "food_identity": "去壳去核的鲜龙眼果肉",
+      "state": "raw",
+      "cooking_method": "uncooked",
+      "edible_part": "去壳去核的鲜龙眼果肉",
+      "oil_added": false,
+      "sugar_added": false,
+      "sauce_added": false,
+      "brand": null,
+      "excludes": [
+        "额外油、糖和酱料",
+        "不同加工或称重状态"
+      ]
+    },
+    "assumptions": [
+      "剔除不可食部分后称重，糖水罐头、果汁和果干单独记录。",
+      "直接按成分表同状态的100克可食部分归一。"
+    ],
+    "uncertainty": [
+      "产地、品种和含水量会影响实际成分。"
+    ],
+    "ingredients": [
+      {
+        "key": "raw-longan",
+        "name": "去壳去核的鲜龙眼果肉",
+        "source_state": "raw",
+        "quantity": {
+          "value": 100,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "采用成分表每100克可食部分口径。"
+        },
+        "food": {
+          "provider": "krda",
+          "food_id": "H0260000000a",
+          "description": "롱안, 생것",
+          "data_type": "KRDA Standard Food Composition DB",
+          "snapshot_sha256": "a884a1ab139b0f39b8a2d51d6f158545c8a5978bc3553a2adb7b310f8b339ead"
+        }
+      }
+    ],
+    "final_weight": {
+      "grams": 100,
+      "method": "cold_mix_mass_balance",
+      "evidence": "单项食物按官方成分表对应的可食重量归一。"
+    },
+    "process": {
+      "method": "edible_weight_normalization",
+      "retention_correction": "not_applied",
+      "no_heating_after_weighing": true,
+      "all_edible_material_retained": true
+    },
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-14",
+      "checks": {
+        "food_identity": "롱안, 생것",
+        "state_and_cooking": "uncooked",
+        "edible_part": "去壳去核的鲜龙眼果肉",
+        "additions": "原味清水或鲜果，额外调料另计。",
+        "brand": "通用来源",
+        "recipe_version": "6edfc05db2caf745c01cb197f5464f6371119d21"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-longan.md",
+          "note": "项目条目称重基准。"
+        },
+        {
+          "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/downloadImg.do",
+          "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 60,
+        "protein_g": 1.31,
+        "carbohydrate_g": 15.14,
+        "fat_g": 0.1
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "column": "F",
+          "identifier": "에너지",
+          "cell": "F1521",
+          "unit": "kcal",
+          "raw_value": "60",
+          "amount_per_100g": 60
+        },
+        "protein_g": {
+          "column": "H",
+          "identifier": "단백질",
+          "cell": "H1521",
+          "unit": "g",
+          "raw_value": "1.31",
+          "amount_per_100g": 1.31
+        },
+        "carbohydrate_g": {
+          "column": "K",
+          "identifier": "탄수화물",
+          "cell": "K1521",
+          "unit": "g",
+          "raw_value": "15.14",
+          "amount_per_100g": 15.14
+        },
+        "fat_g": {
+          "column": "I",
+          "identifier": "지방",
+          "cell": "I1521",
+          "unit": "g",
+          "raw_value": "0.1",
+          "amount_per_100g": 0.1
+        }
+      },
+      "source": {
+        "provider": "krda",
+        "name": "韩国 RDA 国家标准食物成分 DB",
+        "food_id": "H0260000000a",
+        "description": "롱안, 생것",
+        "english_name": "Longan, Raw",
+        "scientific_name": "Dimocarpus longan Loureiro",
+        "data_type": "KRDA Standard Food Composition DB",
+        "retrieved_at": "2026-11-14T00:00:00.000Z",
+        "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+        "version": "국가표준식품성분 Database 10.4 / a884a1ab139b0f39",
+        "raw_sha256": "a884a1ab139b0f39b8a2d51d6f158545c8a5978bc3553a2adb7b310f8b339ead",
+        "transport": "official_bulk_xlsx",
+        "dataset_url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/downloadImg.do",
+        "dataset_sha256": "271cc431f2991b3c0c049ec6e05fb59a040319e984ab71468184530de61dec50",
+        "sheet_name": "국가표준식품성분 Database 10.4",
+        "row_number": 1521,
+        "original_source": "USDA('18)",
+        "identity_evidence": {
+          "sheet_name": "부록2)식품코드,국문명,영문명,학명 정보 ",
+          "row_number": 1519,
+          "cells": {
+            "A": "1430",
+            "B": "H0260000000a",
+            "C": "롱안, 생것",
+            "D": "Longan, Raw",
+            "E": "Dimocarpus longan Loureiro"
+          }
+        },
+        "license": {
+          "name": "KOGL Type 1 (attribution)",
+          "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+          "attribution": "출처: 농촌진흥청 국가표준식품성분 DB 10.4. 本项目提取并计算，非韩国官方产品。"
+        },
+        "nutrient_definition": {
+          "carbohydrate_g": "保留韩国成分表总碳水口径",
+          "energy_kcal": "保留韩国成分表热量；不按4/4/9改写"
+        }
+      }
+    }
+  ],
+  "calculation": {
+    "ingredients": [
+      {
+        "key": "raw-longan",
+        "name": "去壳去核的鲜龙眼果肉",
+        "source_state": "raw",
+        "quantity": {
+          "value": 100,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "采用成分表每100克可食部分口径。"
+        },
+        "food": {
+          "provider": "krda",
+          "food_id": "H0260000000a",
+          "description": "롱안, 생것",
+          "data_type": "KRDA Standard Food Composition DB",
+          "snapshot_sha256": "a884a1ab139b0f39b8a2d51d6f158545c8a5978bc3553a2adb7b310f8b339ead"
+        },
+        "per_100g": {
+          "energy_kcal": 60,
+          "protein_g": 1.31,
+          "carbohydrate_g": 15.14,
+          "fat_g": 0.1
+        },
+        "edible_g": 100
+      }
+    ],
+    "total": {
+      "energy_kcal": 60,
+      "protein_g": 1.31,
+      "carbohydrate_g": 15.14,
+      "fat_g": 0.1
+    },
+    "final_edible_g": 100,
+    "per_100g": {
+      "energy_kcal": 60,
+      "protein_g": 1.31,
+      "carbohydrate_g": 15.14,
+      "fat_g": 0.1
+    }
+  },
+  "quality_checks": {
+    "energy_from_macros_kcal": 66.7,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

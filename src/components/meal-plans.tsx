@@ -525,7 +525,7 @@ export function MealPlans() {
                   </SelectContent>
                 </Select>
               </div>
-              <div className="basis-full">
+              <div className="flex basis-full items-center justify-between gap-2">
                 <Button
                   size="sm"
                   variant={noHeat ? "secondary" : "outline"}
@@ -534,6 +534,9 @@ export function MealPlans() {
                 >
                   无需加热
                 </Button>
+                <span className="result-count" role="status" aria-live="polite">
+                  {matches?.length ?? 0} 套餐食
+                </span>
               </div>
             </div>
             {allergen && (

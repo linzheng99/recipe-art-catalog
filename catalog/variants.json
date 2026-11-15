@@ -11123,6 +11123,1453 @@
         }
       },
       "original_sha256": "d37cc28b12bc7f2295056f9a560a7256b97ad53f9e04d075c4a537901e1df9bf"
+    },
+    {
+      "key": "raw-kiwi",
+      "name": "猕猴桃",
+      "aliases": [
+        "奇异果",
+        "绿心猕猴桃"
+      ],
+      "recipe_ids": [
+        "catalog-raw-kiwi"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/raw-kiwi.3d61895bbee1b97f.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 16888,
+          "sha256": "3d61895bbee1b97f855cf977457588aff9d67aef3e2e3a1b06883aa1e03a2ac5"
+        },
+        "512": {
+          "path": "assets/food-artwork/raw-kiwi.087830ac77787740.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 47476,
+          "sha256": "087830ac777877409fc58bc36bf4f7a94646c975a231921ab365549b21ca62b1"
+        }
+      },
+      "original_sha256": "42056fdca40e55a9c5000c264578c0c2880f6e227be80a81f152ac912cfd8366"
+    },
+    {
+      "key": "raw-pineapple",
+      "name": "菠萝",
+      "aliases": [
+        "凤梨"
+      ],
+      "recipe_ids": [
+        "catalog-raw-pineapple"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/raw-pineapple.7b4c84cf95877c8d.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 15426,
+          "sha256": "7b4c84cf95877c8d51d3cfc131cf739d0e87c0aa9144bae7e387c46633d6e93e"
+        },
+        "512": {
+          "path": "assets/food-artwork/raw-pineapple.7a564f38bb317fa2.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 40218,
+          "sha256": "7a564f38bb317fa2afbccc6b865ccb27e353eec97bff424b1a580d803bb62470"
+        }
+      },
+      "original_sha256": "ba7ceba943b72672406303680c72aad00f2f97963c420846eafe6cd66735d553"
+    },
+    {
+      "key": "raw-napa-cabbage",
+      "name": "大白菜",
+      "aliases": [
+        "生大白菜"
+      ],
+      "recipe_ids": [
+        "catalog-raw-napa-cabbage"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/raw-napa-cabbage.9e0b291320269f11.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 22350,
+          "sha256": "9e0b291320269f1137c900650db430bed45e52574896da6079ec2e41ea9fd906"
+        },
+        "512": {
+          "path": "assets/food-artwork/raw-napa-cabbage.207edbd1a087bffa.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 58380,
+          "sha256": "207edbd1a087bffa2a2096db6043199c67addd4ea0f02c04a2ca11eacd5abb08"
+        }
+      },
+      "original_sha256": "3f1e004dc2f700500385588a1aca138fc60639e5d3e3460ed6f0255a3e2eefce"
+    },
+    {
+      "key": "raw-eggplant",
+      "name": "茄子",
+      "aliases": [
+        "生茄子"
+      ],
+      "recipe_ids": [
+        "catalog-raw-eggplant"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/raw-eggplant.fb84ea5c44b0267c.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 16054,
+          "sha256": "fb84ea5c44b0267c5d0f70e404300eaddf80f2e2fde8dc705cfa2c5feb0fda7d"
+        },
+        "512": {
+          "path": "assets/food-artwork/raw-eggplant.10f6d016fd25380e.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 41532,
+          "sha256": "10f6d016fd25380e8a5a08a2d5d7a1a68ed7cb0546c4c58aef1092b104f6f79a"
+        }
+      },
+      "original_sha256": "70420c7a0f215ccfb45e9bb85bcf0d763730207f584c6f2d5518c53dacc28d1f"
+    },
+    {
+      "key": "raw-mandarin",
+      "name": "橘子",
+      "aliases": [
+        "柑橘",
+        "温州蜜柑"
+      ],
+      "recipe_ids": [
+        "catalog-raw-mandarin"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/raw-mandarin.e84475726bcf256a.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 19152,
+          "sha256": "e84475726bcf256a91a18312342e7ccbc89ae8504f74ca6831e47fa3ce5bfc28"
+        },
+        "512": {
+          "path": "assets/food-artwork/raw-mandarin.f1af46b26b9ec15d.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 52262,
+          "sha256": "f1af46b26b9ec15dedc159b10bc2afbc566c5b42408a62bfabe764cf8cf61b77"
+        }
+      },
+      "original_sha256": "6f2a59dd7ca6f2c276279dc5661f1eb568727e7df5c6dcbbe9cd9c2018fdffce"
+    },
+    {
+      "key": "raw-pomelo",
+      "name": "柚子",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-pomelo"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/raw-pomelo.31645916b6dcd27a.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17940,
+          "sha256": "31645916b6dcd27a375a4b5c7a0f344b26b96837191298d2752802c035709d54"
+        },
+        "512": {
+          "path": "assets/food-artwork/raw-pomelo.9f4d0e20dc669e36.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 47920,
+          "sha256": "9f4d0e20dc669e362edcbb79de263b706e69d701421924ba70f595600d1d2dbd"
+        }
+      },
+      "original_sha256": "b30afb044ccd7efdbd4e42b1724663bdf8c79b3dd6b9860d4adec186d1f055fd"
+    },
+    {
+      "key": "raw-watermelon",
+      "name": "西瓜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-watermelon"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/raw-watermelon.c4aa138c9ca9f60c.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 15344,
+          "sha256": "c4aa138c9ca9f60c085938bf998f3a07b3d1465bb30773626b1d71c31a5cf8e5"
+        },
+        "512": {
+          "path": "assets/food-artwork/raw-watermelon.57ab9ceedd425717.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 40236,
+          "sha256": "57ab9ceedd4257177dbcea7261366f90762a5598231c4baa9c21408463588679"
+        }
+      },
+      "original_sha256": "64fe63cfc5fa5129c107a7ef9231aaf39205807918a1c270f13df052a8487c76"
+    },
+    {
+      "key": "raw-hami-melon",
+      "name": "哈密瓜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-hami-melon"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/raw-hami-melon.2b28b07273df2081.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17984,
+          "sha256": "2b28b07273df2081c68ed4a2ac1296c4de3a6c74f59995ea7e4ee199ac6cd68c"
+        },
+        "512": {
+          "path": "assets/food-artwork/raw-hami-melon.9b95c89b7f2ddcc8.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 51370,
+          "sha256": "9b95c89b7f2ddcc83f278c8d2d0dfa6ee71a68287044b4641c23b33c58cc9888"
+        }
+      },
+      "original_sha256": "480fff650ce6d813994f09befce960435f20f43a3f748e9a84286dee3b0c177a"
+    },
+    {
+      "key": "raw-mango",
+      "name": "芒果",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-mango"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/raw-mango.16e8d07338badd32.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14424,
+          "sha256": "16e8d07338badd3221ee926d6cdc07d8c95ea092b09f23af80569b23f6146285"
+        },
+        "512": {
+          "path": "assets/food-artwork/raw-mango.35cf53bb95a81c51.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 37090,
+          "sha256": "35cf53bb95a81c517ee25bead7b861f8eb7ea7c92b8cd788971575a08f03bcf5"
+        }
+      },
+      "original_sha256": "7544af0ec7da21614c10f0764c741edb7fd7819301e8f520f4ab5e03ddc3a9a3"
+    },
+    {
+      "key": "raw-dragon-fruit",
+      "name": "火龙果",
+      "aliases": [
+        "火龙果果肉"
+      ],
+      "recipe_ids": [
+        "catalog-raw-dragon-fruit"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/raw-dragon-fruit.6efad0fc6c5ed8d9.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 20928,
+          "sha256": "6efad0fc6c5ed8d9035bd4c9f19a77c8a48ea8089d5be656b6f35fa549627a85"
+        },
+        "512": {
+          "path": "assets/food-artwork/raw-dragon-fruit.ad6c3c0eaedaeab3.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 53238,
+          "sha256": "ad6c3c0eaedaeab3381de988526dff4d26511e75c5088f71c5a094bfec80534a"
+        }
+      },
+      "original_sha256": "9e6f8403eba7b9742fd5d176515ef8ae14048546b4452e7baa19303f13f1a6f5"
+    },
+    {
+      "key": "raw-peach",
+      "name": "桃",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-peach"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/raw-peach.7823790e5233fd23.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14604,
+          "sha256": "7823790e5233fd23f03d26f5bde3733dcab0defc602ec9dccb600a2ccaf20876"
+        },
+        "512": {
+          "path": "assets/food-artwork/raw-peach.569f370704a1bb14.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 38564,
+          "sha256": "569f370704a1bb14c717ba33b1ad448b3a38fe832dd41368e6f0d0459c33b3e6"
+        }
+      },
+      "original_sha256": "6a94c3079eb25385282e6d2d791f68305518150c0ff2138333195880ce4fc542"
+    },
+    {
+      "key": "raw-plum",
+      "name": "李子",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-plum"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/raw-plum.025393043b709f0c.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 18178,
+          "sha256": "025393043b709f0c7aae31ccdedc33570fdbd38f22f98f77219c78e9c885e451"
+        },
+        "512": {
+          "path": "assets/food-artwork/raw-plum.9c4037be4c925fdf.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 50280,
+          "sha256": "9c4037be4c925fdf38f5f84170fa4a7a1ba296f40a2da5eb6ffaaa67b8c0e6bb"
+        }
+      },
+      "original_sha256": "21119715521f24ec4856764844d0274368775a1d8212d82973394f71fc1d9a49"
+    },
+    {
+      "key": "raw-apricot",
+      "name": "杏",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-apricot"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/raw-apricot.6ed24548521a9542.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14696,
+          "sha256": "6ed24548521a95426f01fa8f6d7b01ab3a1e3dff9f45c79f26289fb42e29cc80"
+        },
+        "512": {
+          "path": "assets/food-artwork/raw-apricot.56db0cb72dc5557c.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 38784,
+          "sha256": "56db0cb72dc5557c60c6c3b19284ec5477433ac8c4d25b3638da6939f6446468"
+        }
+      },
+      "original_sha256": "3171cbb95edb6e992b14addb747d649d63c145005cbb8a6c3e3c5bfec8057d78"
+    },
+    {
+      "key": "raw-persimmon",
+      "name": "柿子",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-persimmon"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/raw-persimmon.975b36e8d3d73935.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 15026,
+          "sha256": "975b36e8d3d73935c297826e6019d14ae7e95cd824cffbca1185e0bfd9b76090"
+        },
+        "512": {
+          "path": "assets/food-artwork/raw-persimmon.757285a24cef4797.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 38358,
+          "sha256": "757285a24cef4797146ba6aed75bdc29cbda8e90af17c6b91d247a102beab2f0"
+        }
+      },
+      "original_sha256": "e8acaf0f5f6f8796df969b7e78d36ea8f9bec8ec92887bf87df42eab281ce990"
+    },
+    {
+      "key": "raw-fresh-jujube",
+      "name": "鲜枣",
+      "aliases": [
+        "鲜红枣"
+      ],
+      "recipe_ids": [
+        "catalog-raw-fresh-jujube"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/raw-fresh-jujube.f9dea10771979f66.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 16028,
+          "sha256": "f9dea10771979f664830686cce9b76c2095c09943a9e9c6ca6c3b234fee83960"
+        },
+        "512": {
+          "path": "assets/food-artwork/raw-fresh-jujube.b847daaafdd60bf5.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 42650,
+          "sha256": "b847daaafdd60bf5474080558e3723b01ab94195ed3cbd70e7ca3b28af0632fa"
+        }
+      },
+      "original_sha256": "e8f15d3f6698502911619003503bd67efa2fbde3d440ad3190f313d86f6d3736"
+    },
+    {
+      "key": "raw-pomegranate",
+      "name": "石榴",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-pomegranate"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/raw-pomegranate.93682663f8c75aac.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 22748,
+          "sha256": "93682663f8c75aacffb6d143a0316f824ad5ea36e02c6c3171d82c3593fdf50f"
+        },
+        "512": {
+          "path": "assets/food-artwork/raw-pomegranate.899a6e8849c7663b.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 63050,
+          "sha256": "899a6e8849c7663b8323cb53657fd67958e3296d2ff6ccb8d67b34742b6a4083"
+        }
+      },
+      "original_sha256": "e5d2091286d5060473cb467adba95e9369458b1eddc8d24440467dc857fd0279"
+    },
+    {
+      "key": "raw-blueberry",
+      "name": "蓝莓",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-blueberry"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/raw-blueberry.d05b77930f5fef1a.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14322,
+          "sha256": "d05b77930f5fef1a4ff0a5dd2a3c38260cbf238da33a19add12234e280b7bd44"
+        },
+        "512": {
+          "path": "assets/food-artwork/raw-blueberry.98b1ab5aa73fde61.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 35862,
+          "sha256": "98b1ab5aa73fde61db5f35c442189c3fcc9d0753826fc22fad2346a979726e81"
+        }
+      },
+      "original_sha256": "f9c13f077ea989b06460ec68fda262c68bffc1aaeaadc95a7d2fac9922d19f7f"
+    },
+    {
+      "key": "raw-mulberry",
+      "name": "桑葚",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-mulberry"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/raw-mulberry.7194054440d28230.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 18848,
+          "sha256": "7194054440d2823023cea1946fd947a5fea38d9a94d74ec3a5df2abc57a8503d"
+        },
+        "512": {
+          "path": "assets/food-artwork/raw-mulberry.8acb9205a645efa2.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 50194,
+          "sha256": "8acb9205a645efa2bc1a1d66e177710622d303dce3347d58d01ed955a467699b"
+        }
+      },
+      "original_sha256": "2f221d8f8401fded6301e70c6132382e59f18492d1db9cf1202d1d935e89f2d1"
+    },
+    {
+      "key": "raw-cherry",
+      "name": "樱桃",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-cherry"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/raw-cherry.2f15af57baf044d5.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17652,
+          "sha256": "2f15af57baf044d5c5b48898f38eb4b0d9d922b268a83d5fa7e5061f95c72e6e"
+        },
+        "512": {
+          "path": "assets/food-artwork/raw-cherry.cfb56d17ccf731f1.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 45886,
+          "sha256": "cfb56d17ccf731f1b0ba9a0cdd64bad998d76e25855f435e77580c31c5821f9e"
+        }
+      },
+      "original_sha256": "0ebb32b2ad1d895da948cb1dfab234a83b3d75fe0aef9da22581ff04bba2936b"
+    },
+    {
+      "key": "raw-yangmei",
+      "name": "杨梅",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-yangmei"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/raw-yangmei.42582c906ef2bd1d.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 20032,
+          "sha256": "42582c906ef2bd1db6ef2989939af120428b62dced092194563fb62e5839259c"
+        },
+        "512": {
+          "path": "assets/food-artwork/raw-yangmei.f047d6c0be03cbf4.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 59590,
+          "sha256": "f047d6c0be03cbf4bc8d277068b35abf5d46c1df1247fd88b2a6a0df86e79c89"
+        }
+      },
+      "original_sha256": "3da3e6f094789a7878e9cd09bde3da4a529d5171448c63cacccaa3878a35c7ca"
+    },
+    {
+      "key": "raw-loquat",
+      "name": "枇杷",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-loquat"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/raw-loquat.ed7409f92be58408.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 16850,
+          "sha256": "ed7409f92be584080282b42bd920cfbad35c55f9df6e233e705e129c2a5e2a31"
+        },
+        "512": {
+          "path": "assets/food-artwork/raw-loquat.a8b7e0d14f09cec3.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 44958,
+          "sha256": "a8b7e0d14f09cec3747fe3e4b49170675ed15c69071edc2dd0fd89ada0f57bd1"
+        }
+      },
+      "original_sha256": "ac58e87862c5db7c4bd88d9450e04cebc44b2d5ac416616482b685e6a815f885"
+    },
+    {
+      "key": "raw-cherry-tomato",
+      "name": "圣女果",
+      "aliases": [
+        "小番茄"
+      ],
+      "recipe_ids": [
+        "catalog-raw-cherry-tomato"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/raw-cherry-tomato.8e7d7676b36539ce.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14890,
+          "sha256": "8e7d7676b36539cea2ae41d54571f48cc81a5def7e04607a390104a6fd46b84e"
+        },
+        "512": {
+          "path": "assets/food-artwork/raw-cherry-tomato.3661ca8c426cd3bb.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 38078,
+          "sha256": "3661ca8c426cd3bbcedb8c2ac4ba8ae742954d75978882cb13798db16c540665"
+        }
+      },
+      "original_sha256": "815314c54c5dd46a83245ac3df752fcbd13a7e9809569983640fa8b5db9c76ce"
+    },
+    {
+      "key": "raw-lychee",
+      "name": "荔枝",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-lychee"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/raw-lychee.7f97cfa8a37d8b15.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 18328,
+          "sha256": "7f97cfa8a37d8b15d5b134a979dbde951c61f1f5e3701f3a2003df38b5d1927e"
+        },
+        "512": {
+          "path": "assets/food-artwork/raw-lychee.595a14d1a3886bd6.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 49926,
+          "sha256": "595a14d1a3886bd6bbf3d6f04b5903fd42807591812fe97300e621c7e18f2aba"
+        }
+      },
+      "original_sha256": "31ebfbe3ce1ad2e72710e4872a1211a6e7256562330e3e6a25490fb72424342a"
+    },
+    {
+      "key": "raw-longan",
+      "name": "龙眼",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-longan"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/raw-longan.4604b23a1ca072a9.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 15082,
+          "sha256": "4604b23a1ca072a9923ce9882e91ae7f2359366cbc0a77fd00649b8329945950"
+        },
+        "512": {
+          "path": "assets/food-artwork/raw-longan.283075a520b0b30c.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 36892,
+          "sha256": "283075a520b0b30c54d13d36d346e89ef0e198cf802ea9680fa3817ef22592a8"
+        }
+      },
+      "original_sha256": "30ce136f7b516dd2b96a79ca215b4ca5a011a69290dbcf6ab67b4cbd8bd0a211"
+    },
+    {
+      "key": "raw-papaya",
+      "name": "木瓜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-papaya"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/raw-papaya.9b65e35b5acdc6be.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 16038,
+          "sha256": "9b65e35b5acdc6be195088c53b8878d644f34b36afada79aefd4c86812344b29"
+        },
+        "512": {
+          "path": "assets/food-artwork/raw-papaya.bd742226c449454e.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 42860,
+          "sha256": "bd742226c449454e98bbf2ed77e062f795f343d915690b523d422493a1f7a6ba"
+        }
+      },
+      "original_sha256": "d6faf53fd742e53839e1943a0eade751b67f8644916fb70d5ffd852c057a79a5"
+    },
+    {
+      "key": "raw-guava",
+      "name": "番石榴",
+      "aliases": [
+        "芭乐"
+      ],
+      "recipe_ids": [
+        "catalog-raw-guava"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/raw-guava.833b52c6557930e6.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14934,
+          "sha256": "833b52c6557930e6ca56b08df8bd507e6bb132b35d7b59aadcc5ad7eaf397f51"
+        },
+        "512": {
+          "path": "assets/food-artwork/raw-guava.367eafc79a038a42.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 38998,
+          "sha256": "367eafc79a038a422e414a3d35b6d941cad641383ff720c1b91420de683c651c"
+        }
+      },
+      "original_sha256": "d6e2f297c360191cb5181bcc2adde47af4e5b9926da15355e12129515fa71547"
+    },
+    {
+      "key": "raw-passion-fruit",
+      "name": "百香果",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-passion-fruit"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/raw-passion-fruit.c4c6575f4b5d7dcc.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 20884,
+          "sha256": "c4c6575f4b5d7dccadea2d79045a8edf93ea4c71808e608ae05835d6d12bc8be"
+        },
+        "512": {
+          "path": "assets/food-artwork/raw-passion-fruit.218ed4787abb7ecc.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 57492,
+          "sha256": "218ed4787abb7ecca1635986feac768254cdf911a85365a9fcbc116ffc72c00d"
+        }
+      },
+      "original_sha256": "e7567f55e1a0049e4b587d6f3b96c5a9af4713a135f0576961b1b52529e821d2"
+    },
+    {
+      "key": "raw-avocado",
+      "name": "牛油果",
+      "aliases": [
+        "鳄梨"
+      ],
+      "recipe_ids": [
+        "catalog-raw-avocado"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/raw-avocado.26f3ee74990bc74d.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 16054,
+          "sha256": "26f3ee74990bc74df60d95f11fc61aa28abaea21d8f96a2f53f91f1e14bd6e0a"
+        },
+        "512": {
+          "path": "assets/food-artwork/raw-avocado.5463e25576d4c3fa.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 39934,
+          "sha256": "5463e25576d4c3fab5f6d057cd87d1c07290656d0a5bc26f592b6320501d194b"
+        }
+      },
+      "original_sha256": "fb78b87e4295e636d10ed4a79b1c953bf57a9584fa9f98a460ddb3c693f984b2"
+    },
+    {
+      "key": "blanched-spinach",
+      "name": "焯菠菜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-blanched-spinach"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/blanched-spinach.8226f29bca284fad.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17300,
+          "sha256": "8226f29bca284fad0c3ad00c22232f4dd769c00eef2f741a9ff1b23dcc7107f6"
+        },
+        "512": {
+          "path": "assets/food-artwork/blanched-spinach.a2c3d700c606b367.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 46268,
+          "sha256": "a2c3d700c606b367c12a949730af961212618ab4f061ab20b0d8b8fdbec50464"
+        }
+      },
+      "original_sha256": "fac5e89036d483fbdb11c5a475ad8d4768aea1268834d7d49a63e8eea9d53a41"
+    },
+    {
+      "key": "blanched-shanghai-bok-choy",
+      "name": "白灼上海青",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-blanched-shanghai-bok-choy"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/blanched-shanghai-bok-choy.f7b7f55f22b22948.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 16894,
+          "sha256": "f7b7f55f22b22948c35ff3354b509ec2c34b3c759c627b9646a069d4fd167fc9"
+        },
+        "512": {
+          "path": "assets/food-artwork/blanched-shanghai-bok-choy.c7be7281afb72e56.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 44540,
+          "sha256": "c7be7281afb72e5601445ca96524ae280274ff7143df622022191efd3f9d2467"
+        }
+      },
+      "original_sha256": "a6bfbc8137bfda7b13a5f8ca4deaf6bea5c4dd40ab67af412564fe67c97e4a61"
+    },
+    {
+      "key": "blanched-bok-choy",
+      "name": "白灼小白菜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-blanched-bok-choy"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/blanched-bok-choy.0c6965ba5e20a1f7.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 18544,
+          "sha256": "0c6965ba5e20a1f7f50f69c4c4eb37560626640ff982a03a521463993840d063"
+        },
+        "512": {
+          "path": "assets/food-artwork/blanched-bok-choy.2c05ec9b722c9ae5.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 48828,
+          "sha256": "2c05ec9b722c9ae52a073edf4e2ca31f1d6153b6553991f28191a850f3ee83ff"
+        }
+      },
+      "original_sha256": "9fa7bd4de319fec8bc5c6d143782ea3c176f18856229ebe608ac46bf3ce415e4"
+    },
+    {
+      "key": "blanched-lettuce",
+      "name": "白灼生菜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-blanched-lettuce"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/blanched-lettuce.78d53a7b21485002.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 16630,
+          "sha256": "78d53a7b2148500245bc12497eb1417fa2a4ee5081e3ddde46a6938e8d6bcee8"
+        },
+        "512": {
+          "path": "assets/food-artwork/blanched-lettuce.00817925a203f0e5.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 44022,
+          "sha256": "00817925a203f0e5d64f11dcfacace65360ef507039eb31a51397e5aae0b5e72"
+        }
+      },
+      "original_sha256": "61f56cd4d85b506a9852723c263add84a5ab673d4cdc8051d59dd68c2776717c"
+    },
+    {
+      "key": "blanched-you-mai",
+      "name": "白灼油麦菜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-blanched-you-mai"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/blanched-you-mai.7f8d1ad64a0a1063.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 16586,
+          "sha256": "7f8d1ad64a0a1063585f4ea86502f785287aab863a27b92f33c26034ef9b5c86"
+        },
+        "512": {
+          "path": "assets/food-artwork/blanched-you-mai.0f7b7e61f41ccef9.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 43432,
+          "sha256": "0f7b7e61f41ccef9c4a00c4dbcf60744dec8590f43bf747f0eb7d4546a0707d9"
+        }
+      },
+      "original_sha256": "06ad894ae363e5ff28eccd8872e45999fa35afc9c40f9dc0dfef3109298b7d1f"
+    },
+    {
+      "key": "blanched-gai-lan",
+      "name": "白灼芥蓝",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-blanched-gai-lan"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/blanched-gai-lan.0e466ed13f321e7d.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 19024,
+          "sha256": "0e466ed13f321e7d8fa06ff5db68fcfad97b222ada2c699f67c0fd04e7aba9eb"
+        },
+        "512": {
+          "path": "assets/food-artwork/blanched-gai-lan.6e28be8dedb035c3.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 50542,
+          "sha256": "6e28be8dedb035c38df81718d3cbf30385ddb22e0bb7dbc139b106e9dab53b47"
+        }
+      },
+      "original_sha256": "3185ece1c4092d0ecfcbcbb54c611158be8ec35fa69772148d3ebc6a31559b62"
+    },
+    {
+      "key": "blanched-asparagus",
+      "name": "白灼芦笋",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-blanched-asparagus"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/blanched-asparagus.3e69d3924a8d1dff.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 15108,
+          "sha256": "3e69d3924a8d1dffbbf4e9074cc45ab6071a271a6206999636e976c1787c0656"
+        },
+        "512": {
+          "path": "assets/food-artwork/blanched-asparagus.2fc991ab754a82ed.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 38406,
+          "sha256": "2fc991ab754a82ed45ad169ddba9e50bc25e37bf8b4b4ab3e76680ed44c43bf8"
+        }
+      },
+      "original_sha256": "f21b811ba1f7fee237b54f1097d44a7b48712129bb25ca0731ffbfa5b57d5756"
+    },
+    {
+      "key": "blanched-okra",
+      "name": "白灼秋葵",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-blanched-okra"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/blanched-okra.2000552d1cda8d7d.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 18230,
+          "sha256": "2000552d1cda8d7d3efd7939b1b5e4f0c28f06a67431fd638e485faaf213a710"
+        },
+        "512": {
+          "path": "assets/food-artwork/blanched-okra.6ae93e2eca289d2f.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 49294,
+          "sha256": "6ae93e2eca289d2f47353bc214d69e168db11ba246efc9b1f4347eaeb6335d2d"
+        }
+      },
+      "original_sha256": "53adb78c8947f1ab17f11826a48080f815c597188902a5e418b900d31c7a9fed"
+    },
+    {
+      "key": "blanched-celery",
+      "name": "焯西芹",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-blanched-celery"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/blanched-celery.f4ef00a234df596e.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14914,
+          "sha256": "f4ef00a234df596eac5a9bbdced9cc1e5d07fc2d3e694b5be45eba580800e8dc"
+        },
+        "512": {
+          "path": "assets/food-artwork/blanched-celery.012bcb17222b748e.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 37692,
+          "sha256": "012bcb17222b748e603937f9867b83c16017008701e502d4f7c5adb3e04c2662"
+        }
+      },
+      "original_sha256": "3952a253d6de8854a71d4a29d45d4cbf256a84940d5d14353ac80068e55cbc1c"
+    },
+    {
+      "key": "boiled-cauliflower",
+      "name": "清水煮花菜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-cauliflower"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/boiled-cauliflower.d4d33e959dba7b73.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14908,
+          "sha256": "d4d33e959dba7b7385da85c0485a6972cb2424899e3e2b1ec9339543fe2422b7"
+        },
+        "512": {
+          "path": "assets/food-artwork/boiled-cauliflower.1289308701f2d72d.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 37160,
+          "sha256": "1289308701f2d72d8da2b0bed812ee5a7b822602dca939309e89bea56ea412fe"
+        }
+      },
+      "original_sha256": "27ee3c77436a92cc31aa2429fecaa5d16576842e4eff3c04c50f6d87250f3065"
+    },
+    {
+      "key": "boiled-napa-cabbage",
+      "name": "清水煮大白菜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-napa-cabbage"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/boiled-napa-cabbage.faa8eabe58a2db58.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17394,
+          "sha256": "faa8eabe58a2db589043e0d4b3c4601342e6e8931e8a5ccd91a3258252d9cd6a"
+        },
+        "512": {
+          "path": "assets/food-artwork/boiled-napa-cabbage.2a04c10203ee50a8.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 46066,
+          "sha256": "2a04c10203ee50a8a3bd3f8ddc8d1e7ca5cdbc52c60b11fd6b2dc5a3c84457e9"
+        }
+      },
+      "original_sha256": "c099d7bb6e8c426b7c087a08cb8c3352bd2219d718e019f184d6f7b7ede08a34"
+    },
+    {
+      "key": "boiled-cabbage",
+      "name": "清水煮包菜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-cabbage"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/boiled-cabbage.db2254ef63b7aa63.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17716,
+          "sha256": "db2254ef63b7aa63aeb4940b4879eb4d450202d04a2234aa47d9a983df5047a8"
+        },
+        "512": {
+          "path": "assets/food-artwork/boiled-cabbage.78883fab012d097a.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 45736,
+          "sha256": "78883fab012d097a0b8934f2f3c22cc7a5cfa3868475b1067099b78f15bad2f6"
+        }
+      },
+      "original_sha256": "c6cd0d79ef3553f35e96e35b22ba0df5cd2c2d1e12a8f11b5bb9a2db7cf70c1d"
+    },
+    {
+      "key": "boiled-baby-napa",
+      "name": "清水煮娃娃菜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-baby-napa"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/boiled-baby-napa.97d93ace489fee6a.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 18734,
+          "sha256": "97d93ace489fee6a21b4bc044daafc3dca2670599631d47fae7418b8abcb8d77"
+        },
+        "512": {
+          "path": "assets/food-artwork/boiled-baby-napa.cceedba846595b88.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 50412,
+          "sha256": "cceedba846595b88d090a760da44ee639eb2f18d65ffa30e3bec504650ad57f3"
+        }
+      },
+      "original_sha256": "2e1f737fac3e1fc1fbf04a0ceb6def062f3efa30ad4ff932d841231976edd5c8"
+    },
+    {
+      "key": "boiled-daikon",
+      "name": "清水煮白萝卜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-daikon"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/boiled-daikon.9b7e32d0a78acabd.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14782,
+          "sha256": "9b7e32d0a78acabd3cd3594eed29f28331ea4b9848c7e6272f5465c6112b069e"
+        },
+        "512": {
+          "path": "assets/food-artwork/boiled-daikon.2c5a0ea16ff705a1.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 38472,
+          "sha256": "2c5a0ea16ff705a177b8e34d1b2c0bb07beb513e1d704db7567b480002759e17"
+        }
+      },
+      "original_sha256": "333483b3bc3469412c786eaa9be29720c89583146a6fe1a579fe47840c460c8d"
+    },
+    {
+      "key": "boiled-carrot",
+      "name": "清水煮胡萝卜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-carrot"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/boiled-carrot.2418c3aabdd1d753.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 13310,
+          "sha256": "2418c3aabdd1d7537983d2ef9d0c18d4df235843b07e5737cb6996df9bccd535"
+        },
+        "512": {
+          "path": "assets/food-artwork/boiled-carrot.e2de42df407f6636.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 34484,
+          "sha256": "e2de42df407f66369fa3558787464947cc465accd9ca9533fe3d7fe9776c1c46"
+        }
+      },
+      "original_sha256": "ccf9b1ae1cbd2be82f347ce33ccd40177bdf7ded4a922a0edefbfe5324958850"
+    },
+    {
+      "key": "boiled-winter-melon",
+      "name": "清水煮冬瓜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-winter-melon"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/boiled-winter-melon.35a65944c628e121.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 11592,
+          "sha256": "35a65944c628e1218d1099257f22f2d7d4bb2617b0ef817b7c64ca8984b267d7"
+        },
+        "512": {
+          "path": "assets/food-artwork/boiled-winter-melon.ea2b8edeeb13a083.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 29186,
+          "sha256": "ea2b8edeeb13a083610272906ecb9c8434642257b3e95ddfa275e81b4d64b4ae"
+        }
+      },
+      "original_sha256": "600d8158e804330425499d04f0ea98e3e67045e0b8f3bdd58b5b5a260bbe897c"
+    },
+    {
+      "key": "boiled-lotus-root",
+      "name": "清水煮莲藕",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-lotus-root"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/boiled-lotus-root.b7940971fb851fac.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 15112,
+          "sha256": "b7940971fb851fac4f5f650496584506cbc06bcfd71daa9570104dfaca3df37a"
+        },
+        "512": {
+          "path": "assets/food-artwork/boiled-lotus-root.b7e4c8e65da31534.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 37956,
+          "sha256": "b7e4c8e65da315341c83af6298fcb1832e38a4d646fbf89884a0ddf7cf25d634"
+        }
+      },
+      "original_sha256": "cf1f2f40c11ef4b025d71f193a077f90a1ae4e3a0d07a8b643415bca528552e6"
+    },
+    {
+      "key": "steamed-eggplant",
+      "name": "清蒸茄子",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-steamed-eggplant"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/steamed-eggplant.01ff8441e11ac60f.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 18158,
+          "sha256": "01ff8441e11ac60f68be9750067e9b8365d89e36d0e493287ea063341a57830f"
+        },
+        "512": {
+          "path": "assets/food-artwork/steamed-eggplant.b5f3c271d1b999aa.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 47830,
+          "sha256": "b5f3c271d1b999aac51548cc03c594ec3d476aa1db011606c38c7e316058f9db"
+        }
+      },
+      "original_sha256": "036ce2308374ee6d61b394c0452c2a0b1391441ad046ca6bcb4732e846f08f2e"
+    },
+    {
+      "key": "steamed-zucchini",
+      "name": "清蒸西葫芦",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-steamed-zucchini"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/steamed-zucchini.f2d667add981ad4e.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 15862,
+          "sha256": "f2d667add981ad4e63c9615c98137f5d7d237dc74769083ca3065baef5f3ae59"
+        },
+        "512": {
+          "path": "assets/food-artwork/steamed-zucchini.8d5c89128dc6b54e.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 41394,
+          "sha256": "8d5c89128dc6b54e35fb314c9a31c9f6c0a1030e20f299ac913f92cd71eb58ea"
+        }
+      },
+      "original_sha256": "f39f84fed58037e0121460eb2f246b0c95cd8fac1daf0381eb6b849f77ea0a5c"
+    },
+    {
+      "key": "steamed-loofah",
+      "name": "清蒸丝瓜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-steamed-loofah"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/steamed-loofah.760b487998c49117.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14410,
+          "sha256": "760b487998c49117e9b0e3a31aadafd209a83ea1f3e31ec3ccae2b3c76fbadd4"
+        },
+        "512": {
+          "path": "assets/food-artwork/steamed-loofah.ca7bb9fd138bef74.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 38610,
+          "sha256": "ca7bb9fd138bef74f2ba929796a2ef7eea3acada1f8df98d039b7c3f4aedc690"
+        }
+      },
+      "original_sha256": "138c6344985726db809a9f8d8afc95c72fdb7b244ca9ea148d6f7d08205feb53"
+    },
+    {
+      "key": "boiled-mung-sprouts",
+      "name": "清水煮绿豆芽",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-mung-sprouts"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/boiled-mung-sprouts.51d69000728c36bb.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 16734,
+          "sha256": "51d69000728c36bbd7fe3af11c63b092a41521aad2850ae5588d70b3763b7af6"
+        },
+        "512": {
+          "path": "assets/food-artwork/boiled-mung-sprouts.37f87d1e08864c45.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 42516,
+          "sha256": "37f87d1e08864c456c1565b6ef807bfad2687b34e29a705b52244cb80c004ab2"
+        }
+      },
+      "original_sha256": "270e8b8a0b1017157482012c978ea910150e501e856182703b6fe41d5a359516"
+    },
+    {
+      "key": "boiled-soy-sprouts",
+      "name": "清水煮黄豆芽",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-soy-sprouts"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/boiled-soy-sprouts.c0c0adf283682458.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 16624,
+          "sha256": "c0c0adf283682458665dc272a03c2963daf4a6e11066e4f24775d01aefd41fbb"
+        },
+        "512": {
+          "path": "assets/food-artwork/boiled-soy-sprouts.03be21bee47872f0.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 43058,
+          "sha256": "03be21bee47872f04e06353a865f22eac4fcb208adfa877a1597ff9593897bf8"
+        }
+      },
+      "original_sha256": "ba2861fab6956c9a6301b159390b2b972ca14010f6b8f8feac6cb732cc5e94b0"
+    },
+    {
+      "key": "boiled-shiitake",
+      "name": "清水煮香菇",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-shiitake"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/boiled-shiitake.8905ba6d8e771bbd.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17904,
+          "sha256": "8905ba6d8e771bbde78f10e776f8b1546e0434cf81295c92d344fdbdd43833fc"
+        },
+        "512": {
+          "path": "assets/food-artwork/boiled-shiitake.5caad4771bbe75f7.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 47418,
+          "sha256": "5caad4771bbe75f753a9d650bc4956913c09d2e7f490760ac489e3819dc70a35"
+        }
+      },
+      "original_sha256": "89ea48b495463ecfea4bb6f27f3f600f5e51702cfc5c6667bc6e0d7bcb0915c4"
+    },
+    {
+      "key": "boiled-button-mushroom",
+      "name": "清水煮口蘑",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-button-mushroom"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/boiled-button-mushroom.6f417a05f2b793bc.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 16406,
+          "sha256": "6f417a05f2b793bc6cafc7b46d034175f47815e123b8ce68c079900e1b053840"
+        },
+        "512": {
+          "path": "assets/food-artwork/boiled-button-mushroom.dbe3eccf901f9fec.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 41340,
+          "sha256": "dbe3eccf901f9fec85ecb39fa0e11156ffb2cecc6327070b45440b9bd60c6a2a"
+        }
+      },
+      "original_sha256": "1256fb954294fbe338f8de571340445616fba9edf3747a298aa6d9760192c77c"
+    },
+    {
+      "key": "boiled-king-oyster",
+      "name": "清水煮杏鲍菇",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-king-oyster"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/boiled-king-oyster.77578c1567e11433.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 15826,
+          "sha256": "77578c1567e114333b5cbead0890bd6d818d885d88d253dbdb202fa9882415d6"
+        },
+        "512": {
+          "path": "assets/food-artwork/boiled-king-oyster.ec326b4c336da948.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 41360,
+          "sha256": "ec326b4c336da948913eaf94af62cd9791acbea95ae7d5aafe24821151749cb4"
+        }
+      },
+      "original_sha256": "89b261798f008e0145990cb762d69811db8a04a9440c9de1860121c8f97dfa94"
+    },
+    {
+      "key": "boiled-enoki",
+      "name": "清水煮金针菇",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-enoki"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/boiled-enoki.12485b71a753866e.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 15034,
+          "sha256": "12485b71a753866e6549b703230ada28ad390bf5f50c4480ab8a34d9b9a060eb"
+        },
+        "512": {
+          "path": "assets/food-artwork/boiled-enoki.46c291d31192fad6.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 38044,
+          "sha256": "46c291d31192fad65bdda5a0f9ee7810f4ebe875d26df94318929be414cbb334"
+        }
+      },
+      "original_sha256": "d1cf9dda990aa4ffd8ecbb16861b2fa1e3e61501318644be2ca0f4c6f0c6f12c"
+    },
+    {
+      "key": "steamed-potato",
+      "name": "清蒸土豆",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-steamed-potato"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/steamed-potato.63320727b921480d.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 12134,
+          "sha256": "63320727b921480d9b703216d4d35624d2555cdbf724fd701681b891ff70e3ad"
+        },
+        "512": {
+          "path": "assets/food-artwork/steamed-potato.2b0749f7a9ada5f5.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 30050,
+          "sha256": "2b0749f7a9ada5f59eb27cf850cce63e5e8cd32177882073f77de6316daa6ce9"
+        }
+      },
+      "original_sha256": "129f37620dc47c568df26c14268a379ebd8fd5a7e0fa5633677060db81868cdd"
+    },
+    {
+      "key": "steamed-taro",
+      "name": "清蒸芋头",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-steamed-taro"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/steamed-taro.97ebaf51071b466a.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 15502,
+          "sha256": "97ebaf51071b466a4a4751f2b9cef250e732cbb806e0bbc7e337c17aa1cfed75"
+        },
+        "512": {
+          "path": "assets/food-artwork/steamed-taro.2fdd4c624b437e17.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 41882,
+          "sha256": "2fdd4c624b437e1716fbef354d69bd6f1032137d6d6d1be9248a88343dcd5b55"
+        }
+      },
+      "original_sha256": "088e19f458a7759bb90c436c1779c41801c7e55e089c0938dd8c2aadc954af2c"
+    },
+    {
+      "key": "boiled-peas",
+      "name": "清水煮青豌豆",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-peas"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/boiled-peas.89fcf19c9c7cbfb7.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 15106,
+          "sha256": "89fcf19c9c7cbfb78fd3d5b520d9755660adbe8413ab8a7105e9cdd7bdc7b9bb"
+        },
+        "512": {
+          "path": "assets/food-artwork/boiled-peas.5fc17e1c4daac2e0.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 37630,
+          "sha256": "5fc17e1c4daac2e0694c319203daadf3b5f507372336e7a6cde3ae1cd6f7759b"
+        }
+      },
+      "original_sha256": "dc79a2ebaa3354d6455ad2b72b78a755df4fc065918fe87a699e425e7e9f8a16"
     }
   ]
 }

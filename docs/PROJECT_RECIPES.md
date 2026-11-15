@@ -8,6 +8,7 @@ HowToCook 固定快照继续保存在 `catalog/howtocook.json`，不将项目新
 - 每篇保存 `origin=project`、版本、分类、来源网址及正文的 Git blob SHA-1；正文改变时更新版本和摘要，并重新审核引用它的营养方案。
 - 公开清单的 `reference_recipes[]` 兼容追加 `origin` 和 `version`，网站据此显示“项目整理菜谱”。旧 HowToCook 字段及来源不变。
 - 营养详情的 `recipe_source` 对项目菜谱记录自身版本与摘要，不把 HowToCook 提交号当作它的配方版本。
+- 简做熟食可在项目菜谱中添加 `preparation`，取值为 `boiled`、`blanched` 或 `steamed`。公开图片目录将它作为可选字段发布，站内「简做蔬菜」用它筛选素菜，原有 `category` 继续用于分类。鲜果仍使用 `fruit`。
 
 ## 插画流程
 

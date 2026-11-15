@@ -37,12 +37,15 @@ test("每套整餐均关联两种规格的独立插画，摘要和预算一致",
   }
 });
 
-test("五个场景各有三套可重算餐食，来源和品牌规格与营养索引一致", () => {
+test("五个场景均有可重算餐食，来源和品牌规格与营养索引一致", () => {
   assert.equal(catalog.schema_version, 1);
   assert.equal(catalog.nutrition_version, index.version);
-  assert.equal(meals.length, 15);
+  assert.equal(meals.length, 21);
   for (const scene of Object.keys(catalog.scenes))
-    assert.equal(meals.filter((meal) => meal.scene === scene).length, 3);
+    assert.equal(
+      meals.filter((meal) => meal.scene === scene).length,
+      { "weekday-breakfast": 5, "quick-dinner": 7 }[scene] ?? 3,
+    );
   for (const plan of meals)
     assert.deepEqual(calculateMeal(plan, items), plan.default_portion);
 

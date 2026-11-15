@@ -1,0 +1,549 @@
+{
+  "schema_version": 1,
+  "batch_id": "project-fruit-expansion-20261114",
+  "tool": "image_gen",
+  "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和透明背景。",
+  "artworks": [
+    {
+      "key": "raw-mandarin",
+      "name": "橘子",
+      "category": "fruit",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: mandarin orange peeled segments beside a half-peeled orange mandarin.",
+      "original": "sources/artwork/originals/raw-mandarin.png",
+      "status": "approved",
+      "recipe_id": "catalog-raw-mandarin",
+      "aliases": [
+        "柑橘",
+        "温州蜜柑"
+      ],
+      "review": "sources/artwork/reviews/2e0f6263b6de.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "6f2a59dd7ca6f2c276279dc5661f1eb568727e7df5c6dcbbe9cd9c2018fdffce",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "raw-pomelo",
+      "name": "柚子",
+      "category": "fruit",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: pale yellow pomelo segments beside a cross section with a thick rind.",
+      "original": "sources/artwork/originals/raw-pomelo.png",
+      "status": "approved",
+      "recipe_id": "catalog-raw-pomelo",
+      "aliases": [],
+      "review": "sources/artwork/reviews/2e0f6263b6de.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "b30afb044ccd7efdbd4e42b1724663bdf8c79b3dd6b9860d4adec186d1f055fd",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "raw-watermelon",
+      "name": "西瓜",
+      "category": "fruit",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: red watermelon wedges with dark seeds and green rind.",
+      "original": "sources/artwork/originals/raw-watermelon.png",
+      "status": "approved",
+      "recipe_id": "catalog-raw-watermelon",
+      "aliases": [],
+      "review": "sources/artwork/reviews/2e0f6263b6de.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "64fe63cfc5fa5129c107a7ef9231aaf39205807918a1c270f13df052a8487c76",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "raw-hami-melon",
+      "name": "哈密瓜",
+      "category": "fruit",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: orange-fleshed Hami melon crescents with netted pale skin.",
+      "original": "sources/artwork/originals/raw-hami-melon.png",
+      "status": "approved",
+      "recipe_id": "catalog-raw-hami-melon",
+      "aliases": [],
+      "review": "sources/artwork/reviews/2e0f6263b6de.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "480fff650ce6d813994f09befce960435f20f43a3f748e9a84286dee3b0c177a",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "raw-mango",
+      "name": "芒果",
+      "category": "fruit",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: golden mango cheek scored in cubes beside orange mango cubes.",
+      "original": "sources/artwork/originals/raw-mango.png",
+      "status": "approved",
+      "recipe_id": "catalog-raw-mango",
+      "aliases": [],
+      "review": "sources/artwork/reviews/2e0f6263b6de.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "7544af0ec7da21614c10f0764c741edb7fd7819301e8f520f4ab5e03ddc3a9a3",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "raw-dragon-fruit",
+      "name": "火龙果",
+      "category": "fruit",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: white-fleshed pitaya halves with black seeds and pink scaly skin.",
+      "original": "sources/artwork/originals/raw-dragon-fruit.png",
+      "status": "approved",
+      "recipe_id": "catalog-raw-dragon-fruit",
+      "aliases": [
+        "火龙果果肉"
+      ],
+      "review": "sources/artwork/reviews/2e0f6263b6de.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "9e6f8403eba7b9742fd5d176515ef8ae14048546b4452e7baa19303f13f1a6f5",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "raw-peach",
+      "name": "桃",
+      "category": "fruit",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: pink white-fleshed peaches, one whole and one wedge.",
+      "original": "sources/artwork/originals/raw-peach.png",
+      "status": "approved",
+      "recipe_id": "catalog-raw-peach",
+      "aliases": [],
+      "review": "sources/artwork/reviews/2e0f6263b6de.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "6a94c3079eb25385282e6d2d791f68305518150c0ff2138333195880ce4fc542",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "raw-plum",
+      "name": "李子",
+      "category": "fruit",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: purple red-skinned plums and juicy yellow slices.",
+      "original": "sources/artwork/originals/raw-plum.png",
+      "status": "approved",
+      "recipe_id": "catalog-raw-plum",
+      "aliases": [],
+      "review": "sources/artwork/reviews/2e0f6263b6de.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "21119715521f24ec4856764844d0274368775a1d8212d82973394f71fc1d9a49",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "raw-apricot",
+      "name": "杏",
+      "category": "fruit",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: small golden orange apricots halved and whole.",
+      "original": "sources/artwork/originals/raw-apricot.png",
+      "status": "approved",
+      "recipe_id": "catalog-raw-apricot",
+      "aliases": [],
+      "review": "sources/artwork/reviews/2e0f6263b6de.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "3171cbb95edb6e992b14addb747d649d63c145005cbb8a6c3e3c5bfec8057d78",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "raw-persimmon",
+      "name": "柿子",
+      "category": "fruit",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: orange persimmon with four-leaf calyx and soft orange wedges.",
+      "original": "sources/artwork/originals/raw-persimmon.png",
+      "status": "approved",
+      "recipe_id": "catalog-raw-persimmon",
+      "aliases": [],
+      "review": "sources/artwork/reviews/2e0f6263b6de.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "e8acaf0f5f6f8796df969b7e78d36ea8f9bec8ec92887bf87df42eab281ce990",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "raw-fresh-jujube",
+      "name": "鲜枣",
+      "category": "fruit",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: green and red fresh crisp Chinese jujube fruits and a pale slice.",
+      "original": "sources/artwork/originals/raw-fresh-jujube.png",
+      "status": "approved",
+      "recipe_id": "catalog-raw-fresh-jujube",
+      "aliases": [
+        "鲜红枣"
+      ],
+      "review": "sources/artwork/reviews/2e0f6263b6de.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "e8f15d3f6698502911619003503bd67efa2fbde3d440ad3190f313d86f6d3736",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "raw-pomegranate",
+      "name": "石榴",
+      "category": "fruit",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: cut red pomegranate and bright ruby arils.",
+      "original": "sources/artwork/originals/raw-pomegranate.png",
+      "status": "approved",
+      "recipe_id": "catalog-raw-pomegranate",
+      "aliases": [],
+      "review": "sources/artwork/reviews/2e0f6263b6de.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "e5d2091286d5060473cb467adba95e9369458b1eddc8d24440467dc857fd0279",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "raw-blueberry",
+      "name": "蓝莓",
+      "category": "fruit",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: small dusky blue blueberries with clear crown shapes.",
+      "original": "sources/artwork/originals/raw-blueberry.png",
+      "status": "approved",
+      "recipe_id": "catalog-raw-blueberry",
+      "aliases": [],
+      "review": "sources/artwork/reviews/2e0f6263b6de.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "f9c13f077ea989b06460ec68fda262c68bffc1aaeaadc95a7d2fac9922d19f7f",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "raw-mulberry",
+      "name": "桑葚",
+      "category": "fruit",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: long dark purple mulberries with tiny rounded drupelets.",
+      "original": "sources/artwork/originals/raw-mulberry.png",
+      "status": "approved",
+      "recipe_id": "catalog-raw-mulberry",
+      "aliases": [],
+      "review": "sources/artwork/reviews/2e0f6263b6de.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "2f221d8f8401fded6301e70c6132382e59f18492d1db9cf1202d1d935e89f2d1",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "raw-cherry",
+      "name": "樱桃",
+      "category": "fruit",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: fresh glossy red sweet cherries with slender stems.",
+      "original": "sources/artwork/originals/raw-cherry.png",
+      "status": "approved",
+      "recipe_id": "catalog-raw-cherry",
+      "aliases": [],
+      "review": "sources/artwork/reviews/2e0f6263b6de.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "0ebb32b2ad1d895da948cb1dfab234a83b3d75fe0aef9da22581ff04bba2936b",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "raw-yangmei",
+      "name": "杨梅",
+      "category": "fruit",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: deep red Chinese bayberries with round knobbly surfaces and a cut fruit.",
+      "original": "sources/artwork/originals/raw-yangmei.png",
+      "status": "approved",
+      "recipe_id": "catalog-raw-yangmei",
+      "aliases": [],
+      "review": "sources/artwork/reviews/2e0f6263b6de.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "3da3e6f094789a7878e9cd09bde3da4a529d5171448c63cacccaa3878a35c7ca",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "raw-loquat",
+      "name": "枇杷",
+      "category": "fruit",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: orange oval loquats, one peeled half and one brown seed.",
+      "original": "sources/artwork/originals/raw-loquat.png",
+      "status": "approved",
+      "recipe_id": "catalog-raw-loquat",
+      "aliases": [],
+      "review": "sources/artwork/reviews/2e0f6263b6de.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "ac58e87862c5db7c4bd88d9450e04cebc44b2d5ac416616482b685e6a815f885",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "raw-cherry-tomato",
+      "name": "圣女果",
+      "category": "fruit",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: small red oval cherry tomatoes with two neatly cut halves.",
+      "original": "sources/artwork/originals/raw-cherry-tomato.png",
+      "status": "approved",
+      "recipe_id": "catalog-raw-cherry-tomato",
+      "aliases": [
+        "小番茄"
+      ],
+      "review": "sources/artwork/reviews/2e0f6263b6de.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "815314c54c5dd46a83245ac3df752fcbd13a7e9809569983640fa8b5db9c76ce",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "raw-lychee",
+      "name": "荔枝",
+      "category": "fruit",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: rough pink lychees whole, and peeled translucent white lychee flesh.",
+      "original": "sources/artwork/originals/raw-lychee.png",
+      "status": "approved",
+      "recipe_id": "catalog-raw-lychee",
+      "aliases": [],
+      "review": "sources/artwork/reviews/2e0f6263b6de.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "31ebfbe3ce1ad2e72710e4872a1211a6e7256562330e3e6a25490fb72424342a",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "raw-longan",
+      "name": "龙眼",
+      "category": "fruit",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: small tan longan fruits and two peeled translucent flesh balls.",
+      "original": "sources/artwork/originals/raw-longan.png",
+      "status": "approved",
+      "recipe_id": "catalog-raw-longan",
+      "aliases": [],
+      "review": "sources/artwork/reviews/2e0f6263b6de.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "30ce136f7b516dd2b96a79ca215b4ca5a011a69290dbcf6ab67b4cbd8bd0a211",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "raw-papaya",
+      "name": "木瓜",
+      "category": "fruit",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: ripe orange papaya slices with green-yellow peel.",
+      "original": "sources/artwork/originals/raw-papaya.png",
+      "status": "approved",
+      "recipe_id": "catalog-raw-papaya",
+      "aliases": [],
+      "review": "sources/artwork/reviews/2e0f6263b6de.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "d6faf53fd742e53839e1943a0eade751b67f8644916fb70d5ffd852c057a79a5",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "raw-guava",
+      "name": "番石榴",
+      "category": "fruit",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: one green guava and slices of pink flesh with pale seeds.",
+      "original": "sources/artwork/originals/raw-guava.png",
+      "status": "approved",
+      "recipe_id": "catalog-raw-guava",
+      "aliases": [
+        "芭乐"
+      ],
+      "review": "sources/artwork/reviews/2e0f6263b6de.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "d6e2f297c360191cb5181bcc2adde47af4e5b9926da15355e12129515fa71547",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "raw-passion-fruit",
+      "name": "百香果",
+      "category": "fruit",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: purple passion fruit halves with bright golden seedy pulp.",
+      "original": "sources/artwork/originals/raw-passion-fruit.png",
+      "status": "approved",
+      "recipe_id": "catalog-raw-passion-fruit",
+      "aliases": [],
+      "review": "sources/artwork/reviews/2e0f6263b6de.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "e7567f55e1a0049e4b587d6f3b96c5a9af4713a135f0576961b1b52529e821d2",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "raw-avocado",
+      "name": "牛油果",
+      "category": "fruit",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: green avocado slices and a half with brown pit.",
+      "original": "sources/artwork/originals/raw-avocado.png",
+      "status": "approved",
+      "recipe_id": "catalog-raw-avocado",
+      "aliases": [
+        "鳄梨"
+      ],
+      "review": "sources/artwork/reviews/2e0f6263b6de.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "fb78b87e4295e636d10ed4a79b1c953bf57a9584fa9f98a460ddb3c693f984b2",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    }
+  ]
+}

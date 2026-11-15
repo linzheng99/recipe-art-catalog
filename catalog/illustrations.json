@@ -4099,6 +4099,541 @@
         "catalog-tomato-tofu-mushroom-rice-bowl"
       ],
       "source_file": "sources/artwork/originals/tomato-tofu-mushroom-rice-bowl.png"
+    },
+    {
+      "key": "raw-kiwi",
+      "name": "猕猴桃",
+      "aliases": [
+        "奇异果",
+        "绿心猕猴桃"
+      ],
+      "recipe_ids": [
+        "catalog-raw-kiwi"
+      ],
+      "source_file": "sources/artwork/originals/raw-kiwi.png"
+    },
+    {
+      "key": "raw-pineapple",
+      "name": "菠萝",
+      "aliases": [
+        "凤梨"
+      ],
+      "recipe_ids": [
+        "catalog-raw-pineapple"
+      ],
+      "source_file": "sources/artwork/originals/raw-pineapple.png"
+    },
+    {
+      "key": "raw-napa-cabbage",
+      "name": "大白菜",
+      "aliases": [
+        "生大白菜"
+      ],
+      "recipe_ids": [
+        "catalog-raw-napa-cabbage"
+      ],
+      "source_file": "sources/artwork/originals/raw-napa-cabbage.png"
+    },
+    {
+      "key": "raw-eggplant",
+      "name": "茄子",
+      "aliases": [
+        "生茄子"
+      ],
+      "recipe_ids": [
+        "catalog-raw-eggplant"
+      ],
+      "source_file": "sources/artwork/originals/raw-eggplant.png"
+    },
+    {
+      "key": "raw-mandarin",
+      "name": "橘子",
+      "aliases": [
+        "柑橘",
+        "温州蜜柑"
+      ],
+      "recipe_ids": [
+        "catalog-raw-mandarin"
+      ],
+      "source_file": "sources/artwork/originals/raw-mandarin.png"
+    },
+    {
+      "key": "raw-pomelo",
+      "name": "柚子",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-pomelo"
+      ],
+      "source_file": "sources/artwork/originals/raw-pomelo.png"
+    },
+    {
+      "key": "raw-watermelon",
+      "name": "西瓜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-watermelon"
+      ],
+      "source_file": "sources/artwork/originals/raw-watermelon.png"
+    },
+    {
+      "key": "raw-hami-melon",
+      "name": "哈密瓜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-hami-melon"
+      ],
+      "source_file": "sources/artwork/originals/raw-hami-melon.png"
+    },
+    {
+      "key": "raw-mango",
+      "name": "芒果",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-mango"
+      ],
+      "source_file": "sources/artwork/originals/raw-mango.png"
+    },
+    {
+      "key": "raw-dragon-fruit",
+      "name": "火龙果",
+      "aliases": [
+        "火龙果果肉"
+      ],
+      "recipe_ids": [
+        "catalog-raw-dragon-fruit"
+      ],
+      "source_file": "sources/artwork/originals/raw-dragon-fruit.png"
+    },
+    {
+      "key": "raw-peach",
+      "name": "桃",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-peach"
+      ],
+      "source_file": "sources/artwork/originals/raw-peach.png"
+    },
+    {
+      "key": "raw-plum",
+      "name": "李子",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-plum"
+      ],
+      "source_file": "sources/artwork/originals/raw-plum.png"
+    },
+    {
+      "key": "raw-apricot",
+      "name": "杏",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-apricot"
+      ],
+      "source_file": "sources/artwork/originals/raw-apricot.png"
+    },
+    {
+      "key": "raw-persimmon",
+      "name": "柿子",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-persimmon"
+      ],
+      "source_file": "sources/artwork/originals/raw-persimmon.png"
+    },
+    {
+      "key": "raw-fresh-jujube",
+      "name": "鲜枣",
+      "aliases": [
+        "鲜红枣"
+      ],
+      "recipe_ids": [
+        "catalog-raw-fresh-jujube"
+      ],
+      "source_file": "sources/artwork/originals/raw-fresh-jujube.png"
+    },
+    {
+      "key": "raw-pomegranate",
+      "name": "石榴",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-pomegranate"
+      ],
+      "source_file": "sources/artwork/originals/raw-pomegranate.png"
+    },
+    {
+      "key": "raw-blueberry",
+      "name": "蓝莓",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-blueberry"
+      ],
+      "source_file": "sources/artwork/originals/raw-blueberry.png"
+    },
+    {
+      "key": "raw-mulberry",
+      "name": "桑葚",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-mulberry"
+      ],
+      "source_file": "sources/artwork/originals/raw-mulberry.png"
+    },
+    {
+      "key": "raw-cherry",
+      "name": "樱桃",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-cherry"
+      ],
+      "source_file": "sources/artwork/originals/raw-cherry.png"
+    },
+    {
+      "key": "raw-yangmei",
+      "name": "杨梅",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-yangmei"
+      ],
+      "source_file": "sources/artwork/originals/raw-yangmei.png"
+    },
+    {
+      "key": "raw-loquat",
+      "name": "枇杷",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-loquat"
+      ],
+      "source_file": "sources/artwork/originals/raw-loquat.png"
+    },
+    {
+      "key": "raw-cherry-tomato",
+      "name": "圣女果",
+      "aliases": [
+        "小番茄"
+      ],
+      "recipe_ids": [
+        "catalog-raw-cherry-tomato"
+      ],
+      "source_file": "sources/artwork/originals/raw-cherry-tomato.png"
+    },
+    {
+      "key": "raw-lychee",
+      "name": "荔枝",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-lychee"
+      ],
+      "source_file": "sources/artwork/originals/raw-lychee.png"
+    },
+    {
+      "key": "raw-longan",
+      "name": "龙眼",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-longan"
+      ],
+      "source_file": "sources/artwork/originals/raw-longan.png"
+    },
+    {
+      "key": "raw-papaya",
+      "name": "木瓜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-papaya"
+      ],
+      "source_file": "sources/artwork/originals/raw-papaya.png"
+    },
+    {
+      "key": "raw-guava",
+      "name": "番石榴",
+      "aliases": [
+        "芭乐"
+      ],
+      "recipe_ids": [
+        "catalog-raw-guava"
+      ],
+      "source_file": "sources/artwork/originals/raw-guava.png"
+    },
+    {
+      "key": "raw-passion-fruit",
+      "name": "百香果",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-raw-passion-fruit"
+      ],
+      "source_file": "sources/artwork/originals/raw-passion-fruit.png"
+    },
+    {
+      "key": "raw-avocado",
+      "name": "牛油果",
+      "aliases": [
+        "鳄梨"
+      ],
+      "recipe_ids": [
+        "catalog-raw-avocado"
+      ],
+      "source_file": "sources/artwork/originals/raw-avocado.png"
+    },
+    {
+      "key": "blanched-spinach",
+      "name": "焯菠菜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-blanched-spinach"
+      ],
+      "source_file": "sources/artwork/originals/blanched-spinach.png"
+    },
+    {
+      "key": "blanched-shanghai-bok-choy",
+      "name": "白灼上海青",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-blanched-shanghai-bok-choy"
+      ],
+      "source_file": "sources/artwork/originals/blanched-shanghai-bok-choy.png"
+    },
+    {
+      "key": "blanched-bok-choy",
+      "name": "白灼小白菜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-blanched-bok-choy"
+      ],
+      "source_file": "sources/artwork/originals/blanched-bok-choy.png"
+    },
+    {
+      "key": "blanched-lettuce",
+      "name": "白灼生菜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-blanched-lettuce"
+      ],
+      "source_file": "sources/artwork/originals/blanched-lettuce.png"
+    },
+    {
+      "key": "blanched-you-mai",
+      "name": "白灼油麦菜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-blanched-you-mai"
+      ],
+      "source_file": "sources/artwork/originals/blanched-you-mai.png"
+    },
+    {
+      "key": "blanched-gai-lan",
+      "name": "白灼芥蓝",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-blanched-gai-lan"
+      ],
+      "source_file": "sources/artwork/originals/blanched-gai-lan.png"
+    },
+    {
+      "key": "blanched-asparagus",
+      "name": "白灼芦笋",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-blanched-asparagus"
+      ],
+      "source_file": "sources/artwork/originals/blanched-asparagus.png"
+    },
+    {
+      "key": "blanched-okra",
+      "name": "白灼秋葵",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-blanched-okra"
+      ],
+      "source_file": "sources/artwork/originals/blanched-okra.png"
+    },
+    {
+      "key": "blanched-celery",
+      "name": "焯西芹",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-blanched-celery"
+      ],
+      "source_file": "sources/artwork/originals/blanched-celery.png"
+    },
+    {
+      "key": "boiled-cauliflower",
+      "name": "清水煮花菜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-cauliflower"
+      ],
+      "source_file": "sources/artwork/originals/boiled-cauliflower.png"
+    },
+    {
+      "key": "boiled-napa-cabbage",
+      "name": "清水煮大白菜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-napa-cabbage"
+      ],
+      "source_file": "sources/artwork/originals/boiled-napa-cabbage.png"
+    },
+    {
+      "key": "boiled-cabbage",
+      "name": "清水煮包菜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-cabbage"
+      ],
+      "source_file": "sources/artwork/originals/boiled-cabbage.png"
+    },
+    {
+      "key": "boiled-baby-napa",
+      "name": "清水煮娃娃菜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-baby-napa"
+      ],
+      "source_file": "sources/artwork/originals/boiled-baby-napa.png"
+    },
+    {
+      "key": "boiled-daikon",
+      "name": "清水煮白萝卜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-daikon"
+      ],
+      "source_file": "sources/artwork/originals/boiled-daikon.png"
+    },
+    {
+      "key": "boiled-carrot",
+      "name": "清水煮胡萝卜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-carrot"
+      ],
+      "source_file": "sources/artwork/originals/boiled-carrot.png"
+    },
+    {
+      "key": "boiled-winter-melon",
+      "name": "清水煮冬瓜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-winter-melon"
+      ],
+      "source_file": "sources/artwork/originals/boiled-winter-melon.png"
+    },
+    {
+      "key": "boiled-lotus-root",
+      "name": "清水煮莲藕",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-lotus-root"
+      ],
+      "source_file": "sources/artwork/originals/boiled-lotus-root.png"
+    },
+    {
+      "key": "steamed-eggplant",
+      "name": "清蒸茄子",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-steamed-eggplant"
+      ],
+      "source_file": "sources/artwork/originals/steamed-eggplant.png"
+    },
+    {
+      "key": "steamed-zucchini",
+      "name": "清蒸西葫芦",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-steamed-zucchini"
+      ],
+      "source_file": "sources/artwork/originals/steamed-zucchini.png"
+    },
+    {
+      "key": "steamed-loofah",
+      "name": "清蒸丝瓜",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-steamed-loofah"
+      ],
+      "source_file": "sources/artwork/originals/steamed-loofah.png"
+    },
+    {
+      "key": "boiled-mung-sprouts",
+      "name": "清水煮绿豆芽",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-mung-sprouts"
+      ],
+      "source_file": "sources/artwork/originals/boiled-mung-sprouts.png"
+    },
+    {
+      "key": "boiled-soy-sprouts",
+      "name": "清水煮黄豆芽",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-soy-sprouts"
+      ],
+      "source_file": "sources/artwork/originals/boiled-soy-sprouts.png"
+    },
+    {
+      "key": "boiled-shiitake",
+      "name": "清水煮香菇",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-shiitake"
+      ],
+      "source_file": "sources/artwork/originals/boiled-shiitake.png"
+    },
+    {
+      "key": "boiled-button-mushroom",
+      "name": "清水煮口蘑",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-button-mushroom"
+      ],
+      "source_file": "sources/artwork/originals/boiled-button-mushroom.png"
+    },
+    {
+      "key": "boiled-king-oyster",
+      "name": "清水煮杏鲍菇",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-king-oyster"
+      ],
+      "source_file": "sources/artwork/originals/boiled-king-oyster.png"
+    },
+    {
+      "key": "boiled-enoki",
+      "name": "清水煮金针菇",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-enoki"
+      ],
+      "source_file": "sources/artwork/originals/boiled-enoki.png"
+    },
+    {
+      "key": "steamed-potato",
+      "name": "清蒸土豆",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-steamed-potato"
+      ],
+      "source_file": "sources/artwork/originals/steamed-potato.png"
+    },
+    {
+      "key": "steamed-taro",
+      "name": "清蒸芋头",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-steamed-taro"
+      ],
+      "source_file": "sources/artwork/originals/steamed-taro.png"
+    },
+    {
+      "key": "boiled-peas",
+      "name": "清水煮青豌豆",
+      "aliases": [],
+      "recipe_ids": [
+        "catalog-boiled-peas"
+      ],
+      "source_file": "sources/artwork/originals/boiled-peas.png"
     }
   ],
   "batches": [
@@ -4112,6 +4647,10 @@
     "project-basic-vegetables-20261111",
     "project-simple-vegetable-dishes-20261111",
     "project-everyday-foods-20261111",
-    "project-single-serving-meals-20261111"
+    "project-single-serving-meals-20261111",
+    "project-everyday-foods-20261114",
+    "project-fruit-expansion-20261114",
+    "project-cooked-vegetables-a-expansion-20261114",
+    "project-cooked-vegetables-b-expansion-20261114"
   ]
 }

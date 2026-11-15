@@ -1,0 +1,336 @@
+{
+  "schema_version": 1,
+  "batch_id": "project-cooked-vegetables-a-expansion-20261114",
+  "tool": "image_gen",
+  "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和透明背景。",
+  "artworks": [
+    {
+      "key": "blanched-spinach",
+      "name": "焯菠菜",
+      "category": "vegetable_dish",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: blanched spinach leaves and slender green stalks.",
+      "original": "sources/artwork/originals/blanched-spinach.png",
+      "status": "approved",
+      "recipe_id": "catalog-blanched-spinach",
+      "aliases": [],
+      "review": "sources/artwork/reviews/c134006d191b.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "fac5e89036d483fbdb11c5a475ad8d4768aea1268834d7d49a63e8eea9d53a41",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "blanched-shanghai-bok-choy",
+      "name": "白灼上海青",
+      "category": "vegetable_dish",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: blanched small Shanghai bok choy with green spoon leaves and pale green stems.",
+      "original": "sources/artwork/originals/blanched-shanghai-bok-choy.png",
+      "status": "approved",
+      "recipe_id": "catalog-blanched-shanghai-bok-choy",
+      "aliases": [],
+      "review": "sources/artwork/reviews/c134006d191b.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "a6bfbc8137bfda7b13a5f8ca4deaf6bea5c4dd40ab67af412564fe67c97e4a61",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "blanched-bok-choy",
+      "name": "白灼小白菜",
+      "category": "vegetable_dish",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: blanched small bok choy with white stalks and deep green leaves.",
+      "original": "sources/artwork/originals/blanched-bok-choy.png",
+      "status": "approved",
+      "recipe_id": "catalog-blanched-bok-choy",
+      "aliases": [],
+      "review": "sources/artwork/reviews/c134006d191b.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "9fa7bd4de319fec8bc5c6d143782ea3c176f18856229ebe608ac46bf3ce415e4",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "blanched-lettuce",
+      "name": "白灼生菜",
+      "category": "vegetable_dish",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: lightly blanched leafy green lettuce.",
+      "original": "sources/artwork/originals/blanched-lettuce.png",
+      "status": "approved",
+      "recipe_id": "catalog-blanched-lettuce",
+      "aliases": [],
+      "review": "sources/artwork/reviews/c134006d191b.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "61f56cd4d85b506a9852723c263add84a5ab673d4cdc8051d59dd68c2776717c",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "blanched-you-mai",
+      "name": "白灼油麦菜",
+      "category": "vegetable_dish",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: blanched Chinese long-leaf a-choy lettuce.",
+      "original": "sources/artwork/originals/blanched-you-mai.png",
+      "status": "approved",
+      "recipe_id": "catalog-blanched-you-mai",
+      "aliases": [],
+      "review": "sources/artwork/reviews/c134006d191b.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "06ad894ae363e5ff28eccd8872e45999fa35afc9c40f9dc0dfef3109298b7d1f",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "blanched-gai-lan",
+      "name": "白灼芥蓝",
+      "category": "vegetable_dish",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: blanched Chinese broccoli with thick green stems and waxy dark leaves.",
+      "original": "sources/artwork/originals/blanched-gai-lan.png",
+      "status": "approved",
+      "recipe_id": "catalog-blanched-gai-lan",
+      "aliases": [],
+      "review": "sources/artwork/reviews/c134006d191b.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "3185ece1c4092d0ecfcbcbb54c611158be8ec35fa69772148d3ebc6a31559b62",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "blanched-asparagus",
+      "name": "白灼芦笋",
+      "category": "vegetable_dish",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: blanched green asparagus spears.",
+      "original": "sources/artwork/originals/blanched-asparagus.png",
+      "status": "approved",
+      "recipe_id": "catalog-blanched-asparagus",
+      "review": "sources/artwork/reviews/c134006d191b.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "f21b811ba1f7fee237b54f1097d44a7b48712129bb25ca0731ffbfa5b57d5756",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "blanched-okra",
+      "name": "白灼秋葵",
+      "category": "vegetable_dish",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: blanched green okra pods with star-shaped cut pieces.",
+      "original": "sources/artwork/originals/blanched-okra.png",
+      "status": "approved",
+      "recipe_id": "catalog-blanched-okra",
+      "aliases": [],
+      "review": "sources/artwork/reviews/c134006d191b.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "53adb78c8947f1ab17f11826a48080f815c597188902a5e418b900d31c7a9fed",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "blanched-celery",
+      "name": "焯西芹",
+      "category": "vegetable_dish",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: short diagonally sliced blanched green celery ribs.",
+      "original": "sources/artwork/originals/blanched-celery.png",
+      "status": "approved",
+      "recipe_id": "catalog-blanched-celery",
+      "aliases": [],
+      "review": "sources/artwork/reviews/c134006d191b.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "3952a253d6de8854a71d4a29d45d4cbf256a84940d5d14353ac80068e55cbc1c",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "boiled-cauliflower",
+      "name": "清水煮花菜",
+      "category": "vegetable_dish",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: plain boiled white cauliflower florets.",
+      "original": "sources/artwork/originals/boiled-cauliflower.png",
+      "status": "approved",
+      "recipe_id": "catalog-boiled-cauliflower",
+      "aliases": [],
+      "review": "sources/artwork/reviews/c134006d191b.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "27ee3c77436a92cc31aa2429fecaa5d16576842e4eff3c04c50f6d87250f3065",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "boiled-napa-cabbage",
+      "name": "清水煮大白菜",
+      "category": "vegetable_dish",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: plain boiled wide ivory napa cabbage ribs and pale yellow crinkled leaves.",
+      "original": "sources/artwork/originals/boiled-napa-cabbage.png",
+      "status": "approved",
+      "recipe_id": "catalog-boiled-napa-cabbage",
+      "aliases": [],
+      "review": "sources/artwork/reviews/c134006d191b.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "c099d7bb6e8c426b7c087a08cb8c3352bd2219d718e019f184d6f7b7ede08a34",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "boiled-cabbage",
+      "name": "清水煮包菜",
+      "category": "vegetable_dish",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: plain boiled green cabbage wedges and curled leaves.",
+      "original": "sources/artwork/originals/boiled-cabbage.png",
+      "status": "approved",
+      "recipe_id": "catalog-boiled-cabbage",
+      "aliases": [],
+      "review": "sources/artwork/reviews/c134006d191b.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "c6cd0d79ef3553f35e96e35b22ba0df5cd2c2d1e12a8f11b5bb9a2db7cf70c1d",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "boiled-baby-napa",
+      "name": "清水煮娃娃菜",
+      "category": "vegetable_dish",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: plain boiled baby napa cabbage quarters with small pale yellow hearts.",
+      "original": "sources/artwork/originals/boiled-baby-napa.png",
+      "status": "approved",
+      "recipe_id": "catalog-boiled-baby-napa",
+      "review": "sources/artwork/reviews/c134006d191b.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "2e1f737fac3e1fc1fbf04a0ceb6def062f3efa30ad4ff932d841231976edd5c8",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "boiled-daikon",
+      "name": "清水煮白萝卜",
+      "category": "vegetable_dish",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: plain boiled white daikon rounds.",
+      "original": "sources/artwork/originals/boiled-daikon.png",
+      "status": "approved",
+      "recipe_id": "catalog-boiled-daikon",
+      "aliases": [],
+      "review": "sources/artwork/reviews/c134006d191b.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "333483b3bc3469412c786eaa9be29720c89583146a6fe1a579fe47840c460c8d",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "boiled-carrot",
+      "name": "清水煮胡萝卜",
+      "category": "vegetable_dish",
+      "prompt": "One independent food sticker for Recipe Art Catalog. Rounded Q-style food illustration, clean deep navy outlines, pale-blue rim white ceramic plate or bowls, soft warm painted highlights. Whole plate centered and fully visible in square composition, elevated three-quarter view, legible at 44 px, ample clear margins, genuinely transparent RGBA. No text, utensils, logo, border, props, floor, or exterior shadow. Draw only this food: plain boiled bright orange carrot rounds.",
+      "original": "sources/artwork/originals/boiled-carrot.png",
+      "status": "approved",
+      "recipe_id": "catalog-boiled-carrot",
+      "aliases": [],
+      "review": "sources/artwork/reviews/c134006d191b.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-14",
+        "original_sha256": "ccf9b1ae1cbd2be82f347ce33ccd40177bdf7ded4a922a0edefbfe5324958850",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "主体完整，符合食品或做法描述",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    }
+  ]
+}

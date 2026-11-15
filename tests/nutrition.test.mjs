@@ -120,18 +120,18 @@ test("真实来源复核保留玉米值，全熟蛋按recipe_id与分支发布�
     legacy,
   );
   assert.deepEqual(result.index.coverage, {
-    total: 440,
-    direct_reference: 41,
-    recipe_estimate: 396,
+    total: 497,
+    direct_reference: 47,
+    recipe_estimate: 439,
     candidate_pending: 0,
-    missing_evidence: 3,
+    missing_evidence: 11,
     no_match: 0,
     request_failed: 0,
     not_assessed: 0,
   });
   assert.equal(
     new Set(result.index.recipes.map((row) => row.recipe_id)).size,
-    440,
+    497,
   );
   assert.deepEqual(
     result.defaults["dish-853f4dcc16af"].per_100g,
@@ -843,17 +843,25 @@ test("全部菜谱有逐篇结论，未发布条目有具体缺项与下一步�
     config,
     legacy,
   );
-  assert.equal(assessments.recipes.length, 440);
+  assert.equal(assessments.recipes.length, 497);
   const unresolved = result.index.recipes.filter(
     (row) => !row.profile_ids.length,
   );
   assert.deepEqual(
-    unresolved.map((row) => row.recipe_id),
+    unresolved.map((row) => row.recipe_id).sort(),
     [
       "catalog-korean-malatang",
       "catalog-raw-shanghai-bok-choy",
       "catalog-raw-chinese-lettuce",
-    ],
+      "catalog-raw-hami-melon",
+      "catalog-blanched-lettuce",
+      "catalog-blanched-you-mai",
+      "catalog-blanched-gai-lan",
+      "catalog-boiled-baby-napa",
+      "catalog-steamed-eggplant",
+      "catalog-steamed-zucchini",
+      "catalog-steamed-loofah",
+    ].sort(),
   );
   for (const row of unresolved) {
     assert.equal(row.review_status, "reviewed_without_reference");
@@ -999,7 +1007,7 @@ test("标准配方和缺项结论可重复应用，无重复方案、不改变�
       assert.equal((await applyNutritionPlans({ root })).added, 0);
       assert.equal(
         (await applyUnresolvedReviews({ root })).assessment_count,
-        440,
+        497,
       );
     }
     assert.deepEqual(
