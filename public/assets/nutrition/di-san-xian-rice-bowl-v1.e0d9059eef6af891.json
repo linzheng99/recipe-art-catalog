@@ -1,0 +1,1095 @@
+{
+  "schema_version": 1,
+  "id": "di-san-xian-rice-bowl-v1",
+  "recipe_id": "catalog-di-san-xian-rice-bowl",
+  "recipe_blob_sha": "86204e5f28aa1f24b2a4c5b7dd97f45186820273",
+  "version": "1",
+  "serving_g": 480,
+  "data_version": "9dff402ac4b2daae",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "recipe_estimate",
+  "recipe_basis": "standardized_assumptions",
+  "estimate_confidence": "low",
+  "final_weight": {
+    "grams": 960,
+    "method": "household_recipe_assumption",
+    "basis": "standard_recipe_assumption",
+    "is_measured": false,
+    "servings": {
+      "min": 2,
+      "max": 3
+    },
+    "evidence": "整批约 960 克，分两份时每份约 480 克。按 2–3 人家庭用量选定的成品可食重量，熟米饭已按熟重纳入，成品重量考虑浇头炒制或焖制的蒸发，未实称。"
+  },
+  "retention_correction": "not_applied",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "仅适用于本项目家庭版地三鲜盖浇饭，以成品可食部分为准。整批约 960 克，分两份时每份约 480 克。熟米饭 380 克，全批共加 26 克油、5 克糖。锅中附着在菜上的油和酱汁全部计入，生抽提供咸味。此数据适用于平底锅煎炒、未加蚝油的做法，先过油再炒或加肉的版本需按实际用量另算。含大豆、小麦。",
+  "match": {
+    "food_identity": "家庭版地三鲜盖浇饭",
+    "state": "cooked",
+    "cooking_method": "stir_fry",
+    "edible_part": "熟白米饭、茄子、土豆、青椒及附着的油酱",
+    "oil_added": true,
+    "sugar_added": true,
+    "sauce_added": true,
+    "brand": null,
+    "excludes": [
+      "米饭、浇头或油酱用量不同的版本",
+      "原料不可食部分"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 106.635417,
+    "protein_g": 1.907396,
+    "carbohydrate_g": 18.642542,
+    "fat_g": 2.930948
+  },
+  "source": {
+    "name": "USDA FoodData Central + MEXT 日本食品標準成分表",
+    "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+    "version": "9dff402ac4b2daae",
+    "fdc_ids": [
+      168932,
+      169228,
+      170427,
+      171411,
+      174277,
+      169655,
+      169698,
+      169230,
+      173647
+    ],
+    "providers": [
+      "usda",
+      "mext"
+    ],
+    "food_ids": [
+      {
+        "provider": "mext",
+        "id": "02018"
+      }
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": true,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/di-san-xian-rice-bowl.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "86204e5f28aa1f24b2a4c5b7dd97f45186820273"
+  },
+  "profile": {
+    "id": "di-san-xian-rice-bowl-v1",
+    "version": "1",
+    "recipe_id": "catalog-di-san-xian-rice-bowl",
+    "recipe_blob_sha": "86204e5f28aa1f24b2a4c5b7dd97f45186820273",
+    "recipe_basis": "standardized_assumptions",
+    "estimate_confidence": "low",
+    "default_for_artwork": true,
+    "serving_g": 480,
+    "method": "recipe_estimate",
+    "ingredients": [
+      {
+        "name": "熟白米饭（短粒米）",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 380,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 168932,
+          "description": "Rice, white, short-grain, cooked, unenriched",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2cdddef83f4c9042ac6245d63990ccb98bad2dc24f3bc66e441656588f1a0148"
+        }
+      },
+      {
+        "name": "带皮茄子（去蒂）",
+        "source_state": "raw",
+        "quantity": {
+          "value": 240,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 169228,
+          "description": "Eggplant, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "822f730a8187b1738b50a09abaa22eae5a1d6ec6ffe1b0b5d46ecce1627ca05a"
+        }
+      },
+      {
+        "name": "去皮蒸熟的土豆",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 200,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "provider": "mext",
+          "food_id": "02018",
+          "description": "＜いも類＞　じゃがいも　塊茎　皮なし　蒸し",
+          "data_type": "MEXT Standard Tables",
+          "snapshot_sha256": "37b9f4965526bfca887996c40f3dde488966fd3ba77ac0d33bc53bb98166541c"
+        }
+      },
+      {
+        "name": "青甜椒（去蒂去籽）",
+        "source_state": "raw",
+        "quantity": {
+          "value": 140,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 170427,
+          "description": "Peppers, sweet, green, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "581eded9601b96451ac4ad0451f3b1699713c3fa2b91ab530a7537b7bf22c298"
+        }
+      },
+      {
+        "name": "大豆食用油",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 26,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 171411,
+          "description": "Oil, soybean, salad or cooking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+        }
+      },
+      {
+        "name": "生抽",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 18,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 174277,
+          "description": "Soy sauce made from soy and wheat (shoyu)",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+        }
+      },
+      {
+        "name": "白砂糖",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 5,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 169655,
+          "description": "Sugars, granulated",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf"
+        }
+      },
+      {
+        "name": "玉米淀粉",
+        "source_state": "raw",
+        "quantity": {
+          "value": 5,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 169698,
+          "description": "Cornstarch",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "6abbc2aad71def0702a4ee7359d303329481a7241c6f081f2845dcb915a3e012"
+        }
+      },
+      {
+        "name": "去皮蒜",
+        "source_state": "raw",
+        "quantity": {
+          "value": 8,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 169230,
+          "description": "Garlic, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "7ad29963a8d95feb5fd761577cabf9eab47fad6040084b28d0865865918c4eb2"
+        }
+      },
+      {
+        "name": "饮用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 25,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 173647,
+          "description": "Beverages, water, tap, drinking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+        }
+      }
+    ],
+    "final_weight": {
+      "grams": 960,
+      "method": "household_recipe_assumption",
+      "basis": "standard_recipe_assumption",
+      "is_measured": false,
+      "servings": {
+        "min": 2,
+        "max": 3
+      },
+      "evidence": "整批约 960 克，分两份时每份约 480 克。按 2–3 人家庭用量选定的成品可食重量，熟米饭已按熟重纳入，成品重量考虑浇头炒制或焖制的蒸发，未实称。"
+    },
+    "process": {
+      "method": "stir_fry",
+      "retention_correction": "not_applied",
+      "macronutrient_retention": "assumed_full",
+      "no_nutrient_bearing_liquid_discarded": true,
+      "all_added_fat_retained": true
+    },
+    "scope": "仅适用于本项目家庭版地三鲜盖浇饭，以成品可食部分为准。整批约 960 克，分两份时每份约 480 克。熟米饭 380 克，全批共加 26 克油、5 克糖。锅中附着在菜上的油和酱汁全部计入，生抽提供咸味。此数据适用于平底锅煎炒、未加蚝油的做法，先过油再炒或加肉的版本需按实际用量另算。含大豆、小麦。",
+    "match": {
+      "food_identity": "家庭版地三鲜盖浇饭",
+      "state": "cooked",
+      "cooking_method": "stir_fry",
+      "edible_part": "熟白米饭、茄子、土豆、青椒及附着的油酱",
+      "oil_added": true,
+      "sugar_added": true,
+      "sauce_added": true,
+      "brand": null,
+      "excludes": [
+        "米饭、浇头或油酱用量不同的版本",
+        "原料不可食部分"
+      ]
+    },
+    "assumptions": [
+      "整批约 960 克，分两份时每份约 480 克。按 2–3 人家庭用量选定的成品可食重量，熟米饭已按熟重纳入，成品重量考虑浇头炒制或焖制的蒸发，未实称。",
+      "熟米饭 380 克，全批共加 26 克油、5 克糖。锅中附着在菜上的油和酱汁全部计入，生抽提供咸味。此数据适用于平底锅煎炒、未加蚝油的做法，先过油再炒或加肉的版本需按实际用量另算。含大豆、小麦。"
+    ],
+    "uncertainty": [
+      "家庭配方及净重量按默认值估算，原料组成和实际份量会变动。未做烹饪损失校正。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-16",
+      "checks": {
+        "food_identity": "逐项核对食品、品种或部位与配方。",
+        "state_and_cooking": "输入分别按原料净重、直接食用净重或熟制沥水净重建模。",
+        "edible_part": "熟白米饭、茄子、土豆、青椒及附着的油酱",
+        "additions": "熟米饭 380 克，全批共加 26 克油、5 克糖。锅中附着在菜上的油和酱汁全部计入，生抽提供咸味。此数据适用于平底锅煎炒、未加蚝油的做法，先过油再炒或加肉的版本需按实际用量另算。含大豆、小麦。",
+        "brand": "无指定品牌，仅对应公开家庭配方。",
+        "recipe_version": "86204e5f28aa1f24b2a4c5b7dd97f45186820273"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/di-san-xian-rice-bowl.md",
+          "note": "项目家庭配方、食材重量和烹饪做法。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+          "note": "熟白米饭（短粒米） · 168932 · Rice, white, short-grain, cooked, unenriched"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169228/nutrients",
+          "note": "带皮茄子（去蒂） · 169228 · Eggplant, raw"
+        },
+        {
+          "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02018_7",
+          "note": "去皮蒸熟的土豆 · 02018 · ＜いも類＞　じゃがいも　塊茎　皮なし　蒸し"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/170427/nutrients",
+          "note": "青甜椒（去蒂去籽） · 170427 · Peppers, sweet, green, raw"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+          "note": "大豆食用油 · 171411 · Oil, soybean, salad or cooking"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+          "note": "生抽 · 174277 · Soy sauce made from soy and wheat (shoyu)"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+          "note": "白砂糖 · 169655 · Sugars, granulated"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169698/nutrients",
+          "note": "玉米淀粉 · 169698 · Cornstarch"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+          "note": "去皮蒜 · 169230 · Garlic, raw"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+          "note": "饮用水 · 173647 · Beverages, water, tap, drinking"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 130,
+        "protein_g": 2.36,
+        "carbohydrate_g": 28.7,
+        "fat_g": 0.19
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 130
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 2.36
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 28.7
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.19
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 168932,
+        "description": "Rice, white, short-grain, cooked, unenriched",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-27T14:53:54.123Z",
+        "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 2cdddef83f4c9042",
+        "raw_sha256": "2cdddef83f4c9042ac6245d63990ccb98bad2dc24f3bc66e441656588f1a0148",
+        "transport": "api_search_snapshot",
+        "query_sha256": "99ddda4919b5c7b96835c629d67d17e0169643730843c6bcd7bae4eebc84db80"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 25,
+        "protein_g": 0.98,
+        "carbohydrate_g": 5.88,
+        "fat_g": 0.18
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 25
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0.98
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 5.88
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.18
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169228,
+        "description": "Eggplant, raw",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T02:59:24.731Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169228/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 822f730a8187b173",
+        "raw_sha256": "822f730a8187b1738b50a09abaa22eae5a1d6ec6ffe1b0b5d46ecce1627ca05a",
+        "transport": "api_search_snapshot",
+        "query_sha256": "afb36eae744239d9975f0bf905389f94d405c565aef0962ca4e48aeb8597e0a0"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 76,
+        "protein_g": 1.9,
+        "carbohydrate_g": 18.1,
+        "fat_g": 0.3
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "identifier": "ENERC_KCAL",
+          "column": "G",
+          "cell": "G257",
+          "unit": "kcal",
+          "raw_value": "76",
+          "amount_per_100g": 76,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "protein_g": {
+          "identifier": "PROT-",
+          "column": "J",
+          "cell": "J257",
+          "unit": "g",
+          "raw_value": "1.9",
+          "amount_per_100g": 1.9,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "carbohydrate_g": {
+          "identifier": "CHOCDF-",
+          "column": "U",
+          "cell": "U257",
+          "unit": "g",
+          "raw_value": "18.100000000000001",
+          "amount_per_100g": 18.1,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "fat_g": {
+          "identifier": "FAT-",
+          "column": "M",
+          "cell": "M257",
+          "unit": "g",
+          "raw_value": "0.3",
+          "amount_per_100g": 0.3,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        }
+      },
+      "source": {
+        "provider": "mext",
+        "name": "MEXT 日本食品標準成分表",
+        "food_id": "02018",
+        "description": "＜いも類＞　じゃがいも　塊茎　皮なし　蒸し",
+        "data_type": "MEXT Standard Tables",
+        "publication_date": "2026-03-27",
+        "retrieved_at": "2026-11-14T00:00:00.000Z",
+        "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02018_7",
+        "version": "日本食品標準成分表（八訂）増補2023年 / 正誤表2026-03-27 / 37b9f4965526bfca",
+        "raw_sha256": "37b9f4965526bfca887996c40f3dde488966fd3ba77ac0d33bc53bb98166541c",
+        "transport": "official_bulk_xlsx",
+        "dataset_url": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_02.xlsx",
+        "dataset_sha256": "0d5a77077dd6cd91cbc2e6e317b8b218a38728c409eed452f1c10635a0d3099c",
+        "sheet_name": "表全体",
+        "row_number": 257,
+        "license": {
+          "name": "MEXT food composition data reuse with attribution",
+          "url": "https://www.mext.go.jp/a_menu/syokuhinseibun/",
+          "attribution": "出典：日本食品標準成分表（八訂）増補2023年（文部科学省）。本项目加工计算。"
+        },
+        "nutrient_definition": {
+          "carbohydrate_g": "CHOCDF-: 差减法总碳水，保留来源口径，不替换为可利用碳水",
+          "energy_kcal": "保留日本成分表能量值，未按4/4/9改写"
+        }
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 20,
+        "protein_g": 0.86,
+        "carbohydrate_g": 4.64,
+        "fat_g": 0.17
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 20
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0.86
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 4.64
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.17
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 170427,
+        "description": "Peppers, sweet, green, raw",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T02:59:45.542Z",
+        "url": "https://fdc.nal.usda.gov/food-details/170427/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 581eded9601b9645",
+        "raw_sha256": "581eded9601b96451ac4ad0451f3b1699713c3fa2b91ab530a7537b7bf22c298",
+        "transport": "api_search_snapshot",
+        "query_sha256": "3f5636df3c8bca4d51887104eb6f76f38e42e355f376693fe41bfce18023efc4"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 884,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 100
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 884
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 100
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 171411,
+        "description": "Oil, soybean, salad or cooking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T02:58:38.318Z",
+        "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 423fa32257e06f85",
+        "raw_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a",
+        "transport": "api_search_snapshot",
+        "query_sha256": "96c9e56e7b079c64bac9405209c4b4264e9d118e15026454759231ddc475aeba"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 53,
+        "protein_g": 8.14,
+        "carbohydrate_g": 4.93,
+        "fat_g": 0.57
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 53
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 8.14
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 4.93
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.57
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 174277,
+        "description": "Soy sauce made from soy and wheat (shoyu)",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:05:13.868Z",
+        "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 2f447d1325755a78",
+        "raw_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330",
+        "transport": "api_search_snapshot",
+        "query_sha256": "c3c53d6c22e3b94c55453de004da9da67f117c3128f034754e3135f8d2f4520a"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 387,
+        "protein_g": 0,
+        "carbohydrate_g": 100,
+        "fat_g": 0
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 387
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 100
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169655,
+        "description": "Sugars, granulated",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-27T14:54:03.575Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 2be356829c925592",
+        "raw_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf",
+        "transport": "api_search_snapshot",
+        "query_sha256": "8aee09fb612eda4162c0f1704253129675177d813d0711818bf592e685adf9de"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 381,
+        "protein_g": 0.26,
+        "carbohydrate_g": 91.3,
+        "fat_g": 0.05
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 381
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0.26
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 91.3
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.05
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169698,
+        "description": "Cornstarch",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:00:13.894Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169698/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 6abbc2aad71def07",
+        "raw_sha256": "6abbc2aad71def0702a4ee7359d303329481a7241c6f081f2845dcb915a3e012",
+        "transport": "api_search_snapshot",
+        "query_sha256": "8335fd2b6cb173614624aa578ae42445496f50073e80f7a8bcbfe25eec41987c"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 149,
+        "protein_g": 6.36,
+        "carbohydrate_g": 33.1,
+        "fat_g": 0.5
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 149
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 6.36
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 33.1
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.5
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169230,
+        "description": "Garlic, raw",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:05:07.095Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 7ad29963a8d95feb",
+        "raw_sha256": "7ad29963a8d95feb5fd761577cabf9eab47fad6040084b28d0865865918c4eb2",
+        "transport": "api_search_snapshot",
+        "query_sha256": "ebdbd8f51a93d4a85a5a518466fff186e7ff349410e9078b86e5eddfabf4474f"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 0,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 0
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 0
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 173647,
+        "description": "Beverages, water, tap, drinking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:44:44.623Z",
+        "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 9b571683e1495690",
+        "raw_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+        "transport": "api_search_snapshot",
+        "query_sha256": "d0226ae1cba70a38d6c16dd9c6d4a74a3da4008eb3971e9d0ae8ce010d0666f1"
+      }
+    }
+  ],
+  "calculation": {
+    "ingredients": [
+      {
+        "name": "熟白米饭（短粒米）",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 380,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 168932,
+          "description": "Rice, white, short-grain, cooked, unenriched",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2cdddef83f4c9042ac6245d63990ccb98bad2dc24f3bc66e441656588f1a0148"
+        },
+        "per_100g": {
+          "energy_kcal": 130,
+          "protein_g": 2.36,
+          "carbohydrate_g": 28.7,
+          "fat_g": 0.19
+        },
+        "edible_g": 380
+      },
+      {
+        "name": "带皮茄子（去蒂）",
+        "source_state": "raw",
+        "quantity": {
+          "value": 240,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 169228,
+          "description": "Eggplant, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "822f730a8187b1738b50a09abaa22eae5a1d6ec6ffe1b0b5d46ecce1627ca05a"
+        },
+        "per_100g": {
+          "energy_kcal": 25,
+          "protein_g": 0.98,
+          "carbohydrate_g": 5.88,
+          "fat_g": 0.18
+        },
+        "edible_g": 240
+      },
+      {
+        "name": "去皮蒸熟的土豆",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 200,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "provider": "mext",
+          "food_id": "02018",
+          "description": "＜いも類＞　じゃがいも　塊茎　皮なし　蒸し",
+          "data_type": "MEXT Standard Tables",
+          "snapshot_sha256": "37b9f4965526bfca887996c40f3dde488966fd3ba77ac0d33bc53bb98166541c"
+        },
+        "per_100g": {
+          "energy_kcal": 76,
+          "protein_g": 1.9,
+          "carbohydrate_g": 18.1,
+          "fat_g": 0.3
+        },
+        "edible_g": 200
+      },
+      {
+        "name": "青甜椒（去蒂去籽）",
+        "source_state": "raw",
+        "quantity": {
+          "value": 140,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 170427,
+          "description": "Peppers, sweet, green, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "581eded9601b96451ac4ad0451f3b1699713c3fa2b91ab530a7537b7bf22c298"
+        },
+        "per_100g": {
+          "energy_kcal": 20,
+          "protein_g": 0.86,
+          "carbohydrate_g": 4.64,
+          "fat_g": 0.17
+        },
+        "edible_g": 140
+      },
+      {
+        "name": "大豆食用油",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 26,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 171411,
+          "description": "Oil, soybean, salad or cooking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+        },
+        "per_100g": {
+          "energy_kcal": 884,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 100
+        },
+        "edible_g": 26
+      },
+      {
+        "name": "生抽",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 18,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 174277,
+          "description": "Soy sauce made from soy and wheat (shoyu)",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+        },
+        "per_100g": {
+          "energy_kcal": 53,
+          "protein_g": 8.14,
+          "carbohydrate_g": 4.93,
+          "fat_g": 0.57
+        },
+        "edible_g": 18
+      },
+      {
+        "name": "白砂糖",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 5,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 169655,
+          "description": "Sugars, granulated",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf"
+        },
+        "per_100g": {
+          "energy_kcal": 387,
+          "protein_g": 0,
+          "carbohydrate_g": 100,
+          "fat_g": 0
+        },
+        "edible_g": 5
+      },
+      {
+        "name": "玉米淀粉",
+        "source_state": "raw",
+        "quantity": {
+          "value": 5,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 169698,
+          "description": "Cornstarch",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "6abbc2aad71def0702a4ee7359d303329481a7241c6f081f2845dcb915a3e012"
+        },
+        "per_100g": {
+          "energy_kcal": 381,
+          "protein_g": 0.26,
+          "carbohydrate_g": 91.3,
+          "fat_g": 0.05
+        },
+        "edible_g": 5
+      },
+      {
+        "name": "去皮蒜",
+        "source_state": "raw",
+        "quantity": {
+          "value": 8,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 169230,
+          "description": "Garlic, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "7ad29963a8d95feb5fd761577cabf9eab47fad6040084b28d0865865918c4eb2"
+        },
+        "per_100g": {
+          "energy_kcal": 149,
+          "protein_g": 6.36,
+          "carbohydrate_g": 33.1,
+          "fat_g": 0.5
+        },
+        "edible_g": 8
+      },
+      {
+        "name": "饮用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 25,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 173647,
+          "description": "Beverages, water, tap, drinking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+        },
+        "per_100g": {
+          "energy_kcal": 0,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 0
+        },
+        "edible_g": 25
+      }
+    ],
+    "total": {
+      "energy_kcal": 1023.7,
+      "protein_g": 18.311,
+      "carbohydrate_g": 178.9684,
+      "fat_g": 28.1371
+    },
+    "final_edible_g": 960,
+    "per_100g": {
+      "energy_kcal": 106.635417,
+      "protein_g": 1.907396,
+      "carbohydrate_g": 18.642542,
+      "fat_g": 2.930948
+    }
+  },
+  "quality_checks": {
+    "energy_from_macros_kcal": 108.578284,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

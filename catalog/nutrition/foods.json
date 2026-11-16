@@ -375,6 +375,80 @@
           }
         ]
       }
+    },
+    {
+      "id": "food-sprite-hk-original",
+      "name": "雪碧（中国香港）",
+      "kind": "branded_food",
+      "artwork_key": "lemon-lime-soda",
+      "brand": "雪碧 Sprite",
+      "market": "HK",
+      "source": {
+        "provider": "sprite_hk",
+        "snapshot": "sprite-hk-20261116",
+        "snapshot_sha256": "614f260112c16e24dd2ed6085ca104830c995d02f0b9b0c975183855c4a4b023",
+        "product_id": "original"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "checks": {
+          "food_identity": "雪碧（中国香港）",
+          "state_and_cooking": "即饮汽水",
+          "edible_part": "100 毫升液体",
+          "additions": "官网原味产品标签",
+          "brand": "雪碧 Sprite · 中国香港",
+          "recipe_version": "中国香港 · 雪碧（中国香港） · 官网每100毫升标签"
+        },
+        "evidence": [
+          {
+            "url": "https://www.coca-cola.com/hk/zh/brands/sprite",
+            "note": "官网明示每100毫升标示基准，并区分原味与无糖的能量、蛋白质、总脂肪和碳水化合物。"
+          },
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/lemon-lime-soda.md",
+            "note": "项目通用插画与品牌食品关联，使用时仍需按地区和规格确认。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "food-sprite-hk-no-sugar",
+      "name": "无糖雪碧（中国香港）",
+      "kind": "branded_food",
+      "artwork_key": "lemon-lime-soda",
+      "brand": "雪碧 Sprite",
+      "market": "HK",
+      "source": {
+        "provider": "sprite_hk",
+        "snapshot": "sprite-hk-20261116",
+        "snapshot_sha256": "614f260112c16e24dd2ed6085ca104830c995d02f0b9b0c975183855c4a4b023",
+        "product_id": "no-sugar"
+      },
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "checks": {
+          "food_identity": "无糖雪碧（中国香港）",
+          "state_and_cooking": "即饮汽水",
+          "edible_part": "100 毫升液体",
+          "additions": "官网无糖产品标签",
+          "brand": "雪碧 Sprite · 中国香港",
+          "recipe_version": "中国香港 · 无糖雪碧（中国香港） · 官网每100毫升标签"
+        },
+        "evidence": [
+          {
+            "url": "https://www.coca-cola.com/hk/zh/brands/sprite",
+            "note": "官网明示每100毫升标示基准，并区分原味与无糖的能量、蛋白质、总脂肪和碳水化合物。"
+          },
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/lemon-lime-soda.md",
+            "note": "项目通用插画与品牌食品关联，使用时仍需按地区和规格确认。"
+          }
+        ]
+      }
     }
   ]
 }

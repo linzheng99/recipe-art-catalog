@@ -1,0 +1,245 @@
+{
+  "schema_version": 1,
+  "batch_id": "project-coffee-and-drinks-20261116",
+  "tool": "image_gen",
+  "style_reference": "深蓝轮廓、圆润 Q 版饮品、浅蓝边餐具和真实透明背景。",
+  "artworks": [
+    {
+      "key": "espresso",
+      "name": "意式浓缩咖啡",
+      "prompt": "One standalone Chinese food catalog sticker for Recipe Art Catalog. Draw exactly a small white demitasse with a little near-black espresso and a distinctly rich hazelnut crema ring, matching blue-rim white saucer; no tall mug. Rounded Q-style illustrated food, readable clean deep navy outlines, pale sky-blue rims on white ceramics where relevant, warm softly painted highlights, cohesive polished catalog style. Elevated three-quarter view, square composition, entire vessel centered and fully visible, generous clear margins, recognizable at 44 px. True transparent RGBA, no text, people, branding, straws, spoons, scenery, surfaces, or exterior shadows.",
+      "original": "sources/artwork/originals/espresso.png",
+      "status": "approved",
+      "recipe_id": "catalog-espresso",
+      "category": "drink",
+      "aliases": [
+        "意式浓缩",
+        "浓缩咖啡",
+        "Espresso"
+      ],
+      "review": "sources/artwork/reviews/ac42a88d4fde.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "original_sha256": "0f4802c9a4708c0bd7665ffea8ce104f47d7770ae2297f66c6eca36bd17dc36e",
+        "checks": [
+          "已查看原稿审核预览及 44px 版本",
+          "杯具完整且对应原味饮品",
+          "背景透明，未使用品牌标志"
+        ]
+      }
+    },
+    {
+      "key": "americano",
+      "name": "美式咖啡",
+      "prompt": "One standalone Chinese food catalog sticker for Recipe Art Catalog. Draw exactly a fuller white ceramic coffee cup of very dark translucent Americano with a subtle light coffee rim and no milk, matching blue-rim saucer. Rounded Q-style illustrated food, readable clean deep navy outlines, pale sky-blue rims on white ceramics where relevant, warm softly painted highlights, cohesive polished catalog style. Elevated three-quarter view, square composition, entire vessel centered and fully visible, generous clear margins, recognizable at 44 px. True transparent RGBA, no text, people, branding, straws, spoons, scenery, surfaces, or exterior shadows.",
+      "original": "sources/artwork/originals/americano.png",
+      "status": "approved",
+      "recipe_id": "catalog-americano",
+      "category": "drink",
+      "aliases": [
+        "美式",
+        "无糖美式",
+        "Americano"
+      ],
+      "review": "sources/artwork/reviews/ac42a88d4fde.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "original_sha256": "19b3348ecd7c106068c7545ebdd2c53271032918d7073d29e067ed0206a2b678",
+        "checks": [
+          "已查看原稿审核预览及 44px 版本",
+          "杯具完整且对应原味饮品",
+          "背景透明，未使用品牌标志"
+        ]
+      }
+    },
+    {
+      "key": "caffe-latte",
+      "name": "拿铁咖啡",
+      "prompt": "One standalone Chinese food catalog sticker for Recipe Art Catalog. Draw exactly a wide white ceramic latte cup and matching saucer; smooth light tan milk coffee with a clean creamy white rosetta of microfoam on the surface. Rounded Q-style illustrated food, readable clean deep navy outlines, pale sky-blue rims on white ceramics where relevant, warm softly painted highlights, cohesive polished catalog style. Elevated three-quarter view, square composition, entire vessel centered and fully visible, generous clear margins, recognizable at 44 px. True transparent RGBA, no text, people, branding, straws, spoons, scenery, surfaces, or exterior shadows.",
+      "original": "sources/artwork/originals/caffe-latte.png",
+      "status": "approved",
+      "recipe_id": "catalog-caffe-latte",
+      "category": "drink",
+      "aliases": [
+        "拿铁",
+        "原味拿铁",
+        "Latte",
+        "Caffè Latte"
+      ],
+      "review": "sources/artwork/reviews/ac42a88d4fde.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "original_sha256": "fce83f9647c7e52924bac823088135bffde06026aec88eb01c814e668c9d539a",
+        "checks": [
+          "已查看原稿审核预览及 44px 版本",
+          "杯具完整且对应原味饮品",
+          "背景透明，未使用品牌标志"
+        ]
+      }
+    },
+    {
+      "key": "cappuccino",
+      "name": "卡布奇诺",
+      "prompt": "One standalone Chinese food catalog sticker for Recipe Art Catalog. Draw exactly a white ceramic cappuccino cup and matching saucer with thick pillowy ivory milk foam, brown coffee ring visible, natural domed foam with no chocolate dust and no latte art. Rounded Q-style illustrated food, readable clean deep navy outlines, pale sky-blue rims on white ceramics where relevant, warm softly painted highlights, cohesive polished catalog style. Elevated three-quarter view, square composition, entire vessel centered and fully visible, generous clear margins, recognizable at 44 px. True transparent RGBA, no text, people, branding, straws, spoons, scenery, surfaces, or exterior shadows.",
+      "original": "sources/artwork/originals/cappuccino.png",
+      "status": "approved",
+      "recipe_id": "catalog-cappuccino",
+      "category": "drink",
+      "aliases": [
+        "卡布奇诺咖啡",
+        "卡布其诺",
+        "Cappuccino"
+      ],
+      "review": "sources/artwork/reviews/ac42a88d4fde.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "original_sha256": "361408cebb4481c4b24ab6b171bd74e156383863dde66d4d7f17643780b547e7",
+        "checks": [
+          "已查看原稿审核预览及 44px 版本",
+          "杯具完整且对应原味饮品",
+          "背景透明，未使用品牌标志"
+        ]
+      }
+    },
+    {
+      "key": "caffe-mocha",
+      "name": "摩卡咖啡",
+      "prompt": "One standalone Chinese food catalog sticker for Recipe Art Catalog. Draw exactly white ceramic coffee cup and matching saucer, chocolate-brown mocha with a flat pale cocoa-dusted milk foam cap and no whipped cream or syrup decoration. Rounded Q-style illustrated food, readable clean deep navy outlines, pale sky-blue rims on white ceramics where relevant, warm softly painted highlights, cohesive polished catalog style. Elevated three-quarter view, square composition, entire vessel centered and fully visible, generous clear margins, recognizable at 44 px. True transparent RGBA, no text, people, branding, straws, spoons, scenery, surfaces, or exterior shadows.",
+      "original": "sources/artwork/originals/caffe-mocha.png",
+      "status": "approved",
+      "recipe_id": "catalog-caffe-mocha",
+      "category": "drink",
+      "aliases": [
+        "摩卡",
+        "巧克力摩卡",
+        "Mocha",
+        "Caffè Mocha"
+      ],
+      "review": "sources/artwork/reviews/ac42a88d4fde.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "original_sha256": "a3d6573b603b51499358996facffd354b82ec954b0b5c50a11a47ceabe0e22c9",
+        "checks": [
+          "已查看原稿审核预览及 44px 版本",
+          "杯具完整且对应原味饮品",
+          "背景透明，未使用品牌标志"
+        ]
+      }
+    },
+    {
+      "key": "regular-cola",
+      "name": "含糖可乐",
+      "prompt": "One standalone Chinese food catalog sticker for Recipe Art Catalog. Draw exactly one short clear glass full of dark caramel brown carbonated cola, light catching amber edges and tiny visible bubbles, NO ice and NO garnish. Rounded Q-style illustrated food, readable clean deep navy outlines, pale sky-blue rims on white ceramics where relevant, warm softly painted highlights, cohesive polished catalog style. Elevated three-quarter view, square composition, entire vessel centered and fully visible, generous clear margins, recognizable at 44 px. True transparent RGBA, no text, people, branding, straws, spoons, scenery, surfaces, or exterior shadows.",
+      "original": "sources/artwork/originals/regular-cola.png",
+      "status": "approved",
+      "recipe_id": "catalog-regular-cola",
+      "category": "drink",
+      "aliases": [
+        "可乐",
+        "普通可乐",
+        "经典含糖可乐",
+        "Regular Cola"
+      ],
+      "review": "sources/artwork/reviews/ac42a88d4fde.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "original_sha256": "c0213892c6b30233be6dce38a9ba74f5d27cf1b0e848f37b6911ac7b4ede921b",
+        "checks": [
+          "已查看原稿审核预览及 44px 版本",
+          "杯具完整且对应原味饮品",
+          "背景透明，未使用品牌标志"
+        ]
+      }
+    },
+    {
+      "key": "zero-sugar-cola",
+      "name": "无糖可乐",
+      "prompt": "One standalone Chinese food catalog sticker for Recipe Art Catalog. Draw exactly one tall slim clear highball glass full of near-black sparkling cola with small bubbles and amber reflections, NO ice and NO garnish, visibly taller narrower silhouette than a typical short tumbler. Rounded Q-style illustrated food, readable clean deep navy outlines, pale sky-blue rims on white ceramics where relevant, warm softly painted highlights, cohesive polished catalog style. Elevated three-quarter view, square composition, entire vessel centered and fully visible, generous clear margins, recognizable at 44 px. True transparent RGBA, no text, people, branding, straws, spoons, scenery, surfaces, or exterior shadows.",
+      "original": "sources/artwork/originals/zero-sugar-cola.png",
+      "status": "approved",
+      "recipe_id": "catalog-zero-sugar-cola",
+      "category": "drink",
+      "aliases": [
+        "零糖可乐",
+        "低热量可乐",
+        "Diet Cola"
+      ],
+      "review": "sources/artwork/reviews/ac42a88d4fde.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "original_sha256": "96c2a5d57f4a0f4e749155abb6263416d021d9f953cf602959c98ddfd2e61329",
+        "checks": [
+          "已查看原稿审核预览及 44px 版本",
+          "杯具完整且对应原味饮品",
+          "背景透明，未使用品牌标志"
+        ]
+      }
+    },
+    {
+      "key": "lemon-lime-soda",
+      "name": "柠檬青柠汽水",
+      "prompt": "One standalone Chinese food catalog sticker for Recipe Art Catalog. Draw exactly one clear glass of nearly colorless bubbling soda, light cool green highlights, one yellow lemon slice and one lime wedge sitting outside the glass as flavor cues, no ice. Rounded Q-style illustrated food, readable clean deep navy outlines, pale sky-blue rims on white ceramics where relevant, warm softly painted highlights, cohesive polished catalog style. Elevated three-quarter view, square composition, entire vessel centered and fully visible, generous clear margins, recognizable at 44 px. True transparent RGBA, no text, people, branding, straws, spoons, scenery, surfaces, or exterior shadows.",
+      "original": "sources/artwork/originals/lemon-lime-soda.png",
+      "status": "approved",
+      "recipe_id": "catalog-lemon-lime-soda",
+      "category": "drink",
+      "aliases": [
+        "柠檬味汽水",
+        "柠檬汽水",
+        "Lemon-Lime Soda"
+      ],
+      "review": "sources/artwork/reviews/ac42a88d4fde.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "original_sha256": "c306a6fc6e5637de2967bf8c416302735b5bc8144bd4b5039fa19685c6a2f2e9",
+        "checks": [
+          "已查看原稿审核预览及 44px 版本",
+          "杯具完整且对应原味饮品",
+          "背景透明，未使用品牌标志"
+        ]
+      }
+    },
+    {
+      "key": "fresh-orange-juice",
+      "name": "鲜榨橙汁",
+      "prompt": "One standalone Chinese food catalog sticker for Recipe Art Catalog. Draw exactly one short clear faceted glass of vibrant golden-orange juice showing fine tiny pulp flecks, an orange half outside the glass, no ice or straw. Rounded Q-style illustrated food, readable clean deep navy outlines, pale sky-blue rims on white ceramics where relevant, warm softly painted highlights, cohesive polished catalog style. Elevated three-quarter view, square composition, entire vessel centered and fully visible, generous clear margins, recognizable at 44 px. True transparent RGBA, no text, people, branding, straws, spoons, scenery, surfaces, or exterior shadows.",
+      "original": "sources/artwork/originals/fresh-orange-juice.png",
+      "status": "approved",
+      "recipe_id": "catalog-fresh-orange-juice",
+      "category": "drink",
+      "aliases": [
+        "橙汁",
+        "鲜橙汁",
+        "Fresh Orange Juice"
+      ],
+      "review": "sources/artwork/reviews/ac42a88d4fde.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "original_sha256": "4612e161f3bae0ac6b24b4c25b7ea5983312f4ce394cd901914928beb1f0a7af",
+        "checks": [
+          "已查看原稿审核预览及 44px 版本",
+          "杯具完整且对应原味饮品",
+          "背景透明，未使用品牌标志"
+        ]
+      }
+    }
+  ]
+}

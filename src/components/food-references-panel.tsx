@@ -46,10 +46,12 @@ function Values({ values }: { values: NutrientValues }) {
 
 function BrandValue({ food }: { food: FoodReference }) {
   const amountId = useId();
-  const [amount, setAmount] = useState("1");
-  const [acceptProxy, setAcceptProxy] = useState(false);
   const n = food.nutrition;
-  const count = amount.trim() ? Number(amount) : NaN;
+  const baseMl = n.per_serving?.milliliters;
+  const [amount, setAmount] = useState(String(baseMl ?? 1));
+  const [acceptProxy, setAcceptProxy] = useState(false);
+  const quantity = amount.trim() ? Number(amount) : NaN;
+  const count = quantity / (baseMl ?? 1);
   const valid = Number.isFinite(count) && count > 0;
   const result = valid
     ? calculateFoodServings(food, count, {
@@ -62,17 +64,21 @@ function BrandValue({ food }: { food: FoodReference }) {
   return (
     <div className="space-y-3" aria-label={food.name}>
       <p className="text-sm text-muted-foreground">
-        中国大陆 · 插画为通用外观示意
+        {food.market === "HK" ? "中国香港" : "中国大陆"} · 插画为通用外观示意
       </p>
       <h4 className="font-semibold">{food.name}</h4>
       {n.method === "official_label" && n.per_serving ? (
         <>
           <p className="nutrition-basis">
-            官方每份参考 · {n.per_serving.label}
+            {baseMl
+              ? `官方每 ${baseMl} 毫升参考`
+              : `官方每份参考 · ${n.per_serving.label}`}
           </p>
           <Values values={n.per_serving.nutrients} />
           <div className="flex items-center gap-3">
-            <Label htmlFor={amountId}>食用份数</Label>
+            <Label htmlFor={amountId}>
+              {baseMl ? "饮用量（毫升）" : "食用份数"}
+            </Label>
             <Input
               id={amountId}
               type="number"
@@ -86,21 +92,27 @@ function BrandValue({ food }: { food: FoodReference }) {
           </div>
           {!valid || result?.status === "fallback" ? (
             <p role="alert" className="text-sm">
-              请输入大于0且可计算的有效份数。
+              {baseMl
+                ? "请输入大于0且可计算的有效毫升数。"
+                : "请输入大于0且可计算的有效份数。"}
             </p>
           ) : (
             count !== 1 &&
             result && (
               <div aria-live="polite">
-                <p className="nutrition-basis">{count}份营养参考</p>
+                <p className="nutrition-basis">
+                  {baseMl ? `${quantity} 毫升营养参考` : `${count}份营养参考`}
+                </p>
                 <Values values={result.nutrients} />
               </div>
             )
           )}
           <p className="detail-scope">{n.scope}</p>
           <p className="text-sm text-muted-foreground">
-            资料版本：{n.source?.publication_date} ·
-            克数未核实，每100g暂无数据。
+            资料版本：
+            {n.source?.publication_date ??
+              n.source?.retrieved_at?.slice(0, 10)}{" "}
+            · 克数未核实，每100g暂无数据。
           </p>
           {sourceURL && (
             <a

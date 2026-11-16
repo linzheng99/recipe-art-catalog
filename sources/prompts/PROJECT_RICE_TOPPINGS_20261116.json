@@ -1,0 +1,112 @@
+{
+  "schema_version": 1,
+  "batch_id": "project-rice-toppings-20261116",
+  "tool": "image_gen",
+  "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和真实透明背景。",
+  "artworks": [
+    {
+      "key": "tomato-egg-rice-bowl",
+      "name": "番茄炒蛋盖浇饭",
+      "prompt": "One standalone illustrated Chinese rice plate sticker for Recipe Art Catalog. Rounded Q-style food illustration, crisp dark navy outer contours, clean internal outlines, pale sky-blue double rim on a simple white round ceramic plate, soft warm painted highlights. Draw only this dish: Very recognizable soft golden Chinese scrambled egg curds, vivid red soft tomato wedges and a little glossy natural red tomato juice over the right half of a mound of steamed white rice. No scallions or herbs. Keep the white rice clearly visible as the base under some of the sauce, with an uncovered left side so this immediately reads as one rice meal. Show whole plate fully visible and centered from an elevated three-quarter view, square composition, sharp and legible at 44 pixels, ample clear margin all around, genuinely transparent RGBA. No cutlery, props, floor, people, text, branding or exterior shadows.",
+      "original": "sources/artwork/originals/tomato-egg-rice-bowl.png",
+      "status": "approved",
+      "recipe_id": "catalog-tomato-egg-rice-bowl",
+      "aliases": [
+        "番茄炒蛋盖饭",
+        "番茄鸡蛋盖饭",
+        "西红柿炒鸡蛋盖饭",
+        "西红柿鸡蛋盖浇饭"
+      ],
+      "category": "staple",
+      "review": "sources/artwork/reviews/d23511c2ad83.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "original_sha256": "692d81fd6ba641e0f632d109fa9d8494d69c5718166b1fcada80de3025012395",
+        "checks": [
+          "已查看原稿的审核预览与44像素缩略图",
+          "白米饭与对应浇头可辨，配料与食谱一致",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "black-pepper-beef-rice-bowl",
+      "name": "黑椒牛肉盖浇饭",
+      "prompt": "One standalone illustrated Chinese rice plate sticker for Recipe Art Catalog. Rounded Q-style food illustration, crisp dark navy outer contours, clean internal outlines, pale sky-blue double rim on a simple white round ceramic plate, soft warm painted highlights. Draw only this dish: Glossy deep brown slender stir-fried beef strips with curled white onion strips and bright green bell pepper strips, a light dark soy glaze dotted with black pepper, over the right half of a mound of steamed white rice. No herbs or sesame. Keep the white rice clearly visible as the base under some of the sauce, with an uncovered left side so this immediately reads as one rice meal. Show whole plate fully visible and centered from an elevated three-quarter view, square composition, sharp and legible at 44 pixels, ample clear margin all around, genuinely transparent RGBA. No cutlery, props, floor, people, text, branding or exterior shadows.",
+      "original": "sources/artwork/originals/black-pepper-beef-rice-bowl.png",
+      "status": "approved",
+      "recipe_id": "catalog-black-pepper-beef-rice-bowl",
+      "aliases": [
+        "黑椒牛肉盖饭",
+        "黑椒牛柳盖饭",
+        "黑椒牛肉饭"
+      ],
+      "category": "staple",
+      "review": "sources/artwork/reviews/d23511c2ad83.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "original_sha256": "ae09d0404e9eb0dc3f1da616632197cc1f35850388bb2971cbbda2e9019c1243",
+        "checks": [
+          "已查看原稿的审核预览与44像素缩略图",
+          "白米饭与对应浇头可辨，配料与食谱一致",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "huangmen-chicken-rice-bowl",
+      "name": "黄焖鸡盖浇饭",
+      "prompt": "One standalone illustrated Chinese rice plate sticker for Recipe Art Catalog. Rounded Q-style food illustration, crisp dark navy outer contours, clean internal outlines, pale sky-blue double rim on a simple white round ceramic plate, soft warm painted highlights. Draw only this dish: Chinese huangmen braised chicken with small irregular boneless chicken thigh chunks, shiitake slices, pale gold potato chunks and green bell pepper in a glossy golden-brown soy braising sauce, over the right half of a mound of steamed white rice. No bones, no herbs. Keep the white rice clearly visible as the base under some of the sauce, with an uncovered left side so this immediately reads as one rice meal. Show whole plate fully visible and centered from an elevated three-quarter view, square composition, sharp and legible at 44 pixels, ample clear margin all around, genuinely transparent RGBA. No cutlery, props, floor, people, text, branding or exterior shadows.",
+      "original": "sources/artwork/originals/huangmen-chicken-rice-bowl.png",
+      "status": "approved",
+      "recipe_id": "catalog-huangmen-chicken-rice-bowl",
+      "aliases": [
+        "黄焖鸡米饭",
+        "黄焖鸡盖饭",
+        "黄焖鸡饭"
+      ],
+      "category": "staple",
+      "review": "sources/artwork/reviews/d23511c2ad83.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "original_sha256": "8d18f13ae2bfaaf396d3572be0aafb1da4bc01333799519542b788f8b9f11f89",
+        "checks": [
+          "已查看原稿的审核预览与44像素缩略图",
+          "白米饭与对应浇头可辨，配料与食谱一致",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "di-san-xian-rice-bowl",
+      "name": "地三鲜盖浇饭",
+      "prompt": "One standalone illustrated Chinese rice plate sticker for Recipe Art Catalog. Rounded Q-style food illustration, crisp dark navy outer contours, clean internal outlines, pale sky-blue double rim on a simple white round ceramic plate, soft warm painted highlights. Draw only this dish: A Chinese vegetable stir-fry of broad purple-skinned eggplant wedges, thin golden potato wedges and bright green bell pepper chunks, coated with a light glossy brown sauce, over the right half of a mound of steamed white rice. Exactly those three vegetables as the visible topping, no meat, no herbs. Keep the white rice clearly visible as the base under some of the sauce, with an uncovered left side so this immediately reads as one rice meal. Show whole plate fully visible and centered from an elevated three-quarter view, square composition, sharp and legible at 44 pixels, ample clear margin all around, genuinely transparent RGBA. No cutlery, props, floor, people, text, branding or exterior shadows.",
+      "original": "sources/artwork/originals/di-san-xian-rice-bowl.png",
+      "status": "approved",
+      "recipe_id": "catalog-di-san-xian-rice-bowl",
+      "aliases": [
+        "地三鲜盖饭",
+        "地三鲜饭"
+      ],
+      "category": "staple",
+      "review": "sources/artwork/reviews/d23511c2ad83.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "original_sha256": "64bb7d5d0acba8e3ed09838c4caefe8169b54b79d99c42d6fcdc879df37ac72c",
+        "checks": [
+          "已查看原稿的审核预览与44像素缩略图",
+          "白米饭与对应浇头可辨，配料与食谱一致",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    }
+  ]
+}

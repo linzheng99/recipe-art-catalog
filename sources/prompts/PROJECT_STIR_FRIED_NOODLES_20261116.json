@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "batch_id": "project-stir-fried-noodles-20261116",
+  "tool": "image_gen",
+  "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和真实透明背景。",
+  "artworks": [
+    {
+      "key": "beef-stir-fried-lamian",
+      "name": "牛肉炒拉面",
+      "prompt": "One standalone Chinese food sticker for Recipe Art Catalog. Match a classic premium Q-style illustrated food catalog: rounded recognizable ingredients, crisp dark navy outer contours and lightly painted inner detail, white ceramic shallow plate with a pale blue rim, soft warm highlights. Draw exactly a compact mound of distinctly long, thin ROUND Chinese hand-pulled wheat noodles, lightly coated in warm soy glaze, mixed with thin slices of stir-fried beef, green bell pepper strips and white onion slivers. The fine round noodle strands curve and coil prominently, recognizable even at 44 pixels. No broth. Show the whole plate centered from an elevated three-quarter view, square framing with clear margin all around, genuinely transparent RGBA background. No text, people, utensils, markings, props, scenery or exterior shadow.",
+      "original": "sources/artwork/originals/beef-stir-fried-lamian.png",
+      "status": "approved",
+      "recipe_id": "catalog-beef-stir-fried-lamian",
+      "aliases": [
+        "炒拉面",
+        "牛肉炒手拉面"
+      ],
+      "category": "staple",
+      "review": "sources/artwork/reviews/c7785b010ea7.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "original_sha256": "90480046d46e59a93efbe7f0a3a027f9b52401b54005160793d98e52635076f6",
+        "checks": [
+          "已查看原稿的审核预览与44像素缩略图",
+          "细圆拉面和宽薄刀削面的形态可辨，配料与食谱对应",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "egg-stir-fried-knife-cut-noodles",
+      "name": "鸡蛋炒刀削面",
+      "prompt": "One standalone Chinese food sticker for Recipe Art Catalog. Match a classic premium Q-style illustrated food catalog: rounded recognizable ingredients, crisp dark navy outer contours and lightly painted inner detail, white ceramic shallow plate with a pale blue rim, soft warm highlights. Draw exactly a compact mound of unmistakable BROAD uneven hand-shaved knife-cut wheat noodles (dao xiao mian), short flat cream-golden ribbons about a thumb-width with curled pointed ends and irregular edges, tossed with big rounded golden scrambled egg curds and short green bok choy leaves, light soy sheen. Emphasize the wide, rustic noodle ribbons, clearly legible at a tiny size. No broth. Show the whole plate centered from an elevated three-quarter view, square framing with clear margin all around, genuinely transparent RGBA background. No text, people, utensils, markings, props, scenery or exterior shadow.",
+      "original": "sources/artwork/originals/egg-stir-fried-knife-cut-noodles.png",
+      "status": "approved",
+      "recipe_id": "catalog-egg-stir-fried-knife-cut-noodles",
+      "aliases": [
+        "炒刀削面",
+        "鸡蛋炒削面"
+      ],
+      "category": "staple",
+      "review": "sources/artwork/reviews/c7785b010ea7.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "original_sha256": "f10032f9084d8090b785eb429ea944fd389ceda5b0211a49f0aca6084ddc9d59",
+        "checks": [
+          "已查看原稿的审核预览与44像素缩略图",
+          "细圆拉面和宽薄刀削面的形态可辨，配料与食谱对应",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    }
+  ]
+}

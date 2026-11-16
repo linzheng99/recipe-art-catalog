@@ -24,6 +24,97 @@ for (const sample of [
     difficulty: 3,
     estimated: true,
   },
+  {
+    key: "wenzhou-pork-offal-rice-noodles",
+    name: "温州猪脏粉",
+    query: "猪脏粉",
+    kcal: "64.1",
+    ingredients: "猪血块 100 克",
+    difficulty: 2,
+    estimated: true,
+    proxy: true,
+  },
+  {
+    key: "lanzhou-beef-lamian",
+    name: "兰州牛肉拉面",
+    query: "兰州拉面",
+    kcal: "106.6",
+    ingredients: "熟牛腱瘦肉片 160 克",
+    difficulty: 4,
+    estimated: true,
+  },
+  {
+    key: "shaxian-peanut-noodles",
+    name: "沙县花生酱拌面",
+    query: "沙县拌面",
+    kcal: "161.7",
+    ingredients: "花生酱 32 克",
+    difficulty: 2,
+    estimated: true,
+  },
+  {
+    key: "beef-stir-fried-lamian",
+    name: "牛肉炒拉面",
+    query: "炒拉面",
+    kcal: "169.8",
+    ingredients: "生牛里脊瘦肉（修去可见脂肪） 180 克",
+    difficulty: 3,
+    estimated: true,
+  },
+  {
+    key: "egg-stir-fried-knife-cut-noodles",
+    name: "鸡蛋炒刀削面",
+    query: "炒刀削面",
+    kcal: "171.1",
+    ingredients: "生鸡蛋可食部分（去壳） 140 克",
+    difficulty: 3,
+    estimated: true,
+  },
+  {
+    key: "tomato-egg-rice-bowl",
+    name: "番茄炒蛋盖浇饭",
+    query: "西红柿炒鸡蛋盖饭",
+    kcal: "116.7",
+    ingredients: "鲜鸡蛋（去壳） 180 克",
+    difficulty: 2,
+    estimated: true,
+  },
+  {
+    key: "black-pepper-beef-rice-bowl",
+    name: "黑椒牛肉盖浇饭",
+    query: "黑椒牛柳盖饭",
+    kcal: "127.6",
+    ingredients: "生牛里脊瘦肉（修去可见脂肪） 220 克",
+    difficulty: 3,
+    estimated: true,
+  },
+  {
+    key: "huangmen-chicken-rice-bowl",
+    name: "黄焖鸡盖浇饭",
+    query: "黄焖鸡米饭",
+    kcal: "109.5",
+    ingredients: "生鸡腿净肉（去骨去皮） 220 克",
+    difficulty: 3,
+    estimated: true,
+  },
+  {
+    key: "di-san-xian-rice-bowl",
+    name: "地三鲜盖浇饭",
+    query: "地三鲜盖饭",
+    kcal: "106.6",
+    ingredients: "去皮蒸熟的土豆 200 克",
+    difficulty: 3,
+    estimated: true,
+  },
+  {
+    key: "caffe-latte",
+    name: "拿铁咖啡",
+    query: "拿铁",
+    kcal: "53.2",
+    ingredients: "原味全脂牛奶（加热打泡后净重） 204 克",
+    difficulty: 1,
+    estimated: true,
+  },
 ]) {
   test(`项目菜谱可搜索、查看来源正文营养并下载：${sample.name}`, async ({
     page,
@@ -66,6 +157,14 @@ for (const sample of [
         { exact: true },
       ),
     ).toBeVisible();
+    if (sample.proxy) {
+      await expect(
+        dialog.getByRole("region", { name: "营养参考（同类食物估算）" }),
+      ).toBeVisible();
+      await expect(
+        dialog.getByText("暂无通用默认参考", { exact: false }),
+      ).toBeVisible();
+    }
     const download = page.waitForEvent("download");
     await dialog.getByRole("link", { name: /下载 256 px/ }).click();
     expect((await download).suggestedFilename()).toContain("256");

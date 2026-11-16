@@ -26,11 +26,13 @@ function ReferenceValues({
   qualified = false,
   recipeName,
   grams,
+  drink,
 }: {
   nutrition: NutritionReference;
   qualified?: boolean;
   recipeName?: string;
   grams: number;
+  drink: boolean;
 }) {
   const estimated =
     nutrition.reference_kind !== "single_food_composition" &&
@@ -94,7 +96,7 @@ function ReferenceValues({
         >
           <p>
             {isStandardServing
-              ? `一人份营养估算 · ${grams}g`
+              ? `${drink ? "一杯" : "一人份"}营养估算 · ${grams}g`
               : `${grams}g 营养参考${estimated ? "（估算）" : ""}`}
           </p>
           <dl>
@@ -176,6 +178,7 @@ function ReferenceValues({
 
 export function NutritionPanel({ item }: { item: Artwork }) {
   const inputId = useId();
+  const drink = item.category === "drink";
   const servingGrams = item.nutrition.per_serving?.grams;
   const [amount, setAmount] = useState(() => String(servingGrams ?? 100));
   const grams = amount.trim() ? Number(amount) : NaN;
@@ -246,7 +249,7 @@ export function NutritionPanel({ item }: { item: Artwork }) {
                 aria-pressed={grams === servingGrams}
                 onClick={() => setAmount(String(servingGrams))}
               >
-                一人份 · {servingGrams}g
+                {drink ? "一杯" : "一人份"} · {servingGrams}g
               </Button>
             )}
           </div>
@@ -265,6 +268,7 @@ export function NutritionPanel({ item }: { item: Artwork }) {
         <ReferenceValues
           nutrition={defaultNutrition}
           grams={valid ? grams : NaN}
+          drink={drink}
         />
       ) : profiles.length > 0 ? (
         <p className="nutrition-notice">
@@ -281,6 +285,7 @@ export function NutritionPanel({ item }: { item: Artwork }) {
           key={profile.id}
           nutrition={profile}
           grams={valid ? grams : NaN}
+          drink={drink}
           qualified
           recipeName={
             item.reference_recipes.find(

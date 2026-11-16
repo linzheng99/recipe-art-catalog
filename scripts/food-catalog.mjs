@@ -22,6 +22,61 @@ function validateReview(review, usable) {
   );
 }
 
+function compileSpriteLabel(entry, snapshot) {
+  const url = "https://www.coca-cola.com/hk/zh/brands/sprite";
+  const label = snapshot?.response;
+  ensure(
+    entry.brand === "雪碧 Sprite" &&
+      entry.market === "HK" &&
+      entry.artwork_key === "lemon-lime-soda" &&
+      snapshot?.schema_version === 1 &&
+      snapshot.provider === "sprite_hk" &&
+      snapshot.url === url &&
+      Number.isFinite(Date.parse(snapshot.retrieved_at)) &&
+      snapshot.raw_sha256 === sha256(JSON.stringify(label)) &&
+      snapshot.raw_sha256 === entry.source.snapshot_sha256 &&
+      label?.serving_ml === 100 &&
+      Array.isArray(label.products),
+    "雪碧官方标签的地区、单位或摘要不一致",
+  );
+  const product = label.products.find(
+    (row) => row.id === entry.source.product_id,
+  );
+  ensure(product?.name === entry.name, "雪碧产品与营养标签映射错误");
+  const values = product.per_100ml;
+  ensure(
+    keys.every(
+      (key) =>
+        values?.[key] === null ||
+        (Number.isFinite(values?.[key]) && values[key] >= 0),
+    ) && keys.some((key) => values[key] !== null),
+    "每100毫升官方营养值无效",
+  );
+  return {
+    status: "reference",
+    review_status: "approved",
+    method: "official_label",
+    basis: "per_serving",
+    per_100g: emptyNutrients(),
+    per_serving: {
+      label: "100 毫升",
+      grams: null,
+      milliliters: label.serving_ml,
+      nutrients: values,
+    },
+    scope: `中国香港${entry.name}官方标签。按实际饮用体积换算，其他地区或配方使用对应包装标签。`,
+    source: {
+      name: "香港可口可乐官网雪碧营养标签",
+      url,
+      version: `${snapshot.retrieved_at.slice(0, 10)} / ${snapshot.raw_sha256.slice(0, 16)}`,
+      retrieved_at: snapshot.retrieved_at,
+      raw_sha256: snapshot.raw_sha256,
+      product_id: product.id,
+    },
+    requires_independent_match: true,
+  };
+}
+
 export function compileFoodCatalog(
   document,
   { profiles, artworks, snapshots },
@@ -73,6 +128,12 @@ export function compileFoodCatalog(
         requires_independent_match: true,
       };
       ensure(nutrition.scope?.trim(), "通用食品缺少适用范围");
+    } else if (entry.source?.provider === "sprite_hk") {
+      validateReview(entry.review, true);
+      nutrition = compileSpriteLabel(
+        entry,
+        snapshots.get(entry.source.snapshot),
+      );
     } else if (entry.source) {
       validateReview(entry.review, true);
       ensure(

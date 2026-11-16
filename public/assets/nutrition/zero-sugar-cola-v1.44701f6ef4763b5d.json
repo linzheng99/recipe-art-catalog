@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "id": "zero-sugar-cola-v1",
+  "recipe_id": "catalog-zero-sugar-cola",
+  "recipe_blob_sha": "973800365f2f0af89abea4ce6ad689467698460b",
+  "version": "1",
+  "data_version": "3c647f19c3a23bc8",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "usda_direct",
+  "recipe_basis": "source_recipe",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "USDA Diet Cola 通用无糖可乐；参考热量与总碳水按来源保留。冰块和融水不计入，品牌产品需另查对应地区标签。",
+  "match": {
+    "food_identity": "无糖可乐",
+    "state": "ready_to_eat",
+    "cooking_method": "diet_carbonated_cola",
+    "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+    "oil_added": false,
+    "sugar_added": false,
+    "sauce_added": false,
+    "brand": null,
+    "market": "US",
+    "excludes": [
+      "普通含糖或仅减糖可乐",
+      "品牌、脱咖啡因或风味可乐规格",
+      "加冰稀释"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 2,
+    "protein_g": 0.11,
+    "carbohydrate_g": 0.29,
+    "fat_g": 0.03
+  },
+  "source": {
+    "name": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/2710542/nutrients",
+    "version": "3c647f19c3a23bc8",
+    "fdc_ids": [
+      2710542
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": false,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/zero-sugar-cola.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "973800365f2f0af89abea4ce6ad689467698460b"
+  },
+  "profile": {
+    "id": "zero-sugar-cola-v1",
+    "version": "1",
+    "recipe_id": "catalog-zero-sugar-cola",
+    "recipe_blob_sha": "973800365f2f0af89abea4ce6ad689467698460b",
+    "recipe_basis": "source_recipe",
+    "default_for_artwork": true,
+    "method": "usda_direct",
+    "food": {
+      "fdc_id": 2710542,
+      "description": "Soft drink, cola, diet",
+      "data_type": "Survey (FNDDS)",
+      "snapshot_sha256": "ad5f6bf5e736d10fcee2d0d196274a32c766898dc83cf3d87d765fd23009688c"
+    },
+    "scope": "USDA Diet Cola 通用无糖可乐；参考热量与总碳水按来源保留。冰块和融水不计入，品牌产品需另查对应地区标签。",
+    "match": {
+      "food_identity": "无糖可乐",
+      "state": "ready_to_eat",
+      "cooking_method": "diet_carbonated_cola",
+      "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+      "oil_added": false,
+      "sugar_added": false,
+      "sauce_added": false,
+      "brand": null,
+      "market": "US",
+      "excludes": [
+        "普通含糖或仅减糖可乐",
+        "品牌、脱咖啡因或风味可乐规格",
+        "加冰稀释"
+      ]
+    },
+    "assumptions": [
+      "按 USDA 对应饮品成品的可食重量换算，不凭体积推定克数。"
+    ],
+    "uncertainty": [
+      "USDA 为通用饮品参考，不同萃取、加工或批次可能有差异。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-16",
+      "checks": {
+        "food_identity": "已核对食品名称、加工状态及来源条目。",
+        "state_and_cooking": "采用配方注明的可饮成品或按重量组合的原料。",
+        "edible_part": "按实际饮用内容计量。",
+        "additions": "USDA Diet Cola 通用无糖可乐；参考热量与总碳水按来源保留。冰块和融水不计入，品牌产品需另查对应地区标签。",
+        "brand": "通用饮品，具体品牌须独立核对。",
+        "recipe_version": "973800365f2f0af89abea4ce6ad689467698460b"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/zero-sugar-cola.md",
+          "note": "项目饮品、份量和适用范围。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/2710542/nutrients",
+          "note": "Soft drink, cola, diet"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 2,
+        "protein_g": 0.11,
+        "carbohydrate_g": 0.29,
+        "fat_g": 0.03
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 2
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0.11
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0.29
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.03
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 2710542,
+        "description": "Soft drink, cola, diet",
+        "data_type": "Survey (FNDDS)",
+        "publication_date": "10/31/2024",
+        "retrieved_at": "2026-11-16T04:45:45.811Z",
+        "url": "https://fdc.nal.usda.gov/food-details/2710542/nutrients",
+        "version": "Survey (FNDDS) / 10/31/2024 / ad5f6bf5e736d10f",
+        "raw_sha256": "ad5f6bf5e736d10fcee2d0d196274a32c766898dc83cf3d87d765fd23009688c",
+        "transport": "api"
+      }
+    }
+  ],
+  "calculation": null,
+  "quality_checks": {
+    "energy_from_macros_kcal": 1.8699999999999999,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

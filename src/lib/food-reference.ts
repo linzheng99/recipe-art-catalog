@@ -63,13 +63,17 @@ export function parseFoodReferences(
         if (
           food.kind !== "branded_food" ||
           !food.brand ||
-          food.market !== "CN-mainland" ||
+          !["CN-mainland", "HK"].includes(food.market) ||
           n.basis !== "per_serving" ||
           !isRecord(n.per_serving) ||
           typeof n.per_serving.label !== "string" ||
           !validValues(n.per_serving.nutrients) ||
           Object.values(n.per_serving.nutrients).every((v) => v === null) ||
           n.per_serving.grams !== null ||
+          (n.per_serving.milliliters !== undefined &&
+            (typeof n.per_serving.milliliters !== "number" ||
+              !Number.isFinite(n.per_serving.milliliters) ||
+              n.per_serving.milliliters <= 0)) ||
           Object.values(n.per_100g).some((v) => v !== null)
         )
           throw new Error("Invalid official serving reference");

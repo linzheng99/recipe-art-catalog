@@ -4740,6 +4740,273 @@
         "catalog-red-bean-fried-cake"
       ],
       "source_file": "sources/artwork/originals/red-bean-fried-cake.png"
+    },
+    {
+      "key": "wenzhou-pork-offal-rice-noodles",
+      "name": "温州猪脏粉",
+      "aliases": [
+        "猪脏粉",
+        "温州大肠粉"
+      ],
+      "recipe_ids": [
+        "catalog-wenzhou-pork-offal-rice-noodles"
+      ],
+      "source_file": "sources/artwork/originals/wenzhou-pork-offal-rice-noodles.png"
+    },
+    {
+      "key": "lanzhou-beef-lamian",
+      "name": "兰州牛肉拉面",
+      "aliases": [
+        "兰州拉面",
+        "兰州牛肉面"
+      ],
+      "recipe_ids": [
+        "catalog-lanzhou-beef-lamian"
+      ],
+      "source_file": "sources/artwork/originals/lanzhou-beef-lamian.png"
+    },
+    {
+      "key": "shaxian-peanut-noodles",
+      "name": "沙县花生酱拌面",
+      "aliases": [
+        "沙县拌面",
+        "沙县花生拌面"
+      ],
+      "recipe_ids": [
+        "catalog-shaxian-peanut-noodles"
+      ],
+      "source_file": "sources/artwork/originals/shaxian-peanut-noodles.png"
+    },
+    {
+      "key": "shaxian-pork-bianrou",
+      "name": "沙县扁肉",
+      "aliases": [
+        "沙县扁食",
+        "沙县馄饨"
+      ],
+      "recipe_ids": [
+        "catalog-shaxian-pork-bianrou"
+      ],
+      "source_file": "sources/artwork/originals/shaxian-pork-bianrou.png"
+    },
+    {
+      "key": "shaxian-steamed-dumplings",
+      "name": "沙县蒸饺",
+      "aliases": [
+        "沙县柳叶蒸饺"
+      ],
+      "recipe_ids": [
+        "catalog-shaxian-steamed-dumplings"
+      ],
+      "source_file": "sources/artwork/originals/shaxian-steamed-dumplings.png"
+    },
+    {
+      "key": "shaxian-pork-rib-stew",
+      "name": "沙县玉米排骨炖罐",
+      "aliases": [
+        "沙县炖罐",
+        "玉米排骨炖罐"
+      ],
+      "recipe_ids": [
+        "catalog-shaxian-pork-rib-stew"
+      ],
+      "source_file": "sources/artwork/originals/shaxian-pork-rib-stew.png"
+    },
+    {
+      "key": "beef-stir-fried-lamian",
+      "name": "牛肉炒拉面",
+      "aliases": [
+        "炒拉面",
+        "牛肉炒手拉面"
+      ],
+      "recipe_ids": [
+        "catalog-beef-stir-fried-lamian"
+      ],
+      "source_file": "sources/artwork/originals/beef-stir-fried-lamian.png"
+    },
+    {
+      "key": "egg-stir-fried-knife-cut-noodles",
+      "name": "鸡蛋炒刀削面",
+      "aliases": [
+        "炒刀削面",
+        "鸡蛋炒削面"
+      ],
+      "recipe_ids": [
+        "catalog-egg-stir-fried-knife-cut-noodles"
+      ],
+      "source_file": "sources/artwork/originals/egg-stir-fried-knife-cut-noodles.png"
+    },
+    {
+      "key": "tomato-egg-rice-bowl",
+      "name": "番茄炒蛋盖浇饭",
+      "aliases": [
+        "番茄炒蛋盖饭",
+        "番茄鸡蛋盖饭",
+        "西红柿炒鸡蛋盖饭",
+        "西红柿鸡蛋盖浇饭"
+      ],
+      "recipe_ids": [
+        "catalog-tomato-egg-rice-bowl"
+      ],
+      "source_file": "sources/artwork/originals/tomato-egg-rice-bowl.png"
+    },
+    {
+      "key": "black-pepper-beef-rice-bowl",
+      "name": "黑椒牛肉盖浇饭",
+      "aliases": [
+        "黑椒牛肉盖饭",
+        "黑椒牛柳盖饭",
+        "黑椒牛肉饭"
+      ],
+      "recipe_ids": [
+        "catalog-black-pepper-beef-rice-bowl"
+      ],
+      "source_file": "sources/artwork/originals/black-pepper-beef-rice-bowl.png"
+    },
+    {
+      "key": "huangmen-chicken-rice-bowl",
+      "name": "黄焖鸡盖浇饭",
+      "aliases": [
+        "黄焖鸡米饭",
+        "黄焖鸡盖饭",
+        "黄焖鸡饭"
+      ],
+      "recipe_ids": [
+        "catalog-huangmen-chicken-rice-bowl"
+      ],
+      "source_file": "sources/artwork/originals/huangmen-chicken-rice-bowl.png"
+    },
+    {
+      "key": "di-san-xian-rice-bowl",
+      "name": "地三鲜盖浇饭",
+      "aliases": [
+        "地三鲜盖饭",
+        "地三鲜饭"
+      ],
+      "recipe_ids": [
+        "catalog-di-san-xian-rice-bowl"
+      ],
+      "source_file": "sources/artwork/originals/di-san-xian-rice-bowl.png"
+    },
+    {
+      "key": "espresso",
+      "name": "意式浓缩咖啡",
+      "aliases": [
+        "意式浓缩",
+        "浓缩咖啡",
+        "Espresso"
+      ],
+      "recipe_ids": [
+        "catalog-espresso"
+      ],
+      "source_file": "sources/artwork/originals/espresso.png"
+    },
+    {
+      "key": "americano",
+      "name": "美式咖啡",
+      "aliases": [
+        "美式",
+        "无糖美式",
+        "Americano"
+      ],
+      "recipe_ids": [
+        "catalog-americano"
+      ],
+      "source_file": "sources/artwork/originals/americano.png"
+    },
+    {
+      "key": "caffe-latte",
+      "name": "拿铁咖啡",
+      "aliases": [
+        "拿铁",
+        "原味拿铁",
+        "Latte",
+        "Caffè Latte"
+      ],
+      "recipe_ids": [
+        "catalog-caffe-latte"
+      ],
+      "source_file": "sources/artwork/originals/caffe-latte.png"
+    },
+    {
+      "key": "cappuccino",
+      "name": "卡布奇诺",
+      "aliases": [
+        "卡布奇诺咖啡",
+        "卡布其诺",
+        "Cappuccino"
+      ],
+      "recipe_ids": [
+        "catalog-cappuccino"
+      ],
+      "source_file": "sources/artwork/originals/cappuccino.png"
+    },
+    {
+      "key": "caffe-mocha",
+      "name": "摩卡咖啡",
+      "aliases": [
+        "摩卡",
+        "巧克力摩卡",
+        "Mocha",
+        "Caffè Mocha"
+      ],
+      "recipe_ids": [
+        "catalog-caffe-mocha"
+      ],
+      "source_file": "sources/artwork/originals/caffe-mocha.png"
+    },
+    {
+      "key": "regular-cola",
+      "name": "含糖可乐",
+      "aliases": [
+        "可乐",
+        "普通可乐",
+        "经典含糖可乐",
+        "Regular Cola"
+      ],
+      "recipe_ids": [
+        "catalog-regular-cola"
+      ],
+      "source_file": "sources/artwork/originals/regular-cola.png"
+    },
+    {
+      "key": "zero-sugar-cola",
+      "name": "无糖可乐",
+      "aliases": [
+        "零糖可乐",
+        "低热量可乐",
+        "Diet Cola"
+      ],
+      "recipe_ids": [
+        "catalog-zero-sugar-cola"
+      ],
+      "source_file": "sources/artwork/originals/zero-sugar-cola.png"
+    },
+    {
+      "key": "lemon-lime-soda",
+      "name": "柠檬青柠汽水",
+      "aliases": [
+        "柠檬味汽水",
+        "柠檬汽水",
+        "Lemon-Lime Soda"
+      ],
+      "recipe_ids": [
+        "catalog-lemon-lime-soda"
+      ],
+      "source_file": "sources/artwork/originals/lemon-lime-soda.png"
+    },
+    {
+      "key": "fresh-orange-juice",
+      "name": "鲜榨橙汁",
+      "aliases": [
+        "橙汁",
+        "鲜橙汁",
+        "Fresh Orange Juice"
+      ],
+      "recipe_ids": [
+        "catalog-fresh-orange-juice"
+      ],
+      "source_file": "sources/artwork/originals/fresh-orange-juice.png"
     }
   ],
   "batches": [
@@ -4758,6 +5025,10 @@
     "project-fruit-expansion-20261114",
     "project-cooked-vegetables-a-expansion-20261114",
     "project-cooked-vegetables-b-expansion-20261114",
-    "project-breakfast-snacks-20261115"
+    "project-breakfast-snacks-20261115",
+    "project-regional-street-food-20261116",
+    "project-stir-fried-noodles-20261116",
+    "project-rice-toppings-20261116",
+    "project-coffee-and-drinks-20261116"
   ]
 }

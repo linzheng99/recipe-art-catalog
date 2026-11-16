@@ -23,6 +23,7 @@ export interface FoodReference {
     per_serving: {
       label: string;
       grams: number | null;
+      milliliters?: number;
       nutrients: NutrientValues;
       energy_kj?: number | null;
     } | null;

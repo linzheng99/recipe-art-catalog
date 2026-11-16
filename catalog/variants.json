@@ -12820,6 +12820,609 @@
         }
       },
       "original_sha256": "69fe8d2eacd7b40ad220805126d1f64900552e7771f841f022a0a76c726d7837"
+    },
+    {
+      "key": "wenzhou-pork-offal-rice-noodles",
+      "name": "温州猪脏粉",
+      "aliases": [
+        "猪脏粉",
+        "温州大肠粉"
+      ],
+      "recipe_ids": [
+        "catalog-wenzhou-pork-offal-rice-noodles"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/wenzhou-pork-offal-rice-noodles.e2d2b50d3ad82c9d.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 19552,
+          "sha256": "e2d2b50d3ad82c9d51ba35db8c8f76ee0319f646b2c1f36d83eb2864fac1d342"
+        },
+        "512": {
+          "path": "assets/food-artwork/wenzhou-pork-offal-rice-noodles.65dbd3cef286890a.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 54642,
+          "sha256": "65dbd3cef286890af044498bd101cb17f9871f1324a1af36ac4cc27a99a18ba2"
+        }
+      },
+      "original_sha256": "af096171012bf395fc897eebde3ba3477d332ae471947d85beda55b9ecd77a12"
+    },
+    {
+      "key": "lanzhou-beef-lamian",
+      "name": "兰州牛肉拉面",
+      "aliases": [
+        "兰州拉面",
+        "兰州牛肉面"
+      ],
+      "recipe_ids": [
+        "catalog-lanzhou-beef-lamian"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/lanzhou-beef-lamian.7b8e02a7b73986b6.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 22988,
+          "sha256": "7b8e02a7b73986b618b9cb0c75dad52580e80f170bc1bd85e880789ab0f162ec"
+        },
+        "512": {
+          "path": "assets/food-artwork/lanzhou-beef-lamian.4c604f901d181307.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 59424,
+          "sha256": "4c604f901d181307b45f220aeab0aa1cecdbe07d53c3e18c87c80db524f46af8"
+        }
+      },
+      "original_sha256": "cd47774a2b3b58c4d1a2cd522af1bf0f15b3361acc3286c548a6fb0afc4623b3"
+    },
+    {
+      "key": "shaxian-peanut-noodles",
+      "name": "沙县花生酱拌面",
+      "aliases": [
+        "沙县拌面",
+        "沙县花生拌面"
+      ],
+      "recipe_ids": [
+        "catalog-shaxian-peanut-noodles"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/shaxian-peanut-noodles.f8070b0eb0b2465a.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 18342,
+          "sha256": "f8070b0eb0b2465aa2abfc827619d584747ec81946ed138f5dede24ec575938c"
+        },
+        "512": {
+          "path": "assets/food-artwork/shaxian-peanut-noodles.03720262bcb3c42e.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 48622,
+          "sha256": "03720262bcb3c42eee8acf07fdcc2086d88650f47538977a82bc0df91797fb0a"
+        }
+      },
+      "original_sha256": "446de590d63aefd0134fe7f8a62f28ad02e5555db7919cb400ce72c8191b1408"
+    },
+    {
+      "key": "shaxian-pork-bianrou",
+      "name": "沙县扁肉",
+      "aliases": [
+        "沙县扁食",
+        "沙县馄饨"
+      ],
+      "recipe_ids": [
+        "catalog-shaxian-pork-bianrou"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/shaxian-pork-bianrou.f3e02ba137ab8020.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17198,
+          "sha256": "f3e02ba137ab80207014e65de8d8d7644e44c2b11420a38944daf11a90a66124"
+        },
+        "512": {
+          "path": "assets/food-artwork/shaxian-pork-bianrou.dbd5f9ac6691259c.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 44690,
+          "sha256": "dbd5f9ac6691259c336cc9c668214882bdc37f2521c5593639649b13c1d77d5f"
+        }
+      },
+      "original_sha256": "47b84a7938cf67ff415dd49b00c0554760422a6938652adb8784f777294be914"
+    },
+    {
+      "key": "shaxian-steamed-dumplings",
+      "name": "沙县蒸饺",
+      "aliases": [
+        "沙县柳叶蒸饺"
+      ],
+      "recipe_ids": [
+        "catalog-shaxian-steamed-dumplings"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/shaxian-steamed-dumplings.f09aa8b1536ef19d.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 16710,
+          "sha256": "f09aa8b1536ef19dbb376f766dcd7dd3773af6362ad549de0ec16214a314ba5b"
+        },
+        "512": {
+          "path": "assets/food-artwork/shaxian-steamed-dumplings.4845b7ba5ee88f02.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 42750,
+          "sha256": "4845b7ba5ee88f029202a0d9bb74f020869ddd99a08496e123af734abef0c180"
+        }
+      },
+      "original_sha256": "7f826b72dda7f194a69a4adfb28570f89b7d481f7891afcc5b540b01242e4254"
+    },
+    {
+      "key": "shaxian-pork-rib-stew",
+      "name": "沙县玉米排骨炖罐",
+      "aliases": [
+        "沙县炖罐",
+        "玉米排骨炖罐"
+      ],
+      "recipe_ids": [
+        "catalog-shaxian-pork-rib-stew"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/shaxian-pork-rib-stew.4f89c49004e18751.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 15490,
+          "sha256": "4f89c49004e18751270cbd2bc57ab3db2f334954829185443037faa87458943f"
+        },
+        "512": {
+          "path": "assets/food-artwork/shaxian-pork-rib-stew.fad4040ad8f31bf1.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 40082,
+          "sha256": "fad4040ad8f31bf108bf4e6d92de2e9f3d7dd63b8dadbde868f73d7cba474aa7"
+        }
+      },
+      "original_sha256": "292a8c499cf2818f004666a99f5c5678bf992ff51ac747b616b0428409a858ba"
+    },
+    {
+      "key": "beef-stir-fried-lamian",
+      "name": "牛肉炒拉面",
+      "aliases": [
+        "炒拉面",
+        "牛肉炒手拉面"
+      ],
+      "recipe_ids": [
+        "catalog-beef-stir-fried-lamian"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/beef-stir-fried-lamian.df9a35894a4f01ee.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 19584,
+          "sha256": "df9a35894a4f01eeeed40866c69a7cfcc45ccfcfb14d333e3478b58f40a43c51"
+        },
+        "512": {
+          "path": "assets/food-artwork/beef-stir-fried-lamian.d51760f06a3d7203.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 55298,
+          "sha256": "d51760f06a3d7203b758e806f65664d3641784fd250101aa654f8c4e6bb89dc5"
+        }
+      },
+      "original_sha256": "90480046d46e59a93efbe7f0a3a027f9b52401b54005160793d98e52635076f6"
+    },
+    {
+      "key": "egg-stir-fried-knife-cut-noodles",
+      "name": "鸡蛋炒刀削面",
+      "aliases": [
+        "炒刀削面",
+        "鸡蛋炒削面"
+      ],
+      "recipe_ids": [
+        "catalog-egg-stir-fried-knife-cut-noodles"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/egg-stir-fried-knife-cut-noodles.4d014481a615d309.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 19770,
+          "sha256": "4d014481a615d30945f8d450ec4ea6562080b02d8ca01d67a1e42948cc0fc903"
+        },
+        "512": {
+          "path": "assets/food-artwork/egg-stir-fried-knife-cut-noodles.14a5ab9c13f335af.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 54980,
+          "sha256": "14a5ab9c13f335afa6f866894c5612d0d1e2d050ea41bc98c05de6b061a84c12"
+        }
+      },
+      "original_sha256": "f10032f9084d8090b785eb429ea944fd389ceda5b0211a49f0aca6084ddc9d59"
+    },
+    {
+      "key": "tomato-egg-rice-bowl",
+      "name": "番茄炒蛋盖浇饭",
+      "aliases": [
+        "番茄炒蛋盖饭",
+        "番茄鸡蛋盖饭",
+        "西红柿炒鸡蛋盖饭",
+        "西红柿鸡蛋盖浇饭"
+      ],
+      "recipe_ids": [
+        "catalog-tomato-egg-rice-bowl"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/tomato-egg-rice-bowl.e57ed46108694632.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 20484,
+          "sha256": "e57ed46108694632f497e8cd73ee1c1b45fec7a200b26a9dec63757c30ca156d"
+        },
+        "512": {
+          "path": "assets/food-artwork/tomato-egg-rice-bowl.d8b73fd5798586c1.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 55386,
+          "sha256": "d8b73fd5798586c1a9911f95ebad5cc032f165bf5f9d568d9a34a79f5d83631d"
+        }
+      },
+      "original_sha256": "692d81fd6ba641e0f632d109fa9d8494d69c5718166b1fcada80de3025012395"
+    },
+    {
+      "key": "black-pepper-beef-rice-bowl",
+      "name": "黑椒牛肉盖浇饭",
+      "aliases": [
+        "黑椒牛肉盖饭",
+        "黑椒牛柳盖饭",
+        "黑椒牛肉饭"
+      ],
+      "recipe_ids": [
+        "catalog-black-pepper-beef-rice-bowl"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/black-pepper-beef-rice-bowl.66f4c7bc9490c7a8.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 21924,
+          "sha256": "66f4c7bc9490c7a8e83304576041c220adf4b6d2f38b785e9e0a82d1b8f55e0b"
+        },
+        "512": {
+          "path": "assets/food-artwork/black-pepper-beef-rice-bowl.594aa3cdac6a5f02.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 64260,
+          "sha256": "594aa3cdac6a5f02c387a841deec9e1fbb2e0a479b0e7556f7eab75025cf1d36"
+        }
+      },
+      "original_sha256": "ae09d0404e9eb0dc3f1da616632197cc1f35850388bb2971cbbda2e9019c1243"
+    },
+    {
+      "key": "huangmen-chicken-rice-bowl",
+      "name": "黄焖鸡盖浇饭",
+      "aliases": [
+        "黄焖鸡米饭",
+        "黄焖鸡盖饭",
+        "黄焖鸡饭"
+      ],
+      "recipe_ids": [
+        "catalog-huangmen-chicken-rice-bowl"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/huangmen-chicken-rice-bowl.7100eff5468f22ac.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 20210,
+          "sha256": "7100eff5468f22ac23c040f4c20fee00c78fd438b6781be177033742f345ab0e"
+        },
+        "512": {
+          "path": "assets/food-artwork/huangmen-chicken-rice-bowl.c6e6cdbd681d3756.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 56488,
+          "sha256": "c6e6cdbd681d37569e8a4863be68b1fcc458540dd911245a3de37542a8537da9"
+        }
+      },
+      "original_sha256": "8d18f13ae2bfaaf396d3572be0aafb1da4bc01333799519542b788f8b9f11f89"
+    },
+    {
+      "key": "di-san-xian-rice-bowl",
+      "name": "地三鲜盖浇饭",
+      "aliases": [
+        "地三鲜盖饭",
+        "地三鲜饭"
+      ],
+      "recipe_ids": [
+        "catalog-di-san-xian-rice-bowl"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/di-san-xian-rice-bowl.d50204046f8c5694.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 21424,
+          "sha256": "d50204046f8c56949cb09d52c6da2a47a4c883b81137bb26120d01b0d7e34e1f"
+        },
+        "512": {
+          "path": "assets/food-artwork/di-san-xian-rice-bowl.c55fa14a57016e3e.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 59624,
+          "sha256": "c55fa14a57016e3ea9c6acd9eb976f4cacbc36f660465cdd75098ed50f51cc53"
+        }
+      },
+      "original_sha256": "64bb7d5d0acba8e3ed09838c4caefe8169b54b79d99c42d6fcdc879df37ac72c"
+    },
+    {
+      "key": "espresso",
+      "name": "意式浓缩咖啡",
+      "aliases": [
+        "意式浓缩",
+        "浓缩咖啡",
+        "Espresso"
+      ],
+      "recipe_ids": [
+        "catalog-espresso"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/espresso.d2cd6e0b463fb065.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 12634,
+          "sha256": "d2cd6e0b463fb065942a6c8714ca421f4f6ea1f42bceb8aabd3073208141182c"
+        },
+        "512": {
+          "path": "assets/food-artwork/espresso.0ce9afd5cf082859.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 30586,
+          "sha256": "0ce9afd5cf082859eab173e58e25a6f59b44d3dc961319ca186cc74e16b0ff96"
+        }
+      },
+      "original_sha256": "0f4802c9a4708c0bd7665ffea8ce104f47d7770ae2297f66c6eca36bd17dc36e"
+    },
+    {
+      "key": "americano",
+      "name": "美式咖啡",
+      "aliases": [
+        "美式",
+        "无糖美式",
+        "Americano"
+      ],
+      "recipe_ids": [
+        "catalog-americano"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/americano.54cd1c8a0e5eaa16.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14240,
+          "sha256": "54cd1c8a0e5eaa1616a2ce127839a28a75882d6e44bb4a3adeaabc45168f8b3b"
+        },
+        "512": {
+          "path": "assets/food-artwork/americano.2f7ebead14ebb8a5.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 34468,
+          "sha256": "2f7ebead14ebb8a5ce895e8139f180b07e4ff07baced59c0ec0148556b69708e"
+        }
+      },
+      "original_sha256": "19b3348ecd7c106068c7545ebdd2c53271032918d7073d29e067ed0206a2b678"
+    },
+    {
+      "key": "caffe-latte",
+      "name": "拿铁咖啡",
+      "aliases": [
+        "拿铁",
+        "原味拿铁",
+        "Latte",
+        "Caffè Latte"
+      ],
+      "recipe_ids": [
+        "catalog-caffe-latte"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/caffe-latte.1ad56dfc469fa39e.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 15100,
+          "sha256": "1ad56dfc469fa39ee1babb21177acd90131bd07a6c3f20d5a375189a74b3da0c"
+        },
+        "512": {
+          "path": "assets/food-artwork/caffe-latte.cb7f01d96a4460af.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 37032,
+          "sha256": "cb7f01d96a4460af1fa5dbd14d4e1984c6f5c0818dbb526da06e40027e508f60"
+        }
+      },
+      "original_sha256": "fce83f9647c7e52924bac823088135bffde06026aec88eb01c814e668c9d539a"
+    },
+    {
+      "key": "cappuccino",
+      "name": "卡布奇诺",
+      "aliases": [
+        "卡布奇诺咖啡",
+        "卡布其诺",
+        "Cappuccino"
+      ],
+      "recipe_ids": [
+        "catalog-cappuccino"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/cappuccino.3732f232a4f39e8c.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14178,
+          "sha256": "3732f232a4f39e8c9dd8504d6985df052e37613b46c3dffe14e429674d5baec0"
+        },
+        "512": {
+          "path": "assets/food-artwork/cappuccino.8c75783e0b7e1904.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 35382,
+          "sha256": "8c75783e0b7e190400db39e3ecf6be47ca31c38532bc97f2ff0e67c46843f6eb"
+        }
+      },
+      "original_sha256": "361408cebb4481c4b24ab6b171bd74e156383863dde66d4d7f17643780b547e7"
+    },
+    {
+      "key": "caffe-mocha",
+      "name": "摩卡咖啡",
+      "aliases": [
+        "摩卡",
+        "巧克力摩卡",
+        "Mocha",
+        "Caffè Mocha"
+      ],
+      "recipe_ids": [
+        "catalog-caffe-mocha"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/caffe-mocha.750960e387622819.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17756,
+          "sha256": "750960e387622819b33fef685892926242f6e3f0262b2ed8ccb874990ce1f9e7"
+        },
+        "512": {
+          "path": "assets/food-artwork/caffe-mocha.30f23858e72d09a8.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 51214,
+          "sha256": "30f23858e72d09a84bf62585efb9faf260ded01f29eac960223d9401d3284c8d"
+        }
+      },
+      "original_sha256": "a3d6573b603b51499358996facffd354b82ec954b0b5c50a11a47ceabe0e22c9"
+    },
+    {
+      "key": "regular-cola",
+      "name": "含糖可乐",
+      "aliases": [
+        "可乐",
+        "普通可乐",
+        "经典含糖可乐",
+        "Regular Cola"
+      ],
+      "recipe_ids": [
+        "catalog-regular-cola"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/regular-cola.0a612f742d0fb0bf.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 15854,
+          "sha256": "0a612f742d0fb0bfac1d2ab21f1ef3526a13dc218e1a6d2da25a3e723e82cb0d"
+        },
+        "512": {
+          "path": "assets/food-artwork/regular-cola.8bef3703b513822e.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 43908,
+          "sha256": "8bef3703b513822e5f8ffe4d0b76c70f911a6f442caa4687c1e470d5147ecb4d"
+        }
+      },
+      "original_sha256": "c0213892c6b30233be6dce38a9ba74f5d27cf1b0e848f37b6911ac7b4ede921b"
+    },
+    {
+      "key": "zero-sugar-cola",
+      "name": "无糖可乐",
+      "aliases": [
+        "零糖可乐",
+        "健怡可乐",
+        "Diet Cola"
+      ],
+      "recipe_ids": [
+        "catalog-zero-sugar-cola"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/zero-sugar-cola.8b23af4e3365c970.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 11092,
+          "sha256": "8b23af4e3365c9700fb57e6f4c3be1df06ebd63eadb1d38de894ddcd22b43fc6"
+        },
+        "512": {
+          "path": "assets/food-artwork/zero-sugar-cola.a3dc4816a59831e4.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 29318,
+          "sha256": "a3dc4816a59831e4aeeade7ba80a9e87d9a0514421778b21e6bc8b7e54eff4bc"
+        }
+      },
+      "original_sha256": "96c2a5d57f4a0f4e749155abb6263416d021d9f953cf602959c98ddfd2e61329"
+    },
+    {
+      "key": "lemon-lime-soda",
+      "name": "柠檬青柠汽水",
+      "aliases": [
+        "柠檬味汽水",
+        "柠檬汽水",
+        "Lemon-Lime Soda"
+      ],
+      "recipe_ids": [
+        "catalog-lemon-lime-soda"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/lemon-lime-soda.370dda9a8eefadc9.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17826,
+          "sha256": "370dda9a8eefadc9ca321c3dce3322a8bc7c4822030159f9032a5881bce9de83"
+        },
+        "512": {
+          "path": "assets/food-artwork/lemon-lime-soda.6ebb747371930d69.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 48394,
+          "sha256": "6ebb747371930d69124c64eeefe6d7fad15192e5b8d5cf335178300a3e28d2ae"
+        }
+      },
+      "original_sha256": "c306a6fc6e5637de2967bf8c416302735b5bc8144bd4b5039fa19685c6a2f2e9"
+    },
+    {
+      "key": "fresh-orange-juice",
+      "name": "鲜榨橙汁",
+      "aliases": [
+        "橙汁",
+        "鲜橙汁",
+        "Fresh Orange Juice"
+      ],
+      "recipe_ids": [
+        "catalog-fresh-orange-juice"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/fresh-orange-juice.f2ae0ab92b028519.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14916,
+          "sha256": "f2ae0ab92b028519756af89eedf3e736941e488bb7ad1827961a431657eb643a"
+        },
+        "512": {
+          "path": "assets/food-artwork/fresh-orange-juice.cf13eb409db43bc5.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 40624,
+          "sha256": "cf13eb409db43bc562ea51a8c8daffa6aac6f3cf6de805a45ed09116985ecb69"
+        }
+      },
+      "original_sha256": "4612e161f3bae0ac6b24b4c25b7ea5983312f4ce394cd901914928beb1f0a7af"
     }
   ]
 }

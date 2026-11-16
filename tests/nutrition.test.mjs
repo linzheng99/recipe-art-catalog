@@ -120,9 +120,9 @@ test("真实来源复核保留玉米值，全熟蛋按recipe_id与分支发布�
     legacy,
   );
   assert.deepEqual(result.index.coverage, {
-    total: 506,
-    direct_reference: 47,
-    recipe_estimate: 448,
+    total: 527,
+    direct_reference: 52,
+    recipe_estimate: 464,
     candidate_pending: 0,
     missing_evidence: 11,
     no_match: 0,
@@ -131,7 +131,7 @@ test("真实来源复核保留玉米值，全熟蛋按recipe_id与分支发布�
   });
   assert.equal(
     new Set(result.index.recipes.map((row) => row.recipe_id)).size,
-    506,
+    527,
   );
   assert.deepEqual(
     result.defaults["dish-853f4dcc16af"].per_100g,
@@ -843,7 +843,7 @@ test("全部菜谱有逐篇结论，未发布条目有具体缺项与下一步�
     config,
     legacy,
   );
-  assert.equal(assessments.recipes.length, 506);
+  assert.equal(assessments.recipes.length, 527);
   const unresolved = result.index.recipes.filter(
     (row) => !row.profile_ids.length,
   );
@@ -912,11 +912,20 @@ test("公开营养按生熟分别索引，单项成分表保留来源与计算�
   assert.deepEqual(apple.source.food_ids, [{ provider: "mext", id: "07176" }]);
 });
 
-test("一人餐的份重和营养总量从配方计算生成，并保留每100g口径", async () => {
+test("一人餐与单杯饮品保留独立份重、配方营养总量和每100g口径", async () => {
   const index = await load("public/nutrition/index-lite.json");
-  const meals = index.recipes.filter((row) => row.nutrition.per_serving);
+  const manifest = await load("public/manifest-lite.json");
+  const drinkKeys = new Set(
+    manifest.artworks.filter((a) => a.category === "drink").map((a) => a.key),
+  );
+  const servings = index.recipes.filter((row) => row.nutrition.per_serving);
+  const meals = servings.filter((row) => !drinkKeys.has(row.artwork_key));
   assert.equal(meals.length, 4);
-  for (const { nutrition } of meals) {
+  assert.equal(
+    servings.filter((row) => drinkKeys.has(row.artwork_key)).length,
+    4,
+  );
+  for (const { nutrition } of servings) {
     const serving = nutrition.per_serving;
     const detail = await load(`public/${nutrition.details.path}`);
     assert.equal(serving.grams, nutrition.serving_g);
@@ -1007,7 +1016,7 @@ test("标准配方和缺项结论可重复应用，无重复方案、不改变�
       assert.equal((await applyNutritionPlans({ root })).added, 0);
       assert.equal(
         (await applyUnresolvedReviews({ root })).assessment_count,
-        506,
+        527,
       );
     }
     assert.deepEqual(

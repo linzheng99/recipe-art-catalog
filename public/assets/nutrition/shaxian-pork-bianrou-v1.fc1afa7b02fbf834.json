@@ -1,0 +1,1014 @@
+{
+  "schema_version": 1,
+  "id": "shaxian-pork-bianrou-v1",
+  "recipe_id": "catalog-shaxian-pork-bianrou",
+  "recipe_blob_sha": "3bb2a9d4d835c2363283bd57d6499d85d0bf353e",
+  "version": "1",
+  "serving_g": 500,
+  "data_version": "c3db58145d249c25",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "recipe_estimate",
+  "recipe_basis": "standardized_assumptions",
+  "estimate_confidence": "low",
+  "final_weight": {
+    "grams": 1000,
+    "method": "household_recipe_assumption",
+    "basis": "standard_recipe_assumption",
+    "is_measured": false,
+    "servings": {
+      "min": 2,
+      "max": 3
+    },
+    "evidence": "整批约 1000 克，分两份时每份约 500 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。"
+  },
+  "retention_correction": "not_applied",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "仅适用于本项目家庭版沙县扁肉，以成品可食部分为准。整批约 1000 克，分两份时每份约 500 克。汤底是带生抽和葱的清水，包好的扁肉直接在汤内煮，煮出的汁一并纳入计算。未加高汤、鸡精、另配蘸汁或猪油。含小麦、大豆和芝麻。",
+  "match": {
+    "food_identity": "家庭版沙县扁肉",
+    "state": "cooked",
+    "cooking_method": "simmer",
+    "edible_part": "小麦薄皮、猪肉馅、调味及喝下的汤",
+    "oil_added": true,
+    "sugar_added": false,
+    "sauce_added": true,
+    "brand": null,
+    "excludes": [
+      "不同门店、不同汤或油酱配方",
+      "未吃的汤汁和不可食部分"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 83.676,
+    "protein_g": 4.79154,
+    "carbohydrate_g": 7.37752,
+    "fat_g": 4.21232
+  },
+  "source": {
+    "name": "USDA FoodData Central + MEXT 日本食品標準成分表",
+    "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+    "version": "c3db58145d249c25",
+    "fdc_ids": [
+      169761,
+      173647,
+      173647,
+      173647,
+      174277,
+      171016,
+      170005,
+      173468
+    ],
+    "providers": [
+      "usda",
+      "mext"
+    ],
+    "food_ids": [
+      {
+        "provider": "mext",
+        "id": "11163"
+      }
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": true,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shaxian-pork-bianrou.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "3bb2a9d4d835c2363283bd57d6499d85d0bf353e"
+  },
+  "profile": {
+    "id": "shaxian-pork-bianrou-v1",
+    "version": "1",
+    "recipe_id": "catalog-shaxian-pork-bianrou",
+    "recipe_blob_sha": "3bb2a9d4d835c2363283bd57d6499d85d0bf353e",
+    "recipe_basis": "standardized_assumptions",
+    "estimate_confidence": "low",
+    "default_for_artwork": true,
+    "serving_g": 500,
+    "method": "recipe_estimate",
+    "ingredients": [
+      {
+        "name": "中筋小麦面粉",
+        "source_state": "raw",
+        "quantity": {
+          "value": 95,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 169761,
+          "description": "Wheat flour, white, all-purpose, unenriched",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9529ab04b7250be51b5c0c07f0d2d05640567e599995014ea39182b5ea0641d7"
+        }
+      },
+      {
+        "name": "和面用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 44,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 173647,
+          "description": "Beverages, water, tap, drinking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+        }
+      },
+      {
+        "name": "生猪肉馅",
+        "source_state": "raw",
+        "quantity": {
+          "value": 210,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "provider": "mext",
+          "food_id": "11163",
+          "description": "＜畜肉類＞　ぶた　［ひき肉］　生",
+          "data_type": "MEXT Standard Tables",
+          "snapshot_sha256": "e7833449253374c13f7a939c5a0932dddb960f6f6e8fbbccedb3114df939d835"
+        }
+      },
+      {
+        "name": "调肉馅用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 28,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 173647,
+          "description": "Beverages, water, tap, drinking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+        }
+      },
+      {
+        "name": "汤底用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 640,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 173647,
+          "description": "Beverages, water, tap, drinking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+        }
+      },
+      {
+        "name": "生抽",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 10,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 174277,
+          "description": "Soy sauce made from soy and wheat (shoyu)",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+        }
+      },
+      {
+        "name": "芝麻油",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 5,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 171016,
+          "description": "Oil, sesame, salad or cooking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "eebfa5910701139f4363d7a926b3878b576c68d476b65fc1a7dff21e5d7f3591"
+        }
+      },
+      {
+        "name": "葱花",
+        "source_state": "raw",
+        "quantity": {
+          "value": 8,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 170005,
+          "description": "Onions, spring or scallions (includes tops and bulb), raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec"
+        }
+      },
+      {
+        "name": "食盐",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 2,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 173468,
+          "description": "Salt, table",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+        }
+      }
+    ],
+    "final_weight": {
+      "grams": 1000,
+      "method": "household_recipe_assumption",
+      "basis": "standard_recipe_assumption",
+      "is_measured": false,
+      "servings": {
+        "min": 2,
+        "max": 3
+      },
+      "evidence": "整批约 1000 克，分两份时每份约 500 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。"
+    },
+    "process": {
+      "method": "simmer",
+      "retention_correction": "not_applied",
+      "macronutrient_retention": "assumed_full",
+      "no_nutrient_bearing_liquid_discarded": true,
+      "all_added_fat_retained": true
+    },
+    "scope": "仅适用于本项目家庭版沙县扁肉，以成品可食部分为准。整批约 1000 克，分两份时每份约 500 克。汤底是带生抽和葱的清水，包好的扁肉直接在汤内煮，煮出的汁一并纳入计算。未加高汤、鸡精、另配蘸汁或猪油。含小麦、大豆和芝麻。",
+    "match": {
+      "food_identity": "家庭版沙县扁肉",
+      "state": "cooked",
+      "cooking_method": "simmer",
+      "edible_part": "小麦薄皮、猪肉馅、调味及喝下的汤",
+      "oil_added": true,
+      "sugar_added": false,
+      "sauce_added": true,
+      "brand": null,
+      "excludes": [
+        "不同门店、不同汤或油酱配方",
+        "未吃的汤汁和不可食部分"
+      ]
+    },
+    "assumptions": [
+      "整批约 1000 克，分两份时每份约 500 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。",
+      "汤底是带生抽和葱的清水，包好的扁肉直接在汤内煮，煮出的汁一并纳入计算。未加高汤、鸡精、另配蘸汁或猪油。含小麦、大豆和芝麻。"
+    ],
+    "uncertainty": [
+      "家庭配方及净重量按默认值估算，原料组成和实际份量会变动。未做烹饪损失校正。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-16",
+      "checks": {
+        "food_identity": "逐项核对食品、品种或部位与配方。",
+        "state_and_cooking": "输入分别按原料净重、直接食用净重或熟制沥水净重建模。",
+        "edible_part": "小麦薄皮、猪肉馅、调味及喝下的汤",
+        "additions": "汤底是带生抽和葱的清水，包好的扁肉直接在汤内煮，煮出的汁一并纳入计算。未加高汤、鸡精、另配蘸汁或猪油。含小麦、大豆和芝麻。",
+        "brand": "无指定品牌，仅对应公开家庭配方。",
+        "recipe_version": "3bb2a9d4d835c2363283bd57d6499d85d0bf353e"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shaxian-pork-bianrou.md",
+          "note": "项目家庭配方、食材重量和烹饪做法。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+          "note": "中筋小麦面粉 · 169761 · Wheat flour, white, all-purpose, unenriched"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+          "note": "和面用水 · 173647 · Beverages, water, tap, drinking"
+        },
+        {
+          "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=11_11163_7",
+          "note": "生猪肉馅 · 11163 · ＜畜肉類＞　ぶた　［ひき肉］　生"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+          "note": "调肉馅用水 · 173647 · Beverages, water, tap, drinking"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+          "note": "汤底用水 · 173647 · Beverages, water, tap, drinking"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+          "note": "生抽 · 174277 · Soy sauce made from soy and wheat (shoyu)"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/171016/nutrients",
+          "note": "芝麻油 · 171016 · Oil, sesame, salad or cooking"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+          "note": "葱花 · 170005 · Onions, spring or scallions (includes tops and bulb), raw"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+          "note": "食盐 · 173468 · Salt, table"
+        },
+        {
+          "url": "https://swt.fujian.gov.cn/xxgk/jgzn/jgcs/fwyfzc/dtzx_460/202103/t20210331_5560493.htm",
+          "note": "福建省商务厅的沙县小吃四大风味介绍，用于核对菜品类别。"
+        },
+        {
+          "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+          "note": "FoodSafety.gov 对猪肉馅的最低安全中心温度参考。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 364,
+        "protein_g": 10.3,
+        "carbohydrate_g": 76.3,
+        "fat_g": 0.98
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 364
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 10.3
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 76.3
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.98
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169761,
+        "description": "Wheat flour, white, all-purpose, unenriched",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:00:19.187Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 9529ab04b7250be5",
+        "raw_sha256": "9529ab04b7250be51b5c0c07f0d2d05640567e599995014ea39182b5ea0641d7",
+        "transport": "api_search_snapshot",
+        "query_sha256": "584f44e58bba84cc2fe4255b026f59a5b940636c3725b5ed2c101a93c3a67df9"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 0,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 0
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 0
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 173647,
+        "description": "Beverages, water, tap, drinking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:44:44.623Z",
+        "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 9b571683e1495690",
+        "raw_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+        "transport": "api_search_snapshot",
+        "query_sha256": "d0226ae1cba70a38d6c16dd9c6d4a74a3da4008eb3971e9d0ae8ce010d0666f1"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 209,
+        "protein_g": 17.7,
+        "carbohydrate_g": 0.1,
+        "fat_g": 17.2
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "identifier": "ENERC_KCAL",
+          "column": "G",
+          "cell": "G1867",
+          "unit": "kcal",
+          "raw_value": "209",
+          "amount_per_100g": 209,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "protein_g": {
+          "identifier": "PROT-",
+          "column": "J",
+          "cell": "J1867",
+          "unit": "g",
+          "raw_value": "17.7",
+          "amount_per_100g": 17.7,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "carbohydrate_g": {
+          "identifier": "CHOCDF-",
+          "column": "U",
+          "cell": "U1867",
+          "unit": "g",
+          "raw_value": "0.1",
+          "amount_per_100g": 0.1,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "fat_g": {
+          "identifier": "FAT-",
+          "column": "M",
+          "cell": "M1867",
+          "unit": "g",
+          "raw_value": "17.2",
+          "amount_per_100g": 17.2,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        }
+      },
+      "source": {
+        "provider": "mext",
+        "name": "MEXT 日本食品標準成分表",
+        "food_id": "11163",
+        "description": "＜畜肉類＞　ぶた　［ひき肉］　生",
+        "data_type": "MEXT Standard Tables",
+        "publication_date": "2026-03-27",
+        "retrieved_at": "2026-11-15T09:34:08.677Z",
+        "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=11_11163_7",
+        "version": "日本食品標準成分表（八訂）増補2023年 / 正誤表2026-03-27 / e7833449253374c1",
+        "raw_sha256": "e7833449253374c13f7a939c5a0932dddb960f6f6e8fbbccedb3114df939d835",
+        "transport": "official_bulk_xlsx",
+        "dataset_url": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_02.xlsx",
+        "dataset_sha256": "0d5a77077dd6cd91cbc2e6e317b8b218a38728c409eed452f1c10635a0d3099c",
+        "sheet_name": "表全体",
+        "row_number": 1867,
+        "license": {
+          "name": "MEXT food composition data reuse with attribution",
+          "url": "https://www.mext.go.jp/a_menu/syokuhinseibun/",
+          "attribution": "出典：日本食品標準成分表（八訂）増補2023年（文部科学省）。本项目加工计算。"
+        },
+        "nutrient_definition": {
+          "carbohydrate_g": "CHOCDF-: 差减法总碳水，保留来源口径，不替换为可利用碳水",
+          "energy_kcal": "保留日本成分表能量值，未按4/4/9改写"
+        }
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 0,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 0
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 0
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 173647,
+        "description": "Beverages, water, tap, drinking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:44:44.623Z",
+        "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 9b571683e1495690",
+        "raw_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+        "transport": "api_search_snapshot",
+        "query_sha256": "d0226ae1cba70a38d6c16dd9c6d4a74a3da4008eb3971e9d0ae8ce010d0666f1"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 0,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 0
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 0
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 173647,
+        "description": "Beverages, water, tap, drinking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:44:44.623Z",
+        "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 9b571683e1495690",
+        "raw_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+        "transport": "api_search_snapshot",
+        "query_sha256": "d0226ae1cba70a38d6c16dd9c6d4a74a3da4008eb3971e9d0ae8ce010d0666f1"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 53,
+        "protein_g": 8.14,
+        "carbohydrate_g": 4.93,
+        "fat_g": 0.57
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 53
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 8.14
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 4.93
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.57
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 174277,
+        "description": "Soy sauce made from soy and wheat (shoyu)",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:05:13.868Z",
+        "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 2f447d1325755a78",
+        "raw_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330",
+        "transport": "api_search_snapshot",
+        "query_sha256": "c3c53d6c22e3b94c55453de004da9da67f117c3128f034754e3135f8d2f4520a"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 884,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 100
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 884
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 100
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 171016,
+        "description": "Oil, sesame, salad or cooking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:05:09.778Z",
+        "url": "https://fdc.nal.usda.gov/food-details/171016/nutrients",
+        "version": "SR Legacy / 2019-04-01 / eebfa5910701139f",
+        "raw_sha256": "eebfa5910701139f4363d7a926b3878b576c68d476b65fc1a7dff21e5d7f3591",
+        "transport": "api_search_snapshot",
+        "query_sha256": "d20d5465f440e2db2ba935a5810271aa992f6182c96fe9887a65ec34d4d85688"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 32,
+        "protein_g": 1.83,
+        "carbohydrate_g": 7.34,
+        "fat_g": 0.19
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 32
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 1.83
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 7.34
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.19
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 170005,
+        "description": "Onions, spring or scallions (includes tops and bulb), raw",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:01:01.945Z",
+        "url": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 03035a02e7636a80",
+        "raw_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec",
+        "transport": "api_search_snapshot",
+        "query_sha256": "416b8b0bce821dae5c07e19da1ce978c892bc5a9ebdd2b571af1842bcb1490ac"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 0,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 0
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 0
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 173468,
+        "description": "Salt, table",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:06:29.343Z",
+        "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+        "version": "SR Legacy / 2019-04-01 / ac568d3b3b1111f4",
+        "raw_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc",
+        "transport": "api_search_snapshot",
+        "query_sha256": "8ec891215cf4085bf50721964945ea9f539f0d34945fa9a51920288f4bce172d"
+      }
+    }
+  ],
+  "calculation": {
+    "ingredients": [
+      {
+        "name": "中筋小麦面粉",
+        "source_state": "raw",
+        "quantity": {
+          "value": 95,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 169761,
+          "description": "Wheat flour, white, all-purpose, unenriched",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9529ab04b7250be51b5c0c07f0d2d05640567e599995014ea39182b5ea0641d7"
+        },
+        "per_100g": {
+          "energy_kcal": 364,
+          "protein_g": 10.3,
+          "carbohydrate_g": 76.3,
+          "fat_g": 0.98
+        },
+        "edible_g": 95
+      },
+      {
+        "name": "和面用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 44,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 173647,
+          "description": "Beverages, water, tap, drinking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+        },
+        "per_100g": {
+          "energy_kcal": 0,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 0
+        },
+        "edible_g": 44
+      },
+      {
+        "name": "生猪肉馅",
+        "source_state": "raw",
+        "quantity": {
+          "value": 210,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "provider": "mext",
+          "food_id": "11163",
+          "description": "＜畜肉類＞　ぶた　［ひき肉］　生",
+          "data_type": "MEXT Standard Tables",
+          "snapshot_sha256": "e7833449253374c13f7a939c5a0932dddb960f6f6e8fbbccedb3114df939d835"
+        },
+        "per_100g": {
+          "energy_kcal": 209,
+          "protein_g": 17.7,
+          "carbohydrate_g": 0.1,
+          "fat_g": 17.2
+        },
+        "edible_g": 210
+      },
+      {
+        "name": "调肉馅用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 28,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 173647,
+          "description": "Beverages, water, tap, drinking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+        },
+        "per_100g": {
+          "energy_kcal": 0,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 0
+        },
+        "edible_g": 28
+      },
+      {
+        "name": "汤底用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 640,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 173647,
+          "description": "Beverages, water, tap, drinking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+        },
+        "per_100g": {
+          "energy_kcal": 0,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 0
+        },
+        "edible_g": 640
+      },
+      {
+        "name": "生抽",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 10,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 174277,
+          "description": "Soy sauce made from soy and wheat (shoyu)",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+        },
+        "per_100g": {
+          "energy_kcal": 53,
+          "protein_g": 8.14,
+          "carbohydrate_g": 4.93,
+          "fat_g": 0.57
+        },
+        "edible_g": 10
+      },
+      {
+        "name": "芝麻油",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 5,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 171016,
+          "description": "Oil, sesame, salad or cooking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "eebfa5910701139f4363d7a926b3878b576c68d476b65fc1a7dff21e5d7f3591"
+        },
+        "per_100g": {
+          "energy_kcal": 884,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 100
+        },
+        "edible_g": 5
+      },
+      {
+        "name": "葱花",
+        "source_state": "raw",
+        "quantity": {
+          "value": 8,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 170005,
+          "description": "Onions, spring or scallions (includes tops and bulb), raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec"
+        },
+        "per_100g": {
+          "energy_kcal": 32,
+          "protein_g": 1.83,
+          "carbohydrate_g": 7.34,
+          "fat_g": 0.19
+        },
+        "edible_g": 8
+      },
+      {
+        "name": "食盐",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 2,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 173468,
+          "description": "Salt, table",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+        },
+        "per_100g": {
+          "energy_kcal": 0,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 0
+        },
+        "edible_g": 2
+      }
+    ],
+    "total": {
+      "energy_kcal": 836.76,
+      "protein_g": 47.9154,
+      "carbohydrate_g": 73.7752,
+      "fat_g": 42.1232
+    },
+    "final_edible_g": 1000,
+    "per_100g": {
+      "energy_kcal": 83.676,
+      "protein_g": 4.79154,
+      "carbohydrate_g": 7.37752,
+      "fat_g": 4.21232
+    }
+  },
+  "quality_checks": {
+    "energy_from_macros_kcal": 86.58712,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

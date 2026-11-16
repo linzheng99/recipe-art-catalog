@@ -1,0 +1,33 @@
+{
+  "schema_version": 1,
+  "provider": "sprite_hk",
+  "url": "https://www.coca-cola.com/hk/zh/brands/sprite",
+  "retrieved_at": "2026-11-16T04:54:50.861Z",
+  "raw_sha256": "614f260112c16e24dd2ed6085ca104830c995d02f0b9b0c975183855c4a4b023",
+  "extraction": "从品牌官网可见营养标签核对每100毫升四项营养，未获取公布日期。",
+  "response": {
+    "serving_ml": 100,
+    "products": [
+      {
+        "id": "original",
+        "name": "雪碧（中国香港）",
+        "per_100ml": {
+          "energy_kcal": 35,
+          "protein_g": 0,
+          "carbohydrate_g": 8.6,
+          "fat_g": 0
+        }
+      },
+      {
+        "id": "no-sugar",
+        "name": "无糖雪碧（中国香港）",
+        "per_100ml": {
+          "energy_kcal": 0,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 0
+        }
+      }
+    ]
+  }
+}

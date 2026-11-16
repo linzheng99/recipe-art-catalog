@@ -1,0 +1,157 @@
+{
+  "schema_version": 1,
+  "batch_id": "project-regional-street-food-20261116",
+  "tool": "image_gen",
+  "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和真实透明背景。",
+  "artworks": [
+    {
+      "key": "wenzhou-pork-offal-rice-noodles",
+      "name": "温州猪脏粉",
+      "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style food illustration, crisp dark navy outlines, white ceramic vessel with a pale blue rim, soft warm painted highlights. Entire bowl or plate centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin all sides, genuinely transparent RGBA. No text, people, utensils, floor, separate props or exterior shadow. Draw only a bowl of Wenzhou pork offal rice noodle soup: translucent thin white rice vermicelli in warm light broth, curled rings of fully cooked pale braised pork intestine, rectangular dark burgundy cooked pork blood curd cubes and chopped scallion. No eggs, meatballs or sprouts.",
+      "original": "sources/artwork/originals/wenzhou-pork-offal-rice-noodles.png",
+      "status": "approved",
+      "recipe_id": "catalog-wenzhou-pork-offal-rice-noodles",
+      "aliases": [
+        "猪脏粉",
+        "温州大肠粉"
+      ],
+      "category": "staple",
+      "review": "sources/artwork/reviews/c814e96e3a8d.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "original_sha256": "af096171012bf395fc897eebde3ba3477d332ae471947d85beda55b9ecd77a12",
+        "checks": [
+          "已查看原稿的审核预览与44像素缩略图",
+          "食品主体完整，符合配方示意",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "lanzhou-beef-lamian",
+      "name": "兰州牛肉拉面",
+      "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style food illustration, crisp dark navy outlines, white ceramic vessel with a pale blue rim, soft warm painted highlights. Entire bowl or plate centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin all sides, genuinely transparent RGBA. No text, people, utensils, floor, separate props or exterior shadow. Draw only Lanzhou beef hand pulled noodles in clear golden broth with yellow wheat noodle strands, thin sliced lean beef shank, white daikon slices, bright red chili oil patches and fresh cilantro and scallion. No egg.",
+      "original": "sources/artwork/originals/lanzhou-beef-lamian.png",
+      "status": "approved",
+      "recipe_id": "catalog-lanzhou-beef-lamian",
+      "aliases": [
+        "兰州拉面",
+        "兰州牛肉面"
+      ],
+      "category": "staple",
+      "review": "sources/artwork/reviews/c814e96e3a8d.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "original_sha256": "cd47774a2b3b58c4d1a2cd522af1bf0f15b3361acc3286c548a6fb0afc4623b3",
+        "checks": [
+          "已查看原稿的审核预览与44像素缩略图",
+          "食品主体完整，符合配方示意",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "shaxian-peanut-noodles",
+      "name": "沙县花生酱拌面",
+      "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style food illustration, crisp dark navy outlines, white ceramic vessel with a pale blue rim, soft warm painted highlights. Entire bowl or plate centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin all sides, genuinely transparent RGBA. No text, people, utensils, floor, separate props or exterior shadow. Draw only Shaxian thin wheat noodles coated in creamy tan peanut sauce, in a shallow bowl, green scallion garnish, no soup, no meat and no whole peanuts.",
+      "original": "sources/artwork/originals/shaxian-peanut-noodles.png",
+      "status": "approved",
+      "recipe_id": "catalog-shaxian-peanut-noodles",
+      "aliases": [
+        "沙县拌面",
+        "沙县花生拌面"
+      ],
+      "category": "staple",
+      "review": "sources/artwork/reviews/c814e96e3a8d.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "original_sha256": "446de590d63aefd0134fe7f8a62f28ad02e5555db7919cb400ce72c8191b1408",
+        "checks": [
+          "已查看原稿的审核预览与44像素缩略图",
+          "食品主体完整，符合配方示意",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "shaxian-pork-bianrou",
+      "name": "沙县扁肉",
+      "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style food illustration, crisp dark navy outlines, white ceramic vessel with a pale blue rim, soft warm painted highlights. Entire bowl or plate centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin all sides, genuinely transparent RGBA. No text, people, utensils, floor, separate props or exterior shadow. Draw only Shaxian bianrou: small thin translucent ragged-edge pork wontons in a bowl of clear soup, tiny blush pork filling visible through delicate pale wrinkled wrappers, chopped scallions. No noodles or large dumplings.",
+      "original": "sources/artwork/originals/shaxian-pork-bianrou.png",
+      "status": "approved",
+      "recipe_id": "catalog-shaxian-pork-bianrou",
+      "aliases": [
+        "沙县扁食",
+        "沙县馄饨"
+      ],
+      "category": "staple",
+      "review": "sources/artwork/reviews/c814e96e3a8d.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "original_sha256": "47b84a7938cf67ff415dd49b00c0554760422a6938652adb8784f777294be914",
+        "checks": [
+          "已查看原稿的审核预览与44像素缩略图",
+          "食品主体完整，符合配方示意",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "shaxian-steamed-dumplings",
+      "name": "沙县蒸饺",
+      "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style food illustration, crisp dark navy outlines, white ceramic vessel with a pale blue rim, soft warm painted highlights. Entire bowl or plate centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin all sides, genuinely transparent RGBA. No text, people, utensils, floor, separate props or exterior shadow. Draw only exactly six small Shaxian steamed crescent dumplings with neat folds and thin pale wheat wrappers, one slightly open to reveal pork and chopped napa cabbage filling. No sauce or other dishes.",
+      "original": "sources/artwork/originals/shaxian-steamed-dumplings.png",
+      "status": "approved",
+      "recipe_id": "catalog-shaxian-steamed-dumplings",
+      "aliases": [
+        "沙县柳叶蒸饺"
+      ],
+      "category": "staple",
+      "review": "sources/artwork/reviews/c814e96e3a8d.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "original_sha256": "7f826b72dda7f194a69a4adfb28570f89b7d481f7891afcc5b540b01242e4254",
+        "checks": [
+          "已查看原稿的审核预览与44像素缩略图",
+          "食品主体完整，符合配方示意",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "shaxian-pork-rib-stew",
+      "name": "沙县玉米排骨炖罐",
+      "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style food illustration, crisp dark navy outlines, white ceramic vessel with a pale blue rim, soft warm painted highlights. Entire bowl or plate centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin all sides, genuinely transparent RGBA. No text, people, utensils, floor, separate props or exterior shadow. Draw only Shaxian style clear pork rib soup with yellow corn cob rounds, pale small pork rib pieces with bone, clear light broth, presented in a single small ceramic simmering crock with a pale blue rim, no herbs and no side dishes.",
+      "original": "sources/artwork/originals/shaxian-pork-rib-stew.png",
+      "status": "approved",
+      "recipe_id": "catalog-shaxian-pork-rib-stew",
+      "aliases": [
+        "沙县炖罐",
+        "玉米排骨炖罐"
+      ],
+      "category": "soup",
+      "review": "sources/artwork/reviews/c814e96e3a8d.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "original_sha256": "292a8c499cf2818f004666a99f5c5678bf992ff51ac747b616b0428409a858ba",
+        "checks": [
+          "已查看原稿的审核预览与44像素缩略图",
+          "食品主体完整，符合配方示意",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    }
+  ]
+}

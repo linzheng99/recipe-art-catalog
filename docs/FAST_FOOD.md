@@ -8,13 +8,13 @@
 
 - `catalog/project-recipes.json` 与 `sources/recipes/`：通用食品范围资料，使用稳定的 `catalog-` 标识及 `entry_type=generic_food`，兼容已有菜谱读取方式，不虚构烹饪难度。
 - `catalog/nutrition/profiles.json`：新增三个已核对USDA直接参考。旧菜谱与图片地址不变。
-- `catalog/nutrition/foods.json`：4个通用食品、7个麦当劳中国大陆产品及规格、2个肯德基中国大陆待补充条目。通用薯条与家庭版薯条分开，不修改原配方营养。
+- `catalog/nutrition/foods.json`：4个通用食品、7个麦当劳中国大陆产品及规格、2个肯德基中国大陆待补充条目及2个中国香港雪碧营养标签。通用薯条与家庭版薯条分开，不修改原配方营养。
 - `sources/nutrition/usda/`、`queries/`：USDA原始响应及检索缓存。
 - `sources/nutrition/restaurant/mcdonalds-cn-20261106.json`：官网数值快照、字段位置、产品及规格编号、原页面SHA、获取日期及版本，不保存官方照片。
 - `public/nutrition/index.json`、`index-lite.json`：两者均在 `foods` 数组提供食品记录，已有 `recipes`、`profiles` 的接口不变。
 - `public/manifest.json`：相应插画包含 `food_references`；轻量图片目录只加 `food_count` 和品牌搜索词，完整食品信息随 `recipe_details.path` 按需加载。
 
-13个食品条目包含与现有目录关联的通用食品，不额外计为13篇菜谱。肯德基目前没有可用官方参考，不能算成“官方营养已完成”。
+15个食品条目包含与现有目录关联的通用食品，不额外计入菜谱数量。肯德基目前没有可用官方参考，不能算成“官方营养已完成”。
 
 ## 字段与计算
 
@@ -34,6 +34,8 @@
 `nutrition.method=official_label` 表示官网标签参考；`source` 保留官网URL、产品ID、规格ID、版本、获取日期和快照SHA。官网注明营养资料更新于2025年4月，2026年获取不代表资料在2026年修订；实际配方与份量仍可能变化。
 
 肯德基官方未知时，`nutrition.status=unknown`、`source=null`。可选 `fallback` 明确 `requires_explicit_acceptance=true`、`estimation_level=food_group_proxy`，给出实际使用的通用食品、USDA来源、每100g数值及代理原因。它不是品牌官方数据，也不是插画通用默认值；使用方明确接受且提供实际克数后才可估算，不能把一份品牌汉堡直接换成通用数据。
+
+雪碧与无糖雪碧使用中国香港的官方每 100 毫升标签，`market=HK`，两款各有独立食品 ID。沿用 `per_serving`，以 `milliliters=100` 标示标签基准。确认地区和规格后，用实际饮用毫升数除以 `milliliters` 后再乘标签营养。克数和每 100 克营养保留 `null`，官网没有公布日期时保留核对日期和快照摘要。[香港可口可乐官网雪碧标签](https://www.coca-cola.com/hk/zh/brands/sprite)
 
 ## 接入示例
 

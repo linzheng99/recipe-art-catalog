@@ -94,8 +94,8 @@ test("Mealora浏览器按原字段获取代理营养和精度标记，来源详�
   expect(result.detail).toBe("available");
   const coverage = fixture.nutrition_catalog.coverage;
   expect(result.quality).toEqual({
-    food_group_proxy: 23,
-    other_available: coverage.direct_reference + coverage.recipe_estimate - 23,
+    food_group_proxy: 24,
+    other_available: coverage.direct_reference + coverage.recipe_estimate - 24,
   });
 });
 

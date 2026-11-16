@@ -226,23 +226,28 @@ export function calculateRecipe(ingredients, finalWeight, process) {
         "measured",
         "published_yield",
         "cold_mix_mass_balance",
+        "prepared_mix_mass_balance",
         "household_serving_assumption",
         "household_recipe_assumption",
       ].includes(finalWeight.method),
       "成品重量不能直接用热加工原料重量之和",
     );
-    if (finalWeight.method === "cold_mix_mass_balance") {
+    if (
+      ["cold_mix_mass_balance", "prepared_mix_mass_balance"].includes(
+        finalWeight.method,
+      )
+    ) {
       ensure(
         process?.no_heating_after_weighing === true &&
           process.all_edible_material_retained === true,
-        "冷拌质量守恒条件不满足",
+        "配料混合的质量守恒条件不满足",
       );
       ensure(
         Math.abs(
           resolved.reduce((sum, item) => sum + item.edible_g, 0) -
             finalWeight.grams,
         ) < 1e-6,
-        "冷拌成品重量与可食食材总量不一致",
+        "混合成品重量与可食食材总量不一致",
       );
     } else if (
       ["household_serving_assumption", "household_recipe_assumption"].includes(

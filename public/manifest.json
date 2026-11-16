@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "fc23c5ad66fcf63f",
+  "version": "aa8e80f24e9b8b4a",
   "source": {
     "name": "Anduin2017/HowToCook",
     "commit": "0e106eea348c734fe1586f781202994439cf98a5",
@@ -18,11 +18,11 @@
   "nutrition_catalog": {
     "schema_version": 1,
     "path": "nutrition/index.json",
-    "version": "a81c8d237b1310cb",
+    "version": "a46543436e8d7f2a",
     "coverage": {
-      "total": 506,
-      "direct_reference": 47,
-      "recipe_estimate": 448,
+      "total": 527,
+      "direct_reference": 52,
+      "recipe_estimate": 464,
       "candidate_pending": 0,
       "missing_evidence": 11,
       "no_match": 0,
@@ -31,8 +31,8 @@
     },
     "lite": {
       "path": "nutrition/index-lite.json",
-      "bytes": 1271535,
-      "sha256": "1a39d613675bde870c6a087dbb9034219535911e096b4756a44d64cc813151a7"
+      "bytes": 1319391,
+      "sha256": "3ffefa97c8404652b31e0a7a364302cae29e9eeb747b8f68d187615da623d079"
     }
   },
   "reuse": {
@@ -52,8 +52,8 @@
     "third_party_notices_path": "THIRD_PARTY_NOTICES.md"
   },
   "coverage": {
-    "artworks": 505,
-    "recipes": 506,
+    "artworks": 526,
+    "recipes": 527,
     "pending": 0,
     "excluded_templates": 1
   },
@@ -107984,6 +107984,4234 @@
           "sha256": "89690fbd2fe77ffe394d3bfc532a198d06a7579c6683917d367529b35e965970"
         }
       }
+    },
+    {
+      "key": "wenzhou-pork-offal-rice-noodles",
+      "name": "温州猪脏粉",
+      "aliases": [
+        "猪脏粉",
+        "温州大肠粉"
+      ],
+      "category": "staple",
+      "recipe_ids": [
+        "catalog-wenzhou-pork-offal-rice-noodles"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-wenzhou-pork-offal-rice-noodles",
+          "name": "温州猪脏粉",
+          "category": "staple",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/wenzhou-pork-offal-rice-noodles.md",
+          "blob_sha": "1b80b22b1e3479b2ea82537304f1c1d2ffee07f0",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "项目整理的家庭做法。汤里放细米粉、熟猪大肠和猪血块，最后撒葱花。这份配方用清汤做底。",
+            "difficulty": "★★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 煮熟并沥水的细米粉 360 克\n- 清水煮熟的猪大肠 150 克\n- 猪血块 100 克\n- 饮用水 480 克\n- 生抽 12 克\n- 葱花 10 克\n- 食盐 2 克\n\n工具：汤锅、沥水篮、厨房秤。"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 细米粉煮透，沥水后称出所需重量。熟猪大肠切小段。选购正规渠道已经凝固、熟制的原味猪血块，切块。\n2. 水加入生抽和盐，放入熟大肠和猪血块，加热至食材中心热透，再把米粉分到碗里，盛入带料热汤、撒葱花。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "整批约 1090 克，分两份时每份约 545 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。480 克饮用水是入锅的汤水，轻煮后按汤与固形物一起盛出。白胡椒可另加，本方案省略。猪血块暂以 KRDA 鲜牛血同类代理，物种和熟制含水量都有差异；清水调味汤不适用于加猪骨高汤、辣油、鸭血或额外内脏的版本。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [煮熟并沥水的细米粉 · 168914 · Rice noodles, cooked](https://fdc.nal.usda.gov/food-details/168914/nutrients)\n- [清水煮熟的猪大肠 · 11170 · ＜畜肉類＞　ぶた　［副生物］　大腸　ゆで](https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=11_11170_7)\n- [猪血块 · I028000D440a · 소 부산물, 선지(피), 생것](https://www.nics.go.kr/food/kfi/fct/fctIntro/list)\n- [饮用水 · 173647 · Beverages, water, tap, drinking](https://fdc.nal.usda.gov/food-details/173647/nutrients)\n- [生抽 · 174277 · Soy sauce made from soy and wheat (shoyu)](https://fdc.nal.usda.gov/food-details/174277/nutrients)\n- [葱花 · 170005 · Onions, spring or scallions (includes tops and bulb), raw](https://fdc.nal.usda.gov/food-details/170005/nutrients)\n- [食盐 · 173468 · Salt, table](https://fdc.nal.usda.gov/food-details/173468/nutrients)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "serving_g": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null
+      },
+      "nutrition_profiles": [
+        {
+          "id": "wenzhou-pork-offal-rice-noodles-v1",
+          "recipe_id": "catalog-wenzhou-pork-offal-rice-noodles",
+          "recipe_blob_sha": "1b80b22b1e3479b2ea82537304f1c1d2ffee07f0",
+          "version": "1",
+          "serving_g": 545,
+          "data_version": "b54db1cd6293621d",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "recipe_estimate",
+          "estimation_level": "food_group_proxy",
+          "recipe_basis": "standardized_assumptions",
+          "estimate_confidence": "low",
+          "final_weight": {
+            "grams": 1090,
+            "method": "household_recipe_assumption",
+            "basis": "standard_recipe_assumption",
+            "is_measured": false,
+            "servings": {
+              "min": 2,
+              "max": 3
+            },
+            "evidence": "整批约 1090 克，分两份时每份约 545 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。"
+          },
+          "retention_correction": "not_applied",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "仅适用于本项目家庭版温州猪脏粉，以成品可食部分为准。整批约 1090 克，分两份时每份约 545 克。480 克饮用水是入锅的汤水，轻煮后按汤与固形物一起盛出。白胡椒可另加，本方案省略。猪血块暂以 KRDA 鲜牛血同类代理，物种和熟制含水量都有差异；清水调味汤不适用于加猪骨高汤、辣油、鸭血或额外内脏的版本。",
+          "match": {
+            "food_identity": "家庭版温州猪脏粉",
+            "state": "cooked",
+            "cooking_method": "simmer",
+            "edible_part": "细米粉、熟大肠、猪血块及喝下的汤",
+            "oil_added": false,
+            "sugar_added": false,
+            "sauce_added": true,
+            "brand": null,
+            "excludes": [
+              "不同门店、不同汤或油酱配方",
+              "未吃的汤汁和不可食部分",
+              "不同物种血制品及不同含水量和规格的猪血块不能套用本估算"
+            ],
+            "identity_precision": "food_group_proxy",
+            "food_proxies": [
+              {
+                "target": "熟制原味猪血块",
+                "reference_name": "鲜牛血（KRDA 生鲜动物血）",
+                "reason": "缓存中没有同物种、熟制及含水量均可核验的猪血块；暂以相同净重量的鲜牛血作同类估算，原料差异和血块含水量会影响结果。",
+                "food": {
+                  "provider": "krda",
+                  "food_id": "I028000D440a",
+                  "description": "소 부산물, 선지(피), 생것",
+                  "data_type": "KRDA Standard Food Composition DB",
+                  "snapshot_sha256": "68251d02a0e59db6496cc9183f892f5c5ddd25cc0bdfce6fb2f610fa9454e154"
+                }
+              }
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 64.069725,
+            "protein_g": 3.234294,
+            "carbohydrate_g": 8.250055,
+            "fat_g": 1.973156
+          },
+          "source": {
+            "name": "USDA FoodData Central + MEXT 日本食品標準成分表 + 韩国 RDA 国家标准食物成分 DB",
+            "url": "https://fdc.nal.usda.gov/food-details/168914/nutrients",
+            "version": "b54db1cd6293621d",
+            "fdc_ids": [
+              168914,
+              173647,
+              174277,
+              170005,
+              173468
+            ],
+            "providers": [
+              "usda",
+              "mext",
+              "krda"
+            ],
+            "food_ids": [
+              {
+                "provider": "mext",
+                "id": "11170"
+              },
+              {
+                "provider": "krda",
+                "id": "I028000D440a"
+              }
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": true,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/wenzhou-pork-offal-rice-noodles-v1.a51155615c822287.json",
+            "bytes": 31579,
+            "sha256": "a51155615c822287c474d46ee22d6510f421a07c148a61e5430c6d92bf450e94"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style food illustration, crisp dark navy outlines, white ceramic vessel with a pale blue rim, soft warm painted highlights. Entire bowl or plate centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin all sides, genuinely transparent RGBA. No text, people, utensils, floor, separate props or exterior shadow. Draw only a bowl of Wenzhou pork offal rice noodle soup: translucent thin white rice vermicelli in warm light broth, curled rings of fully cooked pale braised pork intestine, rectangular dark burgundy cooked pork blood curd cubes and chopped scallion. No eggs, meatballs or sprouts.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_REGIONAL_STREET_FOOD_20261116.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/wenzhou-pork-offal-rice-noodles.e2d2b50d3ad82c9d.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 19552,
+          "sha256": "e2d2b50d3ad82c9d51ba35db8c8f76ee0319f646b2c1f36d83eb2864fac1d342"
+        },
+        "512": {
+          "path": "assets/food-artwork/wenzhou-pork-offal-rice-noodles.65dbd3cef286890a.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 54642,
+          "sha256": "65dbd3cef286890af044498bd101cb17f9871f1324a1af36ac4cc27a99a18ba2"
+        }
+      }
+    },
+    {
+      "key": "lanzhou-beef-lamian",
+      "name": "兰州牛肉拉面",
+      "aliases": [
+        "兰州拉面",
+        "兰州牛肉面"
+      ],
+      "category": "staple",
+      "recipe_ids": [
+        "catalog-lanzhou-beef-lamian"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-lanzhou-beef-lamian",
+          "name": "兰州牛肉拉面",
+          "category": "staple",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/lanzhou-beef-lamian.md",
+          "blob_sha": "9dfed7a80ccea6b3bccfa5ac26ff475c71215488",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "项目整理的家庭做法。牛肉片、白萝卜、香菜与红辣油配清汤手拉面。这份家庭做法使用低脂清牛汤。",
+            "difficulty": "★★★★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 中筋小麦面粉 220 克\n- 和面用水 115 克\n- 食盐 2 克\n- 熟牛腱瘦肉片 160 克\n- 去皮白萝卜（切片前净重） 130 克\n- 原味清牛汤 510 克\n- 大豆食用油 10 克\n- 干辣椒粉 3 克\n- 香菜 8 克\n- 葱花 8 克\n\n工具：汤锅、煮面锅、案板、厨房秤。"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 面粉、水和盐揉匀，盖住醒面，分条后轻抻至适口粗细。另起清水煮熟，捞出沥水。\n2. 清牛汤煮透萝卜薄片，放入熟牛腱热透。用食用油拌辣椒粉做成辣油，随面条、萝卜、牛肉和汤一起分碗，撒香菜和葱花。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "整批约 1190 克，分两份时每份约 595 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。面条按整份面粉的营养计算，煮面弃水未计入，成品重量已考虑面条吸水与汤的蒸发。10 克油全计入。清牛汤取 KRDA 的牛胸肉清汤，适用于本低脂汤底，不适用于加牛油、浓骨汤、加肉或无辣油版本。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [中筋小麦面粉 · 169761 · Wheat flour, white, all-purpose, unenriched](https://fdc.nal.usda.gov/food-details/169761/nutrients)\n- [和面用水 · 173647 · Beverages, water, tap, drinking](https://fdc.nal.usda.gov/food-details/173647/nutrients)\n- [食盐 · 173468 · Salt, table](https://fdc.nal.usda.gov/food-details/173468/nutrients)\n- [熟牛腱瘦肉片 · 169442 · Beef, shank crosscuts, separable lean only, trimmed to 1/4\" fat, choice, cooked, simmered](https://fdc.nal.usda.gov/food-details/169442/nutrients)\n- [去皮白萝卜（切片前净重） · 168451 · Radishes, oriental, raw](https://fdc.nal.usda.gov/food-details/168451/nutrients)\n- [原味清牛汤 · I0300000009a · 양지국물](https://www.nics.go.kr/food/kfi/fct/fctIntro/list)\n- [大豆食用油 · 171411 · Oil, soybean, salad or cooking](https://fdc.nal.usda.gov/food-details/171411/nutrients)\n- [干辣椒粉 · 170932 · Spices, pepper, red or cayenne](https://fdc.nal.usda.gov/food-details/170932/nutrients)\n- [香菜 · 169997 · Coriander (cilantro) leaves, raw](https://fdc.nal.usda.gov/food-details/169997/nutrients)\n- [葱花 · 170005 · Onions, spring or scallions (includes tops and bulb), raw](https://fdc.nal.usda.gov/food-details/170005/nutrients)\n- [甘肃省文旅厅非遗资料，用于核对牛肉面常见配料。](https://wlt.gansu.gov.cn/wlt/c118256/202308/169916340/files/984e9e5f38394c51803e753ad6fa617a.pdf)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": 595,
+        "scope": "仅适用于本项目家庭版兰州牛肉拉面，以成品可食部分为准。整批约 1190 克，分两份时每份约 595 克。面条按整份面粉的营养计算，煮面弃水未计入，成品重量已考虑面条吸水与汤的蒸发。10 克油全计入。清牛汤取 KRDA 的牛胸肉清汤，适用于本低脂汤底，不适用于加牛油、浓骨汤、加肉或无辣油版本。",
+        "per_100g": {
+          "energy_kcal": 106.6,
+          "protein_g": 6.986286,
+          "carbohydrate_g": 14.770487,
+          "fat_g": 1.93595
+        },
+        "source": {
+          "name": "USDA FoodData Central + 韩国 RDA 国家标准食物成分 DB",
+          "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+          "version": "8c8ff6e6f5b77ed8",
+          "fdc_ids": [
+            169761,
+            173647,
+            173468,
+            169442,
+            168451,
+            171411,
+            170932,
+            169997,
+            170005
+          ],
+          "providers": [
+            "usda",
+            "krda"
+          ],
+          "food_ids": [
+            {
+              "provider": "krda",
+              "id": "I0300000009a"
+            }
+          ]
+        },
+        "profile_id": "lanzhou-beef-lamian-v1",
+        "recipe_id": "catalog-lanzhou-beef-lamian",
+        "review_status": "approved",
+        "method": "recipe_estimate",
+        "recipe_basis": "standardized_assumptions",
+        "is_estimate": true,
+        "match": {
+          "food_identity": "家庭版兰州牛肉拉面",
+          "state": "cooked",
+          "cooking_method": "simmer",
+          "edible_part": "面条、牛腱瘦肉、白萝卜、辣油及喝下的汤",
+          "oil_added": true,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "不同门店、不同汤或油酱配方",
+            "未吃的汤汁和不可食部分"
+          ]
+        },
+        "data_version": "8c8ff6e6f5b77ed8",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/lanzhou-beef-lamian-v1.b5ff88fc655eca69.json",
+          "bytes": 36251,
+          "sha256": "b5ff88fc655eca695036c480844e5990abcbd8ae7b1936cf18255bf573572a19"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "lanzhou-beef-lamian-v1",
+          "recipe_id": "catalog-lanzhou-beef-lamian",
+          "recipe_blob_sha": "9dfed7a80ccea6b3bccfa5ac26ff475c71215488",
+          "version": "1",
+          "serving_g": 595,
+          "data_version": "8c8ff6e6f5b77ed8",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "recipe_estimate",
+          "recipe_basis": "standardized_assumptions",
+          "estimate_confidence": "low",
+          "final_weight": {
+            "grams": 1190,
+            "method": "household_recipe_assumption",
+            "basis": "standard_recipe_assumption",
+            "is_measured": false,
+            "servings": {
+              "min": 2,
+              "max": 3
+            },
+            "evidence": "整批约 1190 克，分两份时每份约 595 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。"
+          },
+          "retention_correction": "not_applied",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "仅适用于本项目家庭版兰州牛肉拉面，以成品可食部分为准。整批约 1190 克，分两份时每份约 595 克。面条按整份面粉的营养计算，煮面弃水未计入，成品重量已考虑面条吸水与汤的蒸发。10 克油全计入。清牛汤取 KRDA 的牛胸肉清汤，适用于本低脂汤底，不适用于加牛油、浓骨汤、加肉或无辣油版本。",
+          "match": {
+            "food_identity": "家庭版兰州牛肉拉面",
+            "state": "cooked",
+            "cooking_method": "simmer",
+            "edible_part": "面条、牛腱瘦肉、白萝卜、辣油及喝下的汤",
+            "oil_added": true,
+            "sugar_added": false,
+            "sauce_added": false,
+            "brand": null,
+            "excludes": [
+              "不同门店、不同汤或油酱配方",
+              "未吃的汤汁和不可食部分"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 106.6,
+            "protein_g": 6.986286,
+            "carbohydrate_g": 14.770487,
+            "fat_g": 1.93595
+          },
+          "source": {
+            "name": "USDA FoodData Central + 韩国 RDA 国家标准食物成分 DB",
+            "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+            "version": "8c8ff6e6f5b77ed8",
+            "fdc_ids": [
+              169761,
+              173647,
+              173468,
+              169442,
+              168451,
+              171411,
+              170932,
+              169997,
+              170005
+            ],
+            "providers": [
+              "usda",
+              "krda"
+            ],
+            "food_ids": [
+              {
+                "provider": "krda",
+                "id": "I0300000009a"
+              }
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": true,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/lanzhou-beef-lamian-v1.b5ff88fc655eca69.json",
+            "bytes": 36251,
+            "sha256": "b5ff88fc655eca695036c480844e5990abcbd8ae7b1936cf18255bf573572a19"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style food illustration, crisp dark navy outlines, white ceramic vessel with a pale blue rim, soft warm painted highlights. Entire bowl or plate centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin all sides, genuinely transparent RGBA. No text, people, utensils, floor, separate props or exterior shadow. Draw only Lanzhou beef hand pulled noodles in clear golden broth with yellow wheat noodle strands, thin sliced lean beef shank, white daikon slices, bright red chili oil patches and fresh cilantro and scallion. No egg.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_REGIONAL_STREET_FOOD_20261116.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/lanzhou-beef-lamian.7b8e02a7b73986b6.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 22988,
+          "sha256": "7b8e02a7b73986b618b9cb0c75dad52580e80f170bc1bd85e880789ab0f162ec"
+        },
+        "512": {
+          "path": "assets/food-artwork/lanzhou-beef-lamian.4c604f901d181307.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 59424,
+          "sha256": "4c604f901d181307b45f220aeab0aa1cecdbe07d53c3e18c87c80db524f46af8"
+        }
+      }
+    },
+    {
+      "key": "shaxian-peanut-noodles",
+      "name": "沙县花生酱拌面",
+      "aliases": [
+        "沙县拌面",
+        "沙县花生拌面"
+      ],
+      "category": "staple",
+      "recipe_ids": [
+        "catalog-shaxian-peanut-noodles"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-shaxian-peanut-noodles",
+          "name": "沙县花生酱拌面",
+          "category": "staple",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shaxian-peanut-noodles.md",
+          "blob_sha": "2c4fb5b44ac2bf71ff07f964c8fee0fa4c55aa44",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "项目整理的家庭做法。小麦面条趁温热拌上花生酱、生抽与一点芝麻油，最后撒葱花。",
+            "difficulty": "★★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 煮熟沥水的小麦面条 430 克\n- 花生酱 32 克\n- 调酱用温水 24 克\n- 生抽 12 克\n- 芝麻油 6 克\n- 葱花 6 克\n\n工具：煮面锅、沥水篮、拌面碗、厨房秤。"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 小麦面条煮熟，沥去煮面水再称重。\n2. 用温水把花生酱化开，加入生抽、芝麻油拌匀，与面条拌透后撒葱花。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "整批约 510 克，分两份时每份约 255 克。按面条沥水后与各项油酱和葱花的可食重量合计，混合后全部食用。510 克为熟面沥水后与酱料拌匀的总重，酱料全部食用。花生酱使用日本食品标准成分表的通用条目；加糖、加猪油、换芝麻酱或酱另放时，按实际配料另算。含花生、小麦、大豆和芝麻。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [煮熟沥水的小麦面条 · 01048 · こむぎ　［中華めん類］　中華めん　ゆで](https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01048_7)\n- [花生酱 · 05037 · らっかせい　ピーナッツバター](https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=5_05037_7)\n- [调酱用温水 · 173647 · Beverages, water, tap, drinking](https://fdc.nal.usda.gov/food-details/173647/nutrients)\n- [生抽 · 174277 · Soy sauce made from soy and wheat (shoyu)](https://fdc.nal.usda.gov/food-details/174277/nutrients)\n- [芝麻油 · 171016 · Oil, sesame, salad or cooking](https://fdc.nal.usda.gov/food-details/171016/nutrients)\n- [葱花 · 170005 · Onions, spring or scallions (includes tops and bulb), raw](https://fdc.nal.usda.gov/food-details/170005/nutrients)\n- [福建省商务厅的沙县小吃四大风味介绍，用于核对菜品类别。](https://swt.fujian.gov.cn/xxgk/jgzn/jgcs/fwyfzc/dtzx_460/202103/t20210331_5560493.htm)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": 255,
+        "scope": "仅适用于本项目家庭版沙县花生酱拌面，以成品可食部分为准。整批约 510 克，分两份时每份约 255 克。510 克为熟面沥水后与酱料拌匀的总重，酱料全部食用。花生酱使用日本食品标准成分表的通用条目；加糖、加猪油、换芝麻酱或酱另放时，按实际配料另算。含花生、小麦、大豆和芝麻。",
+        "per_100g": {
+          "energy_kcal": 161.745098,
+          "protein_g": 5.63698,
+          "carbohydrate_g": 26.384314,
+          "fat_g": 4.860353
+        },
+        "source": {
+          "name": "MEXT 日本食品標準成分表 + USDA FoodData Central",
+          "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01048_7",
+          "version": "c253d482b8ed1e2d",
+          "fdc_ids": [
+            173647,
+            174277,
+            171016,
+            170005
+          ],
+          "providers": [
+            "mext",
+            "usda"
+          ],
+          "food_ids": [
+            {
+              "provider": "mext",
+              "id": "01048"
+            },
+            {
+              "provider": "mext",
+              "id": "05037"
+            }
+          ]
+        },
+        "profile_id": "shaxian-peanut-noodles-v1",
+        "recipe_id": "catalog-shaxian-peanut-noodles",
+        "review_status": "approved",
+        "method": "recipe_estimate",
+        "recipe_basis": "source_recipe",
+        "is_estimate": true,
+        "match": {
+          "food_identity": "家庭版沙县花生酱拌面",
+          "state": "cooked",
+          "cooking_method": "cold_mix",
+          "edible_part": "沥水后的熟面条与全部拌酱及葱花",
+          "oil_added": true,
+          "sugar_added": false,
+          "sauce_added": true,
+          "brand": null,
+          "excludes": [
+            "不同门店、不同汤或油酱配方",
+            "未吃的汤汁和不可食部分"
+          ]
+        },
+        "data_version": "c253d482b8ed1e2d",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/shaxian-peanut-noodles-v1.79c7e8a6e7d64855.json",
+          "bytes": 26070,
+          "sha256": "79c7e8a6e7d648553ab769a8902dadbb24bc087b7faae632653ba59cc4381217"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "shaxian-peanut-noodles-v1",
+          "recipe_id": "catalog-shaxian-peanut-noodles",
+          "recipe_blob_sha": "2c4fb5b44ac2bf71ff07f964c8fee0fa4c55aa44",
+          "version": "1",
+          "serving_g": 255,
+          "data_version": "c253d482b8ed1e2d",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "recipe_estimate",
+          "recipe_basis": "source_recipe",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "仅适用于本项目家庭版沙县花生酱拌面，以成品可食部分为准。整批约 510 克，分两份时每份约 255 克。510 克为熟面沥水后与酱料拌匀的总重，酱料全部食用。花生酱使用日本食品标准成分表的通用条目；加糖、加猪油、换芝麻酱或酱另放时，按实际配料另算。含花生、小麦、大豆和芝麻。",
+          "match": {
+            "food_identity": "家庭版沙县花生酱拌面",
+            "state": "cooked",
+            "cooking_method": "cold_mix",
+            "edible_part": "沥水后的熟面条与全部拌酱及葱花",
+            "oil_added": true,
+            "sugar_added": false,
+            "sauce_added": true,
+            "brand": null,
+            "excludes": [
+              "不同门店、不同汤或油酱配方",
+              "未吃的汤汁和不可食部分"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 161.745098,
+            "protein_g": 5.63698,
+            "carbohydrate_g": 26.384314,
+            "fat_g": 4.860353
+          },
+          "source": {
+            "name": "MEXT 日本食品標準成分表 + USDA FoodData Central",
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01048_7",
+            "version": "c253d482b8ed1e2d",
+            "fdc_ids": [
+              173647,
+              174277,
+              171016,
+              170005
+            ],
+            "providers": [
+              "mext",
+              "usda"
+            ],
+            "food_ids": [
+              {
+                "provider": "mext",
+                "id": "01048"
+              },
+              {
+                "provider": "mext",
+                "id": "05037"
+              }
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": true,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/shaxian-peanut-noodles-v1.79c7e8a6e7d64855.json",
+            "bytes": 26070,
+            "sha256": "79c7e8a6e7d648553ab769a8902dadbb24bc087b7faae632653ba59cc4381217"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style food illustration, crisp dark navy outlines, white ceramic vessel with a pale blue rim, soft warm painted highlights. Entire bowl or plate centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin all sides, genuinely transparent RGBA. No text, people, utensils, floor, separate props or exterior shadow. Draw only Shaxian thin wheat noodles coated in creamy tan peanut sauce, in a shallow bowl, green scallion garnish, no soup, no meat and no whole peanuts.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_REGIONAL_STREET_FOOD_20261116.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/shaxian-peanut-noodles.f8070b0eb0b2465a.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 18342,
+          "sha256": "f8070b0eb0b2465aa2abfc827619d584747ec81946ed138f5dede24ec575938c"
+        },
+        "512": {
+          "path": "assets/food-artwork/shaxian-peanut-noodles.03720262bcb3c42e.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 48622,
+          "sha256": "03720262bcb3c42eee8acf07fdcc2086d88650f47538977a82bc0df91797fb0a"
+        }
+      }
+    },
+    {
+      "key": "shaxian-pork-bianrou",
+      "name": "沙县扁肉",
+      "aliases": [
+        "沙县扁食",
+        "沙县馄饨"
+      ],
+      "category": "staple",
+      "recipe_ids": [
+        "catalog-shaxian-pork-bianrou"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-shaxian-pork-bianrou",
+          "name": "沙县扁肉",
+          "category": "staple",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shaxian-pork-bianrou.md",
+          "blob_sha": "3bb2a9d4d835c2363283bd57d6499d85d0bf353e",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "项目整理的家庭做法。薄小麦皮包嫩猪肉馅，在清汤里煮熟，随汤和葱花一起上桌。",
+            "difficulty": "★★★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 中筋小麦面粉 95 克\n- 和面用水 44 克\n- 生猪肉馅 210 克\n- 调肉馅用水 28 克\n- 汤底用水 640 克\n- 生抽 10 克\n- 芝麻油 5 克\n- 葱花 8 克\n- 食盐 2 克\n\n工具：擀面杖、汤锅、肉类温度计、厨房秤。"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 面粉和水揉成面团，醒后擀薄切片。猪肉馅分次拌入调馅水，加入少许盐，包成一口大小的扁肉。\n2. 水加剩余的盐和生抽后下扁肉，煮到肉馅中心至少 71°C。连汤盛出，加入葱花与芝麻油。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "整批约 1000 克，分两份时每份约 500 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。汤底是带生抽和葱的清水，包好的扁肉直接在汤内煮，煮出的汁一并纳入计算。未加高汤、鸡精、另配蘸汁或猪油。含小麦、大豆和芝麻。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [中筋小麦面粉 · 169761 · Wheat flour, white, all-purpose, unenriched](https://fdc.nal.usda.gov/food-details/169761/nutrients)\n- [和面用水 · 173647 · Beverages, water, tap, drinking](https://fdc.nal.usda.gov/food-details/173647/nutrients)\n- [生猪肉馅 · 11163 · ＜畜肉類＞　ぶた　［ひき肉］　生](https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=11_11163_7)\n- [调肉馅用水 · 173647 · Beverages, water, tap, drinking](https://fdc.nal.usda.gov/food-details/173647/nutrients)\n- [汤底用水 · 173647 · Beverages, water, tap, drinking](https://fdc.nal.usda.gov/food-details/173647/nutrients)\n- [生抽 · 174277 · Soy sauce made from soy and wheat (shoyu)](https://fdc.nal.usda.gov/food-details/174277/nutrients)\n- [芝麻油 · 171016 · Oil, sesame, salad or cooking](https://fdc.nal.usda.gov/food-details/171016/nutrients)\n- [葱花 · 170005 · Onions, spring or scallions (includes tops and bulb), raw](https://fdc.nal.usda.gov/food-details/170005/nutrients)\n- [食盐 · 173468 · Salt, table](https://fdc.nal.usda.gov/food-details/173468/nutrients)\n- [福建省商务厅的沙县小吃四大风味介绍，用于核对菜品类别。](https://swt.fujian.gov.cn/xxgk/jgzn/jgcs/fwyfzc/dtzx_460/202103/t20210331_5560493.htm)\n- [FoodSafety.gov 对猪肉馅的最低安全中心温度参考。](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": 500,
+        "scope": "仅适用于本项目家庭版沙县扁肉，以成品可食部分为准。整批约 1000 克，分两份时每份约 500 克。汤底是带生抽和葱的清水，包好的扁肉直接在汤内煮，煮出的汁一并纳入计算。未加高汤、鸡精、另配蘸汁或猪油。含小麦、大豆和芝麻。",
+        "per_100g": {
+          "energy_kcal": 83.676,
+          "protein_g": 4.79154,
+          "carbohydrate_g": 7.37752,
+          "fat_g": 4.21232
+        },
+        "source": {
+          "name": "USDA FoodData Central + MEXT 日本食品標準成分表",
+          "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+          "version": "c3db58145d249c25",
+          "fdc_ids": [
+            169761,
+            173647,
+            173647,
+            173647,
+            174277,
+            171016,
+            170005,
+            173468
+          ],
+          "providers": [
+            "usda",
+            "mext"
+          ],
+          "food_ids": [
+            {
+              "provider": "mext",
+              "id": "11163"
+            }
+          ]
+        },
+        "profile_id": "shaxian-pork-bianrou-v1",
+        "recipe_id": "catalog-shaxian-pork-bianrou",
+        "review_status": "approved",
+        "method": "recipe_estimate",
+        "recipe_basis": "standardized_assumptions",
+        "is_estimate": true,
+        "match": {
+          "food_identity": "家庭版沙县扁肉",
+          "state": "cooked",
+          "cooking_method": "simmer",
+          "edible_part": "小麦薄皮、猪肉馅、调味及喝下的汤",
+          "oil_added": true,
+          "sugar_added": false,
+          "sauce_added": true,
+          "brand": null,
+          "excludes": [
+            "不同门店、不同汤或油酱配方",
+            "未吃的汤汁和不可食部分"
+          ]
+        },
+        "data_version": "c3db58145d249c25",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/shaxian-pork-bianrou-v1.fc1afa7b02fbf834.json",
+          "bytes": 33145,
+          "sha256": "fc1afa7b02fbf834468d624d6330fa87ed507e7a99b5b730aef97a90ad2996b0"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "shaxian-pork-bianrou-v1",
+          "recipe_id": "catalog-shaxian-pork-bianrou",
+          "recipe_blob_sha": "3bb2a9d4d835c2363283bd57d6499d85d0bf353e",
+          "version": "1",
+          "serving_g": 500,
+          "data_version": "c3db58145d249c25",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "recipe_estimate",
+          "recipe_basis": "standardized_assumptions",
+          "estimate_confidence": "low",
+          "final_weight": {
+            "grams": 1000,
+            "method": "household_recipe_assumption",
+            "basis": "standard_recipe_assumption",
+            "is_measured": false,
+            "servings": {
+              "min": 2,
+              "max": 3
+            },
+            "evidence": "整批约 1000 克，分两份时每份约 500 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。"
+          },
+          "retention_correction": "not_applied",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "仅适用于本项目家庭版沙县扁肉，以成品可食部分为准。整批约 1000 克，分两份时每份约 500 克。汤底是带生抽和葱的清水，包好的扁肉直接在汤内煮，煮出的汁一并纳入计算。未加高汤、鸡精、另配蘸汁或猪油。含小麦、大豆和芝麻。",
+          "match": {
+            "food_identity": "家庭版沙县扁肉",
+            "state": "cooked",
+            "cooking_method": "simmer",
+            "edible_part": "小麦薄皮、猪肉馅、调味及喝下的汤",
+            "oil_added": true,
+            "sugar_added": false,
+            "sauce_added": true,
+            "brand": null,
+            "excludes": [
+              "不同门店、不同汤或油酱配方",
+              "未吃的汤汁和不可食部分"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 83.676,
+            "protein_g": 4.79154,
+            "carbohydrate_g": 7.37752,
+            "fat_g": 4.21232
+          },
+          "source": {
+            "name": "USDA FoodData Central + MEXT 日本食品標準成分表",
+            "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+            "version": "c3db58145d249c25",
+            "fdc_ids": [
+              169761,
+              173647,
+              173647,
+              173647,
+              174277,
+              171016,
+              170005,
+              173468
+            ],
+            "providers": [
+              "usda",
+              "mext"
+            ],
+            "food_ids": [
+              {
+                "provider": "mext",
+                "id": "11163"
+              }
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": true,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/shaxian-pork-bianrou-v1.fc1afa7b02fbf834.json",
+            "bytes": 33145,
+            "sha256": "fc1afa7b02fbf834468d624d6330fa87ed507e7a99b5b730aef97a90ad2996b0"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style food illustration, crisp dark navy outlines, white ceramic vessel with a pale blue rim, soft warm painted highlights. Entire bowl or plate centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin all sides, genuinely transparent RGBA. No text, people, utensils, floor, separate props or exterior shadow. Draw only Shaxian bianrou: small thin translucent ragged-edge pork wontons in a bowl of clear soup, tiny blush pork filling visible through delicate pale wrinkled wrappers, chopped scallions. No noodles or large dumplings.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_REGIONAL_STREET_FOOD_20261116.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/shaxian-pork-bianrou.f3e02ba137ab8020.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17198,
+          "sha256": "f3e02ba137ab80207014e65de8d8d7644e44c2b11420a38944daf11a90a66124"
+        },
+        "512": {
+          "path": "assets/food-artwork/shaxian-pork-bianrou.dbd5f9ac6691259c.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 44690,
+          "sha256": "dbd5f9ac6691259c336cc9c668214882bdc37f2521c5593639649b13c1d77d5f"
+        }
+      }
+    },
+    {
+      "key": "shaxian-steamed-dumplings",
+      "name": "沙县蒸饺",
+      "aliases": [
+        "沙县柳叶蒸饺"
+      ],
+      "category": "staple",
+      "recipe_ids": [
+        "catalog-shaxian-steamed-dumplings"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-shaxian-steamed-dumplings",
+          "name": "沙县蒸饺",
+          "category": "staple",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shaxian-steamed-dumplings.md",
+          "blob_sha": "b391b28ca56d327d30a6102f0152bcea339e82f2",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "项目整理的家庭做法。这份沙县风味柳叶蒸饺用小麦皮包猪肉白菜馅，捏成长叶形后蒸熟。",
+            "difficulty": "★★★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 中筋小麦面粉 150 克\n- 和面用水 74 克\n- 生猪肉馅 180 克\n- 大白菜切碎前可食净重 100 克\n- 葱花 10 克\n- 生抽 10 克\n- 芝麻油 5 克\n- 食盐 2 克\n\n工具：擀面杖、蒸锅、肉类温度计、厨房秤。"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 面粉与水揉成面团，醒后分剂擀成薄皮。白菜切碎，与猪肉馅、葱、生抽、芝麻油及盐拌匀，不另挤去菜汁。\n2. 包成长叶形，水开后上锅蒸至肉馅中心至少 71°C，出锅稍晾再分盘。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "整批约 495 克，分两份时每份约 247.5 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。成品重量考虑蒸制失水，馅内调入的油酱全部计入。按猪肉白菜馅估算，无外加蘸碟、辣油或另加淀粉。含小麦、大豆和芝麻。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [中筋小麦面粉 · 169761 · Wheat flour, white, all-purpose, unenriched](https://fdc.nal.usda.gov/food-details/169761/nutrients)\n- [和面用水 · 173647 · Beverages, water, tap, drinking](https://fdc.nal.usda.gov/food-details/173647/nutrients)\n- [生猪肉馅 · 11163 · ＜畜肉類＞　ぶた　［ひき肉］　生](https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=11_11163_7)\n- [大白菜切碎前可食净重 · 169979 · Cabbage, chinese (pe-tsai), raw](https://fdc.nal.usda.gov/food-details/169979/nutrients)\n- [葱花 · 170005 · Onions, spring or scallions (includes tops and bulb), raw](https://fdc.nal.usda.gov/food-details/170005/nutrients)\n- [生抽 · 174277 · Soy sauce made from soy and wheat (shoyu)](https://fdc.nal.usda.gov/food-details/174277/nutrients)\n- [芝麻油 · 171016 · Oil, sesame, salad or cooking](https://fdc.nal.usda.gov/food-details/171016/nutrients)\n- [食盐 · 173468 · Salt, table](https://fdc.nal.usda.gov/food-details/173468/nutrients)\n- [福建省商务厅的沙县小吃四大风味介绍，用于核对菜品类别。](https://swt.fujian.gov.cn/xxgk/jgzn/jgcs/fwyfzc/dtzx_460/202103/t20210331_5560493.htm)\n- [FoodSafety.gov 对猪肉馅的最低安全中心温度参考。](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": 247.5,
+        "scope": "仅适用于本项目家庭版沙县蒸饺，以成品可食部分为准。整批约 495 克，分两份时每份约 247.5 克。成品重量考虑蒸制失水，馅内调入的油酱全部计入。按猪肉白菜馅估算，无外加蘸碟、辣油或另加淀粉。含小麦、大豆和芝麻。",
+        "per_100g": {
+          "energy_kcal": 200.181818,
+          "protein_g": 10.001414,
+          "carbohydrate_g": 24.05798,
+          "fat_g": 7.617374
+        },
+        "source": {
+          "name": "USDA FoodData Central + MEXT 日本食品標準成分表",
+          "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+          "version": "15e7cb664fedbfb6",
+          "fdc_ids": [
+            169761,
+            173647,
+            169979,
+            170005,
+            174277,
+            171016,
+            173468
+          ],
+          "providers": [
+            "usda",
+            "mext"
+          ],
+          "food_ids": [
+            {
+              "provider": "mext",
+              "id": "11163"
+            }
+          ]
+        },
+        "profile_id": "shaxian-steamed-dumplings-v1",
+        "recipe_id": "catalog-shaxian-steamed-dumplings",
+        "review_status": "approved",
+        "method": "recipe_estimate",
+        "recipe_basis": "standardized_assumptions",
+        "is_estimate": true,
+        "match": {
+          "food_identity": "家庭版沙县蒸饺",
+          "state": "cooked",
+          "cooking_method": "covered_steaming",
+          "edible_part": "蒸熟的小麦皮与猪肉白菜馅",
+          "oil_added": true,
+          "sugar_added": false,
+          "sauce_added": true,
+          "brand": null,
+          "excludes": [
+            "不同门店、不同汤或油酱配方",
+            "未吃的汤汁和不可食部分"
+          ]
+        },
+        "data_version": "15e7cb664fedbfb6",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/shaxian-steamed-dumplings-v1.391d886bd255dc26.json",
+          "bytes": 30436,
+          "sha256": "391d886bd255dc26169a17a0d5d363a8a3c8dab6efe3e8e44c749cfeaf8885ea"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "shaxian-steamed-dumplings-v1",
+          "recipe_id": "catalog-shaxian-steamed-dumplings",
+          "recipe_blob_sha": "b391b28ca56d327d30a6102f0152bcea339e82f2",
+          "version": "1",
+          "serving_g": 247.5,
+          "data_version": "15e7cb664fedbfb6",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "recipe_estimate",
+          "recipe_basis": "standardized_assumptions",
+          "estimate_confidence": "low",
+          "final_weight": {
+            "grams": 495,
+            "method": "household_recipe_assumption",
+            "basis": "standard_recipe_assumption",
+            "is_measured": false,
+            "servings": {
+              "min": 2,
+              "max": 3
+            },
+            "evidence": "整批约 495 克，分两份时每份约 247.5 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。"
+          },
+          "retention_correction": "not_applied",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "仅适用于本项目家庭版沙县蒸饺，以成品可食部分为准。整批约 495 克，分两份时每份约 247.5 克。成品重量考虑蒸制失水，馅内调入的油酱全部计入。按猪肉白菜馅估算，无外加蘸碟、辣油或另加淀粉。含小麦、大豆和芝麻。",
+          "match": {
+            "food_identity": "家庭版沙县蒸饺",
+            "state": "cooked",
+            "cooking_method": "covered_steaming",
+            "edible_part": "蒸熟的小麦皮与猪肉白菜馅",
+            "oil_added": true,
+            "sugar_added": false,
+            "sauce_added": true,
+            "brand": null,
+            "excludes": [
+              "不同门店、不同汤或油酱配方",
+              "未吃的汤汁和不可食部分"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 200.181818,
+            "protein_g": 10.001414,
+            "carbohydrate_g": 24.05798,
+            "fat_g": 7.617374
+          },
+          "source": {
+            "name": "USDA FoodData Central + MEXT 日本食品標準成分表",
+            "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+            "version": "15e7cb664fedbfb6",
+            "fdc_ids": [
+              169761,
+              173647,
+              169979,
+              170005,
+              174277,
+              171016,
+              173468
+            ],
+            "providers": [
+              "usda",
+              "mext"
+            ],
+            "food_ids": [
+              {
+                "provider": "mext",
+                "id": "11163"
+              }
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": true,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/shaxian-steamed-dumplings-v1.391d886bd255dc26.json",
+            "bytes": 30436,
+            "sha256": "391d886bd255dc26169a17a0d5d363a8a3c8dab6efe3e8e44c749cfeaf8885ea"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style food illustration, crisp dark navy outlines, white ceramic vessel with a pale blue rim, soft warm painted highlights. Entire bowl or plate centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin all sides, genuinely transparent RGBA. No text, people, utensils, floor, separate props or exterior shadow. Draw only exactly six small Shaxian steamed crescent dumplings with neat folds and thin pale wheat wrappers, one slightly open to reveal pork and chopped napa cabbage filling. No sauce or other dishes.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_REGIONAL_STREET_FOOD_20261116.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/shaxian-steamed-dumplings.f09aa8b1536ef19d.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 16710,
+          "sha256": "f09aa8b1536ef19dbb376f766dcd7dd3773af6362ad549de0ec16214a314ba5b"
+        },
+        "512": {
+          "path": "assets/food-artwork/shaxian-steamed-dumplings.4845b7ba5ee88f02.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 42750,
+          "sha256": "4845b7ba5ee88f029202a0d9bb74f020869ddd99a08496e123af734abef0c180"
+        }
+      }
+    },
+    {
+      "key": "shaxian-pork-rib-stew",
+      "name": "沙县玉米排骨炖罐",
+      "aliases": [
+        "沙县炖罐",
+        "玉米排骨炖罐"
+      ],
+      "category": "soup",
+      "recipe_ids": [
+        "catalog-shaxian-pork-rib-stew"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-shaxian-pork-rib-stew",
+          "name": "沙县玉米排骨炖罐",
+          "category": "soup",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shaxian-pork-rib-stew.md",
+          "blob_sha": "c5b8bce0b81d5229669d1902aff716dddcdaa490",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "项目整理的家庭做法。排骨和甜玉米隔水慢炖，汤清味甜。用小炖盅分装，营养按去骨与去玉米芯后的部分计算。",
+            "difficulty": "★★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 生猪排骨可食肉和脂肪（不含骨） 230 克\n- 煮熟的黄甜玉米粒（不含芯） 160 克\n- 炖盅内饮用水 585 克\n- 食盐 3 克\n\n工具：带盖炖盅、大锅、厨房秤。"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 选带骨排骨，按可食肉、脂约 230 克准备。将排骨和饮用水放入带盖炖盅，不另焯水倒汤；隔水炖至肉熟软。\n2. 补入已煮熟的玉米段，按 160 克熟玉米粒的可食净重准备，回热后加盐。吃时去骨和玉米芯，记录时只称净肉、玉米粒和实际喝下的汤。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "整批约 940 克，分两份时每份约 470 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。整批假设炖后可食 940 克，按普通排骨和甜玉米估算。骨和芯的重量都排除，额外骨溶出成分未单独估算；不另外撇脂，汤中释出的脂肪随汤计入。不同排骨肥瘦、去油和剩汤另算。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [生猪排骨可食肉和脂肪（不含骨） · 167853 · Pork, fresh, spareribs, separable lean and fat, raw](https://fdc.nal.usda.gov/food-details/167853/nutrients)\n- [煮熟的黄甜玉米粒（不含芯） · 169999 · Corn, sweet, yellow, cooked, boiled, drained, without salt](https://fdc.nal.usda.gov/food-details/169999/nutrients)\n- [炖盅内饮用水 · 173647 · Beverages, water, tap, drinking](https://fdc.nal.usda.gov/food-details/173647/nutrients)\n- [食盐 · 173468 · Salt, table](https://fdc.nal.usda.gov/food-details/173468/nutrients)\n- [福建省商务厅的沙县小吃四大风味介绍，用于核对菜品类别。](https://swt.fujian.gov.cn/xxgk/jgzn/jgcs/fwyfzc/dtzx_460/202103/t20210331_5560493.htm)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": 470,
+        "scope": "仅适用于本项目家庭版沙县玉米排骨炖罐，以成品可食部分为准。整批约 940 克，分两份时每份约 470 克。整批假设炖后可食 940 克，按普通排骨和甜玉米估算。骨和芯的重量都排除，额外骨溶出成分未单独估算；不另外撇脂，汤中释出的脂肪随汤计入。不同排骨肥瘦、去油和剩汤另算。",
+        "per_100g": {
+          "energy_kcal": 84.117021,
+          "protein_g": 4.372979,
+          "carbohydrate_g": 3.571064,
+          "fat_g": 5.980851
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/167853/nutrients",
+          "version": "f9a6c7db5b2a97d2",
+          "fdc_ids": [
+            167853,
+            169999,
+            173647,
+            173468
+          ]
+        },
+        "profile_id": "shaxian-pork-rib-stew-v1",
+        "recipe_id": "catalog-shaxian-pork-rib-stew",
+        "review_status": "approved",
+        "method": "usda_recipe_estimate",
+        "recipe_basis": "standardized_assumptions",
+        "is_estimate": true,
+        "match": {
+          "food_identity": "家庭版沙县玉米排骨炖罐",
+          "state": "cooked",
+          "cooking_method": "covered_steaming",
+          "edible_part": "排骨净肉和脂肪、甜玉米粒及喝下的汤",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "不同门店、不同汤或油酱配方",
+            "未吃的汤汁和不可食部分"
+          ]
+        },
+        "data_version": "f9a6c7db5b2a97d2",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/shaxian-pork-rib-stew-v1.07df1691beb53b73.json",
+          "bytes": 17899,
+          "sha256": "07df1691beb53b730bf0d6589d4b09f363aab3c75743ec5c40940a084bb09ca5"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "shaxian-pork-rib-stew-v1",
+          "recipe_id": "catalog-shaxian-pork-rib-stew",
+          "recipe_blob_sha": "c5b8bce0b81d5229669d1902aff716dddcdaa490",
+          "version": "1",
+          "serving_g": 470,
+          "data_version": "f9a6c7db5b2a97d2",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "usda_recipe_estimate",
+          "recipe_basis": "standardized_assumptions",
+          "estimate_confidence": "low",
+          "final_weight": {
+            "grams": 940,
+            "method": "household_recipe_assumption",
+            "basis": "standard_recipe_assumption",
+            "is_measured": false,
+            "servings": {
+              "min": 2,
+              "max": 3
+            },
+            "evidence": "整批约 940 克，分两份时每份约 470 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。"
+          },
+          "retention_correction": "not_applied",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "仅适用于本项目家庭版沙县玉米排骨炖罐，以成品可食部分为准。整批约 940 克，分两份时每份约 470 克。整批假设炖后可食 940 克，按普通排骨和甜玉米估算。骨和芯的重量都排除，额外骨溶出成分未单独估算；不另外撇脂，汤中释出的脂肪随汤计入。不同排骨肥瘦、去油和剩汤另算。",
+          "match": {
+            "food_identity": "家庭版沙县玉米排骨炖罐",
+            "state": "cooked",
+            "cooking_method": "covered_steaming",
+            "edible_part": "排骨净肉和脂肪、甜玉米粒及喝下的汤",
+            "oil_added": false,
+            "sugar_added": false,
+            "sauce_added": false,
+            "brand": null,
+            "excludes": [
+              "不同门店、不同汤或油酱配方",
+              "未吃的汤汁和不可食部分"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 84.117021,
+            "protein_g": 4.372979,
+            "carbohydrate_g": 3.571064,
+            "fat_g": 5.980851
+          },
+          "source": {
+            "name": "USDA FoodData Central",
+            "url": "https://fdc.nal.usda.gov/food-details/167853/nutrients",
+            "version": "f9a6c7db5b2a97d2",
+            "fdc_ids": [
+              167853,
+              169999,
+              173647,
+              173468
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": true,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/shaxian-pork-rib-stew-v1.07df1691beb53b73.json",
+            "bytes": 17899,
+            "sha256": "07df1691beb53b730bf0d6589d4b09f363aab3c75743ec5c40940a084bb09ca5"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style food illustration, crisp dark navy outlines, white ceramic vessel with a pale blue rim, soft warm painted highlights. Entire bowl or plate centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin all sides, genuinely transparent RGBA. No text, people, utensils, floor, separate props or exterior shadow. Draw only Shaxian style clear pork rib soup with yellow corn cob rounds, pale small pork rib pieces with bone, clear light broth, presented in a single small ceramic simmering crock with a pale blue rim, no herbs and no side dishes.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_REGIONAL_STREET_FOOD_20261116.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/shaxian-pork-rib-stew.4f89c49004e18751.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 15490,
+          "sha256": "4f89c49004e18751270cbd2bc57ab3db2f334954829185443037faa87458943f"
+        },
+        "512": {
+          "path": "assets/food-artwork/shaxian-pork-rib-stew.fad4040ad8f31bf1.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 40082,
+          "sha256": "fad4040ad8f31bf108bf4e6d92de2e9f3d7dd63b8dadbde868f73d7cba474aa7"
+        }
+      }
+    },
+    {
+      "key": "beef-stir-fried-lamian",
+      "name": "牛肉炒拉面",
+      "aliases": [
+        "炒拉面",
+        "牛肉炒手拉面"
+      ],
+      "category": "staple",
+      "recipe_ids": [
+        "catalog-beef-stir-fried-lamian"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-beef-stir-fried-lamian",
+          "name": "牛肉炒拉面",
+          "category": "staple",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/beef-stir-fried-lamian.md",
+          "blob_sha": "e7a4b0e202eefa113ee8fc06ee3f046b5ea27bc6",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "项目整理的家庭做法。细圆小麦拉面煮熟沥水后，与瘦牛肉、青椒和洋葱大火快炒。",
+            "difficulty": "★★★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 中筋小麦面粉 220 克\n- 和面用水 110 克\n- 食盐 2 克\n- 生牛里脊瘦肉（修去可见脂肪） 180 克\n- 青甜椒（去蒂去籽） 120 克\n- 去皮洋葱 100 克\n- 大豆食用油 16 克\n- 生抽 18 克\n\n工具：煮面锅、炒锅、沥水篮、厨房秤。"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 面粉、水和盐揉成团，盖好醒面，分条轻拉成细圆拉面。另用清水煮熟后充分沥水。\n2. 牛肉逆纹切薄片。炒锅放油，炒熟牛肉，再下洋葱和青甜椒炒至断生。加入面条和生抽翻匀出锅。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "整批约 750 克，分两份时每份约 375 克。按 2–3 人家庭用量选定的成品可食重量，计入煮面吸水与炒制失水，未实称。两份家庭用量，16 克油和 18 克生抽全部计入。面条按面粉原始用量计算，弃去的煮面水不计入成品重量，溶入煮面水的少量营养未作校正。额外加油、加辣酱或换肥牛时需另算。含小麦和大豆。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [中筋小麦面粉 · 169761 · Wheat flour, white, all-purpose, unenriched](https://fdc.nal.usda.gov/food-details/169761/nutrients)\n- [和面用水 · 173647 · Beverages, water, tap, drinking](https://fdc.nal.usda.gov/food-details/173647/nutrients)\n- [食盐 · 173468 · Salt, table](https://fdc.nal.usda.gov/food-details/173468/nutrients)\n- [生牛里脊瘦肉（修去可见脂肪） · 171768 · Beef, loin, tenderloin steak, boneless, separable lean only, trimmed to 0\" fat, choice, raw](https://fdc.nal.usda.gov/food-details/171768/nutrients)\n- [青甜椒（去蒂去籽） · 170427 · Peppers, sweet, green, raw](https://fdc.nal.usda.gov/food-details/170427/nutrients)\n- [去皮洋葱 · 170000 · Onions, raw](https://fdc.nal.usda.gov/food-details/170000/nutrients)\n- [大豆食用油 · 171411 · Oil, soybean, salad or cooking](https://fdc.nal.usda.gov/food-details/171411/nutrients)\n- [生抽 · 174277 · Soy sauce made from soy and wheat (shoyu)](https://fdc.nal.usda.gov/food-details/174277/nutrients)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": 375,
+        "scope": "仅适用于本项目家庭版牛肉炒拉面，以成品可食部分为准。整批约 750 克，分两份时每份约 375 克。两份家庭用量，16 克油和 18 克生抽全部计入。面条按面粉原始用量计算，弃去的煮面水不计入成品重量，溶入煮面水的少量营养未作校正。额外加油、加辣酱或换肥牛时需另算。含小麦和大豆。",
+        "per_100g": {
+          "energy_kcal": 169.757333,
+          "protein_g": 8.73296,
+          "carbohydrate_g": 24.487387,
+          "fat_g": 3.953413
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+          "version": "fd605d1297be31af",
+          "fdc_ids": [
+            169761,
+            173647,
+            173468,
+            171768,
+            170427,
+            170000,
+            171411,
+            174277
+          ]
+        },
+        "profile_id": "beef-stir-fried-lamian-v1",
+        "recipe_id": "catalog-beef-stir-fried-lamian",
+        "review_status": "approved",
+        "method": "usda_recipe_estimate",
+        "recipe_basis": "standardized_assumptions",
+        "is_estimate": true,
+        "match": {
+          "food_identity": "家庭版牛肉炒拉面",
+          "state": "cooked",
+          "cooking_method": "stir_fry",
+          "edible_part": "熟拉面、去脂牛里脊、青椒、洋葱和附着油酱",
+          "oil_added": true,
+          "sugar_added": false,
+          "sauce_added": true,
+          "brand": null,
+          "excludes": [
+            "油酱用量不同或另加配料的餐馆及家庭版本",
+            "弃置的煮面水和原料不可食部分"
+          ]
+        },
+        "data_version": "fd605d1297be31af",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/beef-stir-fried-lamian-v1.8613776c9993a948.json",
+          "bytes": 28830,
+          "sha256": "8613776c9993a94884d45d98aee73cdd661a48b70e2dc4e82fe60208dcf164ca"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "beef-stir-fried-lamian-v1",
+          "recipe_id": "catalog-beef-stir-fried-lamian",
+          "recipe_blob_sha": "e7a4b0e202eefa113ee8fc06ee3f046b5ea27bc6",
+          "version": "1",
+          "serving_g": 375,
+          "data_version": "fd605d1297be31af",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "usda_recipe_estimate",
+          "recipe_basis": "standardized_assumptions",
+          "estimate_confidence": "low",
+          "final_weight": {
+            "grams": 750,
+            "method": "household_recipe_assumption",
+            "basis": "standard_recipe_assumption",
+            "is_measured": false,
+            "servings": {
+              "min": 2,
+              "max": 3
+            },
+            "evidence": "整批约 750 克，分两份时每份约 375 克。按 2–3 人家庭用量选定的成品可食重量，计入煮面吸水与炒制失水，未实称。"
+          },
+          "retention_correction": "not_applied",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "仅适用于本项目家庭版牛肉炒拉面，以成品可食部分为准。整批约 750 克，分两份时每份约 375 克。两份家庭用量，16 克油和 18 克生抽全部计入。面条按面粉原始用量计算，弃去的煮面水不计入成品重量，溶入煮面水的少量营养未作校正。额外加油、加辣酱或换肥牛时需另算。含小麦和大豆。",
+          "match": {
+            "food_identity": "家庭版牛肉炒拉面",
+            "state": "cooked",
+            "cooking_method": "stir_fry",
+            "edible_part": "熟拉面、去脂牛里脊、青椒、洋葱和附着油酱",
+            "oil_added": true,
+            "sugar_added": false,
+            "sauce_added": true,
+            "brand": null,
+            "excludes": [
+              "油酱用量不同或另加配料的餐馆及家庭版本",
+              "弃置的煮面水和原料不可食部分"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 169.757333,
+            "protein_g": 8.73296,
+            "carbohydrate_g": 24.487387,
+            "fat_g": 3.953413
+          },
+          "source": {
+            "name": "USDA FoodData Central",
+            "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+            "version": "fd605d1297be31af",
+            "fdc_ids": [
+              169761,
+              173647,
+              173468,
+              171768,
+              170427,
+              170000,
+              171411,
+              174277
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": true,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/beef-stir-fried-lamian-v1.8613776c9993a948.json",
+            "bytes": 28830,
+            "sha256": "8613776c9993a94884d45d98aee73cdd661a48b70e2dc4e82fe60208dcf164ca"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone Chinese food sticker for Recipe Art Catalog. Match a classic premium Q-style illustrated food catalog: rounded recognizable ingredients, crisp dark navy outer contours and lightly painted inner detail, white ceramic shallow plate with a pale blue rim, soft warm highlights. Draw exactly a compact mound of distinctly long, thin ROUND Chinese hand-pulled wheat noodles, lightly coated in warm soy glaze, mixed with thin slices of stir-fried beef, green bell pepper strips and white onion slivers. The fine round noodle strands curve and coil prominently, recognizable even at 44 pixels. No broth. Show the whole plate centered from an elevated three-quarter view, square framing with clear margin all around, genuinely transparent RGBA background. No text, people, utensils, markings, props, scenery or exterior shadow.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_STIR_FRIED_NOODLES_20261116.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/beef-stir-fried-lamian.df9a35894a4f01ee.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 19584,
+          "sha256": "df9a35894a4f01eeeed40866c69a7cfcc45ccfcfb14d333e3478b58f40a43c51"
+        },
+        "512": {
+          "path": "assets/food-artwork/beef-stir-fried-lamian.d51760f06a3d7203.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 55298,
+          "sha256": "d51760f06a3d7203b758e806f65664d3641784fd250101aa654f8c4e6bb89dc5"
+        }
+      }
+    },
+    {
+      "key": "egg-stir-fried-knife-cut-noodles",
+      "name": "鸡蛋炒刀削面",
+      "aliases": [
+        "炒刀削面",
+        "鸡蛋炒削面"
+      ],
+      "category": "staple",
+      "recipe_ids": [
+        "catalog-egg-stir-fried-knife-cut-noodles"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-egg-stir-fried-knife-cut-noodles",
+          "name": "鸡蛋炒刀削面",
+          "category": "staple",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/egg-stir-fried-knife-cut-noodles.md",
+          "blob_sha": "63996fbcd809ac7749e5a571111f29aad8154d4b",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "项目整理的家庭做法。宽薄削面条煮熟后，与鸡蛋和小白菜快炒，保留刀削面中厚边薄的口感。",
+            "difficulty": "★★★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 中筋小麦面粉 230 克\n- 和面用水 110 克\n- 食盐 2 克\n- 生鸡蛋可食部分（去壳） 140 克\n- 小白菜（修去根部） 150 克\n- 大豆食用油 16 克\n- 生抽 15 克\n\n工具：削面刀、煮面锅、炒锅、沥水篮、厨房秤。"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 面粉、水和盐揉成较硬的面团，盖好醒面。用削面刀削成宽薄面条，放入沸水煮熟后充分沥水。\n2. 鸡蛋打散，用一半油炒至凝固后盛出。用剩余的油炒小白菜，加面条、鸡蛋和生抽翻匀，炒至蛋全熟后出锅。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "整批约 705 克，分两份时每份约 352.5 克。按 2–3 人家庭用量选定的成品可食重量，计入煮面吸水与炒制失水，未实称。两份家庭用量，16 克油和 15 克生抽全部计入。面条按面粉原始用量计算，弃去的煮面水不计入成品重量，溶入煮面水的少量营养未作校正。另加肉、糖、辣油或换酱的版本需另算。含鸡蛋、小麦和大豆。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [中筋小麦面粉 · 169761 · Wheat flour, white, all-purpose, unenriched](https://fdc.nal.usda.gov/food-details/169761/nutrients)\n- [和面用水 · 173647 · Beverages, water, tap, drinking](https://fdc.nal.usda.gov/food-details/173647/nutrients)\n- [食盐 · 173468 · Salt, table](https://fdc.nal.usda.gov/food-details/173468/nutrients)\n- [生鸡蛋可食部分（去壳） · 171287 · Egg, whole, raw, fresh](https://fdc.nal.usda.gov/food-details/171287/nutrients)\n- [小白菜（修去根部） · 170390 · Cabbage, chinese (pak-choi), raw](https://fdc.nal.usda.gov/food-details/170390/nutrients)\n- [大豆食用油 · 171411 · Oil, soybean, salad or cooking](https://fdc.nal.usda.gov/food-details/171411/nutrients)\n- [生抽 · 174277 · Soy sauce made from soy and wheat (shoyu)](https://fdc.nal.usda.gov/food-details/174277/nutrients)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": 352.5,
+        "scope": "仅适用于本项目家庭版鸡蛋炒刀削面，以成品可食部分为准。整批约 705 克，分两份时每份约 352.5 克。两份家庭用量，16 克油和 15 克生抽全部计入。面条按面粉原始用量计算，弃去的煮面水不计入成品重量，溶入煮面水的少量营养未作校正。另加肉、糖、辣油或换酱的版本需另算。含鸡蛋、小麦和大豆。",
+        "per_100g": {
+          "energy_kcal": 171.104965,
+          "protein_g": 6.354752,
+          "carbohydrate_g": 25.603901,
+          "fat_g": 4.532411
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+          "version": "af5f4a2168278937",
+          "fdc_ids": [
+            169761,
+            173647,
+            173468,
+            171287,
+            170390,
+            171411,
+            174277
+          ]
+        },
+        "profile_id": "egg-stir-fried-knife-cut-noodles-v1",
+        "recipe_id": "catalog-egg-stir-fried-knife-cut-noodles",
+        "review_status": "approved",
+        "method": "usda_recipe_estimate",
+        "recipe_basis": "standardized_assumptions",
+        "is_estimate": true,
+        "match": {
+          "food_identity": "家庭版鸡蛋炒刀削面",
+          "state": "cooked",
+          "cooking_method": "stir_fry",
+          "edible_part": "熟刀削面、鸡蛋、小白菜和附着油酱",
+          "oil_added": true,
+          "sugar_added": false,
+          "sauce_added": true,
+          "brand": null,
+          "excludes": [
+            "油酱用量不同或另加配料的餐馆及家庭版本",
+            "弃置的煮面水和原料不可食部分"
+          ]
+        },
+        "data_version": "af5f4a2168278937",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/egg-stir-fried-knife-cut-noodles-v1.7094694a74c31722.json",
+          "bytes": 25997,
+          "sha256": "7094694a74c31722a88748cabc60031b038ba9c7037aebd297a80ff52fa432e2"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "egg-stir-fried-knife-cut-noodles-v1",
+          "recipe_id": "catalog-egg-stir-fried-knife-cut-noodles",
+          "recipe_blob_sha": "63996fbcd809ac7749e5a571111f29aad8154d4b",
+          "version": "1",
+          "serving_g": 352.5,
+          "data_version": "af5f4a2168278937",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "usda_recipe_estimate",
+          "recipe_basis": "standardized_assumptions",
+          "estimate_confidence": "low",
+          "final_weight": {
+            "grams": 705,
+            "method": "household_recipe_assumption",
+            "basis": "standard_recipe_assumption",
+            "is_measured": false,
+            "servings": {
+              "min": 2,
+              "max": 3
+            },
+            "evidence": "整批约 705 克，分两份时每份约 352.5 克。按 2–3 人家庭用量选定的成品可食重量，计入煮面吸水与炒制失水，未实称。"
+          },
+          "retention_correction": "not_applied",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "仅适用于本项目家庭版鸡蛋炒刀削面，以成品可食部分为准。整批约 705 克，分两份时每份约 352.5 克。两份家庭用量，16 克油和 15 克生抽全部计入。面条按面粉原始用量计算，弃去的煮面水不计入成品重量，溶入煮面水的少量营养未作校正。另加肉、糖、辣油或换酱的版本需另算。含鸡蛋、小麦和大豆。",
+          "match": {
+            "food_identity": "家庭版鸡蛋炒刀削面",
+            "state": "cooked",
+            "cooking_method": "stir_fry",
+            "edible_part": "熟刀削面、鸡蛋、小白菜和附着油酱",
+            "oil_added": true,
+            "sugar_added": false,
+            "sauce_added": true,
+            "brand": null,
+            "excludes": [
+              "油酱用量不同或另加配料的餐馆及家庭版本",
+              "弃置的煮面水和原料不可食部分"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 171.104965,
+            "protein_g": 6.354752,
+            "carbohydrate_g": 25.603901,
+            "fat_g": 4.532411
+          },
+          "source": {
+            "name": "USDA FoodData Central",
+            "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+            "version": "af5f4a2168278937",
+            "fdc_ids": [
+              169761,
+              173647,
+              173468,
+              171287,
+              170390,
+              171411,
+              174277
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": true,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/egg-stir-fried-knife-cut-noodles-v1.7094694a74c31722.json",
+            "bytes": 25997,
+            "sha256": "7094694a74c31722a88748cabc60031b038ba9c7037aebd297a80ff52fa432e2"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone Chinese food sticker for Recipe Art Catalog. Match a classic premium Q-style illustrated food catalog: rounded recognizable ingredients, crisp dark navy outer contours and lightly painted inner detail, white ceramic shallow plate with a pale blue rim, soft warm highlights. Draw exactly a compact mound of unmistakable BROAD uneven hand-shaved knife-cut wheat noodles (dao xiao mian), short flat cream-golden ribbons about a thumb-width with curled pointed ends and irregular edges, tossed with big rounded golden scrambled egg curds and short green bok choy leaves, light soy sheen. Emphasize the wide, rustic noodle ribbons, clearly legible at a tiny size. No broth. Show the whole plate centered from an elevated three-quarter view, square framing with clear margin all around, genuinely transparent RGBA background. No text, people, utensils, markings, props, scenery or exterior shadow.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_STIR_FRIED_NOODLES_20261116.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/egg-stir-fried-knife-cut-noodles.4d014481a615d309.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 19770,
+          "sha256": "4d014481a615d30945f8d450ec4ea6562080b02d8ca01d67a1e42948cc0fc903"
+        },
+        "512": {
+          "path": "assets/food-artwork/egg-stir-fried-knife-cut-noodles.14a5ab9c13f335af.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 54980,
+          "sha256": "14a5ab9c13f335afa6f866894c5612d0d1e2d050ea41bc98c05de6b061a84c12"
+        }
+      }
+    },
+    {
+      "key": "tomato-egg-rice-bowl",
+      "name": "番茄炒蛋盖浇饭",
+      "aliases": [
+        "番茄炒蛋盖饭",
+        "番茄鸡蛋盖饭",
+        "西红柿炒鸡蛋盖饭",
+        "西红柿鸡蛋盖浇饭"
+      ],
+      "category": "staple",
+      "recipe_ids": [
+        "catalog-tomato-egg-rice-bowl"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-tomato-egg-rice-bowl",
+          "name": "番茄炒蛋盖浇饭",
+          "category": "staple",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/tomato-egg-rice-bowl.md",
+          "blob_sha": "af8ad34e5adde4c8c96f17e12f19451efef2ab97",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "项目整理的家庭做法。把带番茄汁的软炒鸡蛋盖在热米饭上。鸡蛋先炒，番茄炒软后再合锅。",
+            "difficulty": "★★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 熟白米饭（短粒米） 400 克\n- 番茄（去蒂） 320 克\n- 鲜鸡蛋（去壳） 180 克\n- 大豆食用油 16 克\n- 白砂糖 4 克\n- 食盐 2 克\n\n工具：炒锅、饭碗、厨房秤。"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 番茄切块，鸡蛋打散。炒锅倒入一半食用油，炒至鸡蛋完全凝固后盛出。\n2. 倒入剩余的油，炒番茄至软并出汁，加入盐和糖，倒回鸡蛋翻匀。将米饭平分，连锅中番茄汁一起浇在饭上。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "整批约 850 克，分两份时每份约 425 克。按 2–3 人家庭用量选定的成品可食重量，熟米饭已按熟重纳入，成品重量考虑浇头炒制或焖制的蒸发，未实称。熟米饭 400 克按煮熟后称重；炒蛋和番茄分用整批 16 克油，加入 4 克糖，所有番茄汁计入。本配方未用番茄酱。按实际米饭与浇头称重；如果改变两者比例，需分别重算。含鸡蛋。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [熟白米饭（短粒米） · 168932 · Rice, white, short-grain, cooked, unenriched](https://fdc.nal.usda.gov/food-details/168932/nutrients)\n- [番茄（去蒂） · 170457 · Tomatoes, red, ripe, raw, year round average](https://fdc.nal.usda.gov/food-details/170457/nutrients)\n- [鲜鸡蛋（去壳） · 171287 · Egg, whole, raw, fresh](https://fdc.nal.usda.gov/food-details/171287/nutrients)\n- [大豆食用油 · 171411 · Oil, soybean, salad or cooking](https://fdc.nal.usda.gov/food-details/171411/nutrients)\n- [白砂糖 · 169655 · Sugars, granulated](https://fdc.nal.usda.gov/food-details/169655/nutrients)\n- [食盐 · 173468 · Salt, table](https://fdc.nal.usda.gov/food-details/173468/nutrients)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": 425,
+        "scope": "仅适用于本项目家庭版番茄炒蛋盖浇饭，以成品可食部分为准。整批约 850 克，分两份时每份约 425 克。熟米饭 400 克按煮熟后称重；炒蛋和番茄分用整批 16 克油，加入 4 克糖，所有番茄汁计入。本配方未用番茄酱。按实际米饭与浇头称重；如果改变两者比例，需分别重算。含鸡蛋。",
+        "per_100g": {
+          "energy_kcal": 116.696471,
+          "protein_g": 4.110118,
+          "carbohydrate_g": 15.593412,
+          "fat_g": 4.060941
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+          "version": "cace4312a3d6de37",
+          "fdc_ids": [
+            168932,
+            170457,
+            171287,
+            171411,
+            169655,
+            173468
+          ]
+        },
+        "profile_id": "tomato-egg-rice-bowl-v1",
+        "recipe_id": "catalog-tomato-egg-rice-bowl",
+        "review_status": "approved",
+        "method": "usda_recipe_estimate",
+        "recipe_basis": "standardized_assumptions",
+        "is_estimate": true,
+        "match": {
+          "food_identity": "家庭版番茄炒蛋盖浇饭",
+          "state": "cooked",
+          "cooking_method": "stir_fry",
+          "edible_part": "熟白米饭、鸡蛋、番茄和炒出的番茄汁",
+          "oil_added": true,
+          "sugar_added": true,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "米饭、浇头或油酱用量不同的版本",
+            "原料不可食部分"
+          ]
+        },
+        "data_version": "cace4312a3d6de37",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/tomato-egg-rice-bowl-v1.61e5b91b2d5a901c.json",
+          "bytes": 23065,
+          "sha256": "61e5b91b2d5a901cbc44d9bf37d132995ff7dc95726f8696c144e486353263ed"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "tomato-egg-rice-bowl-v1",
+          "recipe_id": "catalog-tomato-egg-rice-bowl",
+          "recipe_blob_sha": "af8ad34e5adde4c8c96f17e12f19451efef2ab97",
+          "version": "1",
+          "serving_g": 425,
+          "data_version": "cace4312a3d6de37",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "usda_recipe_estimate",
+          "recipe_basis": "standardized_assumptions",
+          "estimate_confidence": "low",
+          "final_weight": {
+            "grams": 850,
+            "method": "household_recipe_assumption",
+            "basis": "standard_recipe_assumption",
+            "is_measured": false,
+            "servings": {
+              "min": 2,
+              "max": 3
+            },
+            "evidence": "整批约 850 克，分两份时每份约 425 克。按 2–3 人家庭用量选定的成品可食重量，熟米饭已按熟重纳入，成品重量考虑浇头炒制或焖制的蒸发，未实称。"
+          },
+          "retention_correction": "not_applied",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "仅适用于本项目家庭版番茄炒蛋盖浇饭，以成品可食部分为准。整批约 850 克，分两份时每份约 425 克。熟米饭 400 克按煮熟后称重；炒蛋和番茄分用整批 16 克油，加入 4 克糖，所有番茄汁计入。本配方未用番茄酱。按实际米饭与浇头称重；如果改变两者比例，需分别重算。含鸡蛋。",
+          "match": {
+            "food_identity": "家庭版番茄炒蛋盖浇饭",
+            "state": "cooked",
+            "cooking_method": "stir_fry",
+            "edible_part": "熟白米饭、鸡蛋、番茄和炒出的番茄汁",
+            "oil_added": true,
+            "sugar_added": true,
+            "sauce_added": false,
+            "brand": null,
+            "excludes": [
+              "米饭、浇头或油酱用量不同的版本",
+              "原料不可食部分"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 116.696471,
+            "protein_g": 4.110118,
+            "carbohydrate_g": 15.593412,
+            "fat_g": 4.060941
+          },
+          "source": {
+            "name": "USDA FoodData Central",
+            "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+            "version": "cace4312a3d6de37",
+            "fdc_ids": [
+              168932,
+              170457,
+              171287,
+              171411,
+              169655,
+              173468
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": true,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/tomato-egg-rice-bowl-v1.61e5b91b2d5a901c.json",
+            "bytes": 23065,
+            "sha256": "61e5b91b2d5a901cbc44d9bf37d132995ff7dc95726f8696c144e486353263ed"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone illustrated Chinese rice plate sticker for Recipe Art Catalog. Rounded Q-style food illustration, crisp dark navy outer contours, clean internal outlines, pale sky-blue double rim on a simple white round ceramic plate, soft warm painted highlights. Draw only this dish: Very recognizable soft golden Chinese scrambled egg curds, vivid red soft tomato wedges and a little glossy natural red tomato juice over the right half of a mound of steamed white rice. No scallions or herbs. Keep the white rice clearly visible as the base under some of the sauce, with an uncovered left side so this immediately reads as one rice meal. Show whole plate fully visible and centered from an elevated three-quarter view, square composition, sharp and legible at 44 pixels, ample clear margin all around, genuinely transparent RGBA. No cutlery, props, floor, people, text, branding or exterior shadows.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_RICE_TOPPINGS_20261116.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/tomato-egg-rice-bowl.e57ed46108694632.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 20484,
+          "sha256": "e57ed46108694632f497e8cd73ee1c1b45fec7a200b26a9dec63757c30ca156d"
+        },
+        "512": {
+          "path": "assets/food-artwork/tomato-egg-rice-bowl.d8b73fd5798586c1.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 55386,
+          "sha256": "d8b73fd5798586c1a9911f95ebad5cc032f165bf5f9d568d9a34a79f5d83631d"
+        }
+      }
+    },
+    {
+      "key": "black-pepper-beef-rice-bowl",
+      "name": "黑椒牛肉盖浇饭",
+      "aliases": [
+        "黑椒牛肉盖饭",
+        "黑椒牛柳盖饭",
+        "黑椒牛肉饭"
+      ],
+      "category": "staple",
+      "recipe_ids": [
+        "catalog-black-pepper-beef-rice-bowl"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-black-pepper-beef-rice-bowl",
+          "name": "黑椒牛肉盖浇饭",
+          "category": "staple",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/black-pepper-beef-rice-bowl.md",
+          "blob_sha": "9818116d6449b801f89d4afeb025a0be1296a83e",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "项目整理的家庭做法。黑胡椒牛里脊搭配洋葱、青椒，用薄薄的现调生抽汁裹匀，趁热盖在米饭上。",
+            "difficulty": "★★★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 熟白米饭（短粒米） 400 克\n- 生牛里脊瘦肉（修去可见脂肪） 220 克\n- 去皮洋葱 120 克\n- 青甜椒（去蒂去籽） 140 克\n- 大豆食用油 18 克\n- 生抽 18 克\n- 黑胡椒粉 2 克\n- 玉米淀粉 5 克\n- 饮用水 25 克\n\n工具：炒锅、小碗、厨房秤。"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 牛里脊逆纹切条，洋葱和青椒切条。把生抽、黑胡椒、淀粉和水调匀。\n2. 热锅加油，炒熟牛肉，再加入洋葱、青椒翻炒至断生。淋入调好的酱汁收薄芡，分装米饭，均分牛肉、蔬菜和锅内酱汁。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "整批约 865 克，分两份时每份约 432.5 克。按 2–3 人家庭用量选定的成品可食重量，熟米饭已按熟重纳入，成品重量考虑浇头炒制或焖制的蒸发，未实称。以 400 克熟米饭搭配炒好的牛肉浇头，18 克油和现调酱汁全部计入。未加入瓶装黑椒汁、黄油或额外糖。按实际配方另算加油或加肉的版本。含大豆、小麦。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [熟白米饭（短粒米） · 168932 · Rice, white, short-grain, cooked, unenriched](https://fdc.nal.usda.gov/food-details/168932/nutrients)\n- [生牛里脊瘦肉（修去可见脂肪） · 171768 · Beef, loin, tenderloin steak, boneless, separable lean only, trimmed to 0\" fat, choice, raw](https://fdc.nal.usda.gov/food-details/171768/nutrients)\n- [去皮洋葱 · 170000 · Onions, raw](https://fdc.nal.usda.gov/food-details/170000/nutrients)\n- [青甜椒（去蒂去籽） · 170427 · Peppers, sweet, green, raw](https://fdc.nal.usda.gov/food-details/170427/nutrients)\n- [大豆食用油 · 171411 · Oil, soybean, salad or cooking](https://fdc.nal.usda.gov/food-details/171411/nutrients)\n- [生抽 · 174277 · Soy sauce made from soy and wheat (shoyu)](https://fdc.nal.usda.gov/food-details/174277/nutrients)\n- [黑胡椒粉 · 170931 · Spices, pepper, black](https://fdc.nal.usda.gov/food-details/170931/nutrients)\n- [玉米淀粉 · 169698 · Cornstarch](https://fdc.nal.usda.gov/food-details/169698/nutrients)\n- [饮用水 · 173647 · Beverages, water, tap, drinking](https://fdc.nal.usda.gov/food-details/173647/nutrients)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": 432.5,
+        "scope": "仅适用于本项目家庭版黑椒牛肉盖浇饭，以成品可食部分为准。整批约 865 克，分两份时每份约 432.5 克。以 400 克熟米饭搭配炒好的牛肉浇头，18 克油和现调酱汁全部计入。未加入瓶装黑椒汁、黄油或额外糖。按实际配方另算加油或加肉的版本。含大豆、小麦。",
+        "per_100g": {
+          "energy_kcal": 127.552601,
+          "protein_g": 7.122566,
+          "carbohydrate_g": 16.096694,
+          "fat_g": 3.796566
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+          "version": "418ba0e5a4e3a370",
+          "fdc_ids": [
+            168932,
+            171768,
+            170000,
+            170427,
+            171411,
+            174277,
+            170931,
+            169698,
+            173647
+          ]
+        },
+        "profile_id": "black-pepper-beef-rice-bowl-v1",
+        "recipe_id": "catalog-black-pepper-beef-rice-bowl",
+        "review_status": "approved",
+        "method": "usda_recipe_estimate",
+        "recipe_basis": "standardized_assumptions",
+        "is_estimate": true,
+        "match": {
+          "food_identity": "家庭版黑椒牛肉盖浇饭",
+          "state": "cooked",
+          "cooking_method": "stir_fry",
+          "edible_part": "熟白米饭、牛里脊、蔬菜和全部现调黑椒汁",
+          "oil_added": true,
+          "sugar_added": false,
+          "sauce_added": true,
+          "brand": null,
+          "excludes": [
+            "米饭、浇头或油酱用量不同的版本",
+            "原料不可食部分"
+          ]
+        },
+        "data_version": "418ba0e5a4e3a370",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/black-pepper-beef-rice-bowl-v1.10ce93d8eead148f.json",
+          "bytes": 31511,
+          "sha256": "10ce93d8eead148f9effe30af4ce6a17e8d7b41a4ced862ebdd56bbbbaae0a93"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "black-pepper-beef-rice-bowl-v1",
+          "recipe_id": "catalog-black-pepper-beef-rice-bowl",
+          "recipe_blob_sha": "9818116d6449b801f89d4afeb025a0be1296a83e",
+          "version": "1",
+          "serving_g": 432.5,
+          "data_version": "418ba0e5a4e3a370",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "usda_recipe_estimate",
+          "recipe_basis": "standardized_assumptions",
+          "estimate_confidence": "low",
+          "final_weight": {
+            "grams": 865,
+            "method": "household_recipe_assumption",
+            "basis": "standard_recipe_assumption",
+            "is_measured": false,
+            "servings": {
+              "min": 2,
+              "max": 3
+            },
+            "evidence": "整批约 865 克，分两份时每份约 432.5 克。按 2–3 人家庭用量选定的成品可食重量，熟米饭已按熟重纳入，成品重量考虑浇头炒制或焖制的蒸发，未实称。"
+          },
+          "retention_correction": "not_applied",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "仅适用于本项目家庭版黑椒牛肉盖浇饭，以成品可食部分为准。整批约 865 克，分两份时每份约 432.5 克。以 400 克熟米饭搭配炒好的牛肉浇头，18 克油和现调酱汁全部计入。未加入瓶装黑椒汁、黄油或额外糖。按实际配方另算加油或加肉的版本。含大豆、小麦。",
+          "match": {
+            "food_identity": "家庭版黑椒牛肉盖浇饭",
+            "state": "cooked",
+            "cooking_method": "stir_fry",
+            "edible_part": "熟白米饭、牛里脊、蔬菜和全部现调黑椒汁",
+            "oil_added": true,
+            "sugar_added": false,
+            "sauce_added": true,
+            "brand": null,
+            "excludes": [
+              "米饭、浇头或油酱用量不同的版本",
+              "原料不可食部分"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 127.552601,
+            "protein_g": 7.122566,
+            "carbohydrate_g": 16.096694,
+            "fat_g": 3.796566
+          },
+          "source": {
+            "name": "USDA FoodData Central",
+            "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+            "version": "418ba0e5a4e3a370",
+            "fdc_ids": [
+              168932,
+              171768,
+              170000,
+              170427,
+              171411,
+              174277,
+              170931,
+              169698,
+              173647
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": true,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/black-pepper-beef-rice-bowl-v1.10ce93d8eead148f.json",
+            "bytes": 31511,
+            "sha256": "10ce93d8eead148f9effe30af4ce6a17e8d7b41a4ced862ebdd56bbbbaae0a93"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone illustrated Chinese rice plate sticker for Recipe Art Catalog. Rounded Q-style food illustration, crisp dark navy outer contours, clean internal outlines, pale sky-blue double rim on a simple white round ceramic plate, soft warm painted highlights. Draw only this dish: Glossy deep brown slender stir-fried beef strips with curled white onion strips and bright green bell pepper strips, a light dark soy glaze dotted with black pepper, over the right half of a mound of steamed white rice. No herbs or sesame. Keep the white rice clearly visible as the base under some of the sauce, with an uncovered left side so this immediately reads as one rice meal. Show whole plate fully visible and centered from an elevated three-quarter view, square composition, sharp and legible at 44 pixels, ample clear margin all around, genuinely transparent RGBA. No cutlery, props, floor, people, text, branding or exterior shadows.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_RICE_TOPPINGS_20261116.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/black-pepper-beef-rice-bowl.66f4c7bc9490c7a8.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 21924,
+          "sha256": "66f4c7bc9490c7a8e83304576041c220adf4b6d2f38b785e9e0a82d1b8f55e0b"
+        },
+        "512": {
+          "path": "assets/food-artwork/black-pepper-beef-rice-bowl.594aa3cdac6a5f02.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 64260,
+          "sha256": "594aa3cdac6a5f02c387a841deec9e1fbb2e0a479b0e7556f7eab75025cf1d36"
+        }
+      }
+    },
+    {
+      "key": "huangmen-chicken-rice-bowl",
+      "name": "黄焖鸡盖浇饭",
+      "aliases": [
+        "黄焖鸡米饭",
+        "黄焖鸡盖饭",
+        "黄焖鸡饭"
+      ],
+      "category": "staple",
+      "recipe_ids": [
+        "catalog-huangmen-chicken-rice-bowl"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-huangmen-chicken-rice-bowl",
+          "name": "黄焖鸡盖浇饭",
+          "category": "staple",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/huangmen-chicken-rice-bowl.md",
+          "blob_sha": "47e0994e7f7398acbde6b9a8b0f75e028854e613",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "项目整理的家庭做法。去皮去骨鸡腿肉与香菇、土豆用生抽和蚝油焖熟，再加青椒收汁，连汁盖在米饭上。",
+            "difficulty": "★★★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 熟白米饭（短粒米） 370 克\n- 生鸡腿净肉（去骨去皮） 220 克\n- 鲜香菇（修去硬蒂） 80 克\n- 去皮蒸熟的土豆 150 克\n- 青甜椒（去蒂去籽） 70 克\n- 大豆食用油 12 克\n- 生抽 18 克\n- 蚝油 12 克\n- 白砂糖 4 克\n- 鲜姜 8 克\n- 饮用水 120 克\n\n工具：带盖炒锅或炖锅、蒸锅、厨房秤。"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 土豆去皮蒸熟后称重切块。鸡腿肉切块，香菇切片，青椒切块，姜切末。\n2. 锅中加油炒香姜和香菇，加入鸡肉翻炒。加水、生抽、蚝油和糖，盖锅焖至鸡肉熟透。加入土豆和青椒煮热，稍收汁后连汁分到两份米饭上。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "整批约 955 克，分两份时每份约 477.5 克。按 2–3 人家庭用量选定的成品可食重量，熟米饭已按熟重纳入，成品重量考虑浇头炒制或焖制的蒸发，未实称。熟米饭 370 克；只算鸡腿净肉及吃下的焖汁，计入 12 克用油、18 克生抽、12 克蚝油和 4 克白砂糖。家庭版使用去皮去骨鸡腿，带骨、带皮、另加辣油或用商用黄焖汁的版本需要按对应配方重算。含大豆、小麦、牡蛎。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [熟白米饭（短粒米） · 168932 · Rice, white, short-grain, cooked, unenriched](https://fdc.nal.usda.gov/food-details/168932/nutrients)\n- [生鸡腿净肉（去骨去皮） · 173627 · Chicken, broilers or fryers, dark meat, thigh, meat only, raw](https://fdc.nal.usda.gov/food-details/173627/nutrients)\n- [鲜香菇（修去硬蒂） · 169242 · Mushrooms, shiitake, raw](https://fdc.nal.usda.gov/food-details/169242/nutrients)\n- [去皮蒸熟的土豆 · 02018 · ＜いも類＞　じゃがいも　塊茎　皮なし　蒸し](https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02018_7)\n- [青甜椒（去蒂去籽） · 170427 · Peppers, sweet, green, raw](https://fdc.nal.usda.gov/food-details/170427/nutrients)\n- [大豆食用油 · 171411 · Oil, soybean, salad or cooking](https://fdc.nal.usda.gov/food-details/171411/nutrients)\n- [生抽 · 174277 · Soy sauce made from soy and wheat (shoyu)](https://fdc.nal.usda.gov/food-details/174277/nutrients)\n- [蚝油 · 174529 · Sauce, oyster, ready-to-serve](https://fdc.nal.usda.gov/food-details/174529/nutrients)\n- [白砂糖 · 169655 · Sugars, granulated](https://fdc.nal.usda.gov/food-details/169655/nutrients)\n- [鲜姜 · 169231 · Ginger root, raw](https://fdc.nal.usda.gov/food-details/169231/nutrients)\n- [饮用水 · 173647 · Beverages, water, tap, drinking](https://fdc.nal.usda.gov/food-details/173647/nutrients)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": 477.5,
+        "scope": "仅适用于本项目家庭版黄焖鸡盖浇饭，以成品可食部分为准。整批约 955 克，分两份时每份约 477.5 克。熟米饭 370 克；只算鸡腿净肉及吃下的焖汁，计入 12 克用油、18 克生抽、12 克蚝油和 4 克白砂糖。家庭版使用去皮去骨鸡腿，带骨、带皮、另加辣油或用商用黄焖汁的版本需要按对应配方重算。含大豆、小麦、牡蛎。",
+        "per_100g": {
+          "energy_kcal": 109.53089,
+          "protein_g": 6.187309,
+          "carbohydrate_g": 15.669047,
+          "fat_g": 2.400063
+        },
+        "source": {
+          "name": "USDA FoodData Central + MEXT 日本食品標準成分表",
+          "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+          "version": "ce3cd3416d1de4d7",
+          "fdc_ids": [
+            168932,
+            173627,
+            169242,
+            170427,
+            171411,
+            174277,
+            174529,
+            169655,
+            169231,
+            173647
+          ],
+          "providers": [
+            "usda",
+            "mext"
+          ],
+          "food_ids": [
+            {
+              "provider": "mext",
+              "id": "02018"
+            }
+          ]
+        },
+        "profile_id": "huangmen-chicken-rice-bowl-v1",
+        "recipe_id": "catalog-huangmen-chicken-rice-bowl",
+        "review_status": "approved",
+        "method": "recipe_estimate",
+        "recipe_basis": "standardized_assumptions",
+        "is_estimate": true,
+        "match": {
+          "food_identity": "家庭版黄焖鸡盖浇饭",
+          "state": "cooked",
+          "cooking_method": "braise",
+          "edible_part": "熟白米饭、去骨去皮鸡腿肉、蔬菜及全部焖汁",
+          "oil_added": true,
+          "sugar_added": true,
+          "sauce_added": true,
+          "brand": null,
+          "excludes": [
+            "米饭、浇头或油酱用量不同的版本",
+            "原料不可食部分"
+          ]
+        },
+        "data_version": "ce3cd3416d1de4d7",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/huangmen-chicken-rice-bowl-v1.2a1b81a0e9fc598a.json",
+          "bytes": 39069,
+          "sha256": "2a1b81a0e9fc598a5b35783b5df6b03ba88e794adbfffda6d86c4ce29529ffd7"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "huangmen-chicken-rice-bowl-v1",
+          "recipe_id": "catalog-huangmen-chicken-rice-bowl",
+          "recipe_blob_sha": "47e0994e7f7398acbde6b9a8b0f75e028854e613",
+          "version": "1",
+          "serving_g": 477.5,
+          "data_version": "ce3cd3416d1de4d7",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "recipe_estimate",
+          "recipe_basis": "standardized_assumptions",
+          "estimate_confidence": "low",
+          "final_weight": {
+            "grams": 955,
+            "method": "household_recipe_assumption",
+            "basis": "standard_recipe_assumption",
+            "is_measured": false,
+            "servings": {
+              "min": 2,
+              "max": 3
+            },
+            "evidence": "整批约 955 克，分两份时每份约 477.5 克。按 2–3 人家庭用量选定的成品可食重量，熟米饭已按熟重纳入，成品重量考虑浇头炒制或焖制的蒸发，未实称。"
+          },
+          "retention_correction": "not_applied",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "仅适用于本项目家庭版黄焖鸡盖浇饭，以成品可食部分为准。整批约 955 克，分两份时每份约 477.5 克。熟米饭 370 克；只算鸡腿净肉及吃下的焖汁，计入 12 克用油、18 克生抽、12 克蚝油和 4 克白砂糖。家庭版使用去皮去骨鸡腿，带骨、带皮、另加辣油或用商用黄焖汁的版本需要按对应配方重算。含大豆、小麦、牡蛎。",
+          "match": {
+            "food_identity": "家庭版黄焖鸡盖浇饭",
+            "state": "cooked",
+            "cooking_method": "braise",
+            "edible_part": "熟白米饭、去骨去皮鸡腿肉、蔬菜及全部焖汁",
+            "oil_added": true,
+            "sugar_added": true,
+            "sauce_added": true,
+            "brand": null,
+            "excludes": [
+              "米饭、浇头或油酱用量不同的版本",
+              "原料不可食部分"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 109.53089,
+            "protein_g": 6.187309,
+            "carbohydrate_g": 15.669047,
+            "fat_g": 2.400063
+          },
+          "source": {
+            "name": "USDA FoodData Central + MEXT 日本食品標準成分表",
+            "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+            "version": "ce3cd3416d1de4d7",
+            "fdc_ids": [
+              168932,
+              173627,
+              169242,
+              170427,
+              171411,
+              174277,
+              174529,
+              169655,
+              169231,
+              173647
+            ],
+            "providers": [
+              "usda",
+              "mext"
+            ],
+            "food_ids": [
+              {
+                "provider": "mext",
+                "id": "02018"
+              }
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": true,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/huangmen-chicken-rice-bowl-v1.2a1b81a0e9fc598a.json",
+            "bytes": 39069,
+            "sha256": "2a1b81a0e9fc598a5b35783b5df6b03ba88e794adbfffda6d86c4ce29529ffd7"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone illustrated Chinese rice plate sticker for Recipe Art Catalog. Rounded Q-style food illustration, crisp dark navy outer contours, clean internal outlines, pale sky-blue double rim on a simple white round ceramic plate, soft warm painted highlights. Draw only this dish: Chinese huangmen braised chicken with small irregular boneless chicken thigh chunks, shiitake slices, pale gold potato chunks and green bell pepper in a glossy golden-brown soy braising sauce, over the right half of a mound of steamed white rice. No bones, no herbs. Keep the white rice clearly visible as the base under some of the sauce, with an uncovered left side so this immediately reads as one rice meal. Show whole plate fully visible and centered from an elevated three-quarter view, square composition, sharp and legible at 44 pixels, ample clear margin all around, genuinely transparent RGBA. No cutlery, props, floor, people, text, branding or exterior shadows.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_RICE_TOPPINGS_20261116.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/huangmen-chicken-rice-bowl.7100eff5468f22ac.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 20210,
+          "sha256": "7100eff5468f22ac23c040f4c20fee00c78fd438b6781be177033742f345ab0e"
+        },
+        "512": {
+          "path": "assets/food-artwork/huangmen-chicken-rice-bowl.c6e6cdbd681d3756.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 56488,
+          "sha256": "c6e6cdbd681d37569e8a4863be68b1fcc458540dd911245a3de37542a8537da9"
+        }
+      }
+    },
+    {
+      "key": "di-san-xian-rice-bowl",
+      "name": "地三鲜盖浇饭",
+      "aliases": [
+        "地三鲜盖饭",
+        "地三鲜饭"
+      ],
+      "category": "staple",
+      "recipe_ids": [
+        "catalog-di-san-xian-rice-bowl"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-di-san-xian-rice-bowl",
+          "name": "地三鲜盖浇饭",
+          "category": "staple",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/di-san-xian-rice-bowl.md",
+          "blob_sha": "86204e5f28aa1f24b2a4c5b7dd97f45186820273",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "项目整理的家庭做法。茄子、土豆、青椒炒成带薄芡的地三鲜，和白米饭一起吃。这份家庭做法先蒸土豆，再用平底锅煎茄子和土豆。",
+            "difficulty": "★★★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 熟白米饭（短粒米） 380 克\n- 带皮茄子（去蒂） 240 克\n- 去皮蒸熟的土豆 200 克\n- 青甜椒（去蒂去籽） 140 克\n- 大豆食用油 26 克\n- 生抽 18 克\n- 白砂糖 5 克\n- 玉米淀粉 5 克\n- 去皮蒜 8 克\n- 饮用水 25 克\n\n工具：蒸锅、平底炒锅、小碗、厨房秤。"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 茄子带皮切小块。土豆去皮蒸熟后称重并切块，青椒切块，蒜切末。把生抽、糖、淀粉和水调匀。\n2. 把量好的油分次用于煎熟茄子、煎香土豆和炒青椒。加入蒜末和所有蔬菜，淋入调好的汁炒匀，分装到米饭上。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "整批约 960 克，分两份时每份约 480 克。按 2–3 人家庭用量选定的成品可食重量，熟米饭已按熟重纳入，成品重量考虑浇头炒制或焖制的蒸发，未实称。熟米饭 380 克，全批共加 26 克油、5 克糖。锅中附着在菜上的油和酱汁全部计入，生抽提供咸味。此数据适用于平底锅煎炒、未加蚝油的做法，先过油再炒或加肉的版本需按实际用量另算。含大豆、小麦。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [熟白米饭（短粒米） · 168932 · Rice, white, short-grain, cooked, unenriched](https://fdc.nal.usda.gov/food-details/168932/nutrients)\n- [带皮茄子（去蒂） · 169228 · Eggplant, raw](https://fdc.nal.usda.gov/food-details/169228/nutrients)\n- [去皮蒸熟的土豆 · 02018 · ＜いも類＞　じゃがいも　塊茎　皮なし　蒸し](https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02018_7)\n- [青甜椒（去蒂去籽） · 170427 · Peppers, sweet, green, raw](https://fdc.nal.usda.gov/food-details/170427/nutrients)\n- [大豆食用油 · 171411 · Oil, soybean, salad or cooking](https://fdc.nal.usda.gov/food-details/171411/nutrients)\n- [生抽 · 174277 · Soy sauce made from soy and wheat (shoyu)](https://fdc.nal.usda.gov/food-details/174277/nutrients)\n- [白砂糖 · 169655 · Sugars, granulated](https://fdc.nal.usda.gov/food-details/169655/nutrients)\n- [玉米淀粉 · 169698 · Cornstarch](https://fdc.nal.usda.gov/food-details/169698/nutrients)\n- [去皮蒜 · 169230 · Garlic, raw](https://fdc.nal.usda.gov/food-details/169230/nutrients)\n- [饮用水 · 173647 · Beverages, water, tap, drinking](https://fdc.nal.usda.gov/food-details/173647/nutrients)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": 480,
+        "scope": "仅适用于本项目家庭版地三鲜盖浇饭，以成品可食部分为准。整批约 960 克，分两份时每份约 480 克。熟米饭 380 克，全批共加 26 克油、5 克糖。锅中附着在菜上的油和酱汁全部计入，生抽提供咸味。此数据适用于平底锅煎炒、未加蚝油的做法，先过油再炒或加肉的版本需按实际用量另算。含大豆、小麦。",
+        "per_100g": {
+          "energy_kcal": 106.635417,
+          "protein_g": 1.907396,
+          "carbohydrate_g": 18.642542,
+          "fat_g": 2.930948
+        },
+        "source": {
+          "name": "USDA FoodData Central + MEXT 日本食品標準成分表",
+          "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+          "version": "9dff402ac4b2daae",
+          "fdc_ids": [
+            168932,
+            169228,
+            170427,
+            171411,
+            174277,
+            169655,
+            169698,
+            169230,
+            173647
+          ],
+          "providers": [
+            "usda",
+            "mext"
+          ],
+          "food_ids": [
+            {
+              "provider": "mext",
+              "id": "02018"
+            }
+          ]
+        },
+        "profile_id": "di-san-xian-rice-bowl-v1",
+        "recipe_id": "catalog-di-san-xian-rice-bowl",
+        "review_status": "approved",
+        "method": "recipe_estimate",
+        "recipe_basis": "standardized_assumptions",
+        "is_estimate": true,
+        "match": {
+          "food_identity": "家庭版地三鲜盖浇饭",
+          "state": "cooked",
+          "cooking_method": "stir_fry",
+          "edible_part": "熟白米饭、茄子、土豆、青椒及附着的油酱",
+          "oil_added": true,
+          "sugar_added": true,
+          "sauce_added": true,
+          "brand": null,
+          "excludes": [
+            "米饭、浇头或油酱用量不同的版本",
+            "原料不可食部分"
+          ]
+        },
+        "data_version": "9dff402ac4b2daae",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/di-san-xian-rice-bowl-v1.e0d9059eef6af891.json",
+          "bytes": 35896,
+          "sha256": "e0d9059eef6af891576f02b6ffddf1a021cc6fb68a57f8f9737e8d2f5b4d8708"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "di-san-xian-rice-bowl-v1",
+          "recipe_id": "catalog-di-san-xian-rice-bowl",
+          "recipe_blob_sha": "86204e5f28aa1f24b2a4c5b7dd97f45186820273",
+          "version": "1",
+          "serving_g": 480,
+          "data_version": "9dff402ac4b2daae",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "recipe_estimate",
+          "recipe_basis": "standardized_assumptions",
+          "estimate_confidence": "low",
+          "final_weight": {
+            "grams": 960,
+            "method": "household_recipe_assumption",
+            "basis": "standard_recipe_assumption",
+            "is_measured": false,
+            "servings": {
+              "min": 2,
+              "max": 3
+            },
+            "evidence": "整批约 960 克，分两份时每份约 480 克。按 2–3 人家庭用量选定的成品可食重量，熟米饭已按熟重纳入，成品重量考虑浇头炒制或焖制的蒸发，未实称。"
+          },
+          "retention_correction": "not_applied",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "仅适用于本项目家庭版地三鲜盖浇饭，以成品可食部分为准。整批约 960 克，分两份时每份约 480 克。熟米饭 380 克，全批共加 26 克油、5 克糖。锅中附着在菜上的油和酱汁全部计入，生抽提供咸味。此数据适用于平底锅煎炒、未加蚝油的做法，先过油再炒或加肉的版本需按实际用量另算。含大豆、小麦。",
+          "match": {
+            "food_identity": "家庭版地三鲜盖浇饭",
+            "state": "cooked",
+            "cooking_method": "stir_fry",
+            "edible_part": "熟白米饭、茄子、土豆、青椒及附着的油酱",
+            "oil_added": true,
+            "sugar_added": true,
+            "sauce_added": true,
+            "brand": null,
+            "excludes": [
+              "米饭、浇头或油酱用量不同的版本",
+              "原料不可食部分"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 106.635417,
+            "protein_g": 1.907396,
+            "carbohydrate_g": 18.642542,
+            "fat_g": 2.930948
+          },
+          "source": {
+            "name": "USDA FoodData Central + MEXT 日本食品標準成分表",
+            "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+            "version": "9dff402ac4b2daae",
+            "fdc_ids": [
+              168932,
+              169228,
+              170427,
+              171411,
+              174277,
+              169655,
+              169698,
+              169230,
+              173647
+            ],
+            "providers": [
+              "usda",
+              "mext"
+            ],
+            "food_ids": [
+              {
+                "provider": "mext",
+                "id": "02018"
+              }
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": true,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/di-san-xian-rice-bowl-v1.e0d9059eef6af891.json",
+            "bytes": 35896,
+            "sha256": "e0d9059eef6af891576f02b6ffddf1a021cc6fb68a57f8f9737e8d2f5b4d8708"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone illustrated Chinese rice plate sticker for Recipe Art Catalog. Rounded Q-style food illustration, crisp dark navy outer contours, clean internal outlines, pale sky-blue double rim on a simple white round ceramic plate, soft warm painted highlights. Draw only this dish: A Chinese vegetable stir-fry of broad purple-skinned eggplant wedges, thin golden potato wedges and bright green bell pepper chunks, coated with a light glossy brown sauce, over the right half of a mound of steamed white rice. Exactly those three vegetables as the visible topping, no meat, no herbs. Keep the white rice clearly visible as the base under some of the sauce, with an uncovered left side so this immediately reads as one rice meal. Show whole plate fully visible and centered from an elevated three-quarter view, square composition, sharp and legible at 44 pixels, ample clear margin all around, genuinely transparent RGBA. No cutlery, props, floor, people, text, branding or exterior shadows.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_RICE_TOPPINGS_20261116.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/di-san-xian-rice-bowl.d50204046f8c5694.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 21424,
+          "sha256": "d50204046f8c56949cb09d52c6da2a47a4c883b81137bb26120d01b0d7e34e1f"
+        },
+        "512": {
+          "path": "assets/food-artwork/di-san-xian-rice-bowl.c55fa14a57016e3e.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 59624,
+          "sha256": "c55fa14a57016e3ea9c6acd9eb976f4cacbc36f660465cdd75098ed50f51cc53"
+        }
+      }
+    },
+    {
+      "key": "espresso",
+      "name": "意式浓缩咖啡",
+      "aliases": [
+        "意式浓缩",
+        "浓缩咖啡",
+        "Espresso"
+      ],
+      "category": "drink",
+      "recipe_ids": [
+        "catalog-espresso"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-espresso",
+          "name": "意式浓缩咖啡",
+          "category": "drink",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/espresso.md",
+          "blob_sha": "bab3f6aace5bfb621af9db8005061a91b42cb738",
+          "origin": "project",
+          "version": "1",
+          "entry_type": "generic_food",
+          "details": {
+            "introduction": "项目整理的通用饮品参考。原味意式浓缩咖啡，营养参照美国 USDA 餐饮现制浓缩咖啡液。",
+            "difficulty": null,
+            "sections": [
+              {
+                "heading": "食品范围",
+                "markdown": "现萃纯意式浓缩咖啡，不含牛奶、糖和风味糖浆。USDA 来源有约 29.6 克的单份换算，以实际液重为准。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [Beverages, coffee, brewed, espresso, restaurant-prepared](https://fdc.nal.usda.gov/food-details/171891/nutrients)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": 29.6,
+        "scope": "现萃纯意式浓缩咖啡，不含牛奶、糖和风味糖浆。USDA 来源有约 29.6 克的单份换算，以实际液重为准。",
+        "per_100g": {
+          "energy_kcal": 9,
+          "protein_g": 0.12,
+          "carbohydrate_g": 1.67,
+          "fat_g": 0.18
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/171891/nutrients",
+          "version": "5f1f025af7796385",
+          "fdc_ids": [
+            171891
+          ]
+        },
+        "profile_id": "espresso-v1",
+        "recipe_id": "catalog-espresso",
+        "review_status": "approved",
+        "method": "usda_direct",
+        "recipe_basis": "source_recipe",
+        "is_estimate": false,
+        "match": {
+          "food_identity": "意式浓缩咖啡",
+          "state": "ready_to_eat",
+          "cooking_method": "espresso_extraction",
+          "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "market": "US",
+          "excludes": [
+            "加糖、加奶或风味糖浆",
+            "脱咖啡因浓缩咖啡"
+          ]
+        },
+        "data_version": "5f1f025af7796385",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/espresso-v1.eeae0ca4c0c98898.json",
+          "bytes": 5585,
+          "sha256": "eeae0ca4c0c988984b6128695398a14f4ef874ffef3744c930d7f266b3642b17"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "espresso-v1",
+          "recipe_id": "catalog-espresso",
+          "recipe_blob_sha": "bab3f6aace5bfb621af9db8005061a91b42cb738",
+          "version": "1",
+          "serving_g": 29.6,
+          "data_version": "5f1f025af7796385",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "usda_direct",
+          "recipe_basis": "source_recipe",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "现萃纯意式浓缩咖啡，不含牛奶、糖和风味糖浆。USDA 来源有约 29.6 克的单份换算，以实际液重为准。",
+          "match": {
+            "food_identity": "意式浓缩咖啡",
+            "state": "ready_to_eat",
+            "cooking_method": "espresso_extraction",
+            "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+            "oil_added": false,
+            "sugar_added": false,
+            "sauce_added": false,
+            "brand": null,
+            "market": "US",
+            "excludes": [
+              "加糖、加奶或风味糖浆",
+              "脱咖啡因浓缩咖啡"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 9,
+            "protein_g": 0.12,
+            "carbohydrate_g": 1.67,
+            "fat_g": 0.18
+          },
+          "source": {
+            "name": "USDA FoodData Central",
+            "url": "https://fdc.nal.usda.gov/food-details/171891/nutrients",
+            "version": "5f1f025af7796385",
+            "fdc_ids": [
+              171891
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": false,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/espresso-v1.eeae0ca4c0c98898.json",
+            "bytes": 5585,
+            "sha256": "eeae0ca4c0c988984b6128695398a14f4ef874ffef3744c930d7f266b3642b17"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone Chinese food catalog sticker for Recipe Art Catalog. Draw exactly a small white demitasse with a little near-black espresso and a distinctly rich hazelnut crema ring, matching blue-rim white saucer; no tall mug. Rounded Q-style illustrated food, readable clean deep navy outlines, pale sky-blue rims on white ceramics where relevant, warm softly painted highlights, cohesive polished catalog style. Elevated three-quarter view, square composition, entire vessel centered and fully visible, generous clear margins, recognizable at 44 px. True transparent RGBA, no text, people, branding, straws, spoons, scenery, surfaces, or exterior shadows.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版饮品、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_COFFEE_AND_DRINKS_20261116.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/espresso.d2cd6e0b463fb065.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 12634,
+          "sha256": "d2cd6e0b463fb065942a6c8714ca421f4f6ea1f42bceb8aabd3073208141182c"
+        },
+        "512": {
+          "path": "assets/food-artwork/espresso.0ce9afd5cf082859.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 30586,
+          "sha256": "0ce9afd5cf082859eab173e58e25a6f59b44d3dc961319ca186cc74e16b0ff96"
+        }
+      }
+    },
+    {
+      "key": "americano",
+      "name": "美式咖啡",
+      "aliases": [
+        "美式",
+        "无糖美式",
+        "Americano"
+      ],
+      "category": "drink",
+      "recipe_ids": [
+        "catalog-americano"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-americano",
+          "name": "美式咖啡",
+          "category": "drink",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/americano.md",
+          "blob_sha": "9d9cf8a290a891fa377ce4e4acbc41ab5ab083c6",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "项目整理的家庭做法。意式浓缩加热水调成的原味无糖美式。",
+            "difficulty": "★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 意式浓缩咖啡液 36 克\n- 饮用热水 204 克"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 萃取 36 克浓缩咖啡。\n2. 另称 204 克饮用热水，倒入杯中与咖啡混合。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "单杯参考 240 克。按冲煮或加热完成后称出的咖啡、水、牛奶或记明的其他可食配料净重计，所有成分入杯，无后续煮沸或过滤。36 克浓缩咖啡加 204 克水，不含冰、奶、糖或风味糖浆。按实际可饮液体重量换算。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [Beverages, coffee, brewed, espresso, restaurant-prepared](https://fdc.nal.usda.gov/food-details/171891/nutrients)\n- [Beverages, water, tap, drinking](https://fdc.nal.usda.gov/food-details/173647/nutrients)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": 240,
+        "per_serving": {
+          "label": "一人份",
+          "grams": 240,
+          "nutrients": {
+            "energy_kcal": 3.24,
+            "protein_g": 0.0432,
+            "carbohydrate_g": 0.6012,
+            "fat_g": 0.0648
+          }
+        },
+        "scope": "36 克浓缩咖啡加 204 克水，不含冰、奶、糖或风味糖浆。按实际可饮液体重量换算。",
+        "per_100g": {
+          "energy_kcal": 1.35,
+          "protein_g": 0.018,
+          "carbohydrate_g": 0.2505,
+          "fat_g": 0.027
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/171891/nutrients",
+          "version": "6cb133591701c921",
+          "fdc_ids": [
+            171891,
+            173647
+          ]
+        },
+        "profile_id": "americano-v1",
+        "recipe_id": "catalog-americano",
+        "review_status": "approved",
+        "method": "usda_recipe_estimate",
+        "recipe_basis": "source_recipe",
+        "is_estimate": true,
+        "match": {
+          "food_identity": "美式咖啡",
+          "state": "ready_to_eat",
+          "cooking_method": "espresso_and_hot_water",
+          "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "额外加糖、奶或风味糖浆",
+            "冰块与冰块融水"
+          ]
+        },
+        "data_version": "6cb133591701c921",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/americano-v1.4f6f557c96700872.json",
+          "bytes": 10401,
+          "sha256": "4f6f557c96700872febae490892067bde35e045818498b29e008a6610be04485"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "americano-v1",
+          "recipe_id": "catalog-americano",
+          "recipe_blob_sha": "9d9cf8a290a891fa377ce4e4acbc41ab5ab083c6",
+          "version": "1",
+          "serving_g": 240,
+          "per_serving": {
+            "label": "一人份",
+            "grams": 240,
+            "nutrients": {
+              "energy_kcal": 3.24,
+              "protein_g": 0.0432,
+              "carbohydrate_g": 0.6012,
+              "fat_g": 0.0648
+            }
+          },
+          "data_version": "6cb133591701c921",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "usda_recipe_estimate",
+          "recipe_basis": "source_recipe",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "36 克浓缩咖啡加 204 克水，不含冰、奶、糖或风味糖浆。按实际可饮液体重量换算。",
+          "match": {
+            "food_identity": "美式咖啡",
+            "state": "ready_to_eat",
+            "cooking_method": "espresso_and_hot_water",
+            "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+            "oil_added": false,
+            "sugar_added": false,
+            "sauce_added": false,
+            "brand": null,
+            "excludes": [
+              "额外加糖、奶或风味糖浆",
+              "冰块与冰块融水"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 1.35,
+            "protein_g": 0.018,
+            "carbohydrate_g": 0.2505,
+            "fat_g": 0.027
+          },
+          "source": {
+            "name": "USDA FoodData Central",
+            "url": "https://fdc.nal.usda.gov/food-details/171891/nutrients",
+            "version": "6cb133591701c921",
+            "fdc_ids": [
+              171891,
+              173647
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": true,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/americano-v1.4f6f557c96700872.json",
+            "bytes": 10401,
+            "sha256": "4f6f557c96700872febae490892067bde35e045818498b29e008a6610be04485"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone Chinese food catalog sticker for Recipe Art Catalog. Draw exactly a fuller white ceramic coffee cup of very dark translucent Americano with a subtle light coffee rim and no milk, matching blue-rim saucer. Rounded Q-style illustrated food, readable clean deep navy outlines, pale sky-blue rims on white ceramics where relevant, warm softly painted highlights, cohesive polished catalog style. Elevated three-quarter view, square composition, entire vessel centered and fully visible, generous clear margins, recognizable at 44 px. True transparent RGBA, no text, people, branding, straws, spoons, scenery, surfaces, or exterior shadows.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版饮品、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_COFFEE_AND_DRINKS_20261116.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/americano.54cd1c8a0e5eaa16.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14240,
+          "sha256": "54cd1c8a0e5eaa1616a2ce127839a28a75882d6e44bb4a3adeaabc45168f8b3b"
+        },
+        "512": {
+          "path": "assets/food-artwork/americano.2f7ebead14ebb8a5.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 34468,
+          "sha256": "2f7ebead14ebb8a5ce895e8139f180b07e4ff07baced59c0ec0148556b69708e"
+        }
+      }
+    },
+    {
+      "key": "caffe-latte",
+      "name": "拿铁咖啡",
+      "aliases": [
+        "拿铁",
+        "原味拿铁",
+        "Latte",
+        "Caffè Latte"
+      ],
+      "category": "drink",
+      "recipe_ids": [
+        "catalog-caffe-latte"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-caffe-latte",
+          "name": "拿铁咖啡",
+          "category": "drink",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/caffe-latte.md",
+          "blob_sha": "3f6c5c490cb0778c29c829d8f5e2f4dec1880850",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "项目整理的家庭做法。意式浓缩加热全脂奶和薄奶泡，咖啡与奶在杯中混合。",
+            "difficulty": "★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 意式浓缩咖啡液 36 克\n- 原味全脂牛奶（加热打泡后净重） 204 克"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 萃取 36 克意式浓缩。把全脂牛奶加热并打出薄奶泡。\n2. 将称出的 204 克牛奶连薄泡倒入杯内，和浓缩咖啡混合。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "单杯参考 240 克。按冲煮或加热完成后称出的咖啡、水、牛奶或记明的其他可食配料净重计，所有成分入杯，无后续煮沸或过滤。36 克浓缩和 204 克全脂奶成杯，无额外糖或糖浆。碳水包含牛奶中的天然乳糖。换奶或加糖时按实际配方另算。含乳。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [Beverages, coffee, brewed, espresso, restaurant-prepared](https://fdc.nal.usda.gov/food-details/171891/nutrients)\n- [Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D](https://fdc.nal.usda.gov/food-details/172217/nutrients)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": 240,
+        "per_serving": {
+          "label": "一人份",
+          "grams": 240,
+          "nutrients": {
+            "energy_kcal": 127.68,
+            "protein_g": 6.4692,
+            "carbohydrate_g": 10.3524,
+            "fat_g": 6.7356
+          }
+        },
+        "scope": "36 克浓缩和 204 克全脂奶成杯，无额外糖或糖浆。碳水包含牛奶中的天然乳糖。换奶或加糖时按实际配方另算。含乳。",
+        "per_100g": {
+          "energy_kcal": 53.2,
+          "protein_g": 2.6955,
+          "carbohydrate_g": 4.3135,
+          "fat_g": 2.8065
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/171891/nutrients",
+          "version": "e4bb4eaeb6c23cc9",
+          "fdc_ids": [
+            171891,
+            172217
+          ]
+        },
+        "profile_id": "caffe-latte-v1",
+        "recipe_id": "catalog-caffe-latte",
+        "review_status": "approved",
+        "method": "usda_recipe_estimate",
+        "recipe_basis": "source_recipe",
+        "is_estimate": true,
+        "match": {
+          "food_identity": "拿铁咖啡",
+          "state": "ready_to_eat",
+          "cooking_method": "espresso_and_steamed_milk",
+          "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "糖浆、额外奶油",
+            "脱脂奶、植物饮料或其他奶配方"
+          ]
+        },
+        "data_version": "e4bb4eaeb6c23cc9",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/caffe-latte-v1.628f38b3268ce4dc.json",
+          "bytes": 10806,
+          "sha256": "628f38b3268ce4dc00001fe5f4c6b1dbb084b69a4eebe5f33b1ddecd828204f7"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "caffe-latte-v1",
+          "recipe_id": "catalog-caffe-latte",
+          "recipe_blob_sha": "3f6c5c490cb0778c29c829d8f5e2f4dec1880850",
+          "version": "1",
+          "serving_g": 240,
+          "per_serving": {
+            "label": "一人份",
+            "grams": 240,
+            "nutrients": {
+              "energy_kcal": 127.68,
+              "protein_g": 6.4692,
+              "carbohydrate_g": 10.3524,
+              "fat_g": 6.7356
+            }
+          },
+          "data_version": "e4bb4eaeb6c23cc9",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "usda_recipe_estimate",
+          "recipe_basis": "source_recipe",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "36 克浓缩和 204 克全脂奶成杯，无额外糖或糖浆。碳水包含牛奶中的天然乳糖。换奶或加糖时按实际配方另算。含乳。",
+          "match": {
+            "food_identity": "拿铁咖啡",
+            "state": "ready_to_eat",
+            "cooking_method": "espresso_and_steamed_milk",
+            "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+            "oil_added": false,
+            "sugar_added": false,
+            "sauce_added": false,
+            "brand": null,
+            "excludes": [
+              "糖浆、额外奶油",
+              "脱脂奶、植物饮料或其他奶配方"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 53.2,
+            "protein_g": 2.6955,
+            "carbohydrate_g": 4.3135,
+            "fat_g": 2.8065
+          },
+          "source": {
+            "name": "USDA FoodData Central",
+            "url": "https://fdc.nal.usda.gov/food-details/171891/nutrients",
+            "version": "e4bb4eaeb6c23cc9",
+            "fdc_ids": [
+              171891,
+              172217
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": true,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/caffe-latte-v1.628f38b3268ce4dc.json",
+            "bytes": 10806,
+            "sha256": "628f38b3268ce4dc00001fe5f4c6b1dbb084b69a4eebe5f33b1ddecd828204f7"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone Chinese food catalog sticker for Recipe Art Catalog. Draw exactly a wide white ceramic latte cup and matching saucer; smooth light tan milk coffee with a clean creamy white rosetta of microfoam on the surface. Rounded Q-style illustrated food, readable clean deep navy outlines, pale sky-blue rims on white ceramics where relevant, warm softly painted highlights, cohesive polished catalog style. Elevated three-quarter view, square composition, entire vessel centered and fully visible, generous clear margins, recognizable at 44 px. True transparent RGBA, no text, people, branding, straws, spoons, scenery, surfaces, or exterior shadows.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版饮品、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_COFFEE_AND_DRINKS_20261116.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/caffe-latte.1ad56dfc469fa39e.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 15100,
+          "sha256": "1ad56dfc469fa39ee1babb21177acd90131bd07a6c3f20d5a375189a74b3da0c"
+        },
+        "512": {
+          "path": "assets/food-artwork/caffe-latte.cb7f01d96a4460af.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 37032,
+          "sha256": "cb7f01d96a4460af1fa5dbd14d4e1984c6f5c0818dbb526da06e40027e508f60"
+        }
+      }
+    },
+    {
+      "key": "cappuccino",
+      "name": "卡布奇诺",
+      "aliases": [
+        "卡布奇诺咖啡",
+        "卡布其诺",
+        "Cappuccino"
+      ],
+      "category": "drink",
+      "recipe_ids": [
+        "catalog-cappuccino"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-cappuccino",
+          "name": "卡布奇诺",
+          "category": "drink",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cappuccino.md",
+          "blob_sha": "c79aaf1409300ad8d0318ec271cd7f7c43fc4203",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "项目整理的家庭做法。用意式浓缩和全脂奶制作，奶泡打得比拿铁厚。",
+            "difficulty": "★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 意式浓缩咖啡液 36 克\n- 原味全脂牛奶（加热打泡后净重） 144 克"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 萃取 36 克浓缩咖啡。把全脂牛奶加热并打出较厚奶泡。\n2. 称取 144 克牛奶连奶泡倒入咖啡。奶泡按实际重量随牛奶计入。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "单杯参考 180 克。按冲煮或加热完成后称出的咖啡、水、牛奶或记明的其他可食配料净重计，所有成分入杯，无后续煮沸或过滤。36 克浓缩和 144 克全脂奶连奶泡成杯，无额外糖、巧克力粉或糖浆。含乳。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [Beverages, coffee, brewed, espresso, restaurant-prepared](https://fdc.nal.usda.gov/food-details/171891/nutrients)\n- [Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D](https://fdc.nal.usda.gov/food-details/172217/nutrients)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": 180,
+        "per_serving": {
+          "label": "一人份",
+          "grams": 180,
+          "nutrients": {
+            "energy_kcal": 91.08,
+            "protein_g": 4.5792,
+            "carbohydrate_g": 7.4844,
+            "fat_g": 4.7736
+          }
+        },
+        "scope": "36 克浓缩和 144 克全脂奶连奶泡成杯，无额外糖、巧克力粉或糖浆。含乳。",
+        "per_100g": {
+          "energy_kcal": 50.6,
+          "protein_g": 2.544,
+          "carbohydrate_g": 4.158,
+          "fat_g": 2.652
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/171891/nutrients",
+          "version": "5b488c11787c1fa8",
+          "fdc_ids": [
+            171891,
+            172217
+          ]
+        },
+        "profile_id": "cappuccino-v1",
+        "recipe_id": "catalog-cappuccino",
+        "review_status": "approved",
+        "method": "usda_recipe_estimate",
+        "recipe_basis": "source_recipe",
+        "is_estimate": true,
+        "match": {
+          "food_identity": "卡布奇诺",
+          "state": "ready_to_eat",
+          "cooking_method": "espresso_and_foamed_milk",
+          "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "加糖、巧克力粉、糖浆或奶油的版本",
+            "额外奶量或代用奶"
+          ]
+        },
+        "data_version": "5b488c11787c1fa8",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/cappuccino-v1.8419e086b57b7276.json",
+          "bytes": 10633,
+          "sha256": "8419e086b57b72769ac5b51f0559d8c93e4215f5f4472b09ae08cef2c95b5b59"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "cappuccino-v1",
+          "recipe_id": "catalog-cappuccino",
+          "recipe_blob_sha": "c79aaf1409300ad8d0318ec271cd7f7c43fc4203",
+          "version": "1",
+          "serving_g": 180,
+          "per_serving": {
+            "label": "一人份",
+            "grams": 180,
+            "nutrients": {
+              "energy_kcal": 91.08,
+              "protein_g": 4.5792,
+              "carbohydrate_g": 7.4844,
+              "fat_g": 4.7736
+            }
+          },
+          "data_version": "5b488c11787c1fa8",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "usda_recipe_estimate",
+          "recipe_basis": "source_recipe",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "36 克浓缩和 144 克全脂奶连奶泡成杯，无额外糖、巧克力粉或糖浆。含乳。",
+          "match": {
+            "food_identity": "卡布奇诺",
+            "state": "ready_to_eat",
+            "cooking_method": "espresso_and_foamed_milk",
+            "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+            "oil_added": false,
+            "sugar_added": false,
+            "sauce_added": false,
+            "brand": null,
+            "excludes": [
+              "加糖、巧克力粉、糖浆或奶油的版本",
+              "额外奶量或代用奶"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 50.6,
+            "protein_g": 2.544,
+            "carbohydrate_g": 4.158,
+            "fat_g": 2.652
+          },
+          "source": {
+            "name": "USDA FoodData Central",
+            "url": "https://fdc.nal.usda.gov/food-details/171891/nutrients",
+            "version": "5b488c11787c1fa8",
+            "fdc_ids": [
+              171891,
+              172217
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": true,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/cappuccino-v1.8419e086b57b7276.json",
+            "bytes": 10633,
+            "sha256": "8419e086b57b72769ac5b51f0559d8c93e4215f5f4472b09ae08cef2c95b5b59"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone Chinese food catalog sticker for Recipe Art Catalog. Draw exactly a white ceramic cappuccino cup and matching saucer with thick pillowy ivory milk foam, brown coffee ring visible, natural domed foam with no chocolate dust and no latte art. Rounded Q-style illustrated food, readable clean deep navy outlines, pale sky-blue rims on white ceramics where relevant, warm softly painted highlights, cohesive polished catalog style. Elevated three-quarter view, square composition, entire vessel centered and fully visible, generous clear margins, recognizable at 44 px. True transparent RGBA, no text, people, branding, straws, spoons, scenery, surfaces, or exterior shadows.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版饮品、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_COFFEE_AND_DRINKS_20261116.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/cappuccino.3732f232a4f39e8c.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14178,
+          "sha256": "3732f232a4f39e8c9dd8504d6985df052e37613b46c3dffe14e429674d5baec0"
+        },
+        "512": {
+          "path": "assets/food-artwork/cappuccino.8c75783e0b7e1904.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 35382,
+          "sha256": "8c75783e0b7e190400db39e3ecf6be47ca31c38532bc97f2ff0e67c46843f6eb"
+        }
+      }
+    },
+    {
+      "key": "caffe-mocha",
+      "name": "摩卡咖啡",
+      "aliases": [
+        "摩卡",
+        "巧克力摩卡",
+        "Mocha",
+        "Caffè Mocha"
+      ],
+      "category": "drink",
+      "recipe_ids": [
+        "catalog-caffe-mocha"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-caffe-mocha",
+          "name": "摩卡咖啡",
+          "category": "drink",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/caffe-mocha.md",
+          "blob_sha": "8d38171e71163b1f8824f89a09dfe6b2c477a42b",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "项目整理的家庭做法。在意式浓缩和全脂奶中加入无糖可可粉，再以白砂糖调味。",
+            "difficulty": "★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 意式浓缩咖啡液 36 克\n- 原味全脂牛奶（加热打泡后净重） 187 克\n- 无糖可可粉 7 克\n- 白砂糖 10 克"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 冲出 36 克意式浓缩，将可可粉和糖趁热调匀。\n2. 倒入 187 克已加热、称量的全脂奶并搅匀。可可粉可留一小撮撒在奶泡表面，总用量不变。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "单杯参考 240 克。按冲煮或加热完成后称出的咖啡、水、牛奶或记明的其他可食配料净重计，所有成分入杯，无后续煮沸或过滤。全脂奶、7 克无糖可可粉和 10 克白砂糖版本，糖和奶均计入。未使用巧克力糖浆、鲜奶油或装饰酱。含乳。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [Beverages, coffee, brewed, espresso, restaurant-prepared](https://fdc.nal.usda.gov/food-details/171891/nutrients)\n- [Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D](https://fdc.nal.usda.gov/food-details/172217/nutrients)\n- [Cocoa, dry powder, unsweetened](https://fdc.nal.usda.gov/food-details/169593/nutrients)\n- [Sugars, granulated](https://fdc.nal.usda.gov/food-details/169655/nutrients)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": 240,
+        "per_serving": {
+          "label": "一人份",
+          "grams": 240,
+          "nutrients": {
+            "energy_kcal": 171.97,
+            "protein_g": 7.3057,
+            "carbohydrate_g": 23.5928,
+            "fat_g": 7.1387
+          }
+        },
+        "scope": "全脂奶、7 克无糖可可粉和 10 克白砂糖版本，糖和奶均计入。未使用巧克力糖浆、鲜奶油或装饰酱。含乳。",
+        "per_100g": {
+          "energy_kcal": 71.654167,
+          "protein_g": 3.044042,
+          "carbohydrate_g": 9.830333,
+          "fat_g": 2.974458
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/171891/nutrients",
+          "version": "f4e22edd91dc0077",
+          "fdc_ids": [
+            171891,
+            172217,
+            169593,
+            169655
+          ]
+        },
+        "profile_id": "caffe-mocha-v1",
+        "recipe_id": "catalog-caffe-mocha",
+        "review_status": "approved",
+        "method": "usda_recipe_estimate",
+        "recipe_basis": "source_recipe",
+        "is_estimate": true,
+        "match": {
+          "food_identity": "摩卡咖啡",
+          "state": "ready_to_eat",
+          "cooking_method": "espresso_with_milk_and_cocoa",
+          "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+          "oil_added": false,
+          "sugar_added": true,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "巧克力糖浆、打发鲜奶油和添加糖不同的版本",
+            "瓶装摩卡或三合一速溶"
+          ]
+        },
+        "data_version": "f4e22edd91dc0077",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/caffe-mocha-v1.f3dd36d25a90fb13.json",
+          "bytes": 16273,
+          "sha256": "f3dd36d25a90fb136424390fb54472e4852321e792bee3643c72e075d2fdb2c4"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "caffe-mocha-v1",
+          "recipe_id": "catalog-caffe-mocha",
+          "recipe_blob_sha": "8d38171e71163b1f8824f89a09dfe6b2c477a42b",
+          "version": "1",
+          "serving_g": 240,
+          "per_serving": {
+            "label": "一人份",
+            "grams": 240,
+            "nutrients": {
+              "energy_kcal": 171.97,
+              "protein_g": 7.3057,
+              "carbohydrate_g": 23.5928,
+              "fat_g": 7.1387
+            }
+          },
+          "data_version": "f4e22edd91dc0077",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "usda_recipe_estimate",
+          "recipe_basis": "source_recipe",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "全脂奶、7 克无糖可可粉和 10 克白砂糖版本，糖和奶均计入。未使用巧克力糖浆、鲜奶油或装饰酱。含乳。",
+          "match": {
+            "food_identity": "摩卡咖啡",
+            "state": "ready_to_eat",
+            "cooking_method": "espresso_with_milk_and_cocoa",
+            "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+            "oil_added": false,
+            "sugar_added": true,
+            "sauce_added": false,
+            "brand": null,
+            "excludes": [
+              "巧克力糖浆、打发鲜奶油和添加糖不同的版本",
+              "瓶装摩卡或三合一速溶"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 71.654167,
+            "protein_g": 3.044042,
+            "carbohydrate_g": 9.830333,
+            "fat_g": 2.974458
+          },
+          "source": {
+            "name": "USDA FoodData Central",
+            "url": "https://fdc.nal.usda.gov/food-details/171891/nutrients",
+            "version": "f4e22edd91dc0077",
+            "fdc_ids": [
+              171891,
+              172217,
+              169593,
+              169655
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": true,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/caffe-mocha-v1.f3dd36d25a90fb13.json",
+            "bytes": 16273,
+            "sha256": "f3dd36d25a90fb136424390fb54472e4852321e792bee3643c72e075d2fdb2c4"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone Chinese food catalog sticker for Recipe Art Catalog. Draw exactly white ceramic coffee cup and matching saucer, chocolate-brown mocha with a flat pale cocoa-dusted milk foam cap and no whipped cream or syrup decoration. Rounded Q-style illustrated food, readable clean deep navy outlines, pale sky-blue rims on white ceramics where relevant, warm softly painted highlights, cohesive polished catalog style. Elevated three-quarter view, square composition, entire vessel centered and fully visible, generous clear margins, recognizable at 44 px. True transparent RGBA, no text, people, branding, straws, spoons, scenery, surfaces, or exterior shadows.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版饮品、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_COFFEE_AND_DRINKS_20261116.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/caffe-mocha.750960e387622819.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17756,
+          "sha256": "750960e387622819b33fef685892926242f6e3f0262b2ed8ccb874990ce1f9e7"
+        },
+        "512": {
+          "path": "assets/food-artwork/caffe-mocha.30f23858e72d09a8.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 51214,
+          "sha256": "30f23858e72d09a84bf62585efb9faf260ded01f29eac960223d9401d3284c8d"
+        }
+      }
+    },
+    {
+      "key": "regular-cola",
+      "name": "含糖可乐",
+      "aliases": [
+        "可乐",
+        "普通可乐",
+        "经典含糖可乐",
+        "Regular Cola"
+      ],
+      "category": "drink",
+      "recipe_ids": [
+        "catalog-regular-cola"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-regular-cola",
+          "name": "含糖可乐",
+          "category": "drink",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/regular-cola.md",
+          "blob_sha": "a2f828c6798b67b8ebc2f9b794152bfa81591529",
+          "origin": "project",
+          "version": "1",
+          "entry_type": "generic_food",
+          "details": {
+            "introduction": "项目整理的通用饮品参考。普通含糖可乐。按 USDA 通用可乐成分参考及实际喝下的液体重量换算。",
+            "difficulty": null,
+            "sections": [
+              {
+                "heading": "食品范围",
+                "markdown": "USDA 美国通用含糖可乐，每 100 克按可饮液体、排除冰块及融水计。具体品牌及销售地区用包装标签。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [Beverages, carbonated, cola, regular](https://fdc.nal.usda.gov/food-details/174852/nutrients)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": null,
+        "scope": "USDA 美国通用含糖可乐，每 100 克按可饮液体、排除冰块及融水计。具体品牌及销售地区用包装标签。",
+        "per_100g": {
+          "energy_kcal": 42,
+          "protein_g": 0,
+          "carbohydrate_g": 10.4,
+          "fat_g": 0.25
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/174852/nutrients",
+          "version": "bd32135c278b025e",
+          "fdc_ids": [
+            174852
+          ]
+        },
+        "profile_id": "regular-cola-v1",
+        "recipe_id": "catalog-regular-cola",
+        "review_status": "approved",
+        "method": "usda_direct",
+        "recipe_basis": "source_recipe",
+        "is_estimate": false,
+        "match": {
+          "food_identity": "含糖可乐",
+          "state": "ready_to_eat",
+          "cooking_method": "regular_carbonated_cola",
+          "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+          "oil_added": false,
+          "sugar_added": true,
+          "sauce_added": false,
+          "brand": null,
+          "market": "US",
+          "excludes": [
+            "无糖或减糖可乐",
+            "特定品牌及地区标签",
+            "加冰稀释"
+          ]
+        },
+        "data_version": "bd32135c278b025e",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/regular-cola-v1.2713c4fdbc6a66c4.json",
+          "bytes": 5637,
+          "sha256": "2713c4fdbc6a66c4f99aae15895590768246a04961fb4194e97aec7b962d2f7c"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "regular-cola-v1",
+          "recipe_id": "catalog-regular-cola",
+          "recipe_blob_sha": "a2f828c6798b67b8ebc2f9b794152bfa81591529",
+          "version": "1",
+          "data_version": "bd32135c278b025e",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "usda_direct",
+          "recipe_basis": "source_recipe",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "USDA 美国通用含糖可乐，每 100 克按可饮液体、排除冰块及融水计。具体品牌及销售地区用包装标签。",
+          "match": {
+            "food_identity": "含糖可乐",
+            "state": "ready_to_eat",
+            "cooking_method": "regular_carbonated_cola",
+            "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+            "oil_added": false,
+            "sugar_added": true,
+            "sauce_added": false,
+            "brand": null,
+            "market": "US",
+            "excludes": [
+              "无糖或减糖可乐",
+              "特定品牌及地区标签",
+              "加冰稀释"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 42,
+            "protein_g": 0,
+            "carbohydrate_g": 10.4,
+            "fat_g": 0.25
+          },
+          "source": {
+            "name": "USDA FoodData Central",
+            "url": "https://fdc.nal.usda.gov/food-details/174852/nutrients",
+            "version": "bd32135c278b025e",
+            "fdc_ids": [
+              174852
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": false,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/regular-cola-v1.2713c4fdbc6a66c4.json",
+            "bytes": 5637,
+            "sha256": "2713c4fdbc6a66c4f99aae15895590768246a04961fb4194e97aec7b962d2f7c"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone Chinese food catalog sticker for Recipe Art Catalog. Draw exactly one short clear glass full of dark caramel brown carbonated cola, light catching amber edges and tiny visible bubbles, NO ice and NO garnish. Rounded Q-style illustrated food, readable clean deep navy outlines, pale sky-blue rims on white ceramics where relevant, warm softly painted highlights, cohesive polished catalog style. Elevated three-quarter view, square composition, entire vessel centered and fully visible, generous clear margins, recognizable at 44 px. True transparent RGBA, no text, people, branding, straws, spoons, scenery, surfaces, or exterior shadows.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版饮品、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_COFFEE_AND_DRINKS_20261116.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/regular-cola.0a612f742d0fb0bf.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 15854,
+          "sha256": "0a612f742d0fb0bfac1d2ab21f1ef3526a13dc218e1a6d2da25a3e723e82cb0d"
+        },
+        "512": {
+          "path": "assets/food-artwork/regular-cola.8bef3703b513822e.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 43908,
+          "sha256": "8bef3703b513822e5f8ffe4d0b76c70f911a6f442caa4687c1e470d5147ecb4d"
+        }
+      }
+    },
+    {
+      "key": "zero-sugar-cola",
+      "name": "无糖可乐",
+      "aliases": [
+        "零糖可乐",
+        "低热量可乐",
+        "Diet Cola"
+      ],
+      "category": "drink",
+      "recipe_ids": [
+        "catalog-zero-sugar-cola"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-zero-sugar-cola",
+          "name": "无糖可乐",
+          "category": "drink",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/zero-sugar-cola.md",
+          "blob_sha": "973800365f2f0af89abea4ce6ad689467698460b",
+          "origin": "project",
+          "version": "1",
+          "entry_type": "generic_food",
+          "details": {
+            "introduction": "项目整理的通用饮品参考。通用无糖可乐，使用 USDA 调查型通用食品。零糖口味仍以营养标签为准。",
+            "difficulty": null,
+            "sections": [
+              {
+                "heading": "食品范围",
+                "markdown": "USDA Diet Cola 通用无糖可乐；参考热量与总碳水按来源保留。冰块和融水不计入，品牌产品需另查对应地区标签。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [Soft drink, cola, diet](https://fdc.nal.usda.gov/food-details/2710542/nutrients)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": null,
+        "scope": "USDA Diet Cola 通用无糖可乐；参考热量与总碳水按来源保留。冰块和融水不计入，品牌产品需另查对应地区标签。",
+        "per_100g": {
+          "energy_kcal": 2,
+          "protein_g": 0.11,
+          "carbohydrate_g": 0.29,
+          "fat_g": 0.03
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/2710542/nutrients",
+          "version": "3c647f19c3a23bc8",
+          "fdc_ids": [
+            2710542
+          ]
+        },
+        "profile_id": "zero-sugar-cola-v1",
+        "recipe_id": "catalog-zero-sugar-cola",
+        "review_status": "approved",
+        "method": "usda_direct",
+        "recipe_basis": "source_recipe",
+        "is_estimate": false,
+        "match": {
+          "food_identity": "无糖可乐",
+          "state": "ready_to_eat",
+          "cooking_method": "diet_carbonated_cola",
+          "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "market": "US",
+          "excludes": [
+            "普通含糖或仅减糖可乐",
+            "品牌、脱咖啡因或风味可乐规格",
+            "加冰稀释"
+          ]
+        },
+        "data_version": "3c647f19c3a23bc8",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/zero-sugar-cola-v1.44701f6ef4763b5d.json",
+          "bytes": 5631,
+          "sha256": "44701f6ef4763b5dbef1d2e7be557a058601ce211c15cc3f37b2218741af9f4d"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "zero-sugar-cola-v1",
+          "recipe_id": "catalog-zero-sugar-cola",
+          "recipe_blob_sha": "973800365f2f0af89abea4ce6ad689467698460b",
+          "version": "1",
+          "data_version": "3c647f19c3a23bc8",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "usda_direct",
+          "recipe_basis": "source_recipe",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "USDA Diet Cola 通用无糖可乐；参考热量与总碳水按来源保留。冰块和融水不计入，品牌产品需另查对应地区标签。",
+          "match": {
+            "food_identity": "无糖可乐",
+            "state": "ready_to_eat",
+            "cooking_method": "diet_carbonated_cola",
+            "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+            "oil_added": false,
+            "sugar_added": false,
+            "sauce_added": false,
+            "brand": null,
+            "market": "US",
+            "excludes": [
+              "普通含糖或仅减糖可乐",
+              "品牌、脱咖啡因或风味可乐规格",
+              "加冰稀释"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 2,
+            "protein_g": 0.11,
+            "carbohydrate_g": 0.29,
+            "fat_g": 0.03
+          },
+          "source": {
+            "name": "USDA FoodData Central",
+            "url": "https://fdc.nal.usda.gov/food-details/2710542/nutrients",
+            "version": "3c647f19c3a23bc8",
+            "fdc_ids": [
+              2710542
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": false,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/zero-sugar-cola-v1.44701f6ef4763b5d.json",
+            "bytes": 5631,
+            "sha256": "44701f6ef4763b5dbef1d2e7be557a058601ce211c15cc3f37b2218741af9f4d"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone Chinese food catalog sticker for Recipe Art Catalog. Draw exactly one tall slim clear highball glass full of near-black sparkling cola with small bubbles and amber reflections, NO ice and NO garnish, visibly taller narrower silhouette than a typical short tumbler. Rounded Q-style illustrated food, readable clean deep navy outlines, pale sky-blue rims on white ceramics where relevant, warm softly painted highlights, cohesive polished catalog style. Elevated three-quarter view, square composition, entire vessel centered and fully visible, generous clear margins, recognizable at 44 px. True transparent RGBA, no text, people, branding, straws, spoons, scenery, surfaces, or exterior shadows.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版饮品、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_COFFEE_AND_DRINKS_20261116.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/zero-sugar-cola.8b23af4e3365c970.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 11092,
+          "sha256": "8b23af4e3365c9700fb57e6f4c3be1df06ebd63eadb1d38de894ddcd22b43fc6"
+        },
+        "512": {
+          "path": "assets/food-artwork/zero-sugar-cola.a3dc4816a59831e4.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 29318,
+          "sha256": "a3dc4816a59831e4aeeade7ba80a9e87d9a0514421778b21e6bc8b7e54eff4bc"
+        }
+      }
+    },
+    {
+      "key": "lemon-lime-soda",
+      "name": "柠檬青柠汽水",
+      "aliases": [
+        "柠檬味汽水",
+        "柠檬汽水",
+        "Lemon-Lime Soda"
+      ],
+      "category": "drink",
+      "recipe_ids": [
+        "catalog-lemon-lime-soda"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-lemon-lime-soda",
+          "name": "柠檬青柠汽水",
+          "category": "drink",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/lemon-lime-soda.md",
+          "blob_sha": "aeb935fe0b6a862b7577bcc14cfa660041cfe84a",
+          "origin": "project",
+          "version": "1",
+          "entry_type": "generic_food",
+          "details": {
+            "introduction": "项目整理的通用饮品参考。清澈的柠檬青柠味汽水。详情另列有来源的中国香港雪碧品牌标签。",
+            "difficulty": null,
+            "sections": [
+              {
+                "heading": "食品范围",
+                "markdown": "USDA 美国通用含糖、无咖啡因柠檬青柠汽水，通用条目以 100 克可饮液体为基准。雪碧按品牌标签与相应地区、规格单独使用。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [Beverages, carbonated, lemon-lime soda, no caffeine](https://fdc.nal.usda.gov/food-details/173205/nutrients)\n- [中国香港雪碧和无糖雪碧营养标签，仅用于独立品牌规格。](https://www.coca-cola.com/hk/zh/brands/sprite)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": null,
+        "scope": "USDA 美国通用含糖、无咖啡因柠檬青柠汽水，通用条目以 100 克可饮液体为基准。雪碧按品牌标签与相应地区、规格单独使用。",
+        "per_100g": {
+          "energy_kcal": 41,
+          "protein_g": 0.09,
+          "carbohydrate_g": 10.42,
+          "fat_g": 0
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/173205/nutrients",
+          "version": "1108889524390b49",
+          "fdc_ids": [
+            173205
+          ]
+        },
+        "profile_id": "lemon-lime-soda-v1",
+        "recipe_id": "catalog-lemon-lime-soda",
+        "review_status": "approved",
+        "method": "usda_direct",
+        "recipe_basis": "source_recipe",
+        "is_estimate": false,
+        "match": {
+          "food_identity": "柠檬青柠汽水",
+          "state": "ready_to_eat",
+          "cooking_method": "sweetened_carbonated_lemon_lime",
+          "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+          "oil_added": false,
+          "sugar_added": true,
+          "sauce_added": false,
+          "brand": null,
+          "market": "US",
+          "excludes": [
+            "冰块及融水",
+            "无糖汽水",
+            "具体品牌配方及地区标签"
+          ]
+        },
+        "data_version": "1108889524390b49",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/lemon-lime-soda-v1.e2c151db8fbad926.json",
+          "bytes": 5904,
+          "sha256": "e2c151db8fbad92639d6ac527454e0ec9d2e9e8663c9f3b3557c7726a327969e"
+        },
+        "requires_independent_match": true
+      },
+      "food_references": [
+        {
+          "id": "food-sprite-hk-original",
+          "name": "雪碧（中国香港）",
+          "kind": "branded_food",
+          "artwork_key": "lemon-lime-soda",
+          "brand": "雪碧 Sprite",
+          "market": "HK",
+          "images": {
+            "256": "assets/food-artwork/lemon-lime-soda.370dda9a8eefadc9.256.webp",
+            "512": "assets/food-artwork/lemon-lime-soda.6ebb747371930d69.512.webp"
+          },
+          "illustration_only": true,
+          "illustration_match": "generic_visual_reference",
+          "nutrition": {
+            "status": "reference",
+            "review_status": "approved",
+            "method": "official_label",
+            "basis": "per_serving",
+            "per_100g": {
+              "energy_kcal": null,
+              "protein_g": null,
+              "carbohydrate_g": null,
+              "fat_g": null
+            },
+            "per_serving": {
+              "label": "100 毫升",
+              "grams": null,
+              "milliliters": 100,
+              "nutrients": {
+                "energy_kcal": 35,
+                "protein_g": 0,
+                "carbohydrate_g": 8.6,
+                "fat_g": 0
+              }
+            },
+            "scope": "中国香港雪碧（中国香港）官方标签。按实际饮用体积换算，其他地区或配方使用对应包装标签。",
+            "source": {
+              "name": "香港可口可乐官网雪碧营养标签",
+              "url": "https://www.coca-cola.com/hk/zh/brands/sprite",
+              "version": "2026-11-16 / 614f260112c16e24",
+              "retrieved_at": "2026-11-16T04:54:50.861Z",
+              "raw_sha256": "614f260112c16e24dd2ed6085ca104830c995d02f0b9b0c975183855c4a4b023",
+              "product_id": "original"
+            },
+            "requires_independent_match": true
+          },
+          "review": {
+            "status": "approved",
+            "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+            "reviewed_at": "2026-11-16",
+            "checks": {
+              "food_identity": "雪碧（中国香港）",
+              "state_and_cooking": "即饮汽水",
+              "edible_part": "100 毫升液体",
+              "additions": "官网原味产品标签",
+              "brand": "雪碧 Sprite · 中国香港",
+              "recipe_version": "中国香港 · 雪碧（中国香港） · 官网每100毫升标签"
+            },
+            "evidence": [
+              {
+                "url": "https://www.coca-cola.com/hk/zh/brands/sprite",
+                "note": "官网明示每100毫升标示基准，并区分原味与无糖的能量、蛋白质、总脂肪和碳水化合物。"
+              },
+              {
+                "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/lemon-lime-soda.md",
+                "note": "项目通用插画与品牌食品关联，使用时仍需按地区和规格确认。"
+              }
+            ]
+          }
+        },
+        {
+          "id": "food-sprite-hk-no-sugar",
+          "name": "无糖雪碧（中国香港）",
+          "kind": "branded_food",
+          "artwork_key": "lemon-lime-soda",
+          "brand": "雪碧 Sprite",
+          "market": "HK",
+          "images": {
+            "256": "assets/food-artwork/lemon-lime-soda.370dda9a8eefadc9.256.webp",
+            "512": "assets/food-artwork/lemon-lime-soda.6ebb747371930d69.512.webp"
+          },
+          "illustration_only": true,
+          "illustration_match": "generic_visual_reference",
+          "nutrition": {
+            "status": "reference",
+            "review_status": "approved",
+            "method": "official_label",
+            "basis": "per_serving",
+            "per_100g": {
+              "energy_kcal": null,
+              "protein_g": null,
+              "carbohydrate_g": null,
+              "fat_g": null
+            },
+            "per_serving": {
+              "label": "100 毫升",
+              "grams": null,
+              "milliliters": 100,
+              "nutrients": {
+                "energy_kcal": 0,
+                "protein_g": 0,
+                "carbohydrate_g": 0,
+                "fat_g": 0
+              }
+            },
+            "scope": "中国香港无糖雪碧（中国香港）官方标签。按实际饮用体积换算，其他地区或配方使用对应包装标签。",
+            "source": {
+              "name": "香港可口可乐官网雪碧营养标签",
+              "url": "https://www.coca-cola.com/hk/zh/brands/sprite",
+              "version": "2026-11-16 / 614f260112c16e24",
+              "retrieved_at": "2026-11-16T04:54:50.861Z",
+              "raw_sha256": "614f260112c16e24dd2ed6085ca104830c995d02f0b9b0c975183855c4a4b023",
+              "product_id": "no-sugar"
+            },
+            "requires_independent_match": true
+          },
+          "review": {
+            "status": "approved",
+            "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+            "reviewed_at": "2026-11-16",
+            "checks": {
+              "food_identity": "无糖雪碧（中国香港）",
+              "state_and_cooking": "即饮汽水",
+              "edible_part": "100 毫升液体",
+              "additions": "官网无糖产品标签",
+              "brand": "雪碧 Sprite · 中国香港",
+              "recipe_version": "中国香港 · 无糖雪碧（中国香港） · 官网每100毫升标签"
+            },
+            "evidence": [
+              {
+                "url": "https://www.coca-cola.com/hk/zh/brands/sprite",
+                "note": "官网明示每100毫升标示基准，并区分原味与无糖的能量、蛋白质、总脂肪和碳水化合物。"
+              },
+              {
+                "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/lemon-lime-soda.md",
+                "note": "项目通用插画与品牌食品关联，使用时仍需按地区和规格确认。"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition_profiles": [
+        {
+          "id": "lemon-lime-soda-v1",
+          "recipe_id": "catalog-lemon-lime-soda",
+          "recipe_blob_sha": "aeb935fe0b6a862b7577bcc14cfa660041cfe84a",
+          "version": "1",
+          "data_version": "1108889524390b49",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "usda_direct",
+          "recipe_basis": "source_recipe",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "USDA 美国通用含糖、无咖啡因柠檬青柠汽水，通用条目以 100 克可饮液体为基准。雪碧按品牌标签与相应地区、规格单独使用。",
+          "match": {
+            "food_identity": "柠檬青柠汽水",
+            "state": "ready_to_eat",
+            "cooking_method": "sweetened_carbonated_lemon_lime",
+            "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+            "oil_added": false,
+            "sugar_added": true,
+            "sauce_added": false,
+            "brand": null,
+            "market": "US",
+            "excludes": [
+              "冰块及融水",
+              "无糖汽水",
+              "具体品牌配方及地区标签"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 41,
+            "protein_g": 0.09,
+            "carbohydrate_g": 10.42,
+            "fat_g": 0
+          },
+          "source": {
+            "name": "USDA FoodData Central",
+            "url": "https://fdc.nal.usda.gov/food-details/173205/nutrients",
+            "version": "1108889524390b49",
+            "fdc_ids": [
+              173205
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": false,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/lemon-lime-soda-v1.e2c151db8fbad926.json",
+            "bytes": 5904,
+            "sha256": "e2c151db8fbad92639d6ac527454e0ec9d2e9e8663c9f3b3557c7726a327969e"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone Chinese food catalog sticker for Recipe Art Catalog. Draw exactly one clear glass of nearly colorless bubbling soda, light cool green highlights, one yellow lemon slice and one lime wedge sitting outside the glass as flavor cues, no ice. Rounded Q-style illustrated food, readable clean deep navy outlines, pale sky-blue rims on white ceramics where relevant, warm softly painted highlights, cohesive polished catalog style. Elevated three-quarter view, square composition, entire vessel centered and fully visible, generous clear margins, recognizable at 44 px. True transparent RGBA, no text, people, branding, straws, spoons, scenery, surfaces, or exterior shadows.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版饮品、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_COFFEE_AND_DRINKS_20261116.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/lemon-lime-soda.370dda9a8eefadc9.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17826,
+          "sha256": "370dda9a8eefadc9ca321c3dce3322a8bc7c4822030159f9032a5881bce9de83"
+        },
+        "512": {
+          "path": "assets/food-artwork/lemon-lime-soda.6ebb747371930d69.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 48394,
+          "sha256": "6ebb747371930d69124c64eeefe6d7fad15192e5b8d5cf335178300a3e28d2ae"
+        }
+      }
+    },
+    {
+      "key": "fresh-orange-juice",
+      "name": "鲜榨橙汁",
+      "aliases": [
+        "橙汁",
+        "鲜橙汁",
+        "Fresh Orange Juice"
+      ],
+      "category": "drink",
+      "recipe_ids": [
+        "catalog-fresh-orange-juice"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-fresh-orange-juice",
+          "name": "鲜榨橙汁",
+          "category": "drink",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/fresh-orange-juice.md",
+          "blob_sha": "e392545965b26d1c697720b449f5bc985f5c3179",
+          "origin": "project",
+          "version": "1",
+          "entry_type": "generic_food",
+          "details": {
+            "introduction": "项目整理的通用饮品参考。现榨、未用水稀释的纯橙汁，使用橙汁的 USDA 成分记录。",
+            "difficulty": null,
+            "sections": [
+              {
+                "heading": "食品范围",
+                "markdown": "无外加糖、水或冰的生鲜橙汁，计入倒入杯中的果汁和随汁果肉。包装橙汁饮料及复原橙汁需另行核对。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [Orange juice, raw (Includes foods for USDA's Food Distribution Program)](https://fdc.nal.usda.gov/food-details/169098/nutrients)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": null,
+        "scope": "无外加糖、水或冰的生鲜橙汁，计入倒入杯中的果汁和随汁果肉。包装橙汁饮料及复原橙汁需另行核对。",
+        "per_100g": {
+          "energy_kcal": 45,
+          "protein_g": 0.7,
+          "carbohydrate_g": 10.4,
+          "fat_g": 0.2
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/169098/nutrients",
+          "version": "61a89d09d1c873df",
+          "fdc_ids": [
+            169098
+          ]
+        },
+        "profile_id": "fresh-orange-juice-v1",
+        "recipe_id": "catalog-fresh-orange-juice",
+        "review_status": "approved",
+        "method": "usda_direct",
+        "recipe_basis": "source_recipe",
+        "is_estimate": false,
+        "match": {
+          "food_identity": "鲜榨橙汁",
+          "state": "ready_to_eat",
+          "cooking_method": "fresh_pressed",
+          "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "market": "US",
+          "excludes": [
+            "稀释饮料、混合果汁、甜味果汁饮料",
+            "外加冰、糖或糖浆"
+          ]
+        },
+        "data_version": "61a89d09d1c873df",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/fresh-orange-juice-v1.91b71435d0ad5077.json",
+          "bytes": 5793,
+          "sha256": "91b71435d0ad5077c84c9be3d5c828aa98df563b136de932e8ca0a90ec102d25"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "fresh-orange-juice-v1",
+          "recipe_id": "catalog-fresh-orange-juice",
+          "recipe_blob_sha": "e392545965b26d1c697720b449f5bc985f5c3179",
+          "version": "1",
+          "data_version": "61a89d09d1c873df",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "usda_direct",
+          "recipe_basis": "source_recipe",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "无外加糖、水或冰的生鲜橙汁，计入倒入杯中的果汁和随汁果肉。包装橙汁饮料及复原橙汁需另行核对。",
+          "match": {
+            "food_identity": "鲜榨橙汁",
+            "state": "ready_to_eat",
+            "cooking_method": "fresh_pressed",
+            "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+            "oil_added": false,
+            "sugar_added": false,
+            "sauce_added": false,
+            "brand": null,
+            "market": "US",
+            "excludes": [
+              "稀释饮料、混合果汁、甜味果汁饮料",
+              "外加冰、糖或糖浆"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 45,
+            "protein_g": 0.7,
+            "carbohydrate_g": 10.4,
+            "fat_g": 0.2
+          },
+          "source": {
+            "name": "USDA FoodData Central",
+            "url": "https://fdc.nal.usda.gov/food-details/169098/nutrients",
+            "version": "61a89d09d1c873df",
+            "fdc_ids": [
+              169098
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": false,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/fresh-orange-juice-v1.91b71435d0ad5077.json",
+            "bytes": 5793,
+            "sha256": "91b71435d0ad5077c84c9be3d5c828aa98df563b136de932e8ca0a90ec102d25"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone Chinese food catalog sticker for Recipe Art Catalog. Draw exactly one short clear faceted glass of vibrant golden-orange juice showing fine tiny pulp flecks, an orange half outside the glass, no ice or straw. Rounded Q-style illustrated food, readable clean deep navy outlines, pale sky-blue rims on white ceramics where relevant, warm softly painted highlights, cohesive polished catalog style. Elevated three-quarter view, square composition, entire vessel centered and fully visible, generous clear margins, recognizable at 44 px. True transparent RGBA, no text, people, branding, straws, spoons, scenery, surfaces, or exterior shadows.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版饮品、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_COFFEE_AND_DRINKS_20261116.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/fresh-orange-juice.f2ae0ab92b028519.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14916,
+          "sha256": "f2ae0ab92b028519756af89eedf3e736941e488bb7ad1827961a431657eb643a"
+        },
+        "512": {
+          "path": "assets/food-artwork/fresh-orange-juice.cf13eb409db43bc5.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 40624,
+          "sha256": "cf13eb409db43bc562ea51a8c8daffa6aac6f3cf6de805a45ed09116985ecb69"
+        }
+      }
     }
   ],
   "recipes": [
@@ -112041,6 +116269,174 @@
       "category": "dessert",
       "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/red-bean-fried-cake.md",
       "artwork_key": "red-bean-fried-cake",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-wenzhou-pork-offal-rice-noodles",
+      "name": "温州猪脏粉",
+      "category": "staple",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/wenzhou-pork-offal-rice-noodles.md",
+      "artwork_key": "wenzhou-pork-offal-rice-noodles",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-lanzhou-beef-lamian",
+      "name": "兰州牛肉拉面",
+      "category": "staple",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/lanzhou-beef-lamian.md",
+      "artwork_key": "lanzhou-beef-lamian",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-shaxian-peanut-noodles",
+      "name": "沙县花生酱拌面",
+      "category": "staple",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shaxian-peanut-noodles.md",
+      "artwork_key": "shaxian-peanut-noodles",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-shaxian-pork-bianrou",
+      "name": "沙县扁肉",
+      "category": "staple",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shaxian-pork-bianrou.md",
+      "artwork_key": "shaxian-pork-bianrou",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-shaxian-steamed-dumplings",
+      "name": "沙县蒸饺",
+      "category": "staple",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shaxian-steamed-dumplings.md",
+      "artwork_key": "shaxian-steamed-dumplings",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-shaxian-pork-rib-stew",
+      "name": "沙县玉米排骨炖罐",
+      "category": "soup",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shaxian-pork-rib-stew.md",
+      "artwork_key": "shaxian-pork-rib-stew",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-beef-stir-fried-lamian",
+      "name": "牛肉炒拉面",
+      "category": "staple",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/beef-stir-fried-lamian.md",
+      "artwork_key": "beef-stir-fried-lamian",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-egg-stir-fried-knife-cut-noodles",
+      "name": "鸡蛋炒刀削面",
+      "category": "staple",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/egg-stir-fried-knife-cut-noodles.md",
+      "artwork_key": "egg-stir-fried-knife-cut-noodles",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-tomato-egg-rice-bowl",
+      "name": "番茄炒蛋盖浇饭",
+      "category": "staple",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/tomato-egg-rice-bowl.md",
+      "artwork_key": "tomato-egg-rice-bowl",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-black-pepper-beef-rice-bowl",
+      "name": "黑椒牛肉盖浇饭",
+      "category": "staple",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/black-pepper-beef-rice-bowl.md",
+      "artwork_key": "black-pepper-beef-rice-bowl",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-huangmen-chicken-rice-bowl",
+      "name": "黄焖鸡盖浇饭",
+      "category": "staple",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/huangmen-chicken-rice-bowl.md",
+      "artwork_key": "huangmen-chicken-rice-bowl",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-di-san-xian-rice-bowl",
+      "name": "地三鲜盖浇饭",
+      "category": "staple",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/di-san-xian-rice-bowl.md",
+      "artwork_key": "di-san-xian-rice-bowl",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-espresso",
+      "name": "意式浓缩咖啡",
+      "category": "drink",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/espresso.md",
+      "artwork_key": "espresso",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-americano",
+      "name": "美式咖啡",
+      "category": "drink",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/americano.md",
+      "artwork_key": "americano",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-caffe-latte",
+      "name": "拿铁咖啡",
+      "category": "drink",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/caffe-latte.md",
+      "artwork_key": "caffe-latte",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-cappuccino",
+      "name": "卡布奇诺",
+      "category": "drink",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cappuccino.md",
+      "artwork_key": "cappuccino",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-caffe-mocha",
+      "name": "摩卡咖啡",
+      "category": "drink",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/caffe-mocha.md",
+      "artwork_key": "caffe-mocha",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-regular-cola",
+      "name": "含糖可乐",
+      "category": "drink",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/regular-cola.md",
+      "artwork_key": "regular-cola",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-zero-sugar-cola",
+      "name": "无糖可乐",
+      "category": "drink",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/zero-sugar-cola.md",
+      "artwork_key": "zero-sugar-cola",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-lemon-lime-soda",
+      "name": "柠檬青柠汽水",
+      "category": "drink",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/lemon-lime-soda.md",
+      "artwork_key": "lemon-lime-soda",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-fresh-orange-juice",
+      "name": "鲜榨橙汁",
+      "category": "drink",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/fresh-orange-juice.md",
+      "artwork_key": "fresh-orange-juice",
       "status": "ready"
     }
   ]

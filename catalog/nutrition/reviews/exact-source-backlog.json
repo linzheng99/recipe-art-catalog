@@ -288,6 +288,16 @@
       "original_gap": "采用日本成分表生长叶莴苣净叶代理油麦菜，同属叶用莴苣，品种有差异。",
       "improvement": "补充油麦菜品种和可食净叶的成分数据。",
       "last_reviewed_at": "2026-11-11"
+    },
+    {
+      "recipe_id": "catalog-wenzhou-pork-offal-rice-noodles",
+      "name": "温州猪脏粉",
+      "status": "proxy_available_exact_source_not_verified",
+      "profile_id": "wenzhou-pork-offal-rice-noodles-v1",
+      "previous_status": "missing_evidence",
+      "original_gap": "缓存中没有同物种、熟制及含水量均可核验的猪血块；暂以相同净重量的鲜牛血作同类估算，原料差异和血块含水量会影响结果。",
+      "improvement": "找到允许复用的同种原味熟猪血块成分或可核对的原料和凝固后净重后，建立新版本方案。",
+      "last_reviewed_at": "2026-11-16"
     }
   ]
 }

@@ -1,6 +1,6 @@
 # 菜谱插画覆盖进度
 
-插画 505 张，覆盖 506 道菜，待生成 0 道。
+插画 526 张，覆盖 527 道菜，待生成 0 道。
 
 | 菜名 | 分类 | 状态 | 来源 |
 | --- | --- | --- | --- |
@@ -511,3 +511,24 @@
 | 糯米烧麦 | breakfast | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/glutinous-rice-shumai.md) |
 | 麻团 | dessert | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/sesame-jian-dui.md) |
 | 炸红豆糖糕 | dessert | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/red-bean-fried-cake.md) |
+| 温州猪脏粉 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/wenzhou-pork-offal-rice-noodles.md) |
+| 兰州牛肉拉面 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/lanzhou-beef-lamian.md) |
+| 沙县花生酱拌面 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shaxian-peanut-noodles.md) |
+| 沙县扁肉 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shaxian-pork-bianrou.md) |
+| 沙县蒸饺 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shaxian-steamed-dumplings.md) |
+| 沙县玉米排骨炖罐 | soup | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shaxian-pork-rib-stew.md) |
+| 牛肉炒拉面 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/beef-stir-fried-lamian.md) |
+| 鸡蛋炒刀削面 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/egg-stir-fried-knife-cut-noodles.md) |
+| 番茄炒蛋盖浇饭 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/tomato-egg-rice-bowl.md) |
+| 黑椒牛肉盖浇饭 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/black-pepper-beef-rice-bowl.md) |
+| 黄焖鸡盖浇饭 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/huangmen-chicken-rice-bowl.md) |
+| 地三鲜盖浇饭 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/di-san-xian-rice-bowl.md) |
+| 意式浓缩咖啡 | drink | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/espresso.md) |
+| 美式咖啡 | drink | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/americano.md) |
+| 拿铁咖啡 | drink | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/caffe-latte.md) |
+| 卡布奇诺 | drink | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cappuccino.md) |
+| 摩卡咖啡 | drink | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/caffe-mocha.md) |
+| 含糖可乐 | drink | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/regular-cola.md) |
+| 无糖可乐 | drink | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/zero-sugar-cola.md) |
+| 柠檬青柠汽水 | drink | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/lemon-lime-soda.md) |
+| 鲜榨橙汁 | drink | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/fresh-orange-juice.md) |

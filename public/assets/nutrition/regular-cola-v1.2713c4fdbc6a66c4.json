@@ -1,0 +1,166 @@
+{
+  "schema_version": 1,
+  "id": "regular-cola-v1",
+  "recipe_id": "catalog-regular-cola",
+  "recipe_blob_sha": "a2f828c6798b67b8ebc2f9b794152bfa81591529",
+  "version": "1",
+  "data_version": "bd32135c278b025e",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "usda_direct",
+  "recipe_basis": "source_recipe",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "USDA 美国通用含糖可乐，每 100 克按可饮液体、排除冰块及融水计。具体品牌及销售地区用包装标签。",
+  "match": {
+    "food_identity": "含糖可乐",
+    "state": "ready_to_eat",
+    "cooking_method": "regular_carbonated_cola",
+    "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+    "oil_added": false,
+    "sugar_added": true,
+    "sauce_added": false,
+    "brand": null,
+    "market": "US",
+    "excludes": [
+      "无糖或减糖可乐",
+      "特定品牌及地区标签",
+      "加冰稀释"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 42,
+    "protein_g": 0,
+    "carbohydrate_g": 10.4,
+    "fat_g": 0.25
+  },
+  "source": {
+    "name": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/174852/nutrients",
+    "version": "bd32135c278b025e",
+    "fdc_ids": [
+      174852
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": false,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/regular-cola.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "a2f828c6798b67b8ebc2f9b794152bfa81591529"
+  },
+  "profile": {
+    "id": "regular-cola-v1",
+    "version": "1",
+    "recipe_id": "catalog-regular-cola",
+    "recipe_blob_sha": "a2f828c6798b67b8ebc2f9b794152bfa81591529",
+    "recipe_basis": "source_recipe",
+    "default_for_artwork": true,
+    "method": "usda_direct",
+    "food": {
+      "fdc_id": 174852,
+      "description": "Beverages, carbonated, cola, regular",
+      "data_type": "SR Legacy",
+      "snapshot_sha256": "2f530e7e02b87c29356c8f0804ea86f8f7731bac046488ba49e2d9c4a9b1d37f"
+    },
+    "scope": "USDA 美国通用含糖可乐，每 100 克按可饮液体、排除冰块及融水计。具体品牌及销售地区用包装标签。",
+    "match": {
+      "food_identity": "含糖可乐",
+      "state": "ready_to_eat",
+      "cooking_method": "regular_carbonated_cola",
+      "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+      "oil_added": false,
+      "sugar_added": true,
+      "sauce_added": false,
+      "brand": null,
+      "market": "US",
+      "excludes": [
+        "无糖或减糖可乐",
+        "特定品牌及地区标签",
+        "加冰稀释"
+      ]
+    },
+    "assumptions": [
+      "按 USDA 对应饮品成品的可食重量换算，不凭体积推定克数。"
+    ],
+    "uncertainty": [
+      "USDA 为通用饮品参考，不同萃取、加工或批次可能有差异。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-16",
+      "checks": {
+        "food_identity": "已核对食品名称、加工状态及来源条目。",
+        "state_and_cooking": "采用配方注明的可饮成品或按重量组合的原料。",
+        "edible_part": "按实际饮用内容计量。",
+        "additions": "USDA 美国通用含糖可乐，每 100 克按可饮液体、排除冰块及融水计。具体品牌及销售地区用包装标签。",
+        "brand": "通用饮品，具体品牌须独立核对。",
+        "recipe_version": "a2f828c6798b67b8ebc2f9b794152bfa81591529"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/regular-cola.md",
+          "note": "项目饮品、份量和适用范围。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/174852/nutrients",
+          "note": "Beverages, carbonated, cola, regular"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 42,
+        "protein_g": 0,
+        "carbohydrate_g": 10.4,
+        "fat_g": 0.25
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 42
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 10.4
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.25
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 174852,
+        "description": "Beverages, carbonated, cola, regular",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T05:56:31.683Z",
+        "url": "https://fdc.nal.usda.gov/food-details/174852/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 2f530e7e02b87c29",
+        "raw_sha256": "2f530e7e02b87c29356c8f0804ea86f8f7731bac046488ba49e2d9c4a9b1d37f",
+        "transport": "api_search_snapshot",
+        "query_sha256": "d3a4d2d4c36f86aa6562416c98b79d7935eee5dbc3b1db96ac71067df06d03a9"
+      }
+    }
+  ],
+  "calculation": null,
+  "quality_checks": {
+    "energy_from_macros_kcal": 43.85,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

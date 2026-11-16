@@ -10,10 +10,13 @@ import { Dialog } from "@/components/ui/dialog";
 import { ArtworkImage } from "@/components/artwork-image";
 import { ArtworkDetail } from "@/components/artwork-detail";
 import { categories, filterArtworks, matchesCategory } from "@/lib/catalog";
+import type { Artwork } from "@/lib/catalog";
 import { useCatalogStore } from "@/stores/catalog-store";
 import { useDishNavigation } from "@/hooks/use-dish-navigation";
 
 const MotionButton = motion.create(Button);
+const hasServingMeal = (item: Artwork) =>
+  item.category !== "drink" && item.nutrition.per_serving != null;
 
 export function CatalogSection() {
   const catalog = useCatalogStore((state) => state.catalog);
@@ -40,9 +43,7 @@ export function CatalogSection() {
     category,
     difficulty,
   );
-  const matches = servingSort
-    ? filtered.filter((item) => item.nutrition.per_serving)
-    : filtered;
+  const matches = servingSort ? filtered.filter(hasServingMeal) : filtered;
   if (servingSort === "energy_kcal" || servingSort === "protein_g") {
     const descending = servingSort === "protein_g";
     matches.sort((first, second) => {
@@ -147,7 +148,7 @@ export function CatalogSection() {
             <p className="search-help">
               难度取自原菜谱；同一插画对应多篇菜谱时，任一篇符合即可。
             </p>
-            {catalog?.artworks.some((item) => item.nutrition.per_serving) && (
+            {catalog?.artworks.some(hasServingMeal) && (
               <div className="filters" role="group" aria-label="一人餐">
                 <Button
                   size="sm"
@@ -250,7 +251,8 @@ export function CatalogSection() {
                     {portion?.energy_kcal != null &&
                       portion.protein_g != null && (
                         <span className="basis-full text-xs text-muted-foreground">
-                          每份约 {Math.round(portion.energy_kcal)} kcal · 蛋白质{" "}
+                          {item.category === "drink" ? "每杯约" : "每份约"}{" "}
+                          {Math.round(portion.energy_kcal)} kcal · 蛋白质{" "}
                           {portion.protein_g.toFixed(1)}g
                         </span>
                       )}

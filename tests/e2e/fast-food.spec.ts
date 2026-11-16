@@ -1,5 +1,28 @@
 import { test, expect } from "@playwright/test";
 
+test("雪碧搜索命中品牌标签，按毫升计算并区分原味和无糖", async ({ page }) => {
+  await page.goto("./catalog/");
+  await page.getByRole("searchbox").fill("雪碧");
+  await page
+    .getByRole("button", { name: "查看柠檬青柠汽水插画详情", exact: true })
+    .click();
+  const dialog = page.getByRole("dialog");
+  await expect(
+    dialog.getByText("41 kcal / 100 g", { exact: true }),
+  ).toBeVisible();
+  const brands = dialog.getByRole("region", { name: "品牌产品营养" });
+  await expect(brands.getByText("官方每 100 毫升参考")).toBeVisible();
+  await expect(brands.getByText("35.0 kcal", { exact: true })).toBeVisible();
+  await brands.getByLabel("饮用量（毫升）").fill("330");
+  await expect(brands.getByText("115.5 kcal", { exact: true })).toBeVisible();
+  await brands.getByRole("combobox", { name: "选择品牌产品" }).click();
+  await page
+    .getByRole("option", { name: "无糖雪碧（中国香港）", exact: true })
+    .click();
+  await expect(brands.getByText("0.0 kcal", { exact: true })).toBeVisible();
+  await expect(brands.getByLabel("饮用量（毫升）")).toHaveValue("100");
+});
+
 test("品牌搜索可定位共用插画，官方每份和通用每100g分别展示", async ({
   page,
 }, testInfo) => {

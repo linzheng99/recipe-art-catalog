@@ -23,9 +23,9 @@ const details = await Promise.all(
 );
 
 test("同类代理各有来源与精化待办，保留上游菜谱原缺项档案", () => {
-  assert.equal(details.length, 23);
+  assert.equal(details.length, 24);
   assert.deepEqual(index.reference_quality, {
-    food_group_proxy: 23,
+    food_group_proxy: 24,
     other_available:
       index.coverage.direct_reference +
       index.coverage.recipe_estimate -

@@ -26,6 +26,10 @@ const snapshots = new Map([
     "mcdonalds-cn-20261106",
     await load("sources/nutrition/restaurant/mcdonalds-cn-20261106.json"),
   ],
+  [
+    "sprite-hk-20261116",
+    await load("sources/nutrition/restaurant/sprite-hk-20261116.json"),
+  ],
 ]);
 const options = {
   profiles: index.profiles,
@@ -41,9 +45,9 @@ test("通用与品牌分开生成，重跑无重复，轻重JSON均包含食品�
     await loadFoodCatalog(root, index.profiles, manifest.artworks),
   );
   assert.deepEqual(first.coverage, {
-    total: 13,
+    total: 15,
     generic_reference: 4,
-    official_label: 7,
+    official_label: 9,
     official_data_unavailable: 2,
   });
   assert.deepEqual(first.foods, index.foods);
@@ -180,7 +184,7 @@ test("品牌缓存、单位字段映射、产品规格、重复ID及跨类代理
     snapshot.response.product_types["1"].nutrition[2] = value;
     snapshot.raw_sha256 = sha256(JSON.stringify(snapshot.response));
     inputs.foods
-      .filter((f) => f.source)
+      .filter((f) => f.source?.snapshot === "mcdonalds-cn-20261106")
       .forEach((f) => (f.source.snapshot_sha256 = snapshot.raw_sha256));
     assert.throws(
       () => compileFoodCatalog(inputs, { ...options, snapshots: records }),
@@ -193,7 +197,7 @@ test("品牌缓存、单位字段映射、产品规格、重复ID及跨类代理
   snapshot.response.product_types["1"].nutrition[2] = null;
   snapshot.raw_sha256 = sha256(JSON.stringify(snapshot.response));
   inputs.foods
-    .filter((f) => f.source)
+    .filter((f) => f.source?.snapshot === "mcdonalds-cn-20261106")
     .forEach((f) => (f.source.snapshot_sha256 = snapshot.raw_sha256));
   const result = compileFoodCatalog(inputs, { ...options, snapshots: records });
   assert.equal(
@@ -201,6 +205,39 @@ test("品牌缓存、单位字段映射、产品规格、重复ID及跨类代理
       .nutrients.protein_g,
     null,
   );
+});
+
+test("雪碧官方参考保留毫升基准和地区，普通与无糖规格各自计算", () => {
+  const food = index.foods.find(
+    (item) => item.id === "food-sprite-hk-original",
+  );
+  const serving = food.nutrition.per_serving;
+  assert.equal(serving.milliliters, 100);
+  assert.equal(serving.grams, null);
+  assert.ok(Object.values(food.nutrition.per_100g).every((v) => v === null));
+  const selection = {
+    confirmedFoodId: food.id,
+    brand: food.brand,
+    market: "HK",
+  };
+  const result = calculateFoodServings(
+    food,
+    330 / serving.milliliters,
+    selection,
+  );
+  assert.ok(Math.abs(result.nutrients.energy_kcal - 115.5) < 1e-8);
+  assert.equal(
+    calculateFoodServings(food, 3.3, { ...selection, market: "CN-mainland" })
+      .status,
+    "fallback",
+  );
+  const zero = index.foods.find(
+    (item) => item.id === "food-sprite-hk-no-sugar",
+  );
+  assert.equal(zero.nutrition.per_serving.nutrients.energy_kcal, 0);
+  const wrongRegion = structuredClone(document);
+  wrongRegion.foods.find((item) => item.id === food.id).market = "CN-mainland";
+  assert.throws(() => compileFoodCatalog(wrongRegion, options), /地区/);
 });
 
 test("同步复用原始快照且失败不覆盖，网页布局变化不自动发布候选", async () => {

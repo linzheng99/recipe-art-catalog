@@ -122778,6 +122778,3683 @@
           }
         ]
       }
+    },
+    {
+      "id": "wenzhou-pork-offal-rice-noodles-v1",
+      "version": "1",
+      "recipe_id": "catalog-wenzhou-pork-offal-rice-noodles",
+      "recipe_blob_sha": "1b80b22b1e3479b2ea82537304f1c1d2ffee07f0",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "estimation_level": "food_group_proxy",
+      "default_for_artwork": false,
+      "serving_g": 545,
+      "method": "recipe_estimate",
+      "ingredients": [
+        {
+          "name": "煮熟并沥水的细米粉",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 360,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 168914,
+            "description": "Rice noodles, cooked",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "e494ef3a29c6b5bc905cf3b3633e0c393d52449471aa1fabcbef60e86d0483b8"
+          }
+        },
+        {
+          "name": "清水煮熟的猪大肠",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 150,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "11170",
+            "description": "＜畜肉類＞　ぶた　［副生物］　大腸　ゆで",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "9d369fb5caf564643581af98fe6c6826c344541cfc55b74331c5bcdcdb63568d"
+          }
+        },
+        {
+          "name": "猪血块",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "按购买的猪血块净重 100 克建模；营养计算暂以 100 克鲜牛血近似，未按凝固后的含水量校正。"
+          },
+          "food": {
+            "provider": "krda",
+            "food_id": "I028000D440a",
+            "description": "소 부산물, 선지(피), 생것",
+            "data_type": "KRDA Standard Food Composition DB",
+            "snapshot_sha256": "68251d02a0e59db6496cc9183f892f5c5ddd25cc0bdfce6fb2f610fa9454e154"
+          }
+        },
+        {
+          "name": "饮用水",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 480,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173647,
+            "description": "Beverages, water, tap, drinking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+          }
+        },
+        {
+          "name": "生抽",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 12,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 174277,
+            "description": "Soy sauce made from soy and wheat (shoyu)",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+          }
+        },
+        {
+          "name": "葱花",
+          "source_state": "raw",
+          "quantity": {
+            "value": 10,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 170005,
+            "description": "Onions, spring or scallions (includes tops and bulb), raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec"
+          }
+        },
+        {
+          "name": "食盐",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 2,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173468,
+            "description": "Salt, table",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 1090,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "整批约 1090 克，分两份时每份约 545 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。"
+      },
+      "process": {
+        "method": "simmer",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "仅适用于本项目家庭版温州猪脏粉，以成品可食部分为准。整批约 1090 克，分两份时每份约 545 克。480 克饮用水是入锅的汤水，轻煮后按汤与固形物一起盛出。白胡椒可另加，本方案省略。猪血块暂以 KRDA 鲜牛血同类代理，物种和熟制含水量都有差异；清水调味汤不适用于加猪骨高汤、辣油、鸭血或额外内脏的版本。",
+      "match": {
+        "food_identity": "家庭版温州猪脏粉",
+        "state": "cooked",
+        "cooking_method": "simmer",
+        "edible_part": "细米粉、熟大肠、猪血块及喝下的汤",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": true,
+        "brand": null,
+        "excludes": [
+          "不同门店、不同汤或油酱配方",
+          "未吃的汤汁和不可食部分",
+          "不同物种血制品及不同含水量和规格的猪血块不能套用本估算"
+        ],
+        "identity_precision": "food_group_proxy",
+        "food_proxies": [
+          {
+            "target": "熟制原味猪血块",
+            "reference_name": "鲜牛血（KRDA 生鲜动物血）",
+            "reason": "缓存中没有同物种、熟制及含水量均可核验的猪血块；暂以相同净重量的鲜牛血作同类估算，原料差异和血块含水量会影响结果。",
+            "food": {
+              "provider": "krda",
+              "food_id": "I028000D440a",
+              "description": "소 부산물, 선지(피), 생것",
+              "data_type": "KRDA Standard Food Composition DB",
+              "snapshot_sha256": "68251d02a0e59db6496cc9183f892f5c5ddd25cc0bdfce6fb2f610fa9454e154"
+            }
+          }
+        ]
+      },
+      "assumptions": [
+        "整批约 1090 克，分两份时每份约 545 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。",
+        "480 克饮用水是入锅的汤水，轻煮后按汤与固形物一起盛出。白胡椒可另加，本方案省略。猪血块暂以 KRDA 鲜牛血同类代理，物种和熟制含水量都有差异；清水调味汤不适用于加猪骨高汤、辣油、鸭血或额外内脏的版本。"
+      ],
+      "uncertainty": [
+        "猪血块的物种与含水量使用代理，门店的大肠比例、用油与剩汤会影响实吃营养。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "checks": {
+          "food_identity": "大肠和米粉已核对；猪血块使用同类动物血代理。",
+          "state_and_cooking": "输入分别按原料净重、直接食用净重或熟制沥水净重建模。",
+          "edible_part": "细米粉、熟大肠、猪血块及喝下的汤",
+          "additions": "480 克饮用水是入锅的汤水，轻煮后按汤与固形物一起盛出。白胡椒可另加，本方案省略。猪血块暂以 KRDA 鲜牛血同类代理，物种和熟制含水量都有差异；清水调味汤不适用于加猪骨高汤、辣油、鸭血或额外内脏的版本。",
+          "brand": "无指定品牌，仅对应公开家庭配方。",
+          "recipe_version": "1b80b22b1e3479b2ea82537304f1c1d2ffee07f0",
+          "proxy_policy": "鲜牛血代替缺少精确来源的猪血块；记录精化待办，需明确选用代理。"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/wenzhou-pork-offal-rice-noodles.md",
+            "note": "项目家庭配方、食材重量和烹饪做法。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168914/nutrients",
+            "note": "煮熟并沥水的细米粉 · 168914 · Rice noodles, cooked"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=11_11170_7",
+            "note": "清水煮熟的猪大肠 · 11170 · ＜畜肉類＞　ぶた　［副生物］　大腸　ゆで"
+          },
+          {
+            "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+            "note": "猪血块 · I028000D440a · 소 부산물, 선지(피), 생것"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "饮用水 · 173647 · Beverages, water, tap, drinking"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+            "note": "生抽 · 174277 · Soy sauce made from soy and wheat (shoyu)"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+            "note": "葱花 · 170005 · Onions, spring or scallions (includes tops and bulb), raw"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+            "note": "食盐 · 173468 · Salt, table"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lanzhou-beef-lamian-v1",
+      "version": "1",
+      "recipe_id": "catalog-lanzhou-beef-lamian",
+      "recipe_blob_sha": "9dfed7a80ccea6b3bccfa5ac26ff475c71215488",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "default_for_artwork": true,
+      "serving_g": 595,
+      "method": "recipe_estimate",
+      "ingredients": [
+        {
+          "name": "中筋小麦面粉",
+          "source_state": "raw",
+          "quantity": {
+            "value": 220,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 169761,
+            "description": "Wheat flour, white, all-purpose, unenriched",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9529ab04b7250be51b5c0c07f0d2d05640567e599995014ea39182b5ea0641d7"
+          }
+        },
+        {
+          "name": "和面用水",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 115,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173647,
+            "description": "Beverages, water, tap, drinking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+          }
+        },
+        {
+          "name": "食盐",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 2,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173468,
+            "description": "Salt, table",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+          }
+        },
+        {
+          "name": "熟牛腱瘦肉片",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 160,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 169442,
+            "description": "Beef, shank crosscuts, separable lean only, trimmed to 1/4\" fat, choice, cooked, simmered",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "19ab59b3dac00632f3fd78e3f1306507bbd1037e1c0e8a714c4dad48b2755a21"
+          }
+        },
+        {
+          "name": "去皮白萝卜（切片前净重）",
+          "source_state": "raw",
+          "quantity": {
+            "value": 130,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 168451,
+            "description": "Radishes, oriental, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "c48192fef1c9790960c1f58312666a3fabc42fbab7513727ea4b51b92be5d0eb"
+          }
+        },
+        {
+          "name": "原味清牛汤",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 510,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "provider": "krda",
+            "food_id": "I0300000009a",
+            "description": "양지국물",
+            "data_type": "KRDA Standard Food Composition DB",
+            "snapshot_sha256": "86d79d4cfb4529892a1e9a9fa6cc78f26907b3c0bd654507b3aa89a1a72290f1"
+          }
+        },
+        {
+          "name": "大豆食用油",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 10,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 171411,
+            "description": "Oil, soybean, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+          }
+        },
+        {
+          "name": "干辣椒粉",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 3,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 170932,
+            "description": "Spices, pepper, red or cayenne",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "571f1aae4c88b5c9dfc5c54ef9153eafdace080b540146f2ea859b252e1e0dc2"
+          }
+        },
+        {
+          "name": "香菜",
+          "source_state": "raw",
+          "quantity": {
+            "value": 8,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 169997,
+            "description": "Coriander (cilantro) leaves, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "71f7e26c46f4cbee54db0bdf93faaaac6d739c8f83d88af4a604ca46963969de"
+          }
+        },
+        {
+          "name": "葱花",
+          "source_state": "raw",
+          "quantity": {
+            "value": 8,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 170005,
+            "description": "Onions, spring or scallions (includes tops and bulb), raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 1190,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "整批约 1190 克，分两份时每份约 595 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。"
+      },
+      "process": {
+        "method": "simmer",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "仅适用于本项目家庭版兰州牛肉拉面，以成品可食部分为准。整批约 1190 克，分两份时每份约 595 克。面条按整份面粉的营养计算，煮面弃水未计入，成品重量已考虑面条吸水与汤的蒸发。10 克油全计入。清牛汤取 KRDA 的牛胸肉清汤，适用于本低脂汤底，不适用于加牛油、浓骨汤、加肉或无辣油版本。",
+      "match": {
+        "food_identity": "家庭版兰州牛肉拉面",
+        "state": "cooked",
+        "cooking_method": "simmer",
+        "edible_part": "面条、牛腱瘦肉、白萝卜、辣油及喝下的汤",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "不同门店、不同汤或油酱配方",
+          "未吃的汤汁和不可食部分"
+        ]
+      },
+      "assumptions": [
+        "整批约 1190 克，分两份时每份约 595 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。",
+        "面条按整份面粉的营养计算，煮面弃水未计入，成品重量已考虑面条吸水与汤的蒸发。10 克油全计入。清牛汤取 KRDA 的牛胸肉清汤，适用于本低脂汤底，不适用于加牛油、浓骨汤、加肉或无辣油版本。"
+      ],
+      "uncertainty": [
+        "家庭配方及净重量按默认值估算，原料组成和实际份量会变动。未做烹饪损失校正。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "checks": {
+          "food_identity": "逐项核对食品、品种或部位与配方。",
+          "state_and_cooking": "输入分别按原料净重、直接食用净重或熟制沥水净重建模。",
+          "edible_part": "面条、牛腱瘦肉、白萝卜、辣油及喝下的汤",
+          "additions": "面条按整份面粉的营养计算，煮面弃水未计入，成品重量已考虑面条吸水与汤的蒸发。10 克油全计入。清牛汤取 KRDA 的牛胸肉清汤，适用于本低脂汤底，不适用于加牛油、浓骨汤、加肉或无辣油版本。",
+          "brand": "无指定品牌，仅对应公开家庭配方。",
+          "recipe_version": "9dfed7a80ccea6b3bccfa5ac26ff475c71215488"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/lanzhou-beef-lamian.md",
+            "note": "项目家庭配方、食材重量和烹饪做法。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+            "note": "中筋小麦面粉 · 169761 · Wheat flour, white, all-purpose, unenriched"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "和面用水 · 173647 · Beverages, water, tap, drinking"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+            "note": "食盐 · 173468 · Salt, table"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169442/nutrients",
+            "note": "熟牛腱瘦肉片 · 169442 · Beef, shank crosscuts, separable lean only, trimmed to 1/4\" fat, choice, cooked, simmered"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168451/nutrients",
+            "note": "去皮白萝卜（切片前净重） · 168451 · Radishes, oriental, raw"
+          },
+          {
+            "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+            "note": "原味清牛汤 · I0300000009a · 양지국물"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "大豆食用油 · 171411 · Oil, soybean, salad or cooking"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170932/nutrients",
+            "note": "干辣椒粉 · 170932 · Spices, pepper, red or cayenne"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169997/nutrients",
+            "note": "香菜 · 169997 · Coriander (cilantro) leaves, raw"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+            "note": "葱花 · 170005 · Onions, spring or scallions (includes tops and bulb), raw"
+          },
+          {
+            "url": "https://wlt.gansu.gov.cn/wlt/c118256/202308/169916340/files/984e9e5f38394c51803e753ad6fa617a.pdf",
+            "note": "甘肃省文旅厅非遗资料，用于核对牛肉面常见配料。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shaxian-peanut-noodles-v1",
+      "version": "1",
+      "recipe_id": "catalog-shaxian-peanut-noodles",
+      "recipe_blob_sha": "2c4fb5b44ac2bf71ff07f964c8fee0fa4c55aa44",
+      "recipe_basis": "source_recipe",
+      "estimate_confidence": "low",
+      "default_for_artwork": true,
+      "serving_g": 255,
+      "method": "recipe_estimate",
+      "ingredients": [
+        {
+          "name": "煮熟沥水的小麦面条",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 430,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "01048",
+            "description": "こむぎ　［中華めん類］　中華めん　ゆで",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "23fd6452bf967f6a85a397e7b3ea8cee960dc6369beffacc98c348680bc5c2d1"
+          }
+        },
+        {
+          "name": "花生酱",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 32,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "05037",
+            "description": "らっかせい　ピーナッツバター",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "425a7f3ac460e421e5fe44c8a0403a076f6de1ee2d128ecd56adad762b5a4060"
+          }
+        },
+        {
+          "name": "调酱用温水",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 24,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173647,
+            "description": "Beverages, water, tap, drinking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+          }
+        },
+        {
+          "name": "生抽",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 12,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 174277,
+            "description": "Soy sauce made from soy and wheat (shoyu)",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+          }
+        },
+        {
+          "name": "芝麻油",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 6,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 171016,
+            "description": "Oil, sesame, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "eebfa5910701139f4363d7a926b3878b576c68d476b65fc1a7dff21e5d7f3591"
+          }
+        },
+        {
+          "name": "葱花",
+          "source_state": "raw",
+          "quantity": {
+            "value": 6,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 170005,
+            "description": "Onions, spring or scallions (includes tops and bulb), raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 510,
+        "method": "cold_mix_mass_balance",
+        "evidence": "按面条沥水后与各项油酱和葱花的可食重量合计，混合后全部食用。"
+      },
+      "process": {
+        "method": "cold_mix",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "scope": "仅适用于本项目家庭版沙县花生酱拌面，以成品可食部分为准。整批约 510 克，分两份时每份约 255 克。510 克为熟面沥水后与酱料拌匀的总重，酱料全部食用。花生酱使用日本食品标准成分表的通用条目；加糖、加猪油、换芝麻酱或酱另放时，按实际配料另算。含花生、小麦、大豆和芝麻。",
+      "match": {
+        "food_identity": "家庭版沙县花生酱拌面",
+        "state": "cooked",
+        "cooking_method": "cold_mix",
+        "edible_part": "沥水后的熟面条与全部拌酱及葱花",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": true,
+        "brand": null,
+        "excludes": [
+          "不同门店、不同汤或油酱配方",
+          "未吃的汤汁和不可食部分"
+        ]
+      },
+      "assumptions": [
+        "整批约 510 克，分两份时每份约 255 克。按面条沥水后与各项油酱和葱花的可食重量合计，混合后全部食用。",
+        "510 克为熟面沥水后与酱料拌匀的总重，酱料全部食用。花生酱使用日本食品标准成分表的通用条目；加糖、加猪油、换芝麻酱或酱另放时，按实际配料另算。含花生、小麦、大豆和芝麻。"
+      ],
+      "uncertainty": [
+        "家庭配方及净重量按默认值估算，原料组成和实际份量会变动。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "checks": {
+          "food_identity": "逐项核对食品、品种或部位与配方。",
+          "state_and_cooking": "输入分别按原料净重、直接食用净重或熟制沥水净重建模。",
+          "edible_part": "沥水后的熟面条与全部拌酱及葱花",
+          "additions": "510 克为熟面沥水后与酱料拌匀的总重，酱料全部食用。花生酱使用日本食品标准成分表的通用条目；加糖、加猪油、换芝麻酱或酱另放时，按实际配料另算。含花生、小麦、大豆和芝麻。",
+          "brand": "无指定品牌，仅对应公开家庭配方。",
+          "recipe_version": "2c4fb5b44ac2bf71ff07f964c8fee0fa4c55aa44"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shaxian-peanut-noodles.md",
+            "note": "项目家庭配方、食材重量和烹饪做法。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01048_7",
+            "note": "煮熟沥水的小麦面条 · 01048 · こむぎ　［中華めん類］　中華めん　ゆで"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=5_05037_7",
+            "note": "花生酱 · 05037 · らっかせい　ピーナッツバター"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "调酱用温水 · 173647 · Beverages, water, tap, drinking"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+            "note": "生抽 · 174277 · Soy sauce made from soy and wheat (shoyu)"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171016/nutrients",
+            "note": "芝麻油 · 171016 · Oil, sesame, salad or cooking"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+            "note": "葱花 · 170005 · Onions, spring or scallions (includes tops and bulb), raw"
+          },
+          {
+            "url": "https://swt.fujian.gov.cn/xxgk/jgzn/jgcs/fwyfzc/dtzx_460/202103/t20210331_5560493.htm",
+            "note": "福建省商务厅的沙县小吃四大风味介绍，用于核对菜品类别。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shaxian-pork-bianrou-v1",
+      "version": "1",
+      "recipe_id": "catalog-shaxian-pork-bianrou",
+      "recipe_blob_sha": "3bb2a9d4d835c2363283bd57d6499d85d0bf353e",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "default_for_artwork": true,
+      "serving_g": 500,
+      "method": "recipe_estimate",
+      "ingredients": [
+        {
+          "name": "中筋小麦面粉",
+          "source_state": "raw",
+          "quantity": {
+            "value": 95,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 169761,
+            "description": "Wheat flour, white, all-purpose, unenriched",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9529ab04b7250be51b5c0c07f0d2d05640567e599995014ea39182b5ea0641d7"
+          }
+        },
+        {
+          "name": "和面用水",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 44,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173647,
+            "description": "Beverages, water, tap, drinking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+          }
+        },
+        {
+          "name": "生猪肉馅",
+          "source_state": "raw",
+          "quantity": {
+            "value": 210,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "11163",
+            "description": "＜畜肉類＞　ぶた　［ひき肉］　生",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "e7833449253374c13f7a939c5a0932dddb960f6f6e8fbbccedb3114df939d835"
+          }
+        },
+        {
+          "name": "调肉馅用水",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 28,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173647,
+            "description": "Beverages, water, tap, drinking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+          }
+        },
+        {
+          "name": "汤底用水",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 640,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173647,
+            "description": "Beverages, water, tap, drinking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+          }
+        },
+        {
+          "name": "生抽",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 10,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 174277,
+            "description": "Soy sauce made from soy and wheat (shoyu)",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+          }
+        },
+        {
+          "name": "芝麻油",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 5,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 171016,
+            "description": "Oil, sesame, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "eebfa5910701139f4363d7a926b3878b576c68d476b65fc1a7dff21e5d7f3591"
+          }
+        },
+        {
+          "name": "葱花",
+          "source_state": "raw",
+          "quantity": {
+            "value": 8,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 170005,
+            "description": "Onions, spring or scallions (includes tops and bulb), raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec"
+          }
+        },
+        {
+          "name": "食盐",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 2,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173468,
+            "description": "Salt, table",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 1000,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "整批约 1000 克，分两份时每份约 500 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。"
+      },
+      "process": {
+        "method": "simmer",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "仅适用于本项目家庭版沙县扁肉，以成品可食部分为准。整批约 1000 克，分两份时每份约 500 克。汤底是带生抽和葱的清水，包好的扁肉直接在汤内煮，煮出的汁一并纳入计算。未加高汤、鸡精、另配蘸汁或猪油。含小麦、大豆和芝麻。",
+      "match": {
+        "food_identity": "家庭版沙县扁肉",
+        "state": "cooked",
+        "cooking_method": "simmer",
+        "edible_part": "小麦薄皮、猪肉馅、调味及喝下的汤",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": true,
+        "brand": null,
+        "excludes": [
+          "不同门店、不同汤或油酱配方",
+          "未吃的汤汁和不可食部分"
+        ]
+      },
+      "assumptions": [
+        "整批约 1000 克，分两份时每份约 500 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。",
+        "汤底是带生抽和葱的清水，包好的扁肉直接在汤内煮，煮出的汁一并纳入计算。未加高汤、鸡精、另配蘸汁或猪油。含小麦、大豆和芝麻。"
+      ],
+      "uncertainty": [
+        "家庭配方及净重量按默认值估算，原料组成和实际份量会变动。未做烹饪损失校正。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "checks": {
+          "food_identity": "逐项核对食品、品种或部位与配方。",
+          "state_and_cooking": "输入分别按原料净重、直接食用净重或熟制沥水净重建模。",
+          "edible_part": "小麦薄皮、猪肉馅、调味及喝下的汤",
+          "additions": "汤底是带生抽和葱的清水，包好的扁肉直接在汤内煮，煮出的汁一并纳入计算。未加高汤、鸡精、另配蘸汁或猪油。含小麦、大豆和芝麻。",
+          "brand": "无指定品牌，仅对应公开家庭配方。",
+          "recipe_version": "3bb2a9d4d835c2363283bd57d6499d85d0bf353e"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shaxian-pork-bianrou.md",
+            "note": "项目家庭配方、食材重量和烹饪做法。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+            "note": "中筋小麦面粉 · 169761 · Wheat flour, white, all-purpose, unenriched"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "和面用水 · 173647 · Beverages, water, tap, drinking"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=11_11163_7",
+            "note": "生猪肉馅 · 11163 · ＜畜肉類＞　ぶた　［ひき肉］　生"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "调肉馅用水 · 173647 · Beverages, water, tap, drinking"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "汤底用水 · 173647 · Beverages, water, tap, drinking"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+            "note": "生抽 · 174277 · Soy sauce made from soy and wheat (shoyu)"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171016/nutrients",
+            "note": "芝麻油 · 171016 · Oil, sesame, salad or cooking"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+            "note": "葱花 · 170005 · Onions, spring or scallions (includes tops and bulb), raw"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+            "note": "食盐 · 173468 · Salt, table"
+          },
+          {
+            "url": "https://swt.fujian.gov.cn/xxgk/jgzn/jgcs/fwyfzc/dtzx_460/202103/t20210331_5560493.htm",
+            "note": "福建省商务厅的沙县小吃四大风味介绍，用于核对菜品类别。"
+          },
+          {
+            "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+            "note": "FoodSafety.gov 对猪肉馅的最低安全中心温度参考。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shaxian-steamed-dumplings-v1",
+      "version": "1",
+      "recipe_id": "catalog-shaxian-steamed-dumplings",
+      "recipe_blob_sha": "b391b28ca56d327d30a6102f0152bcea339e82f2",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "default_for_artwork": true,
+      "serving_g": 247.5,
+      "method": "recipe_estimate",
+      "ingredients": [
+        {
+          "name": "中筋小麦面粉",
+          "source_state": "raw",
+          "quantity": {
+            "value": 150,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 169761,
+            "description": "Wheat flour, white, all-purpose, unenriched",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9529ab04b7250be51b5c0c07f0d2d05640567e599995014ea39182b5ea0641d7"
+          }
+        },
+        {
+          "name": "和面用水",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 74,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173647,
+            "description": "Beverages, water, tap, drinking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+          }
+        },
+        {
+          "name": "生猪肉馅",
+          "source_state": "raw",
+          "quantity": {
+            "value": 180,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "11163",
+            "description": "＜畜肉類＞　ぶた　［ひき肉］　生",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "e7833449253374c13f7a939c5a0932dddb960f6f6e8fbbccedb3114df939d835"
+          }
+        },
+        {
+          "name": "大白菜切碎前可食净重",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 169979,
+            "description": "Cabbage, chinese (pe-tsai), raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "468226740907eebf24e666ff99604376ebba34f70e4fcc0f7202caea8ab2c7f0"
+          }
+        },
+        {
+          "name": "葱花",
+          "source_state": "raw",
+          "quantity": {
+            "value": 10,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 170005,
+            "description": "Onions, spring or scallions (includes tops and bulb), raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec"
+          }
+        },
+        {
+          "name": "生抽",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 10,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 174277,
+            "description": "Soy sauce made from soy and wheat (shoyu)",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+          }
+        },
+        {
+          "name": "芝麻油",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 5,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 171016,
+            "description": "Oil, sesame, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "eebfa5910701139f4363d7a926b3878b576c68d476b65fc1a7dff21e5d7f3591"
+          }
+        },
+        {
+          "name": "食盐",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 2,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173468,
+            "description": "Salt, table",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 495,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "整批约 495 克，分两份时每份约 247.5 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。"
+      },
+      "process": {
+        "method": "covered_steaming",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "仅适用于本项目家庭版沙县蒸饺，以成品可食部分为准。整批约 495 克，分两份时每份约 247.5 克。成品重量考虑蒸制失水，馅内调入的油酱全部计入。按猪肉白菜馅估算，无外加蘸碟、辣油或另加淀粉。含小麦、大豆和芝麻。",
+      "match": {
+        "food_identity": "家庭版沙县蒸饺",
+        "state": "cooked",
+        "cooking_method": "covered_steaming",
+        "edible_part": "蒸熟的小麦皮与猪肉白菜馅",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": true,
+        "brand": null,
+        "excludes": [
+          "不同门店、不同汤或油酱配方",
+          "未吃的汤汁和不可食部分"
+        ]
+      },
+      "assumptions": [
+        "整批约 495 克，分两份时每份约 247.5 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。",
+        "成品重量考虑蒸制失水，馅内调入的油酱全部计入。按猪肉白菜馅估算，无外加蘸碟、辣油或另加淀粉。含小麦、大豆和芝麻。"
+      ],
+      "uncertainty": [
+        "家庭配方及净重量按默认值估算，原料组成和实际份量会变动。未做烹饪损失校正。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "checks": {
+          "food_identity": "逐项核对食品、品种或部位与配方。",
+          "state_and_cooking": "输入分别按原料净重、直接食用净重或熟制沥水净重建模。",
+          "edible_part": "蒸熟的小麦皮与猪肉白菜馅",
+          "additions": "成品重量考虑蒸制失水，馅内调入的油酱全部计入。按猪肉白菜馅估算，无外加蘸碟、辣油或另加淀粉。含小麦、大豆和芝麻。",
+          "brand": "无指定品牌，仅对应公开家庭配方。",
+          "recipe_version": "b391b28ca56d327d30a6102f0152bcea339e82f2"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shaxian-steamed-dumplings.md",
+            "note": "项目家庭配方、食材重量和烹饪做法。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+            "note": "中筋小麦面粉 · 169761 · Wheat flour, white, all-purpose, unenriched"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "和面用水 · 173647 · Beverages, water, tap, drinking"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=11_11163_7",
+            "note": "生猪肉馅 · 11163 · ＜畜肉類＞　ぶた　［ひき肉］　生"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169979/nutrients",
+            "note": "大白菜切碎前可食净重 · 169979 · Cabbage, chinese (pe-tsai), raw"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+            "note": "葱花 · 170005 · Onions, spring or scallions (includes tops and bulb), raw"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+            "note": "生抽 · 174277 · Soy sauce made from soy and wheat (shoyu)"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171016/nutrients",
+            "note": "芝麻油 · 171016 · Oil, sesame, salad or cooking"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+            "note": "食盐 · 173468 · Salt, table"
+          },
+          {
+            "url": "https://swt.fujian.gov.cn/xxgk/jgzn/jgcs/fwyfzc/dtzx_460/202103/t20210331_5560493.htm",
+            "note": "福建省商务厅的沙县小吃四大风味介绍，用于核对菜品类别。"
+          },
+          {
+            "url": "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures",
+            "note": "FoodSafety.gov 对猪肉馅的最低安全中心温度参考。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shaxian-pork-rib-stew-v1",
+      "version": "1",
+      "recipe_id": "catalog-shaxian-pork-rib-stew",
+      "recipe_blob_sha": "c5b8bce0b81d5229669d1902aff716dddcdaa490",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "default_for_artwork": true,
+      "serving_g": 470,
+      "method": "usda_recipe_estimate",
+      "ingredients": [
+        {
+          "name": "生猪排骨可食肉和脂肪（不含骨）",
+          "source_state": "raw",
+          "quantity": {
+            "value": 230,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 167853,
+            "description": "Pork, fresh, spareribs, separable lean and fat, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "71233239d8fac163de1822858c90412b1a83c12040af8403deb46b0b562784b1"
+          }
+        },
+        {
+          "name": "煮熟的黄甜玉米粒（不含芯）",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 160,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 169999,
+            "description": "Corn, sweet, yellow, cooked, boiled, drained, without salt",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "8e2d1c36328ce7f97b28956583be4996ba9cf41493534ff63845c4741a44bc3b"
+          }
+        },
+        {
+          "name": "炖盅内饮用水",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 585,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173647,
+            "description": "Beverages, water, tap, drinking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+          }
+        },
+        {
+          "name": "食盐",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 3,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173468,
+            "description": "Salt, table",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 940,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "整批约 940 克，分两份时每份约 470 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。"
+      },
+      "process": {
+        "method": "covered_steaming",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "仅适用于本项目家庭版沙县玉米排骨炖罐，以成品可食部分为准。整批约 940 克，分两份时每份约 470 克。整批假设炖后可食 940 克，按普通排骨和甜玉米估算。骨和芯的重量都排除，额外骨溶出成分未单独估算；不另外撇脂，汤中释出的脂肪随汤计入。不同排骨肥瘦、去油和剩汤另算。",
+      "match": {
+        "food_identity": "家庭版沙县玉米排骨炖罐",
+        "state": "cooked",
+        "cooking_method": "covered_steaming",
+        "edible_part": "排骨净肉和脂肪、甜玉米粒及喝下的汤",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "不同门店、不同汤或油酱配方",
+          "未吃的汤汁和不可食部分"
+        ]
+      },
+      "assumptions": [
+        "整批约 940 克，分两份时每份约 470 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。",
+        "整批假设炖后可食 940 克，按普通排骨和甜玉米估算。骨和芯的重量都排除，额外骨溶出成分未单独估算；不另外撇脂，汤中释出的脂肪随汤计入。不同排骨肥瘦、去油和剩汤另算。"
+      ],
+      "uncertainty": [
+        "家庭配方及净重量按默认值估算，原料组成和实际份量会变动。未做烹饪损失校正。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "checks": {
+          "food_identity": "逐项核对食品、品种或部位与配方。",
+          "state_and_cooking": "输入分别按原料净重、直接食用净重或熟制沥水净重建模。",
+          "edible_part": "排骨净肉和脂肪、甜玉米粒及喝下的汤",
+          "additions": "整批假设炖后可食 940 克，按普通排骨和甜玉米估算。骨和芯的重量都排除，额外骨溶出成分未单独估算；不另外撇脂，汤中释出的脂肪随汤计入。不同排骨肥瘦、去油和剩汤另算。",
+          "brand": "无指定品牌，仅对应公开家庭配方。",
+          "recipe_version": "c5b8bce0b81d5229669d1902aff716dddcdaa490"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shaxian-pork-rib-stew.md",
+            "note": "项目家庭配方、食材重量和烹饪做法。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/167853/nutrients",
+            "note": "生猪排骨可食肉和脂肪（不含骨） · 167853 · Pork, fresh, spareribs, separable lean and fat, raw"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169999/nutrients",
+            "note": "煮熟的黄甜玉米粒（不含芯） · 169999 · Corn, sweet, yellow, cooked, boiled, drained, without salt"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "炖盅内饮用水 · 173647 · Beverages, water, tap, drinking"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+            "note": "食盐 · 173468 · Salt, table"
+          },
+          {
+            "url": "https://swt.fujian.gov.cn/xxgk/jgzn/jgcs/fwyfzc/dtzx_460/202103/t20210331_5560493.htm",
+            "note": "福建省商务厅的沙县小吃四大风味介绍，用于核对菜品类别。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "beef-stir-fried-lamian-v1",
+      "version": "1",
+      "recipe_id": "catalog-beef-stir-fried-lamian",
+      "recipe_blob_sha": "e7a4b0e202eefa113ee8fc06ee3f046b5ea27bc6",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "default_for_artwork": true,
+      "serving_g": 375,
+      "method": "usda_recipe_estimate",
+      "ingredients": [
+        {
+          "name": "中筋小麦面粉",
+          "source_state": "raw",
+          "quantity": {
+            "value": 220,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 169761,
+            "description": "Wheat flour, white, all-purpose, unenriched",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9529ab04b7250be51b5c0c07f0d2d05640567e599995014ea39182b5ea0641d7"
+          }
+        },
+        {
+          "name": "和面用水",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 110,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173647,
+            "description": "Beverages, water, tap, drinking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+          }
+        },
+        {
+          "name": "食盐",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 2,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173468,
+            "description": "Salt, table",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+          }
+        },
+        {
+          "name": "生牛里脊瘦肉（修去可见脂肪）",
+          "source_state": "raw",
+          "quantity": {
+            "value": 180,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 171768,
+            "description": "Beef, loin, tenderloin steak, boneless, separable lean only, trimmed to 0\" fat, choice, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "441115d4cb2176fda97ca87779cc51635f743f1f68f9e71f55602bf77bfd1566"
+          }
+        },
+        {
+          "name": "青甜椒（去蒂去籽）",
+          "source_state": "raw",
+          "quantity": {
+            "value": 120,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 170427,
+            "description": "Peppers, sweet, green, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "581eded9601b96451ac4ad0451f3b1699713c3fa2b91ab530a7537b7bf22c298"
+          }
+        },
+        {
+          "name": "去皮洋葱",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 170000,
+            "description": "Onions, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "fe11efa3ee637efd359b276359909d4c0a03ac9258b645d5f12a37bb4e6998f9"
+          }
+        },
+        {
+          "name": "大豆食用油",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 16,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 171411,
+            "description": "Oil, soybean, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+          }
+        },
+        {
+          "name": "生抽",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 18,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 174277,
+            "description": "Soy sauce made from soy and wheat (shoyu)",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 750,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "整批约 750 克，分两份时每份约 375 克。按 2–3 人家庭用量选定的成品可食重量，计入煮面吸水与炒制失水，未实称。"
+      },
+      "process": {
+        "method": "stir_fry",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "仅适用于本项目家庭版牛肉炒拉面，以成品可食部分为准。整批约 750 克，分两份时每份约 375 克。两份家庭用量，16 克油和 18 克生抽全部计入。面条按面粉原始用量计算，弃去的煮面水不计入成品重量，溶入煮面水的少量营养未作校正。额外加油、加辣酱或换肥牛时需另算。含小麦和大豆。",
+      "match": {
+        "food_identity": "家庭版牛肉炒拉面",
+        "state": "cooked",
+        "cooking_method": "stir_fry",
+        "edible_part": "熟拉面、去脂牛里脊、青椒、洋葱和附着油酱",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": true,
+        "brand": null,
+        "excludes": [
+          "油酱用量不同或另加配料的餐馆及家庭版本",
+          "弃置的煮面水和原料不可食部分"
+        ]
+      },
+      "assumptions": [
+        "整批约 750 克，分两份时每份约 375 克。按 2–3 人家庭用量选定的成品可食重量，计入煮面吸水与炒制失水，未实称。",
+        "两份家庭用量，16 克油和 18 克生抽全部计入。面条按面粉原始用量计算，弃去的煮面水不计入成品重量，溶入煮面水的少量营养未作校正。额外加油、加辣酱或换肥牛时需另算。含小麦和大豆。"
+      ],
+      "uncertainty": [
+        "家庭配方及净重量按默认值估算，原料组成和实际份量会变动。未做烹饪损失校正。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "checks": {
+          "food_identity": "逐项核对食品、品种或部位与配方。",
+          "state_and_cooking": "输入分别按原料净重、直接食用净重或熟制沥水净重建模。",
+          "edible_part": "熟拉面、去脂牛里脊、青椒、洋葱和附着油酱",
+          "additions": "两份家庭用量，16 克油和 18 克生抽全部计入。面条按面粉原始用量计算，弃去的煮面水不计入成品重量，溶入煮面水的少量营养未作校正。额外加油、加辣酱或换肥牛时需另算。含小麦和大豆。",
+          "brand": "无指定品牌，仅对应公开家庭配方。",
+          "recipe_version": "e7a4b0e202eefa113ee8fc06ee3f046b5ea27bc6"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/beef-stir-fried-lamian.md",
+            "note": "项目家庭配方、食材重量和烹饪做法。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+            "note": "中筋小麦面粉 · 169761 · Wheat flour, white, all-purpose, unenriched"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "和面用水 · 173647 · Beverages, water, tap, drinking"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+            "note": "食盐 · 173468 · Salt, table"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171768/nutrients",
+            "note": "生牛里脊瘦肉（修去可见脂肪） · 171768 · Beef, loin, tenderloin steak, boneless, separable lean only, trimmed to 0\" fat, choice, raw"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170427/nutrients",
+            "note": "青甜椒（去蒂去籽） · 170427 · Peppers, sweet, green, raw"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170000/nutrients",
+            "note": "去皮洋葱 · 170000 · Onions, raw"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "大豆食用油 · 171411 · Oil, soybean, salad or cooking"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+            "note": "生抽 · 174277 · Soy sauce made from soy and wheat (shoyu)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "egg-stir-fried-knife-cut-noodles-v1",
+      "version": "1",
+      "recipe_id": "catalog-egg-stir-fried-knife-cut-noodles",
+      "recipe_blob_sha": "63996fbcd809ac7749e5a571111f29aad8154d4b",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "default_for_artwork": true,
+      "serving_g": 352.5,
+      "method": "usda_recipe_estimate",
+      "ingredients": [
+        {
+          "name": "中筋小麦面粉",
+          "source_state": "raw",
+          "quantity": {
+            "value": 230,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 169761,
+            "description": "Wheat flour, white, all-purpose, unenriched",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9529ab04b7250be51b5c0c07f0d2d05640567e599995014ea39182b5ea0641d7"
+          }
+        },
+        {
+          "name": "和面用水",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 110,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173647,
+            "description": "Beverages, water, tap, drinking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+          }
+        },
+        {
+          "name": "食盐",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 2,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173468,
+            "description": "Salt, table",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+          }
+        },
+        {
+          "name": "生鸡蛋可食部分（去壳）",
+          "source_state": "raw",
+          "quantity": {
+            "value": 140,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 171287,
+            "description": "Egg, whole, raw, fresh",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "f778a47f0b7d8141722f13a081115104573512342cd09521168eed671c2db251"
+          }
+        },
+        {
+          "name": "小白菜（修去根部）",
+          "source_state": "raw",
+          "quantity": {
+            "value": 150,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 170390,
+            "description": "Cabbage, chinese (pak-choi), raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "f97a2a4156f9a654ee4fd3be41cba31b83c6142500df5153cf479189ee072bb7"
+          }
+        },
+        {
+          "name": "大豆食用油",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 16,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 171411,
+            "description": "Oil, soybean, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+          }
+        },
+        {
+          "name": "生抽",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 15,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 174277,
+            "description": "Soy sauce made from soy and wheat (shoyu)",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 705,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "整批约 705 克，分两份时每份约 352.5 克。按 2–3 人家庭用量选定的成品可食重量，计入煮面吸水与炒制失水，未实称。"
+      },
+      "process": {
+        "method": "stir_fry",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "仅适用于本项目家庭版鸡蛋炒刀削面，以成品可食部分为准。整批约 705 克，分两份时每份约 352.5 克。两份家庭用量，16 克油和 15 克生抽全部计入。面条按面粉原始用量计算，弃去的煮面水不计入成品重量，溶入煮面水的少量营养未作校正。另加肉、糖、辣油或换酱的版本需另算。含鸡蛋、小麦和大豆。",
+      "match": {
+        "food_identity": "家庭版鸡蛋炒刀削面",
+        "state": "cooked",
+        "cooking_method": "stir_fry",
+        "edible_part": "熟刀削面、鸡蛋、小白菜和附着油酱",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": true,
+        "brand": null,
+        "excludes": [
+          "油酱用量不同或另加配料的餐馆及家庭版本",
+          "弃置的煮面水和原料不可食部分"
+        ]
+      },
+      "assumptions": [
+        "整批约 705 克，分两份时每份约 352.5 克。按 2–3 人家庭用量选定的成品可食重量，计入煮面吸水与炒制失水，未实称。",
+        "两份家庭用量，16 克油和 15 克生抽全部计入。面条按面粉原始用量计算，弃去的煮面水不计入成品重量，溶入煮面水的少量营养未作校正。另加肉、糖、辣油或换酱的版本需另算。含鸡蛋、小麦和大豆。"
+      ],
+      "uncertainty": [
+        "家庭配方及净重量按默认值估算，原料组成和实际份量会变动。未做烹饪损失校正。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "checks": {
+          "food_identity": "逐项核对食品、品种或部位与配方。",
+          "state_and_cooking": "输入分别按原料净重、直接食用净重或熟制沥水净重建模。",
+          "edible_part": "熟刀削面、鸡蛋、小白菜和附着油酱",
+          "additions": "两份家庭用量，16 克油和 15 克生抽全部计入。面条按面粉原始用量计算，弃去的煮面水不计入成品重量，溶入煮面水的少量营养未作校正。另加肉、糖、辣油或换酱的版本需另算。含鸡蛋、小麦和大豆。",
+          "brand": "无指定品牌，仅对应公开家庭配方。",
+          "recipe_version": "63996fbcd809ac7749e5a571111f29aad8154d4b"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/egg-stir-fried-knife-cut-noodles.md",
+            "note": "项目家庭配方、食材重量和烹饪做法。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+            "note": "中筋小麦面粉 · 169761 · Wheat flour, white, all-purpose, unenriched"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "和面用水 · 173647 · Beverages, water, tap, drinking"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+            "note": "食盐 · 173468 · Salt, table"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171287/nutrients",
+            "note": "生鸡蛋可食部分（去壳） · 171287 · Egg, whole, raw, fresh"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170390/nutrients",
+            "note": "小白菜（修去根部） · 170390 · Cabbage, chinese (pak-choi), raw"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "大豆食用油 · 171411 · Oil, soybean, salad or cooking"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+            "note": "生抽 · 174277 · Soy sauce made from soy and wheat (shoyu)"
+          }
+        ]
+      }
+    },
+    {
+      "id": "tomato-egg-rice-bowl-v1",
+      "version": "1",
+      "recipe_id": "catalog-tomato-egg-rice-bowl",
+      "recipe_blob_sha": "af8ad34e5adde4c8c96f17e12f19451efef2ab97",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "default_for_artwork": true,
+      "serving_g": 425,
+      "method": "usda_recipe_estimate",
+      "ingredients": [
+        {
+          "name": "熟白米饭（短粒米）",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 400,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 168932,
+            "description": "Rice, white, short-grain, cooked, unenriched",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2cdddef83f4c9042ac6245d63990ccb98bad2dc24f3bc66e441656588f1a0148"
+          }
+        },
+        {
+          "name": "番茄（去蒂）",
+          "source_state": "raw",
+          "quantity": {
+            "value": 320,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 170457,
+            "description": "Tomatoes, red, ripe, raw, year round average",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "7a6f6fda4ed26d644a4028cec1e4deb52bcd7fb31f563559468b93b55a02cf71"
+          }
+        },
+        {
+          "name": "鲜鸡蛋（去壳）",
+          "source_state": "raw",
+          "quantity": {
+            "value": 180,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 171287,
+            "description": "Egg, whole, raw, fresh",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "f778a47f0b7d8141722f13a081115104573512342cd09521168eed671c2db251"
+          }
+        },
+        {
+          "name": "大豆食用油",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 16,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 171411,
+            "description": "Oil, soybean, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+          }
+        },
+        {
+          "name": "白砂糖",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 4,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 169655,
+            "description": "Sugars, granulated",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf"
+          }
+        },
+        {
+          "name": "食盐",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 2,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173468,
+            "description": "Salt, table",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 850,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "整批约 850 克，分两份时每份约 425 克。按 2–3 人家庭用量选定的成品可食重量，熟米饭已按熟重纳入，成品重量考虑浇头炒制或焖制的蒸发，未实称。"
+      },
+      "process": {
+        "method": "stir_fry",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "仅适用于本项目家庭版番茄炒蛋盖浇饭，以成品可食部分为准。整批约 850 克，分两份时每份约 425 克。熟米饭 400 克按煮熟后称重；炒蛋和番茄分用整批 16 克油，加入 4 克糖，所有番茄汁计入。本配方未用番茄酱。按实际米饭与浇头称重；如果改变两者比例，需分别重算。含鸡蛋。",
+      "match": {
+        "food_identity": "家庭版番茄炒蛋盖浇饭",
+        "state": "cooked",
+        "cooking_method": "stir_fry",
+        "edible_part": "熟白米饭、鸡蛋、番茄和炒出的番茄汁",
+        "oil_added": true,
+        "sugar_added": true,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "米饭、浇头或油酱用量不同的版本",
+          "原料不可食部分"
+        ]
+      },
+      "assumptions": [
+        "整批约 850 克，分两份时每份约 425 克。按 2–3 人家庭用量选定的成品可食重量，熟米饭已按熟重纳入，成品重量考虑浇头炒制或焖制的蒸发，未实称。",
+        "熟米饭 400 克按煮熟后称重；炒蛋和番茄分用整批 16 克油，加入 4 克糖，所有番茄汁计入。本配方未用番茄酱。按实际米饭与浇头称重；如果改变两者比例，需分别重算。含鸡蛋。"
+      ],
+      "uncertainty": [
+        "家庭配方及净重量按默认值估算，原料组成和实际份量会变动。未做烹饪损失校正。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "checks": {
+          "food_identity": "逐项核对食品、品种或部位与配方。",
+          "state_and_cooking": "输入分别按原料净重、直接食用净重或熟制沥水净重建模。",
+          "edible_part": "熟白米饭、鸡蛋、番茄和炒出的番茄汁",
+          "additions": "熟米饭 400 克按煮熟后称重；炒蛋和番茄分用整批 16 克油，加入 4 克糖，所有番茄汁计入。本配方未用番茄酱。按实际米饭与浇头称重；如果改变两者比例，需分别重算。含鸡蛋。",
+          "brand": "无指定品牌，仅对应公开家庭配方。",
+          "recipe_version": "af8ad34e5adde4c8c96f17e12f19451efef2ab97"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/tomato-egg-rice-bowl.md",
+            "note": "项目家庭配方、食材重量和烹饪做法。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+            "note": "熟白米饭（短粒米） · 168932 · Rice, white, short-grain, cooked, unenriched"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170457/nutrients",
+            "note": "番茄（去蒂） · 170457 · Tomatoes, red, ripe, raw, year round average"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171287/nutrients",
+            "note": "鲜鸡蛋（去壳） · 171287 · Egg, whole, raw, fresh"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "大豆食用油 · 171411 · Oil, soybean, salad or cooking"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+            "note": "白砂糖 · 169655 · Sugars, granulated"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+            "note": "食盐 · 173468 · Salt, table"
+          }
+        ]
+      }
+    },
+    {
+      "id": "black-pepper-beef-rice-bowl-v1",
+      "version": "1",
+      "recipe_id": "catalog-black-pepper-beef-rice-bowl",
+      "recipe_blob_sha": "9818116d6449b801f89d4afeb025a0be1296a83e",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "default_for_artwork": true,
+      "serving_g": 432.5,
+      "method": "usda_recipe_estimate",
+      "ingredients": [
+        {
+          "name": "熟白米饭（短粒米）",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 400,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 168932,
+            "description": "Rice, white, short-grain, cooked, unenriched",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2cdddef83f4c9042ac6245d63990ccb98bad2dc24f3bc66e441656588f1a0148"
+          }
+        },
+        {
+          "name": "生牛里脊瘦肉（修去可见脂肪）",
+          "source_state": "raw",
+          "quantity": {
+            "value": 220,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 171768,
+            "description": "Beef, loin, tenderloin steak, boneless, separable lean only, trimmed to 0\" fat, choice, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "441115d4cb2176fda97ca87779cc51635f743f1f68f9e71f55602bf77bfd1566"
+          }
+        },
+        {
+          "name": "去皮洋葱",
+          "source_state": "raw",
+          "quantity": {
+            "value": 120,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 170000,
+            "description": "Onions, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "fe11efa3ee637efd359b276359909d4c0a03ac9258b645d5f12a37bb4e6998f9"
+          }
+        },
+        {
+          "name": "青甜椒（去蒂去籽）",
+          "source_state": "raw",
+          "quantity": {
+            "value": 140,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 170427,
+            "description": "Peppers, sweet, green, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "581eded9601b96451ac4ad0451f3b1699713c3fa2b91ab530a7537b7bf22c298"
+          }
+        },
+        {
+          "name": "大豆食用油",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 18,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 171411,
+            "description": "Oil, soybean, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+          }
+        },
+        {
+          "name": "生抽",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 18,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 174277,
+            "description": "Soy sauce made from soy and wheat (shoyu)",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+          }
+        },
+        {
+          "name": "黑胡椒粉",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 2,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 170931,
+            "description": "Spices, pepper, black",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "60b7f134c776a0c130cffdf74fc1ff3fd7ccea46b80406f05d74ba1e16f500a3"
+          }
+        },
+        {
+          "name": "玉米淀粉",
+          "source_state": "raw",
+          "quantity": {
+            "value": 5,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 169698,
+            "description": "Cornstarch",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "6abbc2aad71def0702a4ee7359d303329481a7241c6f081f2845dcb915a3e012"
+          }
+        },
+        {
+          "name": "饮用水",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 25,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173647,
+            "description": "Beverages, water, tap, drinking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 865,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "整批约 865 克，分两份时每份约 432.5 克。按 2–3 人家庭用量选定的成品可食重量，熟米饭已按熟重纳入，成品重量考虑浇头炒制或焖制的蒸发，未实称。"
+      },
+      "process": {
+        "method": "stir_fry",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "仅适用于本项目家庭版黑椒牛肉盖浇饭，以成品可食部分为准。整批约 865 克，分两份时每份约 432.5 克。以 400 克熟米饭搭配炒好的牛肉浇头，18 克油和现调酱汁全部计入。未加入瓶装黑椒汁、黄油或额外糖。按实际配方另算加油或加肉的版本。含大豆、小麦。",
+      "match": {
+        "food_identity": "家庭版黑椒牛肉盖浇饭",
+        "state": "cooked",
+        "cooking_method": "stir_fry",
+        "edible_part": "熟白米饭、牛里脊、蔬菜和全部现调黑椒汁",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": true,
+        "brand": null,
+        "excludes": [
+          "米饭、浇头或油酱用量不同的版本",
+          "原料不可食部分"
+        ]
+      },
+      "assumptions": [
+        "整批约 865 克，分两份时每份约 432.5 克。按 2–3 人家庭用量选定的成品可食重量，熟米饭已按熟重纳入，成品重量考虑浇头炒制或焖制的蒸发，未实称。",
+        "以 400 克熟米饭搭配炒好的牛肉浇头，18 克油和现调酱汁全部计入。未加入瓶装黑椒汁、黄油或额外糖。按实际配方另算加油或加肉的版本。含大豆、小麦。"
+      ],
+      "uncertainty": [
+        "家庭配方及净重量按默认值估算，原料组成和实际份量会变动。未做烹饪损失校正。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "checks": {
+          "food_identity": "逐项核对食品、品种或部位与配方。",
+          "state_and_cooking": "输入分别按原料净重、直接食用净重或熟制沥水净重建模。",
+          "edible_part": "熟白米饭、牛里脊、蔬菜和全部现调黑椒汁",
+          "additions": "以 400 克熟米饭搭配炒好的牛肉浇头，18 克油和现调酱汁全部计入。未加入瓶装黑椒汁、黄油或额外糖。按实际配方另算加油或加肉的版本。含大豆、小麦。",
+          "brand": "无指定品牌，仅对应公开家庭配方。",
+          "recipe_version": "9818116d6449b801f89d4afeb025a0be1296a83e"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/black-pepper-beef-rice-bowl.md",
+            "note": "项目家庭配方、食材重量和烹饪做法。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+            "note": "熟白米饭（短粒米） · 168932 · Rice, white, short-grain, cooked, unenriched"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171768/nutrients",
+            "note": "生牛里脊瘦肉（修去可见脂肪） · 171768 · Beef, loin, tenderloin steak, boneless, separable lean only, trimmed to 0\" fat, choice, raw"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170000/nutrients",
+            "note": "去皮洋葱 · 170000 · Onions, raw"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170427/nutrients",
+            "note": "青甜椒（去蒂去籽） · 170427 · Peppers, sweet, green, raw"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "大豆食用油 · 171411 · Oil, soybean, salad or cooking"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+            "note": "生抽 · 174277 · Soy sauce made from soy and wheat (shoyu)"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170931/nutrients",
+            "note": "黑胡椒粉 · 170931 · Spices, pepper, black"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169698/nutrients",
+            "note": "玉米淀粉 · 169698 · Cornstarch"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "饮用水 · 173647 · Beverages, water, tap, drinking"
+          }
+        ]
+      }
+    },
+    {
+      "id": "huangmen-chicken-rice-bowl-v1",
+      "version": "1",
+      "recipe_id": "catalog-huangmen-chicken-rice-bowl",
+      "recipe_blob_sha": "47e0994e7f7398acbde6b9a8b0f75e028854e613",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "default_for_artwork": true,
+      "serving_g": 477.5,
+      "method": "recipe_estimate",
+      "ingredients": [
+        {
+          "name": "熟白米饭（短粒米）",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 370,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 168932,
+            "description": "Rice, white, short-grain, cooked, unenriched",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2cdddef83f4c9042ac6245d63990ccb98bad2dc24f3bc66e441656588f1a0148"
+          }
+        },
+        {
+          "name": "生鸡腿净肉（去骨去皮）",
+          "source_state": "raw",
+          "quantity": {
+            "value": 220,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173627,
+            "description": "Chicken, broilers or fryers, dark meat, thigh, meat only, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "bf6b88eb8435b5c310db1bbb16fd65a75907df9af14b75d8fe95a4bd400e411b"
+          }
+        },
+        {
+          "name": "鲜香菇（修去硬蒂）",
+          "source_state": "raw",
+          "quantity": {
+            "value": 80,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 169242,
+            "description": "Mushrooms, shiitake, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "c2accfdea48e68173ab7c41722c8f3a0fe3223d962f1a874da59f9ab3dabb69e"
+          }
+        },
+        {
+          "name": "去皮蒸熟的土豆",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 150,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "02018",
+            "description": "＜いも類＞　じゃがいも　塊茎　皮なし　蒸し",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "37b9f4965526bfca887996c40f3dde488966fd3ba77ac0d33bc53bb98166541c"
+          }
+        },
+        {
+          "name": "青甜椒（去蒂去籽）",
+          "source_state": "raw",
+          "quantity": {
+            "value": 70,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 170427,
+            "description": "Peppers, sweet, green, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "581eded9601b96451ac4ad0451f3b1699713c3fa2b91ab530a7537b7bf22c298"
+          }
+        },
+        {
+          "name": "大豆食用油",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 12,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 171411,
+            "description": "Oil, soybean, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+          }
+        },
+        {
+          "name": "生抽",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 18,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 174277,
+            "description": "Soy sauce made from soy and wheat (shoyu)",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+          }
+        },
+        {
+          "name": "蚝油",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 12,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 174529,
+            "description": "Sauce, oyster, ready-to-serve",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "1652b798ee6cb7e3a0ec61f6630d7895fe972a542460d71054f52f1d2bc499e7"
+          }
+        },
+        {
+          "name": "白砂糖",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 4,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 169655,
+            "description": "Sugars, granulated",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf"
+          }
+        },
+        {
+          "name": "鲜姜",
+          "source_state": "raw",
+          "quantity": {
+            "value": 8,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 169231,
+            "description": "Ginger root, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "f8c5161cfeef99a8d4c84d13680d5758a3a6bddebbe993dbc39b45364c5ae677"
+          }
+        },
+        {
+          "name": "饮用水",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 120,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173647,
+            "description": "Beverages, water, tap, drinking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 955,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "整批约 955 克，分两份时每份约 477.5 克。按 2–3 人家庭用量选定的成品可食重量，熟米饭已按熟重纳入，成品重量考虑浇头炒制或焖制的蒸发，未实称。"
+      },
+      "process": {
+        "method": "braise",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "仅适用于本项目家庭版黄焖鸡盖浇饭，以成品可食部分为准。整批约 955 克，分两份时每份约 477.5 克。熟米饭 370 克；只算鸡腿净肉及吃下的焖汁，计入 12 克用油、18 克生抽、12 克蚝油和 4 克白砂糖。家庭版使用去皮去骨鸡腿，带骨、带皮、另加辣油或用商用黄焖汁的版本需要按对应配方重算。含大豆、小麦、牡蛎。",
+      "match": {
+        "food_identity": "家庭版黄焖鸡盖浇饭",
+        "state": "cooked",
+        "cooking_method": "braise",
+        "edible_part": "熟白米饭、去骨去皮鸡腿肉、蔬菜及全部焖汁",
+        "oil_added": true,
+        "sugar_added": true,
+        "sauce_added": true,
+        "brand": null,
+        "excludes": [
+          "米饭、浇头或油酱用量不同的版本",
+          "原料不可食部分"
+        ]
+      },
+      "assumptions": [
+        "整批约 955 克，分两份时每份约 477.5 克。按 2–3 人家庭用量选定的成品可食重量，熟米饭已按熟重纳入，成品重量考虑浇头炒制或焖制的蒸发，未实称。",
+        "熟米饭 370 克；只算鸡腿净肉及吃下的焖汁，计入 12 克用油、18 克生抽、12 克蚝油和 4 克白砂糖。家庭版使用去皮去骨鸡腿，带骨、带皮、另加辣油或用商用黄焖汁的版本需要按对应配方重算。含大豆、小麦、牡蛎。"
+      ],
+      "uncertainty": [
+        "家庭配方及净重量按默认值估算，原料组成和实际份量会变动。未做烹饪损失校正。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "checks": {
+          "food_identity": "逐项核对食品、品种或部位与配方。",
+          "state_and_cooking": "输入分别按原料净重、直接食用净重或熟制沥水净重建模。",
+          "edible_part": "熟白米饭、去骨去皮鸡腿肉、蔬菜及全部焖汁",
+          "additions": "熟米饭 370 克；只算鸡腿净肉及吃下的焖汁，计入 12 克用油、18 克生抽、12 克蚝油和 4 克白砂糖。家庭版使用去皮去骨鸡腿，带骨、带皮、另加辣油或用商用黄焖汁的版本需要按对应配方重算。含大豆、小麦、牡蛎。",
+          "brand": "无指定品牌，仅对应公开家庭配方。",
+          "recipe_version": "47e0994e7f7398acbde6b9a8b0f75e028854e613"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/huangmen-chicken-rice-bowl.md",
+            "note": "项目家庭配方、食材重量和烹饪做法。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+            "note": "熟白米饭（短粒米） · 168932 · Rice, white, short-grain, cooked, unenriched"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173627/nutrients",
+            "note": "生鸡腿净肉（去骨去皮） · 173627 · Chicken, broilers or fryers, dark meat, thigh, meat only, raw"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169242/nutrients",
+            "note": "鲜香菇（修去硬蒂） · 169242 · Mushrooms, shiitake, raw"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02018_7",
+            "note": "去皮蒸熟的土豆 · 02018 · ＜いも類＞　じゃがいも　塊茎　皮なし　蒸し"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170427/nutrients",
+            "note": "青甜椒（去蒂去籽） · 170427 · Peppers, sweet, green, raw"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "大豆食用油 · 171411 · Oil, soybean, salad or cooking"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+            "note": "生抽 · 174277 · Soy sauce made from soy and wheat (shoyu)"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/174529/nutrients",
+            "note": "蚝油 · 174529 · Sauce, oyster, ready-to-serve"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+            "note": "白砂糖 · 169655 · Sugars, granulated"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169231/nutrients",
+            "note": "鲜姜 · 169231 · Ginger root, raw"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "饮用水 · 173647 · Beverages, water, tap, drinking"
+          }
+        ]
+      }
+    },
+    {
+      "id": "di-san-xian-rice-bowl-v1",
+      "version": "1",
+      "recipe_id": "catalog-di-san-xian-rice-bowl",
+      "recipe_blob_sha": "86204e5f28aa1f24b2a4c5b7dd97f45186820273",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "default_for_artwork": true,
+      "serving_g": 480,
+      "method": "recipe_estimate",
+      "ingredients": [
+        {
+          "name": "熟白米饭（短粒米）",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 380,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 168932,
+            "description": "Rice, white, short-grain, cooked, unenriched",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2cdddef83f4c9042ac6245d63990ccb98bad2dc24f3bc66e441656588f1a0148"
+          }
+        },
+        {
+          "name": "带皮茄子（去蒂）",
+          "source_state": "raw",
+          "quantity": {
+            "value": 240,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 169228,
+            "description": "Eggplant, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "822f730a8187b1738b50a09abaa22eae5a1d6ec6ffe1b0b5d46ecce1627ca05a"
+          }
+        },
+        {
+          "name": "去皮蒸熟的土豆",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 200,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "02018",
+            "description": "＜いも類＞　じゃがいも　塊茎　皮なし　蒸し",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "37b9f4965526bfca887996c40f3dde488966fd3ba77ac0d33bc53bb98166541c"
+          }
+        },
+        {
+          "name": "青甜椒（去蒂去籽）",
+          "source_state": "raw",
+          "quantity": {
+            "value": 140,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 170427,
+            "description": "Peppers, sweet, green, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "581eded9601b96451ac4ad0451f3b1699713c3fa2b91ab530a7537b7bf22c298"
+          }
+        },
+        {
+          "name": "大豆食用油",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 26,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 171411,
+            "description": "Oil, soybean, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+          }
+        },
+        {
+          "name": "生抽",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 18,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 174277,
+            "description": "Soy sauce made from soy and wheat (shoyu)",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+          }
+        },
+        {
+          "name": "白砂糖",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 5,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 169655,
+            "description": "Sugars, granulated",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf"
+          }
+        },
+        {
+          "name": "玉米淀粉",
+          "source_state": "raw",
+          "quantity": {
+            "value": 5,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 169698,
+            "description": "Cornstarch",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "6abbc2aad71def0702a4ee7359d303329481a7241c6f081f2845dcb915a3e012"
+          }
+        },
+        {
+          "name": "去皮蒜",
+          "source_state": "raw",
+          "quantity": {
+            "value": 8,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 169230,
+            "description": "Garlic, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "7ad29963a8d95feb5fd761577cabf9eab47fad6040084b28d0865865918c4eb2"
+          }
+        },
+        {
+          "name": "饮用水",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 25,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173647,
+            "description": "Beverages, water, tap, drinking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 960,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "整批约 960 克，分两份时每份约 480 克。按 2–3 人家庭用量选定的成品可食重量，熟米饭已按熟重纳入，成品重量考虑浇头炒制或焖制的蒸发，未实称。"
+      },
+      "process": {
+        "method": "stir_fry",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "仅适用于本项目家庭版地三鲜盖浇饭，以成品可食部分为准。整批约 960 克，分两份时每份约 480 克。熟米饭 380 克，全批共加 26 克油、5 克糖。锅中附着在菜上的油和酱汁全部计入，生抽提供咸味。此数据适用于平底锅煎炒、未加蚝油的做法，先过油再炒或加肉的版本需按实际用量另算。含大豆、小麦。",
+      "match": {
+        "food_identity": "家庭版地三鲜盖浇饭",
+        "state": "cooked",
+        "cooking_method": "stir_fry",
+        "edible_part": "熟白米饭、茄子、土豆、青椒及附着的油酱",
+        "oil_added": true,
+        "sugar_added": true,
+        "sauce_added": true,
+        "brand": null,
+        "excludes": [
+          "米饭、浇头或油酱用量不同的版本",
+          "原料不可食部分"
+        ]
+      },
+      "assumptions": [
+        "整批约 960 克，分两份时每份约 480 克。按 2–3 人家庭用量选定的成品可食重量，熟米饭已按熟重纳入，成品重量考虑浇头炒制或焖制的蒸发，未实称。",
+        "熟米饭 380 克，全批共加 26 克油、5 克糖。锅中附着在菜上的油和酱汁全部计入，生抽提供咸味。此数据适用于平底锅煎炒、未加蚝油的做法，先过油再炒或加肉的版本需按实际用量另算。含大豆、小麦。"
+      ],
+      "uncertainty": [
+        "家庭配方及净重量按默认值估算，原料组成和实际份量会变动。未做烹饪损失校正。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "checks": {
+          "food_identity": "逐项核对食品、品种或部位与配方。",
+          "state_and_cooking": "输入分别按原料净重、直接食用净重或熟制沥水净重建模。",
+          "edible_part": "熟白米饭、茄子、土豆、青椒及附着的油酱",
+          "additions": "熟米饭 380 克，全批共加 26 克油、5 克糖。锅中附着在菜上的油和酱汁全部计入，生抽提供咸味。此数据适用于平底锅煎炒、未加蚝油的做法，先过油再炒或加肉的版本需按实际用量另算。含大豆、小麦。",
+          "brand": "无指定品牌，仅对应公开家庭配方。",
+          "recipe_version": "86204e5f28aa1f24b2a4c5b7dd97f45186820273"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/di-san-xian-rice-bowl.md",
+            "note": "项目家庭配方、食材重量和烹饪做法。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+            "note": "熟白米饭（短粒米） · 168932 · Rice, white, short-grain, cooked, unenriched"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169228/nutrients",
+            "note": "带皮茄子（去蒂） · 169228 · Eggplant, raw"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02018_7",
+            "note": "去皮蒸熟的土豆 · 02018 · ＜いも類＞　じゃがいも　塊茎　皮なし　蒸し"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170427/nutrients",
+            "note": "青甜椒（去蒂去籽） · 170427 · Peppers, sweet, green, raw"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "大豆食用油 · 171411 · Oil, soybean, salad or cooking"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+            "note": "生抽 · 174277 · Soy sauce made from soy and wheat (shoyu)"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+            "note": "白砂糖 · 169655 · Sugars, granulated"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169698/nutrients",
+            "note": "玉米淀粉 · 169698 · Cornstarch"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+            "note": "去皮蒜 · 169230 · Garlic, raw"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "饮用水 · 173647 · Beverages, water, tap, drinking"
+          }
+        ]
+      }
+    },
+    {
+      "id": "espresso-v1",
+      "version": "1",
+      "recipe_id": "catalog-espresso",
+      "recipe_blob_sha": "bab3f6aace5bfb621af9db8005061a91b42cb738",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "serving_g": 29.6,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 171891,
+        "description": "Beverages, coffee, brewed, espresso, restaurant-prepared",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "b3eb147f5108e932c19e2b71abee67f40432199638eb2c3dd422bec5b9a8b6d0"
+      },
+      "scope": "现萃纯意式浓缩咖啡，不含牛奶、糖和风味糖浆。USDA 来源有约 29.6 克的单份换算，以实际液重为准。",
+      "match": {
+        "food_identity": "意式浓缩咖啡",
+        "state": "ready_to_eat",
+        "cooking_method": "espresso_extraction",
+        "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "market": "US",
+        "excludes": [
+          "加糖、加奶或风味糖浆",
+          "脱咖啡因浓缩咖啡"
+        ]
+      },
+      "assumptions": [
+        "按 USDA 对应饮品成品的可食重量换算，不凭体积推定克数。"
+      ],
+      "uncertainty": [
+        "USDA 为通用饮品参考，不同萃取、加工或批次可能有差异。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "checks": {
+          "food_identity": "已核对食品名称、加工状态及来源条目。",
+          "state_and_cooking": "采用配方注明的可饮成品或按重量组合的原料。",
+          "edible_part": "按实际饮用内容计量。",
+          "additions": "现萃纯意式浓缩咖啡，不含牛奶、糖和风味糖浆。USDA 来源有约 29.6 克的单份换算，以实际液重为准。",
+          "brand": "通用饮品，具体品牌须独立核对。",
+          "recipe_version": "bab3f6aace5bfb621af9db8005061a91b42cb738"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/espresso.md",
+            "note": "项目饮品、份量和适用范围。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171891/nutrients",
+            "note": "Beverages, coffee, brewed, espresso, restaurant-prepared"
+          }
+        ]
+      }
+    },
+    {
+      "id": "americano-v1",
+      "version": "1",
+      "recipe_id": "catalog-americano",
+      "recipe_blob_sha": "9d9cf8a290a891fa377ce4e4acbc41ab5ab083c6",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "serving_g": 240,
+      "method": "usda_recipe_estimate",
+      "ingredients": [
+        {
+          "name": "意式浓缩咖啡液",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 36,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "饮用配方的可食净重，按克称量。"
+          },
+          "food": {
+            "fdc_id": 171891,
+            "description": "Beverages, coffee, brewed, espresso, restaurant-prepared",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "b3eb147f5108e932c19e2b71abee67f40432199638eb2c3dd422bec5b9a8b6d0"
+          }
+        },
+        {
+          "name": "饮用热水",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 204,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "饮用配方的可食净重，按克称量。"
+          },
+          "food": {
+            "fdc_id": 173647,
+            "description": "Beverages, water, tap, drinking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 240,
+        "method": "prepared_mix_mass_balance",
+        "evidence": "按冲煮或加热完成后称出的咖啡、水、牛奶或记明的其他可食配料净重计，所有成分入杯，无后续煮沸或过滤。"
+      },
+      "process": {
+        "method": "espresso_and_hot_water",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "scope": "36 克浓缩咖啡加 204 克水，不含冰、奶、糖或风味糖浆。按实际可饮液体重量换算。",
+      "match": {
+        "food_identity": "美式咖啡",
+        "state": "ready_to_eat",
+        "cooking_method": "espresso_and_hot_water",
+        "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "额外加糖、奶或风味糖浆",
+          "冰块与冰块融水"
+        ]
+      },
+      "assumptions": [
+        "按冲煮或加热完成后称出的咖啡、水、牛奶或记明的其他可食配料净重计，所有成分入杯，无后续煮沸或过滤。"
+      ],
+      "uncertainty": [
+        "配方按确定的重量估算，咖啡萃取浓度、用奶和配料比例会影响实际值。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "checks": {
+          "food_identity": "已核对食品名称、加工状态及来源条目。",
+          "state_and_cooking": "采用配方注明的可饮成品或按重量组合的原料。",
+          "edible_part": "按实际饮用内容计量。",
+          "additions": "36 克浓缩咖啡加 204 克水，不含冰、奶、糖或风味糖浆。按实际可饮液体重量换算。",
+          "brand": "通用饮品，具体品牌须独立核对。",
+          "recipe_version": "9d9cf8a290a891fa377ce4e4acbc41ab5ab083c6"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/americano.md",
+            "note": "项目饮品、份量和适用范围。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171891/nutrients",
+            "note": "Beverages, coffee, brewed, espresso, restaurant-prepared"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "Beverages, water, tap, drinking"
+          }
+        ]
+      }
+    },
+    {
+      "id": "caffe-latte-v1",
+      "version": "1",
+      "recipe_id": "catalog-caffe-latte",
+      "recipe_blob_sha": "3f6c5c490cb0778c29c829d8f5e2f4dec1880850",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "serving_g": 240,
+      "method": "usda_recipe_estimate",
+      "ingredients": [
+        {
+          "name": "意式浓缩咖啡液",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 36,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "饮用配方的可食净重，按克称量。"
+          },
+          "food": {
+            "fdc_id": 171891,
+            "description": "Beverages, coffee, brewed, espresso, restaurant-prepared",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "b3eb147f5108e932c19e2b71abee67f40432199638eb2c3dd422bec5b9a8b6d0"
+          }
+        },
+        {
+          "name": "原味全脂牛奶（加热打泡后净重）",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 204,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "饮用配方的可食净重，按克称量。"
+          },
+          "food": {
+            "fdc_id": 172217,
+            "description": "Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "815f14b67231b3f25cb49a2517d554d4dd14348ba47f98c2d411222d497e505f"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 240,
+        "method": "prepared_mix_mass_balance",
+        "evidence": "按冲煮或加热完成后称出的咖啡、水、牛奶或记明的其他可食配料净重计，所有成分入杯，无后续煮沸或过滤。"
+      },
+      "process": {
+        "method": "espresso_and_steamed_milk",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "scope": "36 克浓缩和 204 克全脂奶成杯，无额外糖或糖浆。碳水包含牛奶中的天然乳糖。换奶或加糖时按实际配方另算。含乳。",
+      "match": {
+        "food_identity": "拿铁咖啡",
+        "state": "ready_to_eat",
+        "cooking_method": "espresso_and_steamed_milk",
+        "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "糖浆、额外奶油",
+          "脱脂奶、植物饮料或其他奶配方"
+        ]
+      },
+      "assumptions": [
+        "按冲煮或加热完成后称出的咖啡、水、牛奶或记明的其他可食配料净重计，所有成分入杯，无后续煮沸或过滤。"
+      ],
+      "uncertainty": [
+        "配方按确定的重量估算，咖啡萃取浓度、用奶和配料比例会影响实际值。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "checks": {
+          "food_identity": "已核对食品名称、加工状态及来源条目。",
+          "state_and_cooking": "采用配方注明的可饮成品或按重量组合的原料。",
+          "edible_part": "按实际饮用内容计量。",
+          "additions": "36 克浓缩和 204 克全脂奶成杯，无额外糖或糖浆。碳水包含牛奶中的天然乳糖。换奶或加糖时按实际配方另算。含乳。",
+          "brand": "通用饮品，具体品牌须独立核对。",
+          "recipe_version": "3f6c5c490cb0778c29c829d8f5e2f4dec1880850"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/caffe-latte.md",
+            "note": "项目饮品、份量和适用范围。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171891/nutrients",
+            "note": "Beverages, coffee, brewed, espresso, restaurant-prepared"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/172217/nutrients",
+            "note": "Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cappuccino-v1",
+      "version": "1",
+      "recipe_id": "catalog-cappuccino",
+      "recipe_blob_sha": "c79aaf1409300ad8d0318ec271cd7f7c43fc4203",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "serving_g": 180,
+      "method": "usda_recipe_estimate",
+      "ingredients": [
+        {
+          "name": "意式浓缩咖啡液",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 36,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "饮用配方的可食净重，按克称量。"
+          },
+          "food": {
+            "fdc_id": 171891,
+            "description": "Beverages, coffee, brewed, espresso, restaurant-prepared",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "b3eb147f5108e932c19e2b71abee67f40432199638eb2c3dd422bec5b9a8b6d0"
+          }
+        },
+        {
+          "name": "原味全脂牛奶（加热打泡后净重）",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 144,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "饮用配方的可食净重，按克称量。"
+          },
+          "food": {
+            "fdc_id": 172217,
+            "description": "Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "815f14b67231b3f25cb49a2517d554d4dd14348ba47f98c2d411222d497e505f"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 180,
+        "method": "prepared_mix_mass_balance",
+        "evidence": "按冲煮或加热完成后称出的咖啡、水、牛奶或记明的其他可食配料净重计，所有成分入杯，无后续煮沸或过滤。"
+      },
+      "process": {
+        "method": "espresso_and_foamed_milk",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "scope": "36 克浓缩和 144 克全脂奶连奶泡成杯，无额外糖、巧克力粉或糖浆。含乳。",
+      "match": {
+        "food_identity": "卡布奇诺",
+        "state": "ready_to_eat",
+        "cooking_method": "espresso_and_foamed_milk",
+        "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "加糖、巧克力粉、糖浆或奶油的版本",
+          "额外奶量或代用奶"
+        ]
+      },
+      "assumptions": [
+        "按冲煮或加热完成后称出的咖啡、水、牛奶或记明的其他可食配料净重计，所有成分入杯，无后续煮沸或过滤。"
+      ],
+      "uncertainty": [
+        "配方按确定的重量估算，咖啡萃取浓度、用奶和配料比例会影响实际值。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "checks": {
+          "food_identity": "已核对食品名称、加工状态及来源条目。",
+          "state_and_cooking": "采用配方注明的可饮成品或按重量组合的原料。",
+          "edible_part": "按实际饮用内容计量。",
+          "additions": "36 克浓缩和 144 克全脂奶连奶泡成杯，无额外糖、巧克力粉或糖浆。含乳。",
+          "brand": "通用饮品，具体品牌须独立核对。",
+          "recipe_version": "c79aaf1409300ad8d0318ec271cd7f7c43fc4203"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cappuccino.md",
+            "note": "项目饮品、份量和适用范围。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171891/nutrients",
+            "note": "Beverages, coffee, brewed, espresso, restaurant-prepared"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/172217/nutrients",
+            "note": "Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D"
+          }
+        ]
+      }
+    },
+    {
+      "id": "caffe-mocha-v1",
+      "version": "1",
+      "recipe_id": "catalog-caffe-mocha",
+      "recipe_blob_sha": "8d38171e71163b1f8824f89a09dfe6b2c477a42b",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "serving_g": 240,
+      "method": "usda_recipe_estimate",
+      "ingredients": [
+        {
+          "name": "意式浓缩咖啡液",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 36,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "饮用配方的可食净重，按克称量。"
+          },
+          "food": {
+            "fdc_id": 171891,
+            "description": "Beverages, coffee, brewed, espresso, restaurant-prepared",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "b3eb147f5108e932c19e2b71abee67f40432199638eb2c3dd422bec5b9a8b6d0"
+          }
+        },
+        {
+          "name": "原味全脂牛奶（加热打泡后净重）",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 187,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "饮用配方的可食净重，按克称量。"
+          },
+          "food": {
+            "fdc_id": 172217,
+            "description": "Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "815f14b67231b3f25cb49a2517d554d4dd14348ba47f98c2d411222d497e505f"
+          }
+        },
+        {
+          "name": "无糖可可粉",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 7,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "饮用配方的可食净重，按克称量。"
+          },
+          "food": {
+            "fdc_id": 169593,
+            "description": "Cocoa, dry powder, unsweetened",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "af8709f497ea3ccebceb2cb023e823c768b01d3d12fad7a611141c0341df3cb3"
+          }
+        },
+        {
+          "name": "白砂糖",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 10,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "饮用配方的可食净重，按克称量。"
+          },
+          "food": {
+            "fdc_id": 169655,
+            "description": "Sugars, granulated",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 240,
+        "method": "prepared_mix_mass_balance",
+        "evidence": "按冲煮或加热完成后称出的咖啡、水、牛奶或记明的其他可食配料净重计，所有成分入杯，无后续煮沸或过滤。"
+      },
+      "process": {
+        "method": "espresso_with_milk_and_cocoa",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "scope": "全脂奶、7 克无糖可可粉和 10 克白砂糖版本，糖和奶均计入。未使用巧克力糖浆、鲜奶油或装饰酱。含乳。",
+      "match": {
+        "food_identity": "摩卡咖啡",
+        "state": "ready_to_eat",
+        "cooking_method": "espresso_with_milk_and_cocoa",
+        "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+        "oil_added": false,
+        "sugar_added": true,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "巧克力糖浆、打发鲜奶油和添加糖不同的版本",
+          "瓶装摩卡或三合一速溶"
+        ]
+      },
+      "assumptions": [
+        "按冲煮或加热完成后称出的咖啡、水、牛奶或记明的其他可食配料净重计，所有成分入杯，无后续煮沸或过滤。"
+      ],
+      "uncertainty": [
+        "配方按确定的重量估算，咖啡萃取浓度、用奶和配料比例会影响实际值。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "checks": {
+          "food_identity": "已核对食品名称、加工状态及来源条目。",
+          "state_and_cooking": "采用配方注明的可饮成品或按重量组合的原料。",
+          "edible_part": "按实际饮用内容计量。",
+          "additions": "全脂奶、7 克无糖可可粉和 10 克白砂糖版本，糖和奶均计入。未使用巧克力糖浆、鲜奶油或装饰酱。含乳。",
+          "brand": "通用饮品，具体品牌须独立核对。",
+          "recipe_version": "8d38171e71163b1f8824f89a09dfe6b2c477a42b"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/caffe-mocha.md",
+            "note": "项目饮品、份量和适用范围。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171891/nutrients",
+            "note": "Beverages, coffee, brewed, espresso, restaurant-prepared"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/172217/nutrients",
+            "note": "Milk, whole, 3.25% milkfat, without added vitamin A and vitamin D"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169593/nutrients",
+            "note": "Cocoa, dry powder, unsweetened"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+            "note": "Sugars, granulated"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regular-cola-v1",
+      "version": "1",
+      "recipe_id": "catalog-regular-cola",
+      "recipe_blob_sha": "a2f828c6798b67b8ebc2f9b794152bfa81591529",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 174852,
+        "description": "Beverages, carbonated, cola, regular",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "2f530e7e02b87c29356c8f0804ea86f8f7731bac046488ba49e2d9c4a9b1d37f"
+      },
+      "scope": "USDA 美国通用含糖可乐，每 100 克按可饮液体、排除冰块及融水计。具体品牌及销售地区用包装标签。",
+      "match": {
+        "food_identity": "含糖可乐",
+        "state": "ready_to_eat",
+        "cooking_method": "regular_carbonated_cola",
+        "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+        "oil_added": false,
+        "sugar_added": true,
+        "sauce_added": false,
+        "brand": null,
+        "market": "US",
+        "excludes": [
+          "无糖或减糖可乐",
+          "特定品牌及地区标签",
+          "加冰稀释"
+        ]
+      },
+      "assumptions": [
+        "按 USDA 对应饮品成品的可食重量换算，不凭体积推定克数。"
+      ],
+      "uncertainty": [
+        "USDA 为通用饮品参考，不同萃取、加工或批次可能有差异。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "checks": {
+          "food_identity": "已核对食品名称、加工状态及来源条目。",
+          "state_and_cooking": "采用配方注明的可饮成品或按重量组合的原料。",
+          "edible_part": "按实际饮用内容计量。",
+          "additions": "USDA 美国通用含糖可乐，每 100 克按可饮液体、排除冰块及融水计。具体品牌及销售地区用包装标签。",
+          "brand": "通用饮品，具体品牌须独立核对。",
+          "recipe_version": "a2f828c6798b67b8ebc2f9b794152bfa81591529"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/regular-cola.md",
+            "note": "项目饮品、份量和适用范围。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/174852/nutrients",
+            "note": "Beverages, carbonated, cola, regular"
+          }
+        ]
+      }
+    },
+    {
+      "id": "zero-sugar-cola-v1",
+      "version": "1",
+      "recipe_id": "catalog-zero-sugar-cola",
+      "recipe_blob_sha": "973800365f2f0af89abea4ce6ad689467698460b",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 2710542,
+        "description": "Soft drink, cola, diet",
+        "data_type": "Survey (FNDDS)",
+        "snapshot_sha256": "ad5f6bf5e736d10fcee2d0d196274a32c766898dc83cf3d87d765fd23009688c"
+      },
+      "scope": "USDA Diet Cola 通用无糖可乐；参考热量与总碳水按来源保留。冰块和融水不计入，品牌产品需另查对应地区标签。",
+      "match": {
+        "food_identity": "无糖可乐",
+        "state": "ready_to_eat",
+        "cooking_method": "diet_carbonated_cola",
+        "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "market": "US",
+        "excludes": [
+          "普通含糖或仅减糖可乐",
+          "品牌、脱咖啡因或风味可乐规格",
+          "加冰稀释"
+        ]
+      },
+      "assumptions": [
+        "按 USDA 对应饮品成品的可食重量换算，不凭体积推定克数。"
+      ],
+      "uncertainty": [
+        "USDA 为通用饮品参考，不同萃取、加工或批次可能有差异。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "checks": {
+          "food_identity": "已核对食品名称、加工状态及来源条目。",
+          "state_and_cooking": "采用配方注明的可饮成品或按重量组合的原料。",
+          "edible_part": "按实际饮用内容计量。",
+          "additions": "USDA Diet Cola 通用无糖可乐；参考热量与总碳水按来源保留。冰块和融水不计入，品牌产品需另查对应地区标签。",
+          "brand": "通用饮品，具体品牌须独立核对。",
+          "recipe_version": "973800365f2f0af89abea4ce6ad689467698460b"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/zero-sugar-cola.md",
+            "note": "项目饮品、份量和适用范围。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/2710542/nutrients",
+            "note": "Soft drink, cola, diet"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lemon-lime-soda-v1",
+      "version": "1",
+      "recipe_id": "catalog-lemon-lime-soda",
+      "recipe_blob_sha": "aeb935fe0b6a862b7577bcc14cfa660041cfe84a",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 173205,
+        "description": "Beverages, carbonated, lemon-lime soda, no caffeine",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "d88f8cd829222599553da92f6a9703e651855bec2fcba6725c463a33c8ed2e10"
+      },
+      "scope": "USDA 美国通用含糖、无咖啡因柠檬青柠汽水，通用条目以 100 克可饮液体为基准。雪碧按品牌标签与相应地区、规格单独使用。",
+      "match": {
+        "food_identity": "柠檬青柠汽水",
+        "state": "ready_to_eat",
+        "cooking_method": "sweetened_carbonated_lemon_lime",
+        "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+        "oil_added": false,
+        "sugar_added": true,
+        "sauce_added": false,
+        "brand": null,
+        "market": "US",
+        "excludes": [
+          "冰块及融水",
+          "无糖汽水",
+          "具体品牌配方及地区标签"
+        ]
+      },
+      "assumptions": [
+        "按 USDA 对应饮品成品的可食重量换算，不凭体积推定克数。"
+      ],
+      "uncertainty": [
+        "USDA 为通用饮品参考，不同萃取、加工或批次可能有差异。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "checks": {
+          "food_identity": "已核对食品名称、加工状态及来源条目。",
+          "state_and_cooking": "采用配方注明的可饮成品或按重量组合的原料。",
+          "edible_part": "按实际饮用内容计量。",
+          "additions": "USDA 美国通用含糖、无咖啡因柠檬青柠汽水，通用条目以 100 克可饮液体为基准。雪碧按品牌标签与相应地区、规格单独使用。",
+          "brand": "通用饮品，具体品牌须独立核对。",
+          "recipe_version": "aeb935fe0b6a862b7577bcc14cfa660041cfe84a"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/lemon-lime-soda.md",
+            "note": "项目饮品、份量和适用范围。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173205/nutrients",
+            "note": "Beverages, carbonated, lemon-lime soda, no caffeine"
+          },
+          {
+            "url": "https://www.coca-cola.com/hk/zh/brands/sprite",
+            "note": "中国香港雪碧和无糖雪碧营养标签，仅用于独立品牌规格。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "fresh-orange-juice-v1",
+      "version": "1",
+      "recipe_id": "catalog-fresh-orange-juice",
+      "recipe_blob_sha": "e392545965b26d1c697720b449f5bc985f5c3179",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 169098,
+        "description": "Orange juice, raw (Includes foods for USDA's Food Distribution Program)",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "e9fe7649359064ac8bfaf2a23761dd4938d1f39852067ea2261b2749630ad0c2"
+      },
+      "scope": "无外加糖、水或冰的生鲜橙汁，计入倒入杯中的果汁和随汁果肉。包装橙汁饮料及复原橙汁需另行核对。",
+      "match": {
+        "food_identity": "鲜榨橙汁",
+        "state": "ready_to_eat",
+        "cooking_method": "fresh_pressed",
+        "edible_part": "实际饮用的成品，排除杯具和额外冰块",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "market": "US",
+        "excludes": [
+          "稀释饮料、混合果汁、甜味果汁饮料",
+          "外加冰、糖或糖浆"
+        ]
+      },
+      "assumptions": [
+        "按 USDA 对应饮品成品的可食重量换算，不凭体积推定克数。"
+      ],
+      "uncertainty": [
+        "USDA 为通用饮品参考，不同萃取、加工或批次可能有差异。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-16",
+        "checks": {
+          "food_identity": "已核对食品名称、加工状态及来源条目。",
+          "state_and_cooking": "采用配方注明的可饮成品或按重量组合的原料。",
+          "edible_part": "按实际饮用内容计量。",
+          "additions": "无外加糖、水或冰的生鲜橙汁，计入倒入杯中的果汁和随汁果肉。包装橙汁饮料及复原橙汁需另行核对。",
+          "brand": "通用饮品，具体品牌须独立核对。",
+          "recipe_version": "e392545965b26d1c697720b449f5bc985f5c3179"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/fresh-orange-juice.md",
+            "note": "项目饮品、份量和适用范围。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169098/nutrients",
+            "note": "Orange juice, raw (Includes foods for USDA's Food Distribution Program)"
+          }
+        ]
+      }
     }
   ]
 }

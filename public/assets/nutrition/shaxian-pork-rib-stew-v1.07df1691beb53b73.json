@@ -1,0 +1,520 @@
+{
+  "schema_version": 1,
+  "id": "shaxian-pork-rib-stew-v1",
+  "recipe_id": "catalog-shaxian-pork-rib-stew",
+  "recipe_blob_sha": "c5b8bce0b81d5229669d1902aff716dddcdaa490",
+  "version": "1",
+  "serving_g": 470,
+  "data_version": "f9a6c7db5b2a97d2",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "usda_recipe_estimate",
+  "recipe_basis": "standardized_assumptions",
+  "estimate_confidence": "low",
+  "final_weight": {
+    "grams": 940,
+    "method": "household_recipe_assumption",
+    "basis": "standard_recipe_assumption",
+    "is_measured": false,
+    "servings": {
+      "min": 2,
+      "max": 3
+    },
+    "evidence": "整批约 940 克，分两份时每份约 470 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。"
+  },
+  "retention_correction": "not_applied",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "仅适用于本项目家庭版沙县玉米排骨炖罐，以成品可食部分为准。整批约 940 克，分两份时每份约 470 克。整批假设炖后可食 940 克，按普通排骨和甜玉米估算。骨和芯的重量都排除，额外骨溶出成分未单独估算；不另外撇脂，汤中释出的脂肪随汤计入。不同排骨肥瘦、去油和剩汤另算。",
+  "match": {
+    "food_identity": "家庭版沙县玉米排骨炖罐",
+    "state": "cooked",
+    "cooking_method": "covered_steaming",
+    "edible_part": "排骨净肉和脂肪、甜玉米粒及喝下的汤",
+    "oil_added": false,
+    "sugar_added": false,
+    "sauce_added": false,
+    "brand": null,
+    "excludes": [
+      "不同门店、不同汤或油酱配方",
+      "未吃的汤汁和不可食部分"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 84.117021,
+    "protein_g": 4.372979,
+    "carbohydrate_g": 3.571064,
+    "fat_g": 5.980851
+  },
+  "source": {
+    "name": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/167853/nutrients",
+    "version": "f9a6c7db5b2a97d2",
+    "fdc_ids": [
+      167853,
+      169999,
+      173647,
+      173468
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": true,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shaxian-pork-rib-stew.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "c5b8bce0b81d5229669d1902aff716dddcdaa490"
+  },
+  "profile": {
+    "id": "shaxian-pork-rib-stew-v1",
+    "version": "1",
+    "recipe_id": "catalog-shaxian-pork-rib-stew",
+    "recipe_blob_sha": "c5b8bce0b81d5229669d1902aff716dddcdaa490",
+    "recipe_basis": "standardized_assumptions",
+    "estimate_confidence": "low",
+    "default_for_artwork": true,
+    "serving_g": 470,
+    "method": "usda_recipe_estimate",
+    "ingredients": [
+      {
+        "name": "生猪排骨可食肉和脂肪（不含骨）",
+        "source_state": "raw",
+        "quantity": {
+          "value": 230,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 167853,
+          "description": "Pork, fresh, spareribs, separable lean and fat, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "71233239d8fac163de1822858c90412b1a83c12040af8403deb46b0b562784b1"
+        }
+      },
+      {
+        "name": "煮熟的黄甜玉米粒（不含芯）",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 160,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 169999,
+          "description": "Corn, sweet, yellow, cooked, boiled, drained, without salt",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "8e2d1c36328ce7f97b28956583be4996ba9cf41493534ff63845c4741a44bc3b"
+        }
+      },
+      {
+        "name": "炖盅内饮用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 585,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 173647,
+          "description": "Beverages, water, tap, drinking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+        }
+      },
+      {
+        "name": "食盐",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 3,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 173468,
+          "description": "Salt, table",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+        }
+      }
+    ],
+    "final_weight": {
+      "grams": 940,
+      "method": "household_recipe_assumption",
+      "basis": "standard_recipe_assumption",
+      "is_measured": false,
+      "servings": {
+        "min": 2,
+        "max": 3
+      },
+      "evidence": "整批约 940 克，分两份时每份约 470 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。"
+    },
+    "process": {
+      "method": "covered_steaming",
+      "retention_correction": "not_applied",
+      "macronutrient_retention": "assumed_full",
+      "no_nutrient_bearing_liquid_discarded": true,
+      "all_added_fat_retained": true
+    },
+    "scope": "仅适用于本项目家庭版沙县玉米排骨炖罐，以成品可食部分为准。整批约 940 克，分两份时每份约 470 克。整批假设炖后可食 940 克，按普通排骨和甜玉米估算。骨和芯的重量都排除，额外骨溶出成分未单独估算；不另外撇脂，汤中释出的脂肪随汤计入。不同排骨肥瘦、去油和剩汤另算。",
+    "match": {
+      "food_identity": "家庭版沙县玉米排骨炖罐",
+      "state": "cooked",
+      "cooking_method": "covered_steaming",
+      "edible_part": "排骨净肉和脂肪、甜玉米粒及喝下的汤",
+      "oil_added": false,
+      "sugar_added": false,
+      "sauce_added": false,
+      "brand": null,
+      "excludes": [
+        "不同门店、不同汤或油酱配方",
+        "未吃的汤汁和不可食部分"
+      ]
+    },
+    "assumptions": [
+      "整批约 940 克，分两份时每份约 470 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。",
+      "整批假设炖后可食 940 克，按普通排骨和甜玉米估算。骨和芯的重量都排除，额外骨溶出成分未单独估算；不另外撇脂，汤中释出的脂肪随汤计入。不同排骨肥瘦、去油和剩汤另算。"
+    ],
+    "uncertainty": [
+      "家庭配方及净重量按默认值估算，原料组成和实际份量会变动。未做烹饪损失校正。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-16",
+      "checks": {
+        "food_identity": "逐项核对食品、品种或部位与配方。",
+        "state_and_cooking": "输入分别按原料净重、直接食用净重或熟制沥水净重建模。",
+        "edible_part": "排骨净肉和脂肪、甜玉米粒及喝下的汤",
+        "additions": "整批假设炖后可食 940 克，按普通排骨和甜玉米估算。骨和芯的重量都排除，额外骨溶出成分未单独估算；不另外撇脂，汤中释出的脂肪随汤计入。不同排骨肥瘦、去油和剩汤另算。",
+        "brand": "无指定品牌，仅对应公开家庭配方。",
+        "recipe_version": "c5b8bce0b81d5229669d1902aff716dddcdaa490"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shaxian-pork-rib-stew.md",
+          "note": "项目家庭配方、食材重量和烹饪做法。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/167853/nutrients",
+          "note": "生猪排骨可食肉和脂肪（不含骨） · 167853 · Pork, fresh, spareribs, separable lean and fat, raw"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169999/nutrients",
+          "note": "煮熟的黄甜玉米粒（不含芯） · 169999 · Corn, sweet, yellow, cooked, boiled, drained, without salt"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+          "note": "炖盅内饮用水 · 173647 · Beverages, water, tap, drinking"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+          "note": "食盐 · 173468 · Salt, table"
+        },
+        {
+          "url": "https://swt.fujian.gov.cn/xxgk/jgzn/jgcs/fwyfzc/dtzx_460/202103/t20210331_5560493.htm",
+          "note": "福建省商务厅的沙县小吃四大风味介绍，用于核对菜品类别。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 277,
+        "protein_g": 15.5,
+        "carbohydrate_g": 0,
+        "fat_g": 23.4
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 277
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 15.5
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 23.4
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 167853,
+        "description": "Pork, fresh, spareribs, separable lean and fat, raw",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:11:45.881Z",
+        "url": "https://fdc.nal.usda.gov/food-details/167853/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 71233239d8fac163",
+        "raw_sha256": "71233239d8fac163de1822858c90412b1a83c12040af8403deb46b0b562784b1",
+        "transport": "api_search_snapshot",
+        "query_sha256": "0dc92308475ba062e2b024c0316c416a98414b30c5c804a40226d0976410eece"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 96,
+        "protein_g": 3.41,
+        "carbohydrate_g": 20.98,
+        "fat_g": 1.5
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 96
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 3.41
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 20.98
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 1.5
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169999,
+        "description": "Corn, sweet, yellow, cooked, boiled, drained, without salt",
+        "data_type": "SR Legacy",
+        "publication_date": "4/1/2019",
+        "retrieved_at": "2026-10-27T14:55:02.607Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169999/nutrients",
+        "version": "SR Legacy / 4/1/2019 / 8e2d1c36328ce7f9",
+        "raw_sha256": "8e2d1c36328ce7f97b28956583be4996ba9cf41493534ff63845c4741a44bc3b",
+        "transport": "api"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 0,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 0
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 0
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 173647,
+        "description": "Beverages, water, tap, drinking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:44:44.623Z",
+        "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 9b571683e1495690",
+        "raw_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+        "transport": "api_search_snapshot",
+        "query_sha256": "d0226ae1cba70a38d6c16dd9c6d4a74a3da4008eb3971e9d0ae8ce010d0666f1"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 0,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 0
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 0
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 173468,
+        "description": "Salt, table",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:06:29.343Z",
+        "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+        "version": "SR Legacy / 2019-04-01 / ac568d3b3b1111f4",
+        "raw_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc",
+        "transport": "api_search_snapshot",
+        "query_sha256": "8ec891215cf4085bf50721964945ea9f539f0d34945fa9a51920288f4bce172d"
+      }
+    }
+  ],
+  "calculation": {
+    "ingredients": [
+      {
+        "name": "生猪排骨可食肉和脂肪（不含骨）",
+        "source_state": "raw",
+        "quantity": {
+          "value": 230,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 167853,
+          "description": "Pork, fresh, spareribs, separable lean and fat, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "71233239d8fac163de1822858c90412b1a83c12040af8403deb46b0b562784b1"
+        },
+        "per_100g": {
+          "energy_kcal": 277,
+          "protein_g": 15.5,
+          "carbohydrate_g": 0,
+          "fat_g": 23.4
+        },
+        "edible_g": 230
+      },
+      {
+        "name": "煮熟的黄甜玉米粒（不含芯）",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 160,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 169999,
+          "description": "Corn, sweet, yellow, cooked, boiled, drained, without salt",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "8e2d1c36328ce7f97b28956583be4996ba9cf41493534ff63845c4741a44bc3b"
+        },
+        "per_100g": {
+          "energy_kcal": 96,
+          "protein_g": 3.41,
+          "carbohydrate_g": 20.98,
+          "fat_g": 1.5
+        },
+        "edible_g": 160
+      },
+      {
+        "name": "炖盅内饮用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 585,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 173647,
+          "description": "Beverages, water, tap, drinking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+        },
+        "per_100g": {
+          "energy_kcal": 0,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 0
+        },
+        "edible_g": 585
+      },
+      {
+        "name": "食盐",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 3,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 173468,
+          "description": "Salt, table",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+        },
+        "per_100g": {
+          "energy_kcal": 0,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 0
+        },
+        "edible_g": 3
+      }
+    ],
+    "total": {
+      "energy_kcal": 790.7,
+      "protein_g": 41.106,
+      "carbohydrate_g": 33.568,
+      "fat_g": 56.22
+    },
+    "final_edible_g": 940,
+    "per_100g": {
+      "energy_kcal": 84.117021,
+      "protein_g": 4.372979,
+      "carbohydrate_g": 3.571064,
+      "fat_g": 5.980851
+    }
+  },
+  "quality_checks": {
+    "energy_from_macros_kcal": 85.603831,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

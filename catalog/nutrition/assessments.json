@@ -13872,6 +13872,416 @@
         "https://fdc.nal.usda.gov/food-details/169655/nutrients",
         "https://fdc.nal.usda.gov/food-details/171411/nutrients"
       ]
+    },
+    {
+      "recipe_id": "catalog-wenzhou-pork-offal-rice-noodles",
+      "recipe_blob_sha": "1b80b22b1e3479b2ea82537304f1c1d2ffee07f0",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-16",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "同类食物代理，猪血块实际组成待精化；份量与汤量按项目标准配方估算。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/wenzhou-pork-offal-rice-noodles.md",
+        "https://fdc.nal.usda.gov/food-details/168914/nutrients",
+        "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=11_11170_7",
+        "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+        "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+        "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+        "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173468/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-lanzhou-beef-lamian",
+      "recipe_blob_sha": "9dfed7a80ccea6b3bccfa5ac26ff475c71215488",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-16",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "按公开成分表和项目家庭配方计算，成品重量及油酱口径已披露。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/lanzhou-beef-lamian.md",
+        "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169442/nutrients",
+        "https://fdc.nal.usda.gov/food-details/168451/nutrients",
+        "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+        "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "https://fdc.nal.usda.gov/food-details/170932/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169997/nutrients",
+        "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+        "https://wlt.gansu.gov.cn/wlt/c118256/202308/169916340/files/984e9e5f38394c51803e753ad6fa617a.pdf"
+      ]
+    },
+    {
+      "recipe_id": "catalog-shaxian-peanut-noodles",
+      "recipe_blob_sha": "2c4fb5b44ac2bf71ff07f964c8fee0fa4c55aa44",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-16",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "按公开成分表和项目家庭配方计算，成品重量及油酱口径已披露。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shaxian-peanut-noodles.md",
+        "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01048_7",
+        "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=5_05037_7",
+        "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+        "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171016/nutrients",
+        "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+        "https://swt.fujian.gov.cn/xxgk/jgzn/jgcs/fwyfzc/dtzx_460/202103/t20210331_5560493.htm"
+      ]
+    },
+    {
+      "recipe_id": "catalog-shaxian-pork-bianrou",
+      "recipe_blob_sha": "3bb2a9d4d835c2363283bd57d6499d85d0bf353e",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-16",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "按公开成分表和项目家庭配方计算，成品重量及油酱口径已披露。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shaxian-pork-bianrou.md",
+        "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+        "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=11_11163_7",
+        "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171016/nutrients",
+        "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+        "https://swt.fujian.gov.cn/xxgk/jgzn/jgcs/fwyfzc/dtzx_460/202103/t20210331_5560493.htm",
+        "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+      ]
+    },
+    {
+      "recipe_id": "catalog-shaxian-steamed-dumplings",
+      "recipe_blob_sha": "b391b28ca56d327d30a6102f0152bcea339e82f2",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-16",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "按公开成分表和项目家庭配方计算，成品重量及油酱口径已披露。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shaxian-steamed-dumplings.md",
+        "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+        "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=11_11163_7",
+        "https://fdc.nal.usda.gov/food-details/169979/nutrients",
+        "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+        "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171016/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+        "https://swt.fujian.gov.cn/xxgk/jgzn/jgcs/fwyfzc/dtzx_460/202103/t20210331_5560493.htm",
+        "https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures"
+      ]
+    },
+    {
+      "recipe_id": "catalog-shaxian-pork-rib-stew",
+      "recipe_blob_sha": "c5b8bce0b81d5229669d1902aff716dddcdaa490",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-16",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "按公开成分表和项目家庭配方计算，成品重量及油酱口径已披露。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shaxian-pork-rib-stew.md",
+        "https://fdc.nal.usda.gov/food-details/167853/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169999/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+        "https://swt.fujian.gov.cn/xxgk/jgzn/jgcs/fwyfzc/dtzx_460/202103/t20210331_5560493.htm"
+      ]
+    },
+    {
+      "recipe_id": "catalog-beef-stir-fried-lamian",
+      "recipe_blob_sha": "e7a4b0e202eefa113ee8fc06ee3f046b5ea27bc6",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-16",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "按公开成分表和项目家庭配方计算，成品重量及油酱口径已披露。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/beef-stir-fried-lamian.md",
+        "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171768/nutrients",
+        "https://fdc.nal.usda.gov/food-details/170427/nutrients",
+        "https://fdc.nal.usda.gov/food-details/170000/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "https://fdc.nal.usda.gov/food-details/174277/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-egg-stir-fried-knife-cut-noodles",
+      "recipe_blob_sha": "63996fbcd809ac7749e5a571111f29aad8154d4b",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-16",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "按公开成分表和项目家庭配方计算，成品重量及油酱口径已披露。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/egg-stir-fried-knife-cut-noodles.md",
+        "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171287/nutrients",
+        "https://fdc.nal.usda.gov/food-details/170390/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "https://fdc.nal.usda.gov/food-details/174277/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-tomato-egg-rice-bowl",
+      "recipe_blob_sha": "af8ad34e5adde4c8c96f17e12f19451efef2ab97",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-16",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "按公开成分表和项目家庭配方计算，成品重量及油酱口径已披露。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/tomato-egg-rice-bowl.md",
+        "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+        "https://fdc.nal.usda.gov/food-details/170457/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171287/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173468/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-black-pepper-beef-rice-bowl",
+      "recipe_blob_sha": "9818116d6449b801f89d4afeb025a0be1296a83e",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-16",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "按公开成分表和项目家庭配方计算，成品重量及油酱口径已披露。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/black-pepper-beef-rice-bowl.md",
+        "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171768/nutrients",
+        "https://fdc.nal.usda.gov/food-details/170000/nutrients",
+        "https://fdc.nal.usda.gov/food-details/170427/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+        "https://fdc.nal.usda.gov/food-details/170931/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169698/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173647/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-huangmen-chicken-rice-bowl",
+      "recipe_blob_sha": "47e0994e7f7398acbde6b9a8b0f75e028854e613",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-16",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "按公开成分表和项目家庭配方计算，成品重量及油酱口径已披露。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/huangmen-chicken-rice-bowl.md",
+        "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173627/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169242/nutrients",
+        "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02018_7",
+        "https://fdc.nal.usda.gov/food-details/170427/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+        "https://fdc.nal.usda.gov/food-details/174529/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169231/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173647/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-di-san-xian-rice-bowl",
+      "recipe_blob_sha": "86204e5f28aa1f24b2a4c5b7dd97f45186820273",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-16",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "按公开成分表和项目家庭配方计算，成品重量及油酱口径已披露。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/di-san-xian-rice-bowl.md",
+        "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169228/nutrients",
+        "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02018_7",
+        "https://fdc.nal.usda.gov/food-details/170427/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169698/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173647/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-espresso",
+      "recipe_blob_sha": "bab3f6aace5bfb621af9db8005061a91b42cb738",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-16",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "审核 USDA 通用饮品身份与适用范围。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/espresso.md",
+        "https://fdc.nal.usda.gov/food-details/171891/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-americano",
+      "recipe_blob_sha": "9d9cf8a290a891fa377ce4e4acbc41ab5ab083c6",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-16",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "按 USDA 成分和家庭配方中可饮成分克数计算。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/americano.md",
+        "https://fdc.nal.usda.gov/food-details/171891/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173647/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-caffe-latte",
+      "recipe_blob_sha": "3f6c5c490cb0778c29c829d8f5e2f4dec1880850",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-16",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "按 USDA 成分和家庭配方中可饮成分克数计算。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/caffe-latte.md",
+        "https://fdc.nal.usda.gov/food-details/171891/nutrients",
+        "https://fdc.nal.usda.gov/food-details/172217/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-cappuccino",
+      "recipe_blob_sha": "c79aaf1409300ad8d0318ec271cd7f7c43fc4203",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-16",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "按 USDA 成分和家庭配方中可饮成分克数计算。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cappuccino.md",
+        "https://fdc.nal.usda.gov/food-details/171891/nutrients",
+        "https://fdc.nal.usda.gov/food-details/172217/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-caffe-mocha",
+      "recipe_blob_sha": "8d38171e71163b1f8824f89a09dfe6b2c477a42b",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-16",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "按 USDA 成分和家庭配方中可饮成分克数计算。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/caffe-mocha.md",
+        "https://fdc.nal.usda.gov/food-details/171891/nutrients",
+        "https://fdc.nal.usda.gov/food-details/172217/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169593/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169655/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-regular-cola",
+      "recipe_blob_sha": "a2f828c6798b67b8ebc2f9b794152bfa81591529",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-16",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "审核 USDA 通用饮品身份与适用范围。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/regular-cola.md",
+        "https://fdc.nal.usda.gov/food-details/174852/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-zero-sugar-cola",
+      "recipe_blob_sha": "973800365f2f0af89abea4ce6ad689467698460b",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-16",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "审核 USDA 通用饮品身份与适用范围。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/zero-sugar-cola.md",
+        "https://fdc.nal.usda.gov/food-details/2710542/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-lemon-lime-soda",
+      "recipe_blob_sha": "aeb935fe0b6a862b7577bcc14cfa660041cfe84a",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-16",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "审核 USDA 通用饮品身份与适用范围。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/lemon-lime-soda.md",
+        "https://fdc.nal.usda.gov/food-details/173205/nutrients",
+        "https://www.coca-cola.com/hk/zh/brands/sprite"
+      ]
+    },
+    {
+      "recipe_id": "catalog-fresh-orange-juice",
+      "recipe_blob_sha": "e392545965b26d1c697720b449f5bc985f5c3179",
+      "status": "evaluated",
+      "evaluated_at": "2026-11-16",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "审核 USDA 通用饮品身份与适用范围。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/fresh-orange-juice.md",
+        "https://fdc.nal.usda.gov/food-details/169098/nutrients"
+      ]
     }
   ]
 }
