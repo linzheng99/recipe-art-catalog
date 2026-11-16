@@ -4634,6 +4634,112 @@
         "catalog-boiled-peas"
       ],
       "source_file": "sources/artwork/originals/boiled-peas.png"
+    },
+    {
+      "key": "jiangxiang-flatbread",
+      "name": "酱香饼",
+      "aliases": [
+        "土家酱香饼"
+      ],
+      "recipe_ids": [
+        "catalog-jiangxiang-flatbread"
+      ],
+      "source_file": "sources/artwork/originals/jiangxiang-flatbread.png"
+    },
+    {
+      "key": "youtiao",
+      "name": "油条",
+      "aliases": [
+        "炸油条"
+      ],
+      "recipe_ids": [
+        "catalog-youtiao"
+      ],
+      "source_file": "sources/artwork/originals/youtiao.png"
+    },
+    {
+      "key": "cold-mung-bean-jelly",
+      "name": "凉拌凉粉",
+      "aliases": [
+        "拌凉粉",
+        "凉拌绿豆凉粉"
+      ],
+      "recipe_ids": [
+        "catalog-cold-mung-bean-jelly"
+      ],
+      "source_file": "sources/artwork/originals/cold-mung-bean-jelly.png"
+    },
+    {
+      "key": "cold-liangpi",
+      "name": "凉拌凉皮",
+      "aliases": [
+        "拌凉皮",
+        "红油凉皮"
+      ],
+      "recipe_ids": [
+        "catalog-cold-liangpi"
+      ],
+      "source_file": "sources/artwork/originals/cold-liangpi.png"
+    },
+    {
+      "key": "jianbing-guozi",
+      "name": "煎饼果子",
+      "aliases": [
+        "煎饼馃子",
+        "天津煎饼果子"
+      ],
+      "recipe_ids": [
+        "catalog-jianbing-guozi"
+      ],
+      "source_file": "sources/artwork/originals/jianbing-guozi.png"
+    },
+    {
+      "key": "pork-baozi",
+      "name": "猪肉包子",
+      "aliases": [
+        "猪肉包"
+      ],
+      "recipe_ids": [
+        "catalog-pork-baozi"
+      ],
+      "source_file": "sources/artwork/originals/pork-baozi.png"
+    },
+    {
+      "key": "glutinous-rice-shumai",
+      "name": "糯米烧麦",
+      "aliases": [
+        "糯米烧卖",
+        "香菇糯米烧麦"
+      ],
+      "recipe_ids": [
+        "catalog-glutinous-rice-shumai"
+      ],
+      "source_file": "sources/artwork/originals/glutinous-rice-shumai.png"
+    },
+    {
+      "key": "sesame-jian-dui",
+      "name": "麻团",
+      "aliases": [
+        "麻圆",
+        "煎堆",
+        "芝麻球"
+      ],
+      "recipe_ids": [
+        "catalog-sesame-jian-dui"
+      ],
+      "source_file": "sources/artwork/originals/sesame-jian-dui.png"
+    },
+    {
+      "key": "red-bean-fried-cake",
+      "name": "炸红豆糖糕",
+      "aliases": [
+        "红豆油炸糕",
+        "红豆糖糕"
+      ],
+      "recipe_ids": [
+        "catalog-red-bean-fried-cake"
+      ],
+      "source_file": "sources/artwork/originals/red-bean-fried-cake.png"
     }
   ],
   "batches": [
@@ -4651,6 +4757,7 @@
     "project-everyday-foods-20261114",
     "project-fruit-expansion-20261114",
     "project-cooked-vegetables-a-expansion-20261114",
-    "project-cooked-vegetables-b-expansion-20261114"
+    "project-cooked-vegetables-b-expansion-20261114",
+    "project-breakfast-snacks-20261115"
   ]
 }

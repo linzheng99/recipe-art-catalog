@@ -3,9 +3,9 @@
   "rules_version": "nutrition-1.6.0",
   "source_commit": "0e106eea348c734fe1586f781202994439cf98a5",
   "coverage": {
-    "total": 497,
+    "total": 506,
     "direct_reference": 47,
-    "recipe_estimate": 439,
+    "recipe_estimate": 448,
     "candidate_pending": 0,
     "missing_evidence": 11,
     "no_match": 0,
@@ -14,7 +14,7 @@
   },
   "reference_quality": {
     "food_group_proxy": 23,
-    "other_available": 463
+    "other_available": 472
   },
   "profiles": [
     {
@@ -45765,6 +45765,681 @@
         "path": "assets/nutrition/boiled-peas-v1.badbdc0fe45d95ab.json",
         "bytes": 8848,
         "sha256": "badbdc0fe45d95ab8512b68c7696e54054c2f544b37a05f85d62759c589a7367"
+      }
+    },
+    {
+      "id": "jiangxiang-flatbread-v1",
+      "recipe_id": "catalog-jiangxiang-flatbread",
+      "recipe_blob_sha": "e9d04b277321de7d201c2f38007e0ac0e57f9806",
+      "version": "1",
+      "serving_g": 120,
+      "data_version": "51865fd47bfd6eed",
+      "status": "reference",
+      "review_status": "approved",
+      "method": "recipe_estimate",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "final_weight": {
+        "grams": 360,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "本批成品参考 360 克，单份参考 120 克。重量为家庭配方假设，实际记录时按可食成品称重。"
+      },
+      "retention_correction": "not_applied",
+      "basis": "per_100g",
+      "completeness": "complete",
+      "scope": "仅对应本项目家庭版酱香饼，按全部可食成品每100克估算，单份参考120克。",
+      "match": {
+        "food_identity": "家庭版酱香饼",
+        "state": "cooked",
+        "cooking_method": "pan_fry",
+        "edible_part": "食用的成品及随餐酱汁",
+        "oil_added": true,
+        "sugar_added": true,
+        "sauce_added": true,
+        "brand": null,
+        "excludes": [
+          "不同商家配方或其他同名变体",
+          "未食用的剩余油和酱料"
+        ]
+      },
+      "per_100g": {
+        "energy_kcal": 336.894444,
+        "protein_g": 7.917722,
+        "carbohydrate_g": 54.997778,
+        "fat_g": 9.185278
+      },
+      "source": {
+        "name": "USDA FoodData Central + MEXT 日本食品標準成分表",
+        "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+        "version": "51865fd47bfd6eed",
+        "fdc_ids": [
+          169761,
+          173647,
+          171411,
+          170005,
+          169230,
+          170150,
+          169655,
+          173468
+        ],
+        "providers": [
+          "usda",
+          "mext"
+        ],
+        "food_ids": [
+          {
+            "provider": "mext",
+            "id": "17106"
+          }
+        ]
+      },
+      "rules_version": "nutrition-1.6.0",
+      "is_estimate": true,
+      "requires_independent_match": true,
+      "details": {
+        "path": "assets/nutrition/jiangxiang-flatbread-v1.e2cd29ca6b1db67d.json",
+        "bytes": 31557,
+        "sha256": "e2cd29ca6b1db67d94ef6c6ee3aa9289e641ac1f19be2cadd944ebff0bd20a11"
+      }
+    },
+    {
+      "id": "youtiao-v1",
+      "recipe_id": "catalog-youtiao",
+      "recipe_blob_sha": "9435fd305439fa580abec0a3726865f0d99e47e3",
+      "version": "1",
+      "serving_g": 50,
+      "data_version": "3a905e605bf1ce6e",
+      "status": "reference",
+      "review_status": "approved",
+      "method": "usda_recipe_estimate",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "final_weight": {
+        "grams": 300,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "本批成品参考 300 克，单份参考 50 克。重量为家庭配方假设，实际记录时按可食成品称重。"
+      },
+      "retention_correction": "not_applied",
+      "basis": "per_100g",
+      "completeness": "complete",
+      "scope": "仅对应本项目家庭版油条，按全部可食成品每100克估算，单份参考50克。",
+      "match": {
+        "food_identity": "家庭版油条",
+        "state": "cooked",
+        "cooking_method": "deep_fry",
+        "edible_part": "食用的成品及随餐酱汁",
+        "oil_added": true,
+        "sugar_added": true,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "不同商家配方或其他同名变体",
+          "未食用的剩余油和酱料"
+        ]
+      },
+      "per_100g": {
+        "energy_kcal": 370.926667,
+        "protein_g": 7.957333,
+        "carbohydrate_g": 58.032,
+        "fat_g": 11.461433
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+        "version": "3a905e605bf1ce6e",
+        "fdc_ids": [
+          169761,
+          173647,
+          175043,
+          169655,
+          173468,
+          171411
+        ]
+      },
+      "rules_version": "nutrition-1.6.0",
+      "is_estimate": true,
+      "requires_independent_match": true,
+      "details": {
+        "path": "assets/nutrition/youtiao-v1.aec76db4d224c409.json",
+        "bytes": 21737,
+        "sha256": "aec76db4d224c409f9fce18e6ac35fa1aaf5205659c2c79e7ce0c440fec50fbf"
+      }
+    },
+    {
+      "id": "cold-mung-bean-jelly-v1",
+      "recipe_id": "catalog-cold-mung-bean-jelly",
+      "recipe_blob_sha": "a844fcadd955f71cacfc8bff14a0fa181de51bb3",
+      "version": "1",
+      "serving_g": 256,
+      "data_version": "297d2a25a3044f72",
+      "status": "reference",
+      "review_status": "approved",
+      "method": "recipe_estimate",
+      "recipe_basis": "source_recipe",
+      "basis": "per_100g",
+      "completeness": "complete",
+      "scope": "仅对应本项目家庭版凉拌凉粉，按全部可食成品每100克估算，单份参考256克。",
+      "match": {
+        "food_identity": "家庭版凉拌凉粉",
+        "state": "cooked",
+        "cooking_method": "boiled_chilled_and_dressed",
+        "edible_part": "食用的成品及随餐酱汁",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": true,
+        "brand": null,
+        "excludes": [
+          "不同商家配方或其他同名变体",
+          "未食用的剩余油和酱料"
+        ]
+      },
+      "per_100g": {
+        "energy_kcal": 62.150391,
+        "protein_g": 0.553086,
+        "carbohydrate_g": 9.637207,
+        "fat_g": 2.472285
+      },
+      "source": {
+        "name": "韩国 RDA 国家标准食物成分 DB + USDA FoodData Central",
+        "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+        "version": "297d2a25a3044f72",
+        "fdc_ids": [
+          171411,
+          174277,
+          172237,
+          169230,
+          169997,
+          170005,
+          170932
+        ],
+        "providers": [
+          "krda",
+          "usda"
+        ],
+        "food_ids": [
+          {
+            "provider": "krda",
+            "id": "D0050000009a"
+          }
+        ]
+      },
+      "rules_version": "nutrition-1.6.0",
+      "is_estimate": true,
+      "requires_independent_match": true,
+      "details": {
+        "path": "assets/nutrition/cold-mung-bean-jelly-v1.9e589d16701b428c.json",
+        "bytes": 28204,
+        "sha256": "9e589d16701b428c5df0433c3cbe150d8bc907391acc2f6493f68b29355a4295"
+      }
+    },
+    {
+      "id": "cold-liangpi-v1",
+      "recipe_id": "catalog-cold-liangpi",
+      "recipe_blob_sha": "61032823b0d15cf7d6f54cbf83c3b0869a31f448",
+      "version": "1",
+      "serving_g": 230,
+      "data_version": "128150ce28d58cda",
+      "status": "reference",
+      "review_status": "approved",
+      "method": "usda_recipe_estimate",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "final_weight": {
+        "grams": 685,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "本批成品参考 685 克，单份参考 230 克。重量为家庭配方假设，实际记录时按可食成品称重。"
+      },
+      "retention_correction": "not_applied",
+      "basis": "per_100g",
+      "completeness": "complete",
+      "scope": "仅对应本项目家庭版凉拌凉皮，按全部可食成品每100克估算，单份参考230克。",
+      "match": {
+        "food_identity": "家庭版凉拌凉皮",
+        "state": "cooked",
+        "cooking_method": "covered_steaming",
+        "edible_part": "食用的成品及随餐酱汁",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": true,
+        "brand": null,
+        "excludes": [
+          "不同商家配方或其他同名变体",
+          "未食用的剩余油和酱料"
+        ]
+      },
+      "per_100g": {
+        "energy_kcal": 148.378102,
+        "protein_g": 3.803708,
+        "carbohydrate_g": 25.998423,
+        "fat_g": 3.08438
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+        "version": "128150ce28d58cda",
+        "fdc_ids": [
+          169761,
+          173647,
+          168409,
+          171411,
+          174277,
+          172237,
+          169230,
+          170932,
+          173468
+        ]
+      },
+      "rules_version": "nutrition-1.6.0",
+      "is_estimate": true,
+      "requires_independent_match": true,
+      "details": {
+        "path": "assets/nutrition/cold-liangpi-v1.93bf9c5870334e9c.json",
+        "bytes": 29698,
+        "sha256": "93bf9c5870334e9c5567a2713f9c0321e164dff6041b93a7a69da5eb64a166a1"
+      }
+    },
+    {
+      "id": "jianbing-guozi-v1",
+      "recipe_id": "catalog-jianbing-guozi",
+      "recipe_blob_sha": "0430d921cc46a288157940658a2ce411ec415517",
+      "version": "1",
+      "serving_g": 260,
+      "data_version": "88a6af2f203c74a9",
+      "status": "reference",
+      "review_status": "approved",
+      "method": "recipe_estimate",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "final_weight": {
+        "grams": 520,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "本批成品参考 520 克，单份参考 260 克。重量为家庭配方假设，实际记录时按可食成品称重。"
+      },
+      "retention_correction": "not_applied",
+      "basis": "per_100g",
+      "completeness": "complete",
+      "scope": "仅对应本项目家庭版煎饼果子，按全部可食成品每100克估算，单份参考260克。",
+      "match": {
+        "food_identity": "家庭版煎饼果子",
+        "state": "cooked",
+        "cooking_method": "pan_fry",
+        "edible_part": "食用的成品及随餐酱汁",
+        "oil_added": true,
+        "sugar_added": true,
+        "sauce_added": true,
+        "brand": null,
+        "excludes": [
+          "不同商家配方或其他同名变体",
+          "未食用的剩余油和酱料"
+        ]
+      },
+      "per_100g": {
+        "energy_kcal": 200.744231,
+        "protein_g": 9.775769,
+        "carbohydrate_g": 28.625077,
+        "fat_g": 5.765096
+      },
+      "source": {
+        "name": "MEXT 日本食品標準成分表 + USDA FoodData Central",
+        "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=4_04071_7",
+        "version": "88a6af2f203c74a9",
+        "fdc_ids": [
+          169761,
+          173647,
+          171287,
+          170005,
+          169997,
+          171411,
+          171411,
+          173468,
+          175043,
+          169655
+        ],
+        "providers": [
+          "mext",
+          "usda"
+        ],
+        "food_ids": [
+          {
+            "provider": "mext",
+            "id": "04071"
+          },
+          {
+            "provider": "mext",
+            "id": "17106"
+          }
+        ]
+      },
+      "rules_version": "nutrition-1.6.0",
+      "is_estimate": true,
+      "requires_independent_match": true,
+      "details": {
+        "path": "assets/nutrition/jianbing-guozi-v1.2197ed6ccb4308bb.json",
+        "bytes": 41505,
+        "sha256": "2197ed6ccb4308bb22b1c72ff6ffc94c516850f053b34c87ce0abec03afe5c17"
+      }
+    },
+    {
+      "id": "pork-baozi-v1",
+      "recipe_id": "catalog-pork-baozi",
+      "recipe_blob_sha": "24f20e9d38bb6a104bcf13da4f080ae3545c5b09",
+      "version": "1",
+      "serving_g": 95,
+      "data_version": "288ff9625bcee613",
+      "status": "reference",
+      "review_status": "approved",
+      "method": "recipe_estimate",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "final_weight": {
+        "grams": 570,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "本批成品参考 570 克，单份参考 95 克。重量为家庭配方假设，实际记录时按可食成品称重。"
+      },
+      "retention_correction": "not_applied",
+      "basis": "per_100g",
+      "completeness": "complete",
+      "scope": "仅对应本项目家庭版猪肉包子，按全部可食成品每100克估算，单份参考95克。",
+      "match": {
+        "food_identity": "家庭版猪肉包子",
+        "state": "cooked",
+        "cooking_method": "covered_steaming",
+        "edible_part": "食用的成品及随餐酱汁",
+        "oil_added": true,
+        "sugar_added": true,
+        "sauce_added": true,
+        "brand": null,
+        "excludes": [
+          "不同商家配方或其他同名变体",
+          "未食用的剩余油和酱料"
+        ]
+      },
+      "per_100g": {
+        "energy_kcal": 230.298246,
+        "protein_g": 10.68986,
+        "carbohydrate_g": 30.841596,
+        "fat_g": 7.529018
+      },
+      "source": {
+        "name": "USDA FoodData Central + MEXT 日本食品標準成分表",
+        "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+        "version": "288ff9625bcee613",
+        "fdc_ids": [
+          169761,
+          173647,
+          175043,
+          170005,
+          174277,
+          171016,
+          169655,
+          173468
+        ],
+        "providers": [
+          "usda",
+          "mext"
+        ],
+        "food_ids": [
+          {
+            "provider": "mext",
+            "id": "11163"
+          }
+        ]
+      },
+      "rules_version": "nutrition-1.6.0",
+      "is_estimate": true,
+      "requires_independent_match": true,
+      "details": {
+        "path": "assets/nutrition/pork-baozi-v1.fa88a43a3344b3d9.json",
+        "bytes": 31577,
+        "sha256": "fa88a43a3344b3d92c786d2caef18926940ef4df6e32842f72101728a3b7f08b"
+      }
+    },
+    {
+      "id": "glutinous-rice-shumai-v1",
+      "recipe_id": "catalog-glutinous-rice-shumai",
+      "recipe_blob_sha": "8ef11f1f3294b8a57a93ddb082d5ebbb38bb34bd",
+      "version": "1",
+      "serving_g": 90,
+      "data_version": "8e310bf678d4e0a4",
+      "status": "reference",
+      "review_status": "approved",
+      "method": "recipe_estimate",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "final_weight": {
+        "grams": 540,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "本批成品参考 540 克，单份参考 90 克。重量为家庭配方假设，实际记录时按可食成品称重。"
+      },
+      "retention_correction": "not_applied",
+      "basis": "per_100g",
+      "completeness": "complete",
+      "scope": "仅对应本项目家庭版糯米烧麦，按全部可食成品每100克估算，单份参考90克。",
+      "match": {
+        "food_identity": "家庭版糯米烧麦",
+        "state": "cooked",
+        "cooking_method": "covered_steaming",
+        "edible_part": "食用的成品及随餐酱汁",
+        "oil_added": true,
+        "sugar_added": true,
+        "sauce_added": true,
+        "brand": null,
+        "excludes": [
+          "不同商家配方或其他同名变体",
+          "未食用的剩余油和酱料"
+        ]
+      },
+      "per_100g": {
+        "energy_kcal": 210.085185,
+        "protein_g": 4.596815,
+        "carbohydrate_g": 40.365037,
+        "fat_g": 3.419704
+      },
+      "source": {
+        "name": "MEXT 日本食品標準成分表 + USDA FoodData Central",
+        "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01151_7",
+        "version": "8e310bf678d4e0a4",
+        "fdc_ids": [
+          169761,
+          173647,
+          169242,
+          174277,
+          171411,
+          170005,
+          169655,
+          173468
+        ],
+        "providers": [
+          "mext",
+          "usda"
+        ],
+        "food_ids": [
+          {
+            "provider": "mext",
+            "id": "01151"
+          }
+        ]
+      },
+      "rules_version": "nutrition-1.6.0",
+      "is_estimate": true,
+      "requires_independent_match": true,
+      "details": {
+        "path": "assets/nutrition/glutinous-rice-shumai-v1.ed223bf63b7a0dba.json",
+        "bytes": 31538,
+        "sha256": "ed223bf63b7a0dba2b75b0a3c2c4f7e73349647053319766733b7c65835b39fb"
+      }
+    },
+    {
+      "id": "sesame-jian-dui-v1",
+      "recipe_id": "catalog-sesame-jian-dui",
+      "recipe_blob_sha": "d7159c9341a1e918284e281e1c049561de177e3f",
+      "version": "1",
+      "serving_g": 58,
+      "data_version": "6e3312f84a5d2c4f",
+      "status": "reference",
+      "review_status": "approved",
+      "method": "usda_recipe_estimate",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "final_weight": {
+        "grams": 350,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "本批成品参考 350 克，单份参考 58 克。重量为家庭配方假设，实际记录时按可食成品称重。"
+      },
+      "retention_correction": "not_applied",
+      "basis": "per_100g",
+      "completeness": "complete",
+      "scope": "仅对应本项目家庭版麻团，按全部可食成品每100克估算，单份参考58克。",
+      "match": {
+        "food_identity": "家庭版麻团",
+        "state": "cooked",
+        "cooking_method": "deep_fry",
+        "edible_part": "食用的成品及随餐酱汁",
+        "oil_added": true,
+        "sugar_added": true,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "不同商家配方或其他同名变体",
+          "未食用的剩余油和酱料"
+        ]
+      },
+      "per_100g": {
+        "energy_kcal": 367.682857,
+        "protein_g": 6.300571,
+        "carbohydrate_g": 54.512,
+        "fat_g": 14.530571
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/1104867/nutrients",
+        "version": "6e3312f84a5d2c4f",
+        "fdc_ids": [
+          1104867,
+          173647,
+          173728,
+          169655,
+          170150,
+          171411
+        ]
+      },
+      "rules_version": "nutrition-1.6.0",
+      "is_estimate": true,
+      "requires_independent_match": true,
+      "details": {
+        "path": "assets/nutrition/sesame-jian-dui-v1.52eb43f3679d7170.json",
+        "bytes": 21872,
+        "sha256": "52eb43f3679d71702b0e29e612a46e4099bf155cb6206dc5a6a6be5c4cdf1095"
+      }
+    },
+    {
+      "id": "red-bean-fried-cake-v1",
+      "recipe_id": "catalog-red-bean-fried-cake",
+      "recipe_blob_sha": "7a8df4960358324eedad1226a8fcd7d516fb58db",
+      "version": "1",
+      "serving_g": 63,
+      "data_version": "2a8c90edd9a3ae58",
+      "status": "reference",
+      "review_status": "approved",
+      "method": "usda_recipe_estimate",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "final_weight": {
+        "grams": 375,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "本批成品参考 375 克，单份参考 63 克。重量为家庭配方假设，实际记录时按可食成品称重。"
+      },
+      "retention_correction": "not_applied",
+      "basis": "per_100g",
+      "completeness": "complete",
+      "scope": "仅对应本项目家庭版炸红豆糖糕，按全部可食成品每100克估算，单份参考63克。",
+      "match": {
+        "food_identity": "家庭版炸红豆糖糕",
+        "state": "cooked",
+        "cooking_method": "deep_fry",
+        "edible_part": "食用的成品及随餐酱汁",
+        "oil_added": true,
+        "sugar_added": true,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "不同商家配方或其他同名变体",
+          "未食用的剩余油和酱料"
+        ]
+      },
+      "per_100g": {
+        "energy_kcal": 345.965333,
+        "protein_g": 7.324267,
+        "carbohydrate_g": 54.936,
+        "fat_g": 10.657867
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+        "version": "2a8c90edd9a3ae58",
+        "fdc_ids": [
+          169761,
+          173647,
+          173728,
+          169655,
+          171411
+        ]
+      },
+      "rules_version": "nutrition-1.6.0",
+      "is_estimate": true,
+      "requires_independent_match": true,
+      "details": {
+        "path": "assets/nutrition/red-bean-fried-cake-v1.1a3f5d699fd8d827.json",
+        "bytes": 19325,
+        "sha256": "1a3f5d699fd8d827aa74d35c69d7ad5e10341e5ee2ea4c74fa386cb5072692f0"
       }
     }
   ],
@@ -104689,6 +105364,852 @@
         "已核对原始食品成分及可食重量口径。"
       ],
       "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-jiangxiang-flatbread",
+      "artwork_key": "jiangxiang-flatbread",
+      "name": "酱香饼",
+      "batch_id": null,
+      "status": "recipe_estimate",
+      "review_status": "reference_available",
+      "blocker_code": null,
+      "next_action": null,
+      "evaluated_at": "2026-11-15",
+      "profile_ids": [
+        "jiangxiang-flatbread-v1"
+      ],
+      "nutrition": {
+        "id": "jiangxiang-flatbread-v1",
+        "recipe_id": "catalog-jiangxiang-flatbread",
+        "recipe_blob_sha": "e9d04b277321de7d201c2f38007e0ac0e57f9806",
+        "version": "1",
+        "serving_g": 120,
+        "data_version": "51865fd47bfd6eed",
+        "status": "reference",
+        "review_status": "approved",
+        "method": "recipe_estimate",
+        "recipe_basis": "standardized_assumptions",
+        "estimate_confidence": "low",
+        "final_weight": {
+          "grams": 360,
+          "method": "household_recipe_assumption",
+          "basis": "standard_recipe_assumption",
+          "is_measured": false,
+          "servings": {
+            "min": 2,
+            "max": 3
+          },
+          "evidence": "本批成品参考 360 克，单份参考 120 克。重量为家庭配方假设，实际记录时按可食成品称重。"
+        },
+        "retention_correction": "not_applied",
+        "basis": "per_100g",
+        "completeness": "complete",
+        "scope": "仅对应本项目家庭版酱香饼，按全部可食成品每100克估算，单份参考120克。",
+        "match": {
+          "food_identity": "家庭版酱香饼",
+          "state": "cooked",
+          "cooking_method": "pan_fry",
+          "edible_part": "食用的成品及随餐酱汁",
+          "oil_added": true,
+          "sugar_added": true,
+          "sauce_added": true,
+          "brand": null,
+          "excludes": [
+            "不同商家配方或其他同名变体",
+            "未食用的剩余油和酱料"
+          ]
+        },
+        "per_100g": {
+          "energy_kcal": 336.894444,
+          "protein_g": 7.917722,
+          "carbohydrate_g": 54.997778,
+          "fat_g": 9.185278
+        },
+        "source": {
+          "name": "USDA FoodData Central + MEXT 日本食品標準成分表",
+          "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+          "version": "51865fd47bfd6eed",
+          "fdc_ids": [
+            169761,
+            173647,
+            171411,
+            170005,
+            169230,
+            170150,
+            169655,
+            173468
+          ],
+          "providers": [
+            "usda",
+            "mext"
+          ],
+          "food_ids": [
+            {
+              "provider": "mext",
+              "id": "17106"
+            }
+          ]
+        },
+        "rules_version": "nutrition-1.6.0",
+        "is_estimate": true,
+        "requires_independent_match": true,
+        "details": {
+          "path": "assets/nutrition/jiangxiang-flatbread-v1.e2cd29ca6b1db67d.json",
+          "bytes": 31557,
+          "sha256": "e2cd29ca6b1db67d94ef6c6ee3aa9289e641ac1f19be2cadd944ebff0bd20a11"
+        },
+        "profile_id": "jiangxiang-flatbread-v1"
+      },
+      "reasons": [
+        "原始成分表及家庭配方已核对，成品重量和用油按假设公开。"
+      ],
+      "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-youtiao",
+      "artwork_key": "youtiao",
+      "name": "油条",
+      "batch_id": null,
+      "status": "recipe_estimate",
+      "review_status": "reference_available",
+      "blocker_code": null,
+      "next_action": null,
+      "evaluated_at": "2026-11-15",
+      "profile_ids": [
+        "youtiao-v1"
+      ],
+      "nutrition": {
+        "id": "youtiao-v1",
+        "recipe_id": "catalog-youtiao",
+        "recipe_blob_sha": "9435fd305439fa580abec0a3726865f0d99e47e3",
+        "version": "1",
+        "serving_g": 50,
+        "data_version": "3a905e605bf1ce6e",
+        "status": "reference",
+        "review_status": "approved",
+        "method": "usda_recipe_estimate",
+        "recipe_basis": "standardized_assumptions",
+        "estimate_confidence": "low",
+        "final_weight": {
+          "grams": 300,
+          "method": "household_recipe_assumption",
+          "basis": "standard_recipe_assumption",
+          "is_measured": false,
+          "servings": {
+            "min": 2,
+            "max": 3
+          },
+          "evidence": "本批成品参考 300 克，单份参考 50 克。重量为家庭配方假设，实际记录时按可食成品称重。"
+        },
+        "retention_correction": "not_applied",
+        "basis": "per_100g",
+        "completeness": "complete",
+        "scope": "仅对应本项目家庭版油条，按全部可食成品每100克估算，单份参考50克。",
+        "match": {
+          "food_identity": "家庭版油条",
+          "state": "cooked",
+          "cooking_method": "deep_fry",
+          "edible_part": "食用的成品及随餐酱汁",
+          "oil_added": true,
+          "sugar_added": true,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "不同商家配方或其他同名变体",
+            "未食用的剩余油和酱料"
+          ]
+        },
+        "per_100g": {
+          "energy_kcal": 370.926667,
+          "protein_g": 7.957333,
+          "carbohydrate_g": 58.032,
+          "fat_g": 11.461433
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+          "version": "3a905e605bf1ce6e",
+          "fdc_ids": [
+            169761,
+            173647,
+            175043,
+            169655,
+            173468,
+            171411
+          ]
+        },
+        "rules_version": "nutrition-1.6.0",
+        "is_estimate": true,
+        "requires_independent_match": true,
+        "details": {
+          "path": "assets/nutrition/youtiao-v1.aec76db4d224c409.json",
+          "bytes": 21737,
+          "sha256": "aec76db4d224c409f9fce18e6ac35fa1aaf5205659c2c79e7ce0c440fec50fbf"
+        },
+        "profile_id": "youtiao-v1"
+      },
+      "reasons": [
+        "原始成分表及家庭配方已核对，成品重量和用油按假设公开。"
+      ],
+      "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-cold-mung-bean-jelly",
+      "artwork_key": "cold-mung-bean-jelly",
+      "name": "凉拌凉粉",
+      "batch_id": null,
+      "status": "recipe_estimate",
+      "review_status": "reference_available",
+      "blocker_code": null,
+      "next_action": null,
+      "evaluated_at": "2026-11-15",
+      "profile_ids": [
+        "cold-mung-bean-jelly-v1"
+      ],
+      "nutrition": {
+        "id": "cold-mung-bean-jelly-v1",
+        "recipe_id": "catalog-cold-mung-bean-jelly",
+        "recipe_blob_sha": "a844fcadd955f71cacfc8bff14a0fa181de51bb3",
+        "version": "1",
+        "serving_g": 256,
+        "data_version": "297d2a25a3044f72",
+        "status": "reference",
+        "review_status": "approved",
+        "method": "recipe_estimate",
+        "recipe_basis": "source_recipe",
+        "basis": "per_100g",
+        "completeness": "complete",
+        "scope": "仅对应本项目家庭版凉拌凉粉，按全部可食成品每100克估算，单份参考256克。",
+        "match": {
+          "food_identity": "家庭版凉拌凉粉",
+          "state": "cooked",
+          "cooking_method": "boiled_chilled_and_dressed",
+          "edible_part": "食用的成品及随餐酱汁",
+          "oil_added": true,
+          "sugar_added": false,
+          "sauce_added": true,
+          "brand": null,
+          "excludes": [
+            "不同商家配方或其他同名变体",
+            "未食用的剩余油和酱料"
+          ]
+        },
+        "per_100g": {
+          "energy_kcal": 62.150391,
+          "protein_g": 0.553086,
+          "carbohydrate_g": 9.637207,
+          "fat_g": 2.472285
+        },
+        "source": {
+          "name": "韩国 RDA 国家标准食物成分 DB + USDA FoodData Central",
+          "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+          "version": "297d2a25a3044f72",
+          "fdc_ids": [
+            171411,
+            174277,
+            172237,
+            169230,
+            169997,
+            170005,
+            170932
+          ],
+          "providers": [
+            "krda",
+            "usda"
+          ],
+          "food_ids": [
+            {
+              "provider": "krda",
+              "id": "D0050000009a"
+            }
+          ]
+        },
+        "rules_version": "nutrition-1.6.0",
+        "is_estimate": true,
+        "requires_independent_match": true,
+        "details": {
+          "path": "assets/nutrition/cold-mung-bean-jelly-v1.9e589d16701b428c.json",
+          "bytes": 28204,
+          "sha256": "9e589d16701b428c5df0433c3cbe150d8bc907391acc2f6493f68b29355a4295"
+        },
+        "profile_id": "cold-mung-bean-jelly-v1"
+      },
+      "reasons": [
+        "原始成分表及家庭配方已核对，成品重量和用油按假设公开。"
+      ],
+      "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-cold-liangpi",
+      "artwork_key": "cold-liangpi",
+      "name": "凉拌凉皮",
+      "batch_id": null,
+      "status": "recipe_estimate",
+      "review_status": "reference_available",
+      "blocker_code": null,
+      "next_action": null,
+      "evaluated_at": "2026-11-15",
+      "profile_ids": [
+        "cold-liangpi-v1"
+      ],
+      "nutrition": {
+        "id": "cold-liangpi-v1",
+        "recipe_id": "catalog-cold-liangpi",
+        "recipe_blob_sha": "61032823b0d15cf7d6f54cbf83c3b0869a31f448",
+        "version": "1",
+        "serving_g": 230,
+        "data_version": "128150ce28d58cda",
+        "status": "reference",
+        "review_status": "approved",
+        "method": "usda_recipe_estimate",
+        "recipe_basis": "standardized_assumptions",
+        "estimate_confidence": "low",
+        "final_weight": {
+          "grams": 685,
+          "method": "household_recipe_assumption",
+          "basis": "standard_recipe_assumption",
+          "is_measured": false,
+          "servings": {
+            "min": 2,
+            "max": 3
+          },
+          "evidence": "本批成品参考 685 克，单份参考 230 克。重量为家庭配方假设，实际记录时按可食成品称重。"
+        },
+        "retention_correction": "not_applied",
+        "basis": "per_100g",
+        "completeness": "complete",
+        "scope": "仅对应本项目家庭版凉拌凉皮，按全部可食成品每100克估算，单份参考230克。",
+        "match": {
+          "food_identity": "家庭版凉拌凉皮",
+          "state": "cooked",
+          "cooking_method": "covered_steaming",
+          "edible_part": "食用的成品及随餐酱汁",
+          "oil_added": true,
+          "sugar_added": false,
+          "sauce_added": true,
+          "brand": null,
+          "excludes": [
+            "不同商家配方或其他同名变体",
+            "未食用的剩余油和酱料"
+          ]
+        },
+        "per_100g": {
+          "energy_kcal": 148.378102,
+          "protein_g": 3.803708,
+          "carbohydrate_g": 25.998423,
+          "fat_g": 3.08438
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+          "version": "128150ce28d58cda",
+          "fdc_ids": [
+            169761,
+            173647,
+            168409,
+            171411,
+            174277,
+            172237,
+            169230,
+            170932,
+            173468
+          ]
+        },
+        "rules_version": "nutrition-1.6.0",
+        "is_estimate": true,
+        "requires_independent_match": true,
+        "details": {
+          "path": "assets/nutrition/cold-liangpi-v1.93bf9c5870334e9c.json",
+          "bytes": 29698,
+          "sha256": "93bf9c5870334e9c5567a2713f9c0321e164dff6041b93a7a69da5eb64a166a1"
+        },
+        "profile_id": "cold-liangpi-v1"
+      },
+      "reasons": [
+        "原始成分表及家庭配方已核对，成品重量和用油按假设公开。"
+      ],
+      "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-jianbing-guozi",
+      "artwork_key": "jianbing-guozi",
+      "name": "煎饼果子",
+      "batch_id": null,
+      "status": "recipe_estimate",
+      "review_status": "reference_available",
+      "blocker_code": null,
+      "next_action": null,
+      "evaluated_at": "2026-11-15",
+      "profile_ids": [
+        "jianbing-guozi-v1"
+      ],
+      "nutrition": {
+        "id": "jianbing-guozi-v1",
+        "recipe_id": "catalog-jianbing-guozi",
+        "recipe_blob_sha": "0430d921cc46a288157940658a2ce411ec415517",
+        "version": "1",
+        "serving_g": 260,
+        "data_version": "88a6af2f203c74a9",
+        "status": "reference",
+        "review_status": "approved",
+        "method": "recipe_estimate",
+        "recipe_basis": "standardized_assumptions",
+        "estimate_confidence": "low",
+        "final_weight": {
+          "grams": 520,
+          "method": "household_recipe_assumption",
+          "basis": "standard_recipe_assumption",
+          "is_measured": false,
+          "servings": {
+            "min": 2,
+            "max": 3
+          },
+          "evidence": "本批成品参考 520 克，单份参考 260 克。重量为家庭配方假设，实际记录时按可食成品称重。"
+        },
+        "retention_correction": "not_applied",
+        "basis": "per_100g",
+        "completeness": "complete",
+        "scope": "仅对应本项目家庭版煎饼果子，按全部可食成品每100克估算，单份参考260克。",
+        "match": {
+          "food_identity": "家庭版煎饼果子",
+          "state": "cooked",
+          "cooking_method": "pan_fry",
+          "edible_part": "食用的成品及随餐酱汁",
+          "oil_added": true,
+          "sugar_added": true,
+          "sauce_added": true,
+          "brand": null,
+          "excludes": [
+            "不同商家配方或其他同名变体",
+            "未食用的剩余油和酱料"
+          ]
+        },
+        "per_100g": {
+          "energy_kcal": 200.744231,
+          "protein_g": 9.775769,
+          "carbohydrate_g": 28.625077,
+          "fat_g": 5.765096
+        },
+        "source": {
+          "name": "MEXT 日本食品標準成分表 + USDA FoodData Central",
+          "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=4_04071_7",
+          "version": "88a6af2f203c74a9",
+          "fdc_ids": [
+            169761,
+            173647,
+            171287,
+            170005,
+            169997,
+            171411,
+            171411,
+            173468,
+            175043,
+            169655
+          ],
+          "providers": [
+            "mext",
+            "usda"
+          ],
+          "food_ids": [
+            {
+              "provider": "mext",
+              "id": "04071"
+            },
+            {
+              "provider": "mext",
+              "id": "17106"
+            }
+          ]
+        },
+        "rules_version": "nutrition-1.6.0",
+        "is_estimate": true,
+        "requires_independent_match": true,
+        "details": {
+          "path": "assets/nutrition/jianbing-guozi-v1.2197ed6ccb4308bb.json",
+          "bytes": 41505,
+          "sha256": "2197ed6ccb4308bb22b1c72ff6ffc94c516850f053b34c87ce0abec03afe5c17"
+        },
+        "profile_id": "jianbing-guozi-v1"
+      },
+      "reasons": [
+        "原始成分表及家庭配方已核对，成品重量和用油按假设公开。"
+      ],
+      "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-pork-baozi",
+      "artwork_key": "pork-baozi",
+      "name": "猪肉包子",
+      "batch_id": null,
+      "status": "recipe_estimate",
+      "review_status": "reference_available",
+      "blocker_code": null,
+      "next_action": null,
+      "evaluated_at": "2026-11-15",
+      "profile_ids": [
+        "pork-baozi-v1"
+      ],
+      "nutrition": {
+        "id": "pork-baozi-v1",
+        "recipe_id": "catalog-pork-baozi",
+        "recipe_blob_sha": "24f20e9d38bb6a104bcf13da4f080ae3545c5b09",
+        "version": "1",
+        "serving_g": 95,
+        "data_version": "288ff9625bcee613",
+        "status": "reference",
+        "review_status": "approved",
+        "method": "recipe_estimate",
+        "recipe_basis": "standardized_assumptions",
+        "estimate_confidence": "low",
+        "final_weight": {
+          "grams": 570,
+          "method": "household_recipe_assumption",
+          "basis": "standard_recipe_assumption",
+          "is_measured": false,
+          "servings": {
+            "min": 2,
+            "max": 3
+          },
+          "evidence": "本批成品参考 570 克，单份参考 95 克。重量为家庭配方假设，实际记录时按可食成品称重。"
+        },
+        "retention_correction": "not_applied",
+        "basis": "per_100g",
+        "completeness": "complete",
+        "scope": "仅对应本项目家庭版猪肉包子，按全部可食成品每100克估算，单份参考95克。",
+        "match": {
+          "food_identity": "家庭版猪肉包子",
+          "state": "cooked",
+          "cooking_method": "covered_steaming",
+          "edible_part": "食用的成品及随餐酱汁",
+          "oil_added": true,
+          "sugar_added": true,
+          "sauce_added": true,
+          "brand": null,
+          "excludes": [
+            "不同商家配方或其他同名变体",
+            "未食用的剩余油和酱料"
+          ]
+        },
+        "per_100g": {
+          "energy_kcal": 230.298246,
+          "protein_g": 10.68986,
+          "carbohydrate_g": 30.841596,
+          "fat_g": 7.529018
+        },
+        "source": {
+          "name": "USDA FoodData Central + MEXT 日本食品標準成分表",
+          "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+          "version": "288ff9625bcee613",
+          "fdc_ids": [
+            169761,
+            173647,
+            175043,
+            170005,
+            174277,
+            171016,
+            169655,
+            173468
+          ],
+          "providers": [
+            "usda",
+            "mext"
+          ],
+          "food_ids": [
+            {
+              "provider": "mext",
+              "id": "11163"
+            }
+          ]
+        },
+        "rules_version": "nutrition-1.6.0",
+        "is_estimate": true,
+        "requires_independent_match": true,
+        "details": {
+          "path": "assets/nutrition/pork-baozi-v1.fa88a43a3344b3d9.json",
+          "bytes": 31577,
+          "sha256": "fa88a43a3344b3d92c786d2caef18926940ef4df6e32842f72101728a3b7f08b"
+        },
+        "profile_id": "pork-baozi-v1"
+      },
+      "reasons": [
+        "原始成分表及家庭配方已核对，成品重量和用油按假设公开。"
+      ],
+      "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-glutinous-rice-shumai",
+      "artwork_key": "glutinous-rice-shumai",
+      "name": "糯米烧麦",
+      "batch_id": null,
+      "status": "recipe_estimate",
+      "review_status": "reference_available",
+      "blocker_code": null,
+      "next_action": null,
+      "evaluated_at": "2026-11-15",
+      "profile_ids": [
+        "glutinous-rice-shumai-v1"
+      ],
+      "nutrition": {
+        "id": "glutinous-rice-shumai-v1",
+        "recipe_id": "catalog-glutinous-rice-shumai",
+        "recipe_blob_sha": "8ef11f1f3294b8a57a93ddb082d5ebbb38bb34bd",
+        "version": "1",
+        "serving_g": 90,
+        "data_version": "8e310bf678d4e0a4",
+        "status": "reference",
+        "review_status": "approved",
+        "method": "recipe_estimate",
+        "recipe_basis": "standardized_assumptions",
+        "estimate_confidence": "low",
+        "final_weight": {
+          "grams": 540,
+          "method": "household_recipe_assumption",
+          "basis": "standard_recipe_assumption",
+          "is_measured": false,
+          "servings": {
+            "min": 2,
+            "max": 3
+          },
+          "evidence": "本批成品参考 540 克，单份参考 90 克。重量为家庭配方假设，实际记录时按可食成品称重。"
+        },
+        "retention_correction": "not_applied",
+        "basis": "per_100g",
+        "completeness": "complete",
+        "scope": "仅对应本项目家庭版糯米烧麦，按全部可食成品每100克估算，单份参考90克。",
+        "match": {
+          "food_identity": "家庭版糯米烧麦",
+          "state": "cooked",
+          "cooking_method": "covered_steaming",
+          "edible_part": "食用的成品及随餐酱汁",
+          "oil_added": true,
+          "sugar_added": true,
+          "sauce_added": true,
+          "brand": null,
+          "excludes": [
+            "不同商家配方或其他同名变体",
+            "未食用的剩余油和酱料"
+          ]
+        },
+        "per_100g": {
+          "energy_kcal": 210.085185,
+          "protein_g": 4.596815,
+          "carbohydrate_g": 40.365037,
+          "fat_g": 3.419704
+        },
+        "source": {
+          "name": "MEXT 日本食品標準成分表 + USDA FoodData Central",
+          "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01151_7",
+          "version": "8e310bf678d4e0a4",
+          "fdc_ids": [
+            169761,
+            173647,
+            169242,
+            174277,
+            171411,
+            170005,
+            169655,
+            173468
+          ],
+          "providers": [
+            "mext",
+            "usda"
+          ],
+          "food_ids": [
+            {
+              "provider": "mext",
+              "id": "01151"
+            }
+          ]
+        },
+        "rules_version": "nutrition-1.6.0",
+        "is_estimate": true,
+        "requires_independent_match": true,
+        "details": {
+          "path": "assets/nutrition/glutinous-rice-shumai-v1.ed223bf63b7a0dba.json",
+          "bytes": 31538,
+          "sha256": "ed223bf63b7a0dba2b75b0a3c2c4f7e73349647053319766733b7c65835b39fb"
+        },
+        "profile_id": "glutinous-rice-shumai-v1"
+      },
+      "reasons": [
+        "原始成分表及家庭配方已核对，成品重量和用油按假设公开。"
+      ],
+      "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-sesame-jian-dui",
+      "artwork_key": "sesame-jian-dui",
+      "name": "麻团",
+      "batch_id": null,
+      "status": "recipe_estimate",
+      "review_status": "reference_available",
+      "blocker_code": null,
+      "next_action": null,
+      "evaluated_at": "2026-11-15",
+      "profile_ids": [
+        "sesame-jian-dui-v1"
+      ],
+      "nutrition": {
+        "id": "sesame-jian-dui-v1",
+        "recipe_id": "catalog-sesame-jian-dui",
+        "recipe_blob_sha": "d7159c9341a1e918284e281e1c049561de177e3f",
+        "version": "1",
+        "serving_g": 58,
+        "data_version": "6e3312f84a5d2c4f",
+        "status": "reference",
+        "review_status": "approved",
+        "method": "usda_recipe_estimate",
+        "recipe_basis": "standardized_assumptions",
+        "estimate_confidence": "low",
+        "final_weight": {
+          "grams": 350,
+          "method": "household_recipe_assumption",
+          "basis": "standard_recipe_assumption",
+          "is_measured": false,
+          "servings": {
+            "min": 2,
+            "max": 3
+          },
+          "evidence": "本批成品参考 350 克，单份参考 58 克。重量为家庭配方假设，实际记录时按可食成品称重。"
+        },
+        "retention_correction": "not_applied",
+        "basis": "per_100g",
+        "completeness": "complete",
+        "scope": "仅对应本项目家庭版麻团，按全部可食成品每100克估算，单份参考58克。",
+        "match": {
+          "food_identity": "家庭版麻团",
+          "state": "cooked",
+          "cooking_method": "deep_fry",
+          "edible_part": "食用的成品及随餐酱汁",
+          "oil_added": true,
+          "sugar_added": true,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "不同商家配方或其他同名变体",
+            "未食用的剩余油和酱料"
+          ]
+        },
+        "per_100g": {
+          "energy_kcal": 367.682857,
+          "protein_g": 6.300571,
+          "carbohydrate_g": 54.512,
+          "fat_g": 14.530571
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/1104867/nutrients",
+          "version": "6e3312f84a5d2c4f",
+          "fdc_ids": [
+            1104867,
+            173647,
+            173728,
+            169655,
+            170150,
+            171411
+          ]
+        },
+        "rules_version": "nutrition-1.6.0",
+        "is_estimate": true,
+        "requires_independent_match": true,
+        "details": {
+          "path": "assets/nutrition/sesame-jian-dui-v1.52eb43f3679d7170.json",
+          "bytes": 21872,
+          "sha256": "52eb43f3679d71702b0e29e612a46e4099bf155cb6206dc5a6a6be5c4cdf1095"
+        },
+        "profile_id": "sesame-jian-dui-v1"
+      },
+      "reasons": [
+        "原始成分表及家庭配方已核对，成品重量和用油按假设公开。"
+      ],
+      "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-red-bean-fried-cake",
+      "artwork_key": "red-bean-fried-cake",
+      "name": "炸红豆糖糕",
+      "batch_id": null,
+      "status": "recipe_estimate",
+      "review_status": "reference_available",
+      "blocker_code": null,
+      "next_action": null,
+      "evaluated_at": "2026-11-15",
+      "profile_ids": [
+        "red-bean-fried-cake-v1"
+      ],
+      "nutrition": {
+        "id": "red-bean-fried-cake-v1",
+        "recipe_id": "catalog-red-bean-fried-cake",
+        "recipe_blob_sha": "7a8df4960358324eedad1226a8fcd7d516fb58db",
+        "version": "1",
+        "serving_g": 63,
+        "data_version": "2a8c90edd9a3ae58",
+        "status": "reference",
+        "review_status": "approved",
+        "method": "usda_recipe_estimate",
+        "recipe_basis": "standardized_assumptions",
+        "estimate_confidence": "low",
+        "final_weight": {
+          "grams": 375,
+          "method": "household_recipe_assumption",
+          "basis": "standard_recipe_assumption",
+          "is_measured": false,
+          "servings": {
+            "min": 2,
+            "max": 3
+          },
+          "evidence": "本批成品参考 375 克，单份参考 63 克。重量为家庭配方假设，实际记录时按可食成品称重。"
+        },
+        "retention_correction": "not_applied",
+        "basis": "per_100g",
+        "completeness": "complete",
+        "scope": "仅对应本项目家庭版炸红豆糖糕，按全部可食成品每100克估算，单份参考63克。",
+        "match": {
+          "food_identity": "家庭版炸红豆糖糕",
+          "state": "cooked",
+          "cooking_method": "deep_fry",
+          "edible_part": "食用的成品及随餐酱汁",
+          "oil_added": true,
+          "sugar_added": true,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "不同商家配方或其他同名变体",
+            "未食用的剩余油和酱料"
+          ]
+        },
+        "per_100g": {
+          "energy_kcal": 345.965333,
+          "protein_g": 7.324267,
+          "carbohydrate_g": 54.936,
+          "fat_g": 10.657867
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+          "version": "2a8c90edd9a3ae58",
+          "fdc_ids": [
+            169761,
+            173647,
+            173728,
+            169655,
+            171411
+          ]
+        },
+        "rules_version": "nutrition-1.6.0",
+        "is_estimate": true,
+        "requires_independent_match": true,
+        "details": {
+          "path": "assets/nutrition/red-bean-fried-cake-v1.1a3f5d699fd8d827.json",
+          "bytes": 19325,
+          "sha256": "1a3f5d699fd8d827aa74d35c69d7ad5e10341e5ee2ea4c74fa386cb5072692f0"
+        },
+        "profile_id": "red-bean-fried-cake-v1"
+      },
+      "reasons": [
+        "原始成分表及家庭配方已核对，成品重量和用油按假设公开。"
+      ],
+      "candidate_fdc_ids": []
     }
   ],
   "usage": "按recipe_id、配方版本和match条件独立核对；food_group_proxy是同类食物粗估，不代表原食材实测；候选与未知不可用于计算，不匹配时查询其他来源。",
@@ -105773,5 +107294,5 @@
       }
     }
   ],
-  "version": "2c9297abda7d4df6"
+  "version": "a81c8d237b1310cb"
 }

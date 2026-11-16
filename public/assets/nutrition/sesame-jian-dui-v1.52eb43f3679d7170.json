@@ -1,0 +1,700 @@
+{
+  "schema_version": 1,
+  "id": "sesame-jian-dui-v1",
+  "recipe_id": "catalog-sesame-jian-dui",
+  "recipe_blob_sha": "d7159c9341a1e918284e281e1c049561de177e3f",
+  "version": "1",
+  "serving_g": 58,
+  "data_version": "6e3312f84a5d2c4f",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "usda_recipe_estimate",
+  "recipe_basis": "standardized_assumptions",
+  "estimate_confidence": "low",
+  "final_weight": {
+    "grams": 350,
+    "method": "household_recipe_assumption",
+    "basis": "standard_recipe_assumption",
+    "is_measured": false,
+    "servings": {
+      "min": 2,
+      "max": 3
+    },
+    "evidence": "本批成品参考 350 克，单份参考 58 克。重量为家庭配方假设，实际记录时按可食成品称重。"
+  },
+  "retention_correction": "not_applied",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "仅对应本项目家庭版麻团，按全部可食成品每100克估算，单份参考58克。",
+  "match": {
+    "food_identity": "家庭版麻团",
+    "state": "cooked",
+    "cooking_method": "deep_fry",
+    "edible_part": "食用的成品及随餐酱汁",
+    "oil_added": true,
+    "sugar_added": true,
+    "sauce_added": false,
+    "brand": null,
+    "excludes": [
+      "不同商家配方或其他同名变体",
+      "未食用的剩余油和酱料"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 367.682857,
+    "protein_g": 6.300571,
+    "carbohydrate_g": 54.512,
+    "fat_g": 14.530571
+  },
+  "source": {
+    "name": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/1104867/nutrients",
+    "version": "6e3312f84a5d2c4f",
+    "fdc_ids": [
+      1104867,
+      173647,
+      173728,
+      169655,
+      170150,
+      171411
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": true,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/sesame-jian-dui.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "d7159c9341a1e918284e281e1c049561de177e3f"
+  },
+  "profile": {
+    "id": "sesame-jian-dui-v1",
+    "version": "1",
+    "recipe_id": "catalog-sesame-jian-dui",
+    "recipe_blob_sha": "d7159c9341a1e918284e281e1c049561de177e3f",
+    "recipe_basis": "standardized_assumptions",
+    "estimate_confidence": "low",
+    "default_for_artwork": true,
+    "serving_g": 58,
+    "method": "usda_recipe_estimate",
+    "ingredients": [
+      {
+        "name": "糯米粉",
+        "source_state": "raw",
+        "quantity": {
+          "value": 160,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 1104867,
+          "description": "Flour, rice, glutinous",
+          "data_type": "Foundation",
+          "snapshot_sha256": "7adf3fcd36105dee958e952aca35748bc3cf7f274147f3f4ca504a41062d41d2"
+        }
+      },
+      {
+        "name": "饮用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 120,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 173647,
+          "description": "Beverages, water, tap, drinking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+        }
+      },
+      {
+        "name": "清水煮熟的红小豆（沥干）",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 85,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 173728,
+          "description": "Beans, adzuki, mature seeds, cooked, boiled, without salt",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "3e9cb0d8282e85c938c8cbda7a73a846e041c0a07f13cc3a4583d84888a2601d"
+        }
+      },
+      {
+        "name": "白砂糖",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 35,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 169655,
+          "description": "Sugars, granulated",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf"
+        }
+      },
+      {
+        "name": "白芝麻",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 28,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 170150,
+          "description": "Seeds, sesame seeds, whole, dried",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "87220391998d507e6b77c29f15b42dc305d6201be0c7b133d9f1755869032320"
+        }
+      },
+      {
+        "name": "大豆食用油",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 35,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "估算炸后沥油的成品保留量。",
+          "role": "retained_frying_oil"
+        },
+        "food": {
+          "fdc_id": 171411,
+          "description": "Oil, soybean, salad or cooking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+        }
+      }
+    ],
+    "final_weight": {
+      "grams": 350,
+      "method": "household_recipe_assumption",
+      "basis": "standard_recipe_assumption",
+      "is_measured": false,
+      "servings": {
+        "min": 2,
+        "max": 3
+      },
+      "evidence": "本批成品参考 350 克，单份参考 58 克。重量为家庭配方假设，实际记录时按可食成品称重。"
+    },
+    "process": {
+      "method": "deep_fry",
+      "retention_correction": "not_applied",
+      "macronutrient_retention": "assumed_full",
+      "no_nutrient_bearing_liquid_discarded": true,
+      "all_added_fat_retained": true,
+      "oil_is_retained_portion": true,
+      "assumed_retained_oil_g": 35,
+      "breading_is_retained_portion": true
+    },
+    "scope": "仅对应本项目家庭版麻团，按全部可食成品每100克估算，单份参考58克。",
+    "match": {
+      "food_identity": "家庭版麻团",
+      "state": "cooked",
+      "cooking_method": "deep_fry",
+      "edible_part": "食用的成品及随餐酱汁",
+      "oil_added": true,
+      "sugar_added": true,
+      "sauce_added": false,
+      "brand": null,
+      "excludes": [
+        "不同商家配方或其他同名变体",
+        "未食用的剩余油和酱料"
+      ]
+    },
+    "assumptions": [
+      "本批成品参考 350 克，单份参考 58 克。重量为家庭配方假设，实际记录时按可食成品称重。",
+      "35克是整批假设吸油量，不计油锅余油。芝麻按保留在外皮的量计。"
+    ],
+    "uncertainty": [
+      "出成率、吸油量和配方会使实际营养变化。未做烹饪损失校正。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-15",
+      "checks": {
+        "food_identity": "成分表与配方列出的用料逐项对应。",
+        "state_and_cooking": "按可食生熟重量和默认加工方式建模。",
+        "edible_part": "仅按食用部分计量。",
+        "additions": "35克是整批假设吸油量，不计油锅余油。芝麻按保留在外皮的量计。",
+        "brand": "家庭版通用配方。",
+        "recipe_version": "d7159c9341a1e918284e281e1c049561de177e3f"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/sesame-jian-dui.md",
+          "note": "项目配方、重量和加工做法。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/1104867/nutrients",
+          "note": "Flour, rice, glutinous"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+          "note": "Beverages, water, tap, drinking"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173728/nutrients",
+          "note": "Beans, adzuki, mature seeds, cooked, boiled, without salt"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+          "note": "Sugars, granulated"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/170150/nutrients",
+          "note": "Seeds, sesame seeds, whole, dried"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+          "note": "Oil, soybean, salad or cooking"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 358,
+        "protein_g": 6.69,
+        "carbohydrate_g": 80.1,
+        "fat_g": 1.16
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 358
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 6.69
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 80.1
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 1.16
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 1104867,
+        "description": "Flour, rice, glutinous",
+        "data_type": "Foundation",
+        "publication_date": "2020-10-30",
+        "retrieved_at": "2026-10-28T05:57:33.813Z",
+        "url": "https://fdc.nal.usda.gov/food-details/1104867/nutrients",
+        "version": "Foundation / 2020-10-30 / 7adf3fcd36105dee",
+        "raw_sha256": "7adf3fcd36105dee958e952aca35748bc3cf7f274147f3f4ca504a41062d41d2",
+        "transport": "api_search_snapshot",
+        "query_sha256": "4a9f86f2036be5a7a98d22b0ef4406c31dc1884f39ebf9a3416dde76bec326d9"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 0,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 0
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 0
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 173647,
+        "description": "Beverages, water, tap, drinking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:44:44.623Z",
+        "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 9b571683e1495690",
+        "raw_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+        "transport": "api_search_snapshot",
+        "query_sha256": "d0226ae1cba70a38d6c16dd9c6d4a74a3da4008eb3971e9d0ae8ce010d0666f1"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 128,
+        "protein_g": 7.52,
+        "carbohydrate_g": 24.8,
+        "fat_g": 0.1
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 128
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 7.52
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 24.8
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.1
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 173728,
+        "description": "Beans, adzuki, mature seeds, cooked, boiled, without salt",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T05:55:16.976Z",
+        "url": "https://fdc.nal.usda.gov/food-details/173728/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 3e9cb0d8282e85c9",
+        "raw_sha256": "3e9cb0d8282e85c938c8cbda7a73a846e041c0a07f13cc3a4583d84888a2601d",
+        "transport": "api_search_snapshot",
+        "query_sha256": "7874dd4f22b51eba7f4882aef45686f94fda6f6b746daaf55c1d3c8a73c7e6cd"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 387,
+        "protein_g": 0,
+        "carbohydrate_g": 100,
+        "fat_g": 0
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 387
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 100
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169655,
+        "description": "Sugars, granulated",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-27T14:54:03.575Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 2be356829c925592",
+        "raw_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf",
+        "transport": "api_search_snapshot",
+        "query_sha256": "8aee09fb612eda4162c0f1704253129675177d813d0711818bf592e685adf9de"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 573,
+        "protein_g": 17.7,
+        "carbohydrate_g": 23.4,
+        "fat_g": 49.7
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 573
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 17.7
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 23.4
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 49.7
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 170150,
+        "description": "Seeds, sesame seeds, whole, dried",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:00:06.712Z",
+        "url": "https://fdc.nal.usda.gov/food-details/170150/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 87220391998d507e",
+        "raw_sha256": "87220391998d507e6b77c29f15b42dc305d6201be0c7b133d9f1755869032320",
+        "transport": "api_search_snapshot",
+        "query_sha256": "9123fb6dd92dbc28b28c187ff4c72e67323b1ff8ae189f387dbae1b8e70cf64d"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 884,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 100
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 884
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 100
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 171411,
+        "description": "Oil, soybean, salad or cooking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T02:58:38.318Z",
+        "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 423fa32257e06f85",
+        "raw_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a",
+        "transport": "api_search_snapshot",
+        "query_sha256": "96c9e56e7b079c64bac9405209c4b4264e9d118e15026454759231ddc475aeba"
+      }
+    }
+  ],
+  "calculation": {
+    "ingredients": [
+      {
+        "name": "糯米粉",
+        "source_state": "raw",
+        "quantity": {
+          "value": 160,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 1104867,
+          "description": "Flour, rice, glutinous",
+          "data_type": "Foundation",
+          "snapshot_sha256": "7adf3fcd36105dee958e952aca35748bc3cf7f274147f3f4ca504a41062d41d2"
+        },
+        "per_100g": {
+          "energy_kcal": 358,
+          "protein_g": 6.69,
+          "carbohydrate_g": 80.1,
+          "fat_g": 1.16
+        },
+        "edible_g": 160
+      },
+      {
+        "name": "饮用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 120,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 173647,
+          "description": "Beverages, water, tap, drinking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+        },
+        "per_100g": {
+          "energy_kcal": 0,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 0
+        },
+        "edible_g": 120
+      },
+      {
+        "name": "清水煮熟的红小豆（沥干）",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 85,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 173728,
+          "description": "Beans, adzuki, mature seeds, cooked, boiled, without salt",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "3e9cb0d8282e85c938c8cbda7a73a846e041c0a07f13cc3a4583d84888a2601d"
+        },
+        "per_100g": {
+          "energy_kcal": 128,
+          "protein_g": 7.52,
+          "carbohydrate_g": 24.8,
+          "fat_g": 0.1
+        },
+        "edible_g": 85
+      },
+      {
+        "name": "白砂糖",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 35,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 169655,
+          "description": "Sugars, granulated",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf"
+        },
+        "per_100g": {
+          "energy_kcal": 387,
+          "protein_g": 0,
+          "carbohydrate_g": 100,
+          "fat_g": 0
+        },
+        "edible_g": 35
+      },
+      {
+        "name": "白芝麻",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 28,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 170150,
+          "description": "Seeds, sesame seeds, whole, dried",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "87220391998d507e6b77c29f15b42dc305d6201be0c7b133d9f1755869032320"
+        },
+        "per_100g": {
+          "energy_kcal": 573,
+          "protein_g": 17.7,
+          "carbohydrate_g": 23.4,
+          "fat_g": 49.7
+        },
+        "edible_g": 28
+      },
+      {
+        "name": "大豆食用油",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 35,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "估算炸后沥油的成品保留量。",
+          "role": "retained_frying_oil"
+        },
+        "food": {
+          "fdc_id": 171411,
+          "description": "Oil, soybean, salad or cooking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+        },
+        "per_100g": {
+          "energy_kcal": 884,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 100
+        },
+        "edible_g": 35
+      }
+    ],
+    "total": {
+      "energy_kcal": 1286.89,
+      "protein_g": 22.052,
+      "carbohydrate_g": 190.792,
+      "fat_g": 50.857
+    },
+    "final_edible_g": 350,
+    "per_100g": {
+      "energy_kcal": 367.682857,
+      "protein_g": 6.300571,
+      "carbohydrate_g": 54.512,
+      "fat_g": 14.530571
+    }
+  },
+  "quality_checks": {
+    "energy_from_macros_kcal": 374.025423,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

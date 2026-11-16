@@ -1,6 +1,6 @@
 # 菜谱插画覆盖进度
 
-插画 496 张，覆盖 497 道菜，待生成 0 道。
+插画 505 张，覆盖 506 道菜，待生成 0 道。
 
 | 菜名 | 分类 | 状态 | 来源 |
 | --- | --- | --- | --- |
@@ -502,3 +502,12 @@
 | 清蒸土豆 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/steamed-potato.md) |
 | 清蒸芋头 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/steamed-taro.md) |
 | 清水煮青豌豆 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-peas.md) |
+| 酱香饼 | breakfast | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/jiangxiang-flatbread.md) |
+| 油条 | breakfast | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/youtiao.md) |
+| 凉拌凉粉 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cold-mung-bean-jelly.md) |
+| 凉拌凉皮 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cold-liangpi.md) |
+| 煎饼果子 | breakfast | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/jianbing-guozi.md) |
+| 猪肉包子 | breakfast | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/pork-baozi.md) |
+| 糯米烧麦 | breakfast | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/glutinous-rice-shumai.md) |
+| 麻团 | dessert | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/sesame-jian-dui.md) |
+| 炸红豆糖糕 | dessert | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/red-bean-fried-cake.md) |

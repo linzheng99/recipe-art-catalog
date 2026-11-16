@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "c0e226edb1a846e6",
+  "version": "fc23c5ad66fcf63f",
   "source": {
     "name": "Anduin2017/HowToCook",
     "commit": "0e106eea348c734fe1586f781202994439cf98a5",
@@ -18,11 +18,11 @@
   "nutrition_catalog": {
     "schema_version": 1,
     "path": "nutrition/index.json",
-    "version": "2c9297abda7d4df6",
+    "version": "a81c8d237b1310cb",
     "coverage": {
-      "total": 497,
+      "total": 506,
       "direct_reference": 47,
-      "recipe_estimate": 439,
+      "recipe_estimate": 448,
       "candidate_pending": 0,
       "missing_evidence": 11,
       "no_match": 0,
@@ -31,8 +31,8 @@
     },
     "lite": {
       "path": "nutrition/index-lite.json",
-      "bytes": 1254016,
-      "sha256": "2e7a634c637335994552d4430fae78c908da1382b754af368059e7b460d0d7c7"
+      "bytes": 1271535,
+      "sha256": "1a39d613675bde870c6a087dbb9034219535911e096b4756a44d64cc813151a7"
     }
   },
   "reuse": {
@@ -52,8 +52,8 @@
     "third_party_notices_path": "THIRD_PARTY_NOTICES.md"
   },
   "coverage": {
-    "artworks": 496,
-    "recipes": 497,
+    "artworks": 505,
+    "recipes": 506,
     "pending": 0,
     "excluded_templates": 1
   },
@@ -106119,6 +106119,1871 @@
           "sha256": "5fc17e1c4daac2e0694c319203daadf3b5f507372336e7a6cde3ae1cd6f7759b"
         }
       }
+    },
+    {
+      "key": "jiangxiang-flatbread",
+      "name": "酱香饼",
+      "aliases": [
+        "土家酱香饼"
+      ],
+      "category": "breakfast",
+      "recipe_ids": [
+        "catalog-jiangxiang-flatbread"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-jiangxiang-flatbread",
+          "name": "酱香饼",
+          "category": "breakfast",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/jiangxiang-flatbread.md",
+          "blob_sha": "e9d04b277321de7d201c2f38007e0ac0e57f9806",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "项目整理的家庭做法。家庭版咸香酱饼，擀成薄层，煎熟后只刷随饼食用的甜面酱和葱蒜。",
+            "difficulty": "★★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 中筋小麦面粉 230 克\n- 饮用水 140 克\n- 大豆食用油 25 克\n- 甜面酱 36 克\n- 葱 10 克\n- 去皮大蒜 8 克\n- 白芝麻 6 克\n- 白砂糖 4 克\n- 食盐 1 克"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 面粉、盐和约130克水揉成软面团，盖好静置约半小时。\n2. 分团擀薄，用部分油刷面，卷起盘圆后再擀开。用余油两面煎熟。\n3. 葱蒜切细。甜面酱、糖和余下清水煮开成刷酱，刷在饼上，撒葱花和芝麻后切块。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "本批成品参考 360 克，单份参考 120 克。重量为家庭配方假设，实际记录时按可食成品称重。\n\n大豆油为分配在饼层和煎制中、假设随饼吃下的油量。只计列出的甜面酱版本。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [Wheat flour, white, all-purpose, unenriched](https://fdc.nal.usda.gov/food-details/169761/nutrients)\n- [Beverages, water, tap, drinking](https://fdc.nal.usda.gov/food-details/173647/nutrients)\n- [Oil, soybean, salad or cooking](https://fdc.nal.usda.gov/food-details/171411/nutrients)\n- [＜調味料類＞　（調味ソース類）　テンメンジャン](https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=17_17106_7)\n- [Onions, spring or scallions (includes tops and bulb), raw](https://fdc.nal.usda.gov/food-details/170005/nutrients)\n- [Garlic, raw](https://fdc.nal.usda.gov/food-details/169230/nutrients)\n- [Seeds, sesame seeds, whole, dried](https://fdc.nal.usda.gov/food-details/170150/nutrients)\n- [Sugars, granulated](https://fdc.nal.usda.gov/food-details/169655/nutrients)\n- [Salt, table](https://fdc.nal.usda.gov/food-details/173468/nutrients)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": 120,
+        "scope": "仅对应本项目家庭版酱香饼，按全部可食成品每100克估算，单份参考120克。",
+        "per_100g": {
+          "energy_kcal": 336.894444,
+          "protein_g": 7.917722,
+          "carbohydrate_g": 54.997778,
+          "fat_g": 9.185278
+        },
+        "source": {
+          "name": "USDA FoodData Central + MEXT 日本食品標準成分表",
+          "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+          "version": "51865fd47bfd6eed",
+          "fdc_ids": [
+            169761,
+            173647,
+            171411,
+            170005,
+            169230,
+            170150,
+            169655,
+            173468
+          ],
+          "providers": [
+            "usda",
+            "mext"
+          ],
+          "food_ids": [
+            {
+              "provider": "mext",
+              "id": "17106"
+            }
+          ]
+        },
+        "profile_id": "jiangxiang-flatbread-v1",
+        "recipe_id": "catalog-jiangxiang-flatbread",
+        "review_status": "approved",
+        "method": "recipe_estimate",
+        "recipe_basis": "standardized_assumptions",
+        "is_estimate": true,
+        "match": {
+          "food_identity": "家庭版酱香饼",
+          "state": "cooked",
+          "cooking_method": "pan_fry",
+          "edible_part": "食用的成品及随餐酱汁",
+          "oil_added": true,
+          "sugar_added": true,
+          "sauce_added": true,
+          "brand": null,
+          "excludes": [
+            "不同商家配方或其他同名变体",
+            "未食用的剩余油和酱料"
+          ]
+        },
+        "data_version": "51865fd47bfd6eed",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/jiangxiang-flatbread-v1.e2cd29ca6b1db67d.json",
+          "bytes": 31557,
+          "sha256": "e2cd29ca6b1db67d94ef6c6ee3aa9289e641ac1f19be2cadd944ebff0bd20a11"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "jiangxiang-flatbread-v1",
+          "recipe_id": "catalog-jiangxiang-flatbread",
+          "recipe_blob_sha": "e9d04b277321de7d201c2f38007e0ac0e57f9806",
+          "version": "1",
+          "serving_g": 120,
+          "data_version": "51865fd47bfd6eed",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "recipe_estimate",
+          "recipe_basis": "standardized_assumptions",
+          "estimate_confidence": "low",
+          "final_weight": {
+            "grams": 360,
+            "method": "household_recipe_assumption",
+            "basis": "standard_recipe_assumption",
+            "is_measured": false,
+            "servings": {
+              "min": 2,
+              "max": 3
+            },
+            "evidence": "本批成品参考 360 克，单份参考 120 克。重量为家庭配方假设，实际记录时按可食成品称重。"
+          },
+          "retention_correction": "not_applied",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "仅对应本项目家庭版酱香饼，按全部可食成品每100克估算，单份参考120克。",
+          "match": {
+            "food_identity": "家庭版酱香饼",
+            "state": "cooked",
+            "cooking_method": "pan_fry",
+            "edible_part": "食用的成品及随餐酱汁",
+            "oil_added": true,
+            "sugar_added": true,
+            "sauce_added": true,
+            "brand": null,
+            "excludes": [
+              "不同商家配方或其他同名变体",
+              "未食用的剩余油和酱料"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 336.894444,
+            "protein_g": 7.917722,
+            "carbohydrate_g": 54.997778,
+            "fat_g": 9.185278
+          },
+          "source": {
+            "name": "USDA FoodData Central + MEXT 日本食品標準成分表",
+            "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+            "version": "51865fd47bfd6eed",
+            "fdc_ids": [
+              169761,
+              173647,
+              171411,
+              170005,
+              169230,
+              170150,
+              169655,
+              173468
+            ],
+            "providers": [
+              "usda",
+              "mext"
+            ],
+            "food_ids": [
+              {
+                "provider": "mext",
+                "id": "17106"
+              }
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": true,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/jiangxiang-flatbread-v1.e2cd29ca6b1db67d.json",
+            "bytes": 31557,
+            "sha256": "e2cd29ca6b1db67d94ef6c6ee3aa9289e641ac1f19be2cadd944ebff0bd20a11"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style detailed food illustration, crisp deep navy outlines, pale-blue rim white ceramic plate, soft warm painted highlights. Entire dish centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin on all sides, genuinely transparent RGBA. No text, people, utensils, logo, floor or exterior shadow. Draw only square bite-sized pieces of Chinese flaky fried wheat flatbread, brushed with rusty red savory bean sauce and sprinkled with scallions and white sesame, stacked loosely.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_BREAKFAST_SNACKS_20261115.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/jiangxiang-flatbread.4c417dfedfba9968.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 24534,
+          "sha256": "4c417dfedfba9968b233b58659785db71a45042cdfaacb74ca1f36bbdc77b4cc"
+        },
+        "512": {
+          "path": "assets/food-artwork/jiangxiang-flatbread.336f87dabcf94e22.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 62946,
+          "sha256": "336f87dabcf94e223cedb1271247de87246c4a5f79e2098f559d216280d359ae"
+        }
+      }
+    },
+    {
+      "key": "youtiao",
+      "name": "油条",
+      "aliases": [
+        "炸油条"
+      ],
+      "category": "breakfast",
+      "recipe_ids": [
+        "catalog-youtiao"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-youtiao",
+          "name": "油条",
+          "category": "breakfast",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/youtiao.md",
+          "blob_sha": "9435fd305439fa580abec0a3726865f0d99e47e3",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "项目整理的家庭做法。酵母发酵的家庭油条，趁热外脆内松。每根大小随切条和发酵而变。",
+            "difficulty": "★★★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 中筋小麦面粉 220 克\n- 饮用水 142 克\n- 干酵母 3 克\n- 白砂糖 5 克\n- 食盐 3 克\n- 大豆食用油 32 克"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 面粉、水、酵母、糖和盐混合成柔软面团，盖好发酵至明显膨起。\n2. 面团轻轻拉成厚片切条，两条叠起，用筷子在中间压一道，再拉长。\n3. 油锅约170–175°C分批炸，翻面至通体金黄且内部熟透，捞出沥油。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "本批成品参考 300 克，单份参考 50 克。重量为家庭配方假设，实际记录时按可食成品称重。\n\n约6根，每根参考50克。32克是整批假设吸油量；炸油按锅具另备，剩余炸油不计。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [Wheat flour, white, all-purpose, unenriched](https://fdc.nal.usda.gov/food-details/169761/nutrients)\n- [Beverages, water, tap, drinking](https://fdc.nal.usda.gov/food-details/173647/nutrients)\n- [Leavening agents, yeast, baker's, active dry](https://fdc.nal.usda.gov/food-details/175043/nutrients)\n- [Sugars, granulated](https://fdc.nal.usda.gov/food-details/169655/nutrients)\n- [Salt, table](https://fdc.nal.usda.gov/food-details/173468/nutrients)\n- [Oil, soybean, salad or cooking](https://fdc.nal.usda.gov/food-details/171411/nutrients)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": 50,
+        "scope": "仅对应本项目家庭版油条，按全部可食成品每100克估算，单份参考50克。",
+        "per_100g": {
+          "energy_kcal": 370.926667,
+          "protein_g": 7.957333,
+          "carbohydrate_g": 58.032,
+          "fat_g": 11.461433
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+          "version": "3a905e605bf1ce6e",
+          "fdc_ids": [
+            169761,
+            173647,
+            175043,
+            169655,
+            173468,
+            171411
+          ]
+        },
+        "profile_id": "youtiao-v1",
+        "recipe_id": "catalog-youtiao",
+        "review_status": "approved",
+        "method": "usda_recipe_estimate",
+        "recipe_basis": "standardized_assumptions",
+        "is_estimate": true,
+        "match": {
+          "food_identity": "家庭版油条",
+          "state": "cooked",
+          "cooking_method": "deep_fry",
+          "edible_part": "食用的成品及随餐酱汁",
+          "oil_added": true,
+          "sugar_added": true,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "不同商家配方或其他同名变体",
+            "未食用的剩余油和酱料"
+          ]
+        },
+        "data_version": "3a905e605bf1ce6e",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/youtiao-v1.aec76db4d224c409.json",
+          "bytes": 21737,
+          "sha256": "aec76db4d224c409f9fce18e6ac35fa1aaf5205659c2c79e7ce0c440fec50fbf"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "youtiao-v1",
+          "recipe_id": "catalog-youtiao",
+          "recipe_blob_sha": "9435fd305439fa580abec0a3726865f0d99e47e3",
+          "version": "1",
+          "serving_g": 50,
+          "data_version": "3a905e605bf1ce6e",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "usda_recipe_estimate",
+          "recipe_basis": "standardized_assumptions",
+          "estimate_confidence": "low",
+          "final_weight": {
+            "grams": 300,
+            "method": "household_recipe_assumption",
+            "basis": "standard_recipe_assumption",
+            "is_measured": false,
+            "servings": {
+              "min": 2,
+              "max": 3
+            },
+            "evidence": "本批成品参考 300 克，单份参考 50 克。重量为家庭配方假设，实际记录时按可食成品称重。"
+          },
+          "retention_correction": "not_applied",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "仅对应本项目家庭版油条，按全部可食成品每100克估算，单份参考50克。",
+          "match": {
+            "food_identity": "家庭版油条",
+            "state": "cooked",
+            "cooking_method": "deep_fry",
+            "edible_part": "食用的成品及随餐酱汁",
+            "oil_added": true,
+            "sugar_added": true,
+            "sauce_added": false,
+            "brand": null,
+            "excludes": [
+              "不同商家配方或其他同名变体",
+              "未食用的剩余油和酱料"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 370.926667,
+            "protein_g": 7.957333,
+            "carbohydrate_g": 58.032,
+            "fat_g": 11.461433
+          },
+          "source": {
+            "name": "USDA FoodData Central",
+            "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+            "version": "3a905e605bf1ce6e",
+            "fdc_ids": [
+              169761,
+              173647,
+              175043,
+              169655,
+              173468,
+              171411
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": true,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/youtiao-v1.aec76db4d224c409.json",
+            "bytes": 21737,
+            "sha256": "aec76db4d224c409f9fce18e6ac35fa1aaf5205659c2c79e7ce0c440fec50fbf"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style detailed food illustration, crisp deep navy outlines, pale-blue rim white ceramic plate, soft warm painted highlights. Entire dish centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin on all sides, genuinely transparent RGBA. No text, people, utensils, logo, floor or exterior shadow. Draw only two long Chinese golden deep fried paired dough sticks, one torn to show airy hollow interior, no dip.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_BREAKFAST_SNACKS_20261115.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/youtiao.0a7d887cfd93eb5c.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17768,
+          "sha256": "0a7d887cfd93eb5cf10e6399debad0d36e83d0cf21e83ca43539e511f3b56cbe"
+        },
+        "512": {
+          "path": "assets/food-artwork/youtiao.f93113d867be7a96.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 53076,
+          "sha256": "f93113d867be7a9693e51c782746ca83f401426b134d4ef5838fbd1bee1ecc64"
+        }
+      }
+    },
+    {
+      "key": "cold-mung-bean-jelly",
+      "name": "凉拌凉粉",
+      "aliases": [
+        "拌凉粉",
+        "凉拌绿豆凉粉"
+      ],
+      "category": "staple",
+      "recipe_ids": [
+        "catalog-cold-mung-bean-jelly"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-cold-mung-bean-jelly",
+          "name": "凉拌凉粉",
+          "category": "staple",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cold-mung-bean-jelly.md",
+          "blob_sha": "a844fcadd955f71cacfc8bff14a0fa181de51bb3",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "项目整理的家庭做法。用原味绿豆凉粉做的凉拌版，辣油、醋、蒜和香菜均计入这一份。",
+            "difficulty": "★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 原味绿豆淀粉凉粉 450 克\n- 大豆食用油 12 克\n- 通用酱油 16 克\n- 白醋 12 克\n- 去皮大蒜 8 克\n- 香菜叶 7 克\n- 葱 5 克\n- 干红辣椒碎 2 克"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 取可即食的原味绿豆淀粉凉粉，沥去包装液，切厚条。\n2. 用食用油和干红辣椒做红油，放凉后与酱油、醋、蒜末拌匀。\n3. 将凉粉与料汁拌匀，撒香菜、葱花；全部算入装盘重量。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "本批成品参考 512 克，单份参考 256 克。重量为家庭配方假设，实际记录时按可食成品称重。\n\n凉粉基底采用韩国 RDA 的原味绿豆淀粉凝胶成分数据，只适用绿豆淀粉基底；市售含水量和配料有差异。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [녹두묵](https://www.nics.go.kr/food/kfi/fct/fctIntro/downloadImg.do)\n- [Oil, soybean, salad or cooking](https://fdc.nal.usda.gov/food-details/171411/nutrients)\n- [Soy sauce made from soy and wheat (shoyu)](https://fdc.nal.usda.gov/food-details/174277/nutrients)\n- [Vinegar, distilled](https://fdc.nal.usda.gov/food-details/172237/nutrients)\n- [Garlic, raw](https://fdc.nal.usda.gov/food-details/169230/nutrients)\n- [Coriander (cilantro) leaves, raw](https://fdc.nal.usda.gov/food-details/169997/nutrients)\n- [Onions, spring or scallions (includes tops and bulb), raw](https://fdc.nal.usda.gov/food-details/170005/nutrients)\n- [Spices, pepper, red or cayenne](https://fdc.nal.usda.gov/food-details/170932/nutrients)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": 256,
+        "scope": "仅对应本项目家庭版凉拌凉粉，按全部可食成品每100克估算，单份参考256克。",
+        "per_100g": {
+          "energy_kcal": 62.150391,
+          "protein_g": 0.553086,
+          "carbohydrate_g": 9.637207,
+          "fat_g": 2.472285
+        },
+        "source": {
+          "name": "韩国 RDA 国家标准食物成分 DB + USDA FoodData Central",
+          "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+          "version": "297d2a25a3044f72",
+          "fdc_ids": [
+            171411,
+            174277,
+            172237,
+            169230,
+            169997,
+            170005,
+            170932
+          ],
+          "providers": [
+            "krda",
+            "usda"
+          ],
+          "food_ids": [
+            {
+              "provider": "krda",
+              "id": "D0050000009a"
+            }
+          ]
+        },
+        "profile_id": "cold-mung-bean-jelly-v1",
+        "recipe_id": "catalog-cold-mung-bean-jelly",
+        "review_status": "approved",
+        "method": "recipe_estimate",
+        "recipe_basis": "source_recipe",
+        "is_estimate": true,
+        "match": {
+          "food_identity": "家庭版凉拌凉粉",
+          "state": "cooked",
+          "cooking_method": "boiled_chilled_and_dressed",
+          "edible_part": "食用的成品及随餐酱汁",
+          "oil_added": true,
+          "sugar_added": false,
+          "sauce_added": true,
+          "brand": null,
+          "excludes": [
+            "不同商家配方或其他同名变体",
+            "未食用的剩余油和酱料"
+          ]
+        },
+        "data_version": "297d2a25a3044f72",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/cold-mung-bean-jelly-v1.9e589d16701b428c.json",
+          "bytes": 28204,
+          "sha256": "9e589d16701b428c5df0433c3cbe150d8bc907391acc2f6493f68b29355a4295"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "cold-mung-bean-jelly-v1",
+          "recipe_id": "catalog-cold-mung-bean-jelly",
+          "recipe_blob_sha": "a844fcadd955f71cacfc8bff14a0fa181de51bb3",
+          "version": "1",
+          "serving_g": 256,
+          "data_version": "297d2a25a3044f72",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "recipe_estimate",
+          "recipe_basis": "source_recipe",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "仅对应本项目家庭版凉拌凉粉，按全部可食成品每100克估算，单份参考256克。",
+          "match": {
+            "food_identity": "家庭版凉拌凉粉",
+            "state": "cooked",
+            "cooking_method": "boiled_chilled_and_dressed",
+            "edible_part": "食用的成品及随餐酱汁",
+            "oil_added": true,
+            "sugar_added": false,
+            "sauce_added": true,
+            "brand": null,
+            "excludes": [
+              "不同商家配方或其他同名变体",
+              "未食用的剩余油和酱料"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 62.150391,
+            "protein_g": 0.553086,
+            "carbohydrate_g": 9.637207,
+            "fat_g": 2.472285
+          },
+          "source": {
+            "name": "韩国 RDA 国家标准食物成分 DB + USDA FoodData Central",
+            "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+            "version": "297d2a25a3044f72",
+            "fdc_ids": [
+              171411,
+              174277,
+              172237,
+              169230,
+              169997,
+              170005,
+              170932
+            ],
+            "providers": [
+              "krda",
+              "usda"
+            ],
+            "food_ids": [
+              {
+                "provider": "krda",
+                "id": "D0050000009a"
+              }
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": true,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/cold-mung-bean-jelly-v1.9e589d16701b428c.json",
+            "bytes": 28204,
+            "sha256": "9e589d16701b428c5df0433c3cbe150d8bc907391acc2f6493f68b29355a4295"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style detailed food illustration, crisp deep navy outlines, pale-blue rim white ceramic plate, soft warm painted highlights. Entire dish centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin on all sides, genuinely transparent RGBA. No text, people, utensils, logo, floor or exterior shadow. Draw only white translucent thick rectangular mung bean jelly batons with red chili oil, minced garlic, cilantro and scallion.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_BREAKFAST_SNACKS_20261115.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/cold-mung-bean-jelly.60411497cca56772.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 21898,
+          "sha256": "60411497cca567725371d3bffb3661602acad33ea393e11dcea88ae6a4bd1b32"
+        },
+        "512": {
+          "path": "assets/food-artwork/cold-mung-bean-jelly.0e8437a8087e309e.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 64908,
+          "sha256": "0e8437a8087e309ed1af24d40af063d10f012c988d27aac2d5f25630097597ac"
+        }
+      }
+    },
+    {
+      "key": "cold-liangpi",
+      "name": "凉拌凉皮",
+      "aliases": [
+        "拌凉皮",
+        "红油凉皮"
+      ],
+      "category": "staple",
+      "recipe_ids": [
+        "catalog-cold-liangpi"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-cold-liangpi",
+          "name": "凉拌凉皮",
+          "category": "staple",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cold-liangpi.md",
+          "blob_sha": "61032823b0d15cf7d6f54cbf83c3b0869a31f448",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "项目整理的家庭做法。家庭洗面蒸凉皮，搭配同批面筋、黄瓜和蒜醋红油。",
+            "difficulty": "★★★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 中筋小麦面粉 220 克\n- 饮用水 390 克\n- 黄瓜 110 克\n- 大豆食用油 18 克\n- 通用酱油 20 克\n- 白醋 18 克\n- 去皮大蒜 9 克\n- 干红辣椒碎 4 克\n- 食盐 2 克"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 面粉加约115克水揉成团。所列水量为配方模型中进入蒸浆或料汁的估算量，洗面用水按实际另备。\n2. 将面团在清水中揉洗，分出面筋，淀粉浆过筛静置沉淀，倒掉上层尽量清澈的水。调匀底浆，薄薄倒入平盘，在沸水蒸锅中蒸至凝固起泡，再冷却揭片。\n3. 将同批面筋蒸熟切块。凉皮切宽条，拌黄瓜丝、蒸面筋、红油、蒜末、盐、醋和酱油。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "本批成品参考 685 克，单份参考 230 克。重量为家庭配方假设，实际记录时按可食成品称重。\n\n洗出的淀粉和同批面筋都食用；模型假设倒掉的上清液不带走有意义的固形物，未测量洗面损失。油按随餐红油计。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [Wheat flour, white, all-purpose, unenriched](https://fdc.nal.usda.gov/food-details/169761/nutrients)\n- [Beverages, water, tap, drinking](https://fdc.nal.usda.gov/food-details/173647/nutrients)\n- [Cucumber, with peel, raw](https://fdc.nal.usda.gov/food-details/168409/nutrients)\n- [Oil, soybean, salad or cooking](https://fdc.nal.usda.gov/food-details/171411/nutrients)\n- [Soy sauce made from soy and wheat (shoyu)](https://fdc.nal.usda.gov/food-details/174277/nutrients)\n- [Vinegar, distilled](https://fdc.nal.usda.gov/food-details/172237/nutrients)\n- [Garlic, raw](https://fdc.nal.usda.gov/food-details/169230/nutrients)\n- [Spices, pepper, red or cayenne](https://fdc.nal.usda.gov/food-details/170932/nutrients)\n- [Salt, table](https://fdc.nal.usda.gov/food-details/173468/nutrients)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": 230,
+        "scope": "仅对应本项目家庭版凉拌凉皮，按全部可食成品每100克估算，单份参考230克。",
+        "per_100g": {
+          "energy_kcal": 148.378102,
+          "protein_g": 3.803708,
+          "carbohydrate_g": 25.998423,
+          "fat_g": 3.08438
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+          "version": "128150ce28d58cda",
+          "fdc_ids": [
+            169761,
+            173647,
+            168409,
+            171411,
+            174277,
+            172237,
+            169230,
+            170932,
+            173468
+          ]
+        },
+        "profile_id": "cold-liangpi-v1",
+        "recipe_id": "catalog-cold-liangpi",
+        "review_status": "approved",
+        "method": "usda_recipe_estimate",
+        "recipe_basis": "standardized_assumptions",
+        "is_estimate": true,
+        "match": {
+          "food_identity": "家庭版凉拌凉皮",
+          "state": "cooked",
+          "cooking_method": "covered_steaming",
+          "edible_part": "食用的成品及随餐酱汁",
+          "oil_added": true,
+          "sugar_added": false,
+          "sauce_added": true,
+          "brand": null,
+          "excludes": [
+            "不同商家配方或其他同名变体",
+            "未食用的剩余油和酱料"
+          ]
+        },
+        "data_version": "128150ce28d58cda",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/cold-liangpi-v1.93bf9c5870334e9c.json",
+          "bytes": 29698,
+          "sha256": "93bf9c5870334e9c5567a2713f9c0321e164dff6041b93a7a69da5eb64a166a1"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "cold-liangpi-v1",
+          "recipe_id": "catalog-cold-liangpi",
+          "recipe_blob_sha": "61032823b0d15cf7d6f54cbf83c3b0869a31f448",
+          "version": "1",
+          "serving_g": 230,
+          "data_version": "128150ce28d58cda",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "usda_recipe_estimate",
+          "recipe_basis": "standardized_assumptions",
+          "estimate_confidence": "low",
+          "final_weight": {
+            "grams": 685,
+            "method": "household_recipe_assumption",
+            "basis": "standard_recipe_assumption",
+            "is_measured": false,
+            "servings": {
+              "min": 2,
+              "max": 3
+            },
+            "evidence": "本批成品参考 685 克，单份参考 230 克。重量为家庭配方假设，实际记录时按可食成品称重。"
+          },
+          "retention_correction": "not_applied",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "仅对应本项目家庭版凉拌凉皮，按全部可食成品每100克估算，单份参考230克。",
+          "match": {
+            "food_identity": "家庭版凉拌凉皮",
+            "state": "cooked",
+            "cooking_method": "covered_steaming",
+            "edible_part": "食用的成品及随餐酱汁",
+            "oil_added": true,
+            "sugar_added": false,
+            "sauce_added": true,
+            "brand": null,
+            "excludes": [
+              "不同商家配方或其他同名变体",
+              "未食用的剩余油和酱料"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 148.378102,
+            "protein_g": 3.803708,
+            "carbohydrate_g": 25.998423,
+            "fat_g": 3.08438
+          },
+          "source": {
+            "name": "USDA FoodData Central",
+            "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+            "version": "128150ce28d58cda",
+            "fdc_ids": [
+              169761,
+              173647,
+              168409,
+              171411,
+              174277,
+              172237,
+              169230,
+              170932,
+              173468
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": true,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/cold-liangpi-v1.93bf9c5870334e9c.json",
+            "bytes": 29698,
+            "sha256": "93bf9c5870334e9c5567a2713f9c0321e164dff6041b93a7a69da5eb64a166a1"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style detailed food illustration, crisp deep navy outlines, pale-blue rim white ceramic plate, soft warm painted highlights. Entire dish centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin on all sides, genuinely transparent RGBA. No text, people, utensils, logo, floor or exterior shadow. Draw only a pile of wide soft glossy off-white wheat cold-skin noodle ribbons with green cucumber matchsticks and wheat gluten sponge cubes dressed in ruby chili oil, no meat.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_BREAKFAST_SNACKS_20261115.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/cold-liangpi.43d8d7ab47df5a06.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 23078,
+          "sha256": "43d8d7ab47df5a06429012a1fd155bc7dcd28af047e73d4fafe1d1d8eefd994d"
+        },
+        "512": {
+          "path": "assets/food-artwork/cold-liangpi.54a8bbb8d1c2c1b1.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 60892,
+          "sha256": "54a8bbb8d1c2c1b11f57190e4505cdf70ebe9a78f1e314b13475a61def0e3a7b"
+        }
+      }
+    },
+    {
+      "key": "jianbing-guozi",
+      "name": "煎饼果子",
+      "aliases": [
+        "煎饼馃子",
+        "天津煎饼果子"
+      ],
+      "category": "breakfast",
+      "recipe_ids": [
+        "catalog-jianbing-guozi"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-jianbing-guozi",
+          "name": "煎饼果子",
+          "category": "breakfast",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/jianbing-guozi.md",
+          "blob_sha": "0430d921cc46a288157940658a2ce411ec415517",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "项目整理的家庭做法。家庭绿豆面煎饼果子，夹两根小油条，配鸡蛋、甜面酱和葱香菜。",
+            "difficulty": "★★★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 干绿豆磨粉 100 克\n- 中筋小麦面粉 100 克\n- 饮用水 270 克\n- 全鸡蛋液 100 克\n- 甜面酱 24 克\n- 葱 12 克\n- 香菜叶 8 克\n- 大豆食用油 11 克\n- 大豆食用油 5 克\n- 食盐 1 克\n- 干酵母 1 克\n- 白砂糖 2 克"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 取约74克面粉和48克水，加入酵母、少量盐和糖揉面发酵，整形成两小根油条，炸熟沥油；可按本图鉴的家庭油条方法操作。\n2. 剩余面粉、绿豆粉和水调成流动面糊，分两次摊在薄油平锅上。摊匀蛋液和葱花，待两面熟透。\n3. 刷甜面酱，撒香菜，各夹一根油条后折好。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "本批成品参考 520 克，单份参考 260 克。重量为家庭配方假设，实际记录时按可食成品称重。\n\n两张饼各约260克。油16克包括两根小油条约11克假设吸油量及煎饼用油约5克。面粉、酵母和糖已含油条，未重复计入。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [りょくとう　全粒　乾](https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=4_04071_7)\n- [Wheat flour, white, all-purpose, unenriched](https://fdc.nal.usda.gov/food-details/169761/nutrients)\n- [Beverages, water, tap, drinking](https://fdc.nal.usda.gov/food-details/173647/nutrients)\n- [Egg, whole, raw, fresh](https://fdc.nal.usda.gov/food-details/171287/nutrients)\n- [＜調味料類＞　（調味ソース類）　テンメンジャン](https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=17_17106_7)\n- [Onions, spring or scallions (includes tops and bulb), raw](https://fdc.nal.usda.gov/food-details/170005/nutrients)\n- [Coriander (cilantro) leaves, raw](https://fdc.nal.usda.gov/food-details/169997/nutrients)\n- [Oil, soybean, salad or cooking](https://fdc.nal.usda.gov/food-details/171411/nutrients)\n- [Salt, table](https://fdc.nal.usda.gov/food-details/173468/nutrients)\n- [Leavening agents, yeast, baker's, active dry](https://fdc.nal.usda.gov/food-details/175043/nutrients)\n- [Sugars, granulated](https://fdc.nal.usda.gov/food-details/169655/nutrients)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": 260,
+        "scope": "仅对应本项目家庭版煎饼果子，按全部可食成品每100克估算，单份参考260克。",
+        "per_100g": {
+          "energy_kcal": 200.744231,
+          "protein_g": 9.775769,
+          "carbohydrate_g": 28.625077,
+          "fat_g": 5.765096
+        },
+        "source": {
+          "name": "MEXT 日本食品標準成分表 + USDA FoodData Central",
+          "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=4_04071_7",
+          "version": "88a6af2f203c74a9",
+          "fdc_ids": [
+            169761,
+            173647,
+            171287,
+            170005,
+            169997,
+            171411,
+            171411,
+            173468,
+            175043,
+            169655
+          ],
+          "providers": [
+            "mext",
+            "usda"
+          ],
+          "food_ids": [
+            {
+              "provider": "mext",
+              "id": "04071"
+            },
+            {
+              "provider": "mext",
+              "id": "17106"
+            }
+          ]
+        },
+        "profile_id": "jianbing-guozi-v1",
+        "recipe_id": "catalog-jianbing-guozi",
+        "review_status": "approved",
+        "method": "recipe_estimate",
+        "recipe_basis": "standardized_assumptions",
+        "is_estimate": true,
+        "match": {
+          "food_identity": "家庭版煎饼果子",
+          "state": "cooked",
+          "cooking_method": "pan_fry",
+          "edible_part": "食用的成品及随餐酱汁",
+          "oil_added": true,
+          "sugar_added": true,
+          "sauce_added": true,
+          "brand": null,
+          "excludes": [
+            "不同商家配方或其他同名变体",
+            "未食用的剩余油和酱料"
+          ]
+        },
+        "data_version": "88a6af2f203c74a9",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/jianbing-guozi-v1.2197ed6ccb4308bb.json",
+          "bytes": 41505,
+          "sha256": "2197ed6ccb4308bb22b1c72ff6ffc94c516850f053b34c87ce0abec03afe5c17"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "jianbing-guozi-v1",
+          "recipe_id": "catalog-jianbing-guozi",
+          "recipe_blob_sha": "0430d921cc46a288157940658a2ce411ec415517",
+          "version": "1",
+          "serving_g": 260,
+          "data_version": "88a6af2f203c74a9",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "recipe_estimate",
+          "recipe_basis": "standardized_assumptions",
+          "estimate_confidence": "low",
+          "final_weight": {
+            "grams": 520,
+            "method": "household_recipe_assumption",
+            "basis": "standard_recipe_assumption",
+            "is_measured": false,
+            "servings": {
+              "min": 2,
+              "max": 3
+            },
+            "evidence": "本批成品参考 520 克，单份参考 260 克。重量为家庭配方假设，实际记录时按可食成品称重。"
+          },
+          "retention_correction": "not_applied",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "仅对应本项目家庭版煎饼果子，按全部可食成品每100克估算，单份参考260克。",
+          "match": {
+            "food_identity": "家庭版煎饼果子",
+            "state": "cooked",
+            "cooking_method": "pan_fry",
+            "edible_part": "食用的成品及随餐酱汁",
+            "oil_added": true,
+            "sugar_added": true,
+            "sauce_added": true,
+            "brand": null,
+            "excludes": [
+              "不同商家配方或其他同名变体",
+              "未食用的剩余油和酱料"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 200.744231,
+            "protein_g": 9.775769,
+            "carbohydrate_g": 28.625077,
+            "fat_g": 5.765096
+          },
+          "source": {
+            "name": "MEXT 日本食品標準成分表 + USDA FoodData Central",
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=4_04071_7",
+            "version": "88a6af2f203c74a9",
+            "fdc_ids": [
+              169761,
+              173647,
+              171287,
+              170005,
+              169997,
+              171411,
+              171411,
+              173468,
+              175043,
+              169655
+            ],
+            "providers": [
+              "mext",
+              "usda"
+            ],
+            "food_ids": [
+              {
+                "provider": "mext",
+                "id": "04071"
+              },
+              {
+                "provider": "mext",
+                "id": "17106"
+              }
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": true,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/jianbing-guozi-v1.2197ed6ccb4308bb.json",
+            "bytes": 41505,
+            "sha256": "2197ed6ccb4308bb22b1c72ff6ffc94c516850f053b34c87ce0abec03afe5c17"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style detailed food illustration, crisp deep navy outlines, pale-blue rim white ceramic plate, soft warm painted highlights. Entire dish centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin on all sides, genuinely transparent RGBA. No text, people, utensils, logo, floor or exterior shadow. Draw only one folded golden Tianjin mung bean and wheat crepe with visible cooked egg, cilantro, scallion and one length of youtiao tucked inside, shown cut in half.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_BREAKFAST_SNACKS_20261115.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/jianbing-guozi.8bc05940834b5839.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 21050,
+          "sha256": "8bc05940834b58397ddf8f3bbfd9d5d084f48f328cf8ce8dc20603498a805b1f"
+        },
+        "512": {
+          "path": "assets/food-artwork/jianbing-guozi.ee38932e0dff9585.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 65106,
+          "sha256": "ee38932e0dff95859df600aef1879ca29de631a55bf562bcf7010172a38e2b56"
+        }
+      }
+    },
+    {
+      "key": "pork-baozi",
+      "name": "猪肉包子",
+      "aliases": [
+        "猪肉包"
+      ],
+      "category": "breakfast",
+      "recipe_ids": [
+        "catalog-pork-baozi"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-pork-baozi",
+          "name": "猪肉包子",
+          "category": "breakfast",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/pork-baozi.md",
+          "blob_sha": "24f20e9d38bb6a104bcf13da4f080ae3545c5b09",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "项目整理的家庭做法。酵母面皮包家常葱香猪肉馅，蒸好约六个中等包子。",
+            "difficulty": "★★★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 中筋小麦面粉 220 克\n- 饮用水 135 克\n- 干酵母 3 克\n- 生猪绞肉 200 克\n- 葱 24 克\n- 通用酱油 15 克\n- 芝麻香油 6 克\n- 白砂糖 4 克\n- 食盐 2 克"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 面粉加干酵母、糖及约120克水揉匀，静置发酵至明显膨起。\n2. 猪绞肉加盐、酱油搅拌，再加入余水、葱花和香油。\n3. 面团分六份擀皮，包入馅料后醒发，再上锅蒸至面皮和肉馅熟透。用食物温度计确认肉馅中心至少71°C。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "本批成品参考 570 克，单份参考 95 克。重量为家庭配方假设，实际记录时按可食成品称重。\n\n肉馅脂肪随绞肉规格变化。以六个包子、每个95克作标准示例。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [Wheat flour, white, all-purpose, unenriched](https://fdc.nal.usda.gov/food-details/169761/nutrients)\n- [Beverages, water, tap, drinking](https://fdc.nal.usda.gov/food-details/173647/nutrients)\n- [Leavening agents, yeast, baker's, active dry](https://fdc.nal.usda.gov/food-details/175043/nutrients)\n- [＜畜肉類＞　ぶた　［ひき肉］　生](https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=11_11163_7)\n- [Onions, spring or scallions (includes tops and bulb), raw](https://fdc.nal.usda.gov/food-details/170005/nutrients)\n- [Soy sauce made from soy and wheat (shoyu)](https://fdc.nal.usda.gov/food-details/174277/nutrients)\n- [Oil, sesame, salad or cooking](https://fdc.nal.usda.gov/food-details/171016/nutrients)\n- [Sugars, granulated](https://fdc.nal.usda.gov/food-details/169655/nutrients)\n- [Salt, table](https://fdc.nal.usda.gov/food-details/173468/nutrients)\n- [食物安全中心温度参考](https://www.foodsafety.gov/food-safety-charts/safe-minimum-internal-temperatures)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": 95,
+        "scope": "仅对应本项目家庭版猪肉包子，按全部可食成品每100克估算，单份参考95克。",
+        "per_100g": {
+          "energy_kcal": 230.298246,
+          "protein_g": 10.68986,
+          "carbohydrate_g": 30.841596,
+          "fat_g": 7.529018
+        },
+        "source": {
+          "name": "USDA FoodData Central + MEXT 日本食品標準成分表",
+          "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+          "version": "288ff9625bcee613",
+          "fdc_ids": [
+            169761,
+            173647,
+            175043,
+            170005,
+            174277,
+            171016,
+            169655,
+            173468
+          ],
+          "providers": [
+            "usda",
+            "mext"
+          ],
+          "food_ids": [
+            {
+              "provider": "mext",
+              "id": "11163"
+            }
+          ]
+        },
+        "profile_id": "pork-baozi-v1",
+        "recipe_id": "catalog-pork-baozi",
+        "review_status": "approved",
+        "method": "recipe_estimate",
+        "recipe_basis": "standardized_assumptions",
+        "is_estimate": true,
+        "match": {
+          "food_identity": "家庭版猪肉包子",
+          "state": "cooked",
+          "cooking_method": "covered_steaming",
+          "edible_part": "食用的成品及随餐酱汁",
+          "oil_added": true,
+          "sugar_added": true,
+          "sauce_added": true,
+          "brand": null,
+          "excludes": [
+            "不同商家配方或其他同名变体",
+            "未食用的剩余油和酱料"
+          ]
+        },
+        "data_version": "288ff9625bcee613",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/pork-baozi-v1.fa88a43a3344b3d9.json",
+          "bytes": 31577,
+          "sha256": "fa88a43a3344b3d92c786d2caef18926940ef4df6e32842f72101728a3b7f08b"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "pork-baozi-v1",
+          "recipe_id": "catalog-pork-baozi",
+          "recipe_blob_sha": "24f20e9d38bb6a104bcf13da4f080ae3545c5b09",
+          "version": "1",
+          "serving_g": 95,
+          "data_version": "288ff9625bcee613",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "recipe_estimate",
+          "recipe_basis": "standardized_assumptions",
+          "estimate_confidence": "low",
+          "final_weight": {
+            "grams": 570,
+            "method": "household_recipe_assumption",
+            "basis": "standard_recipe_assumption",
+            "is_measured": false,
+            "servings": {
+              "min": 2,
+              "max": 3
+            },
+            "evidence": "本批成品参考 570 克，单份参考 95 克。重量为家庭配方假设，实际记录时按可食成品称重。"
+          },
+          "retention_correction": "not_applied",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "仅对应本项目家庭版猪肉包子，按全部可食成品每100克估算，单份参考95克。",
+          "match": {
+            "food_identity": "家庭版猪肉包子",
+            "state": "cooked",
+            "cooking_method": "covered_steaming",
+            "edible_part": "食用的成品及随餐酱汁",
+            "oil_added": true,
+            "sugar_added": true,
+            "sauce_added": true,
+            "brand": null,
+            "excludes": [
+              "不同商家配方或其他同名变体",
+              "未食用的剩余油和酱料"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 230.298246,
+            "protein_g": 10.68986,
+            "carbohydrate_g": 30.841596,
+            "fat_g": 7.529018
+          },
+          "source": {
+            "name": "USDA FoodData Central + MEXT 日本食品標準成分表",
+            "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+            "version": "288ff9625bcee613",
+            "fdc_ids": [
+              169761,
+              173647,
+              175043,
+              170005,
+              174277,
+              171016,
+              169655,
+              173468
+            ],
+            "providers": [
+              "usda",
+              "mext"
+            ],
+            "food_ids": [
+              {
+                "provider": "mext",
+                "id": "11163"
+              }
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": true,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/pork-baozi-v1.fa88a43a3344b3d9.json",
+            "bytes": 31577,
+            "sha256": "fa88a43a3344b3d92c786d2caef18926940ef4df6e32842f72101728a3b7f08b"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style detailed food illustration, crisp deep navy outlines, pale-blue rim white ceramic plate, soft warm painted highlights. Entire dish centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin on all sides, genuinely transparent RGBA. No text, people, utensils, logo, floor or exterior shadow. Draw only two steamed fluffy white pleated Chinese bao, one split to expose a compact juicy minced pork filling.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_BREAKFAST_SNACKS_20261115.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/pork-baozi.fcfb4476588017b2.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 15856,
+          "sha256": "fcfb4476588017b2e0ea37ac8208b3e4bff77c8c80b92b0806aeec4a0c000a01"
+        },
+        "512": {
+          "path": "assets/food-artwork/pork-baozi.abb22476b02b04ea.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 43026,
+          "sha256": "abb22476b02b04ea335cd384fc8d1f9ab7b950805c67d9fdd893b0d0ad777036"
+        }
+      }
+    },
+    {
+      "key": "glutinous-rice-shumai",
+      "name": "糯米烧麦",
+      "aliases": [
+        "糯米烧卖",
+        "香菇糯米烧麦"
+      ],
+      "category": "breakfast",
+      "recipe_ids": [
+        "catalog-glutinous-rice-shumai"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-glutinous-rice-shumai",
+          "name": "糯米烧麦",
+          "category": "breakfast",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/glutinous-rice-shumai.md",
+          "blob_sha": "8ef11f1f3294b8a57a93ddb082d5ebbb38bb34bd",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "项目整理的家庭做法。江南风味家庭糯米烧麦，薄麦面皮包酱香糯米和鲜香菇，约六个。",
+            "difficulty": "★★★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 生白糯米 160 克\n- 中筋小麦面粉 110 克\n- 饮用水 245 克\n- 鲜香菇 70 克\n- 通用酱油 18 克\n- 大豆食用油 15 克\n- 葱 12 克\n- 白砂糖 4 克\n- 食盐 1 克"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 糯米洗净浸泡后沥干，再蒸熟至软糯。所列用水量包含糯米估算吸水及面团用水。\n2. 面粉加水揉团，醒好后擀成边缘薄的圆皮。香菇切丁，入油炒熟，与糯米、酱油、糖、盐和葱末拌匀。\n3. 薄皮包馅，收成开口烧麦，上锅蒸熟。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "本批成品参考 540 克，单份参考 90 克。重量为家庭配方假设，实际记录时按可食成品称重。\n\n本批仅含糯米、香菇和列明的调味，不放肉、虾米或咸蛋黄。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [こめ　［水稲穀粒］　精白米　もち米](https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01151_7)\n- [Wheat flour, white, all-purpose, unenriched](https://fdc.nal.usda.gov/food-details/169761/nutrients)\n- [Beverages, water, tap, drinking](https://fdc.nal.usda.gov/food-details/173647/nutrients)\n- [Mushrooms, shiitake, raw](https://fdc.nal.usda.gov/food-details/169242/nutrients)\n- [Soy sauce made from soy and wheat (shoyu)](https://fdc.nal.usda.gov/food-details/174277/nutrients)\n- [Oil, soybean, salad or cooking](https://fdc.nal.usda.gov/food-details/171411/nutrients)\n- [Onions, spring or scallions (includes tops and bulb), raw](https://fdc.nal.usda.gov/food-details/170005/nutrients)\n- [Sugars, granulated](https://fdc.nal.usda.gov/food-details/169655/nutrients)\n- [Salt, table](https://fdc.nal.usda.gov/food-details/173468/nutrients)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": 90,
+        "scope": "仅对应本项目家庭版糯米烧麦，按全部可食成品每100克估算，单份参考90克。",
+        "per_100g": {
+          "energy_kcal": 210.085185,
+          "protein_g": 4.596815,
+          "carbohydrate_g": 40.365037,
+          "fat_g": 3.419704
+        },
+        "source": {
+          "name": "MEXT 日本食品標準成分表 + USDA FoodData Central",
+          "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01151_7",
+          "version": "8e310bf678d4e0a4",
+          "fdc_ids": [
+            169761,
+            173647,
+            169242,
+            174277,
+            171411,
+            170005,
+            169655,
+            173468
+          ],
+          "providers": [
+            "mext",
+            "usda"
+          ],
+          "food_ids": [
+            {
+              "provider": "mext",
+              "id": "01151"
+            }
+          ]
+        },
+        "profile_id": "glutinous-rice-shumai-v1",
+        "recipe_id": "catalog-glutinous-rice-shumai",
+        "review_status": "approved",
+        "method": "recipe_estimate",
+        "recipe_basis": "standardized_assumptions",
+        "is_estimate": true,
+        "match": {
+          "food_identity": "家庭版糯米烧麦",
+          "state": "cooked",
+          "cooking_method": "covered_steaming",
+          "edible_part": "食用的成品及随餐酱汁",
+          "oil_added": true,
+          "sugar_added": true,
+          "sauce_added": true,
+          "brand": null,
+          "excludes": [
+            "不同商家配方或其他同名变体",
+            "未食用的剩余油和酱料"
+          ]
+        },
+        "data_version": "8e310bf678d4e0a4",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/glutinous-rice-shumai-v1.ed223bf63b7a0dba.json",
+          "bytes": 31538,
+          "sha256": "ed223bf63b7a0dba2b75b0a3c2c4f7e73349647053319766733b7c65835b39fb"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "glutinous-rice-shumai-v1",
+          "recipe_id": "catalog-glutinous-rice-shumai",
+          "recipe_blob_sha": "8ef11f1f3294b8a57a93ddb082d5ebbb38bb34bd",
+          "version": "1",
+          "serving_g": 90,
+          "data_version": "8e310bf678d4e0a4",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "recipe_estimate",
+          "recipe_basis": "standardized_assumptions",
+          "estimate_confidence": "low",
+          "final_weight": {
+            "grams": 540,
+            "method": "household_recipe_assumption",
+            "basis": "standard_recipe_assumption",
+            "is_measured": false,
+            "servings": {
+              "min": 2,
+              "max": 3
+            },
+            "evidence": "本批成品参考 540 克，单份参考 90 克。重量为家庭配方假设，实际记录时按可食成品称重。"
+          },
+          "retention_correction": "not_applied",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "仅对应本项目家庭版糯米烧麦，按全部可食成品每100克估算，单份参考90克。",
+          "match": {
+            "food_identity": "家庭版糯米烧麦",
+            "state": "cooked",
+            "cooking_method": "covered_steaming",
+            "edible_part": "食用的成品及随餐酱汁",
+            "oil_added": true,
+            "sugar_added": true,
+            "sauce_added": true,
+            "brand": null,
+            "excludes": [
+              "不同商家配方或其他同名变体",
+              "未食用的剩余油和酱料"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 210.085185,
+            "protein_g": 4.596815,
+            "carbohydrate_g": 40.365037,
+            "fat_g": 3.419704
+          },
+          "source": {
+            "name": "MEXT 日本食品標準成分表 + USDA FoodData Central",
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01151_7",
+            "version": "8e310bf678d4e0a4",
+            "fdc_ids": [
+              169761,
+              173647,
+              169242,
+              174277,
+              171411,
+              170005,
+              169655,
+              173468
+            ],
+            "providers": [
+              "mext",
+              "usda"
+            ],
+            "food_ids": [
+              {
+                "provider": "mext",
+                "id": "01151"
+              }
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": true,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/glutinous-rice-shumai-v1.ed223bf63b7a0dba.json",
+            "bytes": 31538,
+            "sha256": "ed223bf63b7a0dba2b75b0a3c2c4f7e73349647053319766733b7c65835b39fb"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style detailed food illustration, crisp deep navy outlines, pale-blue rim white ceramic plate, soft warm painted highlights. Entire dish centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin on all sides, genuinely transparent RGBA. No text, people, utensils, logo, floor or exterior shadow. Draw only three Jiangnan open-topped shumai with thin pale fluted wrappers filled with glossy brown sticky rice and diced shiitake.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_BREAKFAST_SNACKS_20261115.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/glutinous-rice-shumai.f9dacf19fdf76a84.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 20686,
+          "sha256": "f9dacf19fdf76a84371cbb7beb8887b4770fe71357bd03697007a7944582d155"
+        },
+        "512": {
+          "path": "assets/food-artwork/glutinous-rice-shumai.420f98033bf10d13.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 57296,
+          "sha256": "420f98033bf10d134e0ae34e794f46f0fb620357e694054ed0794d6b99eb1e1f"
+        }
+      }
+    },
+    {
+      "key": "sesame-jian-dui",
+      "name": "麻团",
+      "aliases": [
+        "麻圆",
+        "煎堆",
+        "芝麻球"
+      ],
+      "category": "dessert",
+      "recipe_ids": [
+        "catalog-sesame-jian-dui"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-sesame-jian-dui",
+          "name": "麻团",
+          "category": "dessert",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/sesame-jian-dui.md",
+          "blob_sha": "d7159c9341a1e918284e281e1c049561de177e3f",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "项目整理的家庭做法。芝麻外壳的红豆馅麻团，用熟红小豆和砂糖自制豆沙。",
+            "difficulty": "★★★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 糯米粉 160 克\n- 饮用水 120 克\n- 清水煮熟的红小豆（沥干） 85 克\n- 白砂糖 35 克\n- 白芝麻 28 克\n- 大豆食用油 35 克"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 熟红小豆压泥，拌入部分糖，小火炒成能捏团的豆沙，晾凉。\n2. 糯米粉用温水及余糖和成团，分六份包入豆沙，表面略润后均匀滚芝麻。\n3. 中小火分批油炸，翻动至外皮金黄且内层熟透，再沥油。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "本批成品参考 350 克，单份参考 58 克。重量为家庭配方假设，实际记录时按可食成品称重。\n\n35克是整批假设吸油量，不计油锅余油。芝麻按保留在外皮的量计。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [Flour, rice, glutinous](https://fdc.nal.usda.gov/food-details/1104867/nutrients)\n- [Beverages, water, tap, drinking](https://fdc.nal.usda.gov/food-details/173647/nutrients)\n- [Beans, adzuki, mature seeds, cooked, boiled, without salt](https://fdc.nal.usda.gov/food-details/173728/nutrients)\n- [Sugars, granulated](https://fdc.nal.usda.gov/food-details/169655/nutrients)\n- [Seeds, sesame seeds, whole, dried](https://fdc.nal.usda.gov/food-details/170150/nutrients)\n- [Oil, soybean, salad or cooking](https://fdc.nal.usda.gov/food-details/171411/nutrients)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": 58,
+        "scope": "仅对应本项目家庭版麻团，按全部可食成品每100克估算，单份参考58克。",
+        "per_100g": {
+          "energy_kcal": 367.682857,
+          "protein_g": 6.300571,
+          "carbohydrate_g": 54.512,
+          "fat_g": 14.530571
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/1104867/nutrients",
+          "version": "6e3312f84a5d2c4f",
+          "fdc_ids": [
+            1104867,
+            173647,
+            173728,
+            169655,
+            170150,
+            171411
+          ]
+        },
+        "profile_id": "sesame-jian-dui-v1",
+        "recipe_id": "catalog-sesame-jian-dui",
+        "review_status": "approved",
+        "method": "usda_recipe_estimate",
+        "recipe_basis": "standardized_assumptions",
+        "is_estimate": true,
+        "match": {
+          "food_identity": "家庭版麻团",
+          "state": "cooked",
+          "cooking_method": "deep_fry",
+          "edible_part": "食用的成品及随餐酱汁",
+          "oil_added": true,
+          "sugar_added": true,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "不同商家配方或其他同名变体",
+            "未食用的剩余油和酱料"
+          ]
+        },
+        "data_version": "6e3312f84a5d2c4f",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/sesame-jian-dui-v1.52eb43f3679d7170.json",
+          "bytes": 21872,
+          "sha256": "52eb43f3679d71702b0e29e612a46e4099bf155cb6206dc5a6a6be5c4cdf1095"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "sesame-jian-dui-v1",
+          "recipe_id": "catalog-sesame-jian-dui",
+          "recipe_blob_sha": "d7159c9341a1e918284e281e1c049561de177e3f",
+          "version": "1",
+          "serving_g": 58,
+          "data_version": "6e3312f84a5d2c4f",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "usda_recipe_estimate",
+          "recipe_basis": "standardized_assumptions",
+          "estimate_confidence": "low",
+          "final_weight": {
+            "grams": 350,
+            "method": "household_recipe_assumption",
+            "basis": "standard_recipe_assumption",
+            "is_measured": false,
+            "servings": {
+              "min": 2,
+              "max": 3
+            },
+            "evidence": "本批成品参考 350 克，单份参考 58 克。重量为家庭配方假设，实际记录时按可食成品称重。"
+          },
+          "retention_correction": "not_applied",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "仅对应本项目家庭版麻团，按全部可食成品每100克估算，单份参考58克。",
+          "match": {
+            "food_identity": "家庭版麻团",
+            "state": "cooked",
+            "cooking_method": "deep_fry",
+            "edible_part": "食用的成品及随餐酱汁",
+            "oil_added": true,
+            "sugar_added": true,
+            "sauce_added": false,
+            "brand": null,
+            "excludes": [
+              "不同商家配方或其他同名变体",
+              "未食用的剩余油和酱料"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 367.682857,
+            "protein_g": 6.300571,
+            "carbohydrate_g": 54.512,
+            "fat_g": 14.530571
+          },
+          "source": {
+            "name": "USDA FoodData Central",
+            "url": "https://fdc.nal.usda.gov/food-details/1104867/nutrients",
+            "version": "6e3312f84a5d2c4f",
+            "fdc_ids": [
+              1104867,
+              173647,
+              173728,
+              169655,
+              170150,
+              171411
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": true,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/sesame-jian-dui-v1.52eb43f3679d7170.json",
+            "bytes": 21872,
+            "sha256": "52eb43f3679d71702b0e29e612a46e4099bf155cb6206dc5a6a6be5c4cdf1095"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style detailed food illustration, crisp deep navy outlines, pale-blue rim white ceramic plate, soft warm painted highlights. Entire dish centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin on all sides, genuinely transparent RGBA. No text, people, utensils, logo, floor or exterior shadow. Draw only three spherical deep fried golden glutinous rice sesame balls, one cut open with a small red bean paste center.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_BREAKFAST_SNACKS_20261115.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/sesame-jian-dui.056c6cb821eff830.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 19810,
+          "sha256": "056c6cb821eff830df0527cd84cd85565ba96961237ee671b8705c48e1a4dad9"
+        },
+        "512": {
+          "path": "assets/food-artwork/sesame-jian-dui.f3617ab8a5787110.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 54270,
+          "sha256": "f3617ab8a57871102162f101f133045701597da441abde1495645f9699dd9421"
+        }
+      }
+    },
+    {
+      "key": "red-bean-fried-cake",
+      "name": "炸红豆糖糕",
+      "aliases": [
+        "红豆油炸糕",
+        "红豆糖糕"
+      ],
+      "category": "dessert",
+      "recipe_ids": [
+        "catalog-red-bean-fried-cake"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-red-bean-fried-cake",
+          "name": "炸红豆糖糕",
+          "category": "dessert",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/red-bean-fried-cake.md",
+          "blob_sha": "7a8df4960358324eedad1226a8fcd7d516fb58db",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "项目整理的家庭做法。小麦烫面版红豆糖糕，外皮炸酥，内夹自制红豆甜馅。",
+            "difficulty": "★★★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 中筋小麦面粉 190 克\n- 饮用水 155 克\n- 清水煮熟的红小豆（沥干） 105 克\n- 白砂糖 35 克\n- 大豆食用油 38 克"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 熟红小豆压泥加糖，小火炒成软豆沙，晾凉分份。\n2. 面粉边搅拌边加入沸水，降温后揉匀，分六份。压开包入豆沙，捏严收口再拍扁。\n3. 将糖糕分批放入中火油锅，翻面炸到金黄、面皮熟透，捞出沥油。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "本批成品参考 375 克，单份参考 63 克。重量为家庭配方假设，实际记录时按可食成品称重。\n\n38克是整批假设吸油量。这份是小麦烫面红豆馅做法，糯米或黄米面油炸糕另计。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [Wheat flour, white, all-purpose, unenriched](https://fdc.nal.usda.gov/food-details/169761/nutrients)\n- [Beverages, water, tap, drinking](https://fdc.nal.usda.gov/food-details/173647/nutrients)\n- [Beans, adzuki, mature seeds, cooked, boiled, without salt](https://fdc.nal.usda.gov/food-details/173728/nutrients)\n- [Sugars, granulated](https://fdc.nal.usda.gov/food-details/169655/nutrients)\n- [Oil, soybean, salad or cooking](https://fdc.nal.usda.gov/food-details/171411/nutrients)"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "reference",
+        "basis": "per_100g",
+        "serving_g": 63,
+        "scope": "仅对应本项目家庭版炸红豆糖糕，按全部可食成品每100克估算，单份参考63克。",
+        "per_100g": {
+          "energy_kcal": 345.965333,
+          "protein_g": 7.324267,
+          "carbohydrate_g": 54.936,
+          "fat_g": 10.657867
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+          "version": "2a8c90edd9a3ae58",
+          "fdc_ids": [
+            169761,
+            173647,
+            173728,
+            169655,
+            171411
+          ]
+        },
+        "profile_id": "red-bean-fried-cake-v1",
+        "recipe_id": "catalog-red-bean-fried-cake",
+        "review_status": "approved",
+        "method": "usda_recipe_estimate",
+        "recipe_basis": "standardized_assumptions",
+        "is_estimate": true,
+        "match": {
+          "food_identity": "家庭版炸红豆糖糕",
+          "state": "cooked",
+          "cooking_method": "deep_fry",
+          "edible_part": "食用的成品及随餐酱汁",
+          "oil_added": true,
+          "sugar_added": true,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "不同商家配方或其他同名变体",
+            "未食用的剩余油和酱料"
+          ]
+        },
+        "data_version": "2a8c90edd9a3ae58",
+        "completeness": "complete",
+        "rules_version": "nutrition-1.6.0",
+        "details": {
+          "path": "assets/nutrition/red-bean-fried-cake-v1.1a3f5d699fd8d827.json",
+          "bytes": 19325,
+          "sha256": "1a3f5d699fd8d827aa74d35c69d7ad5e10341e5ee2ea4c74fa386cb5072692f0"
+        },
+        "requires_independent_match": true
+      },
+      "nutrition_profiles": [
+        {
+          "id": "red-bean-fried-cake-v1",
+          "recipe_id": "catalog-red-bean-fried-cake",
+          "recipe_blob_sha": "7a8df4960358324eedad1226a8fcd7d516fb58db",
+          "version": "1",
+          "serving_g": 63,
+          "data_version": "2a8c90edd9a3ae58",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "usda_recipe_estimate",
+          "recipe_basis": "standardized_assumptions",
+          "estimate_confidence": "low",
+          "final_weight": {
+            "grams": 375,
+            "method": "household_recipe_assumption",
+            "basis": "standard_recipe_assumption",
+            "is_measured": false,
+            "servings": {
+              "min": 2,
+              "max": 3
+            },
+            "evidence": "本批成品参考 375 克，单份参考 63 克。重量为家庭配方假设，实际记录时按可食成品称重。"
+          },
+          "retention_correction": "not_applied",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "仅对应本项目家庭版炸红豆糖糕，按全部可食成品每100克估算，单份参考63克。",
+          "match": {
+            "food_identity": "家庭版炸红豆糖糕",
+            "state": "cooked",
+            "cooking_method": "deep_fry",
+            "edible_part": "食用的成品及随餐酱汁",
+            "oil_added": true,
+            "sugar_added": true,
+            "sauce_added": false,
+            "brand": null,
+            "excludes": [
+              "不同商家配方或其他同名变体",
+              "未食用的剩余油和酱料"
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 345.965333,
+            "protein_g": 7.324267,
+            "carbohydrate_g": 54.936,
+            "fat_g": 10.657867
+          },
+          "source": {
+            "name": "USDA FoodData Central",
+            "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+            "version": "2a8c90edd9a3ae58",
+            "fdc_ids": [
+              169761,
+              173647,
+              173728,
+              169655,
+              171411
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": true,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/red-bean-fried-cake-v1.1a3f5d699fd8d827.json",
+            "bytes": 19325,
+            "sha256": "1a3f5d699fd8d827aa74d35c69d7ad5e10341e5ee2ea4c74fa386cb5072692f0"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style detailed food illustration, crisp deep navy outlines, pale-blue rim white ceramic plate, soft warm painted highlights. Entire dish centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin on all sides, genuinely transparent RGBA. No text, people, utensils, logo, floor or exterior shadow. Draw only three flattened round golden Chinese crispy fried wheat dough cakes, one torn to reveal smooth dark red bean paste.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_BREAKFAST_SNACKS_20261115.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/red-bean-fried-cake.9f73ae85a2cff571.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 18530,
+          "sha256": "9f73ae85a2cff5712715ad17c8191d9d9a291670dc09cd5d0afc23578f16a999"
+        },
+        "512": {
+          "path": "assets/food-artwork/red-bean-fried-cake.89690fbd2fe77ffe.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 58672,
+          "sha256": "89690fbd2fe77ffe394d3bfc532a198d06a7579c6683917d367529b35e965970"
+        }
+      }
     }
   ],
   "recipes": [
@@ -110104,6 +111969,78 @@
       "category": "vegetable_dish",
       "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-peas.md",
       "artwork_key": "boiled-peas",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-jiangxiang-flatbread",
+      "name": "酱香饼",
+      "category": "breakfast",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/jiangxiang-flatbread.md",
+      "artwork_key": "jiangxiang-flatbread",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-youtiao",
+      "name": "油条",
+      "category": "breakfast",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/youtiao.md",
+      "artwork_key": "youtiao",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-cold-mung-bean-jelly",
+      "name": "凉拌凉粉",
+      "category": "staple",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cold-mung-bean-jelly.md",
+      "artwork_key": "cold-mung-bean-jelly",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-cold-liangpi",
+      "name": "凉拌凉皮",
+      "category": "staple",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cold-liangpi.md",
+      "artwork_key": "cold-liangpi",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-jianbing-guozi",
+      "name": "煎饼果子",
+      "category": "breakfast",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/jianbing-guozi.md",
+      "artwork_key": "jianbing-guozi",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-pork-baozi",
+      "name": "猪肉包子",
+      "category": "breakfast",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/pork-baozi.md",
+      "artwork_key": "pork-baozi",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-glutinous-rice-shumai",
+      "name": "糯米烧麦",
+      "category": "breakfast",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/glutinous-rice-shumai.md",
+      "artwork_key": "glutinous-rice-shumai",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-sesame-jian-dui",
+      "name": "麻团",
+      "category": "dessert",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/sesame-jian-dui.md",
+      "artwork_key": "sesame-jian-dui",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-red-bean-fried-cake",
+      "name": "炸红豆糖糕",
+      "category": "dessert",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/red-bean-fried-cake.md",
+      "artwork_key": "red-bean-fried-cake",
       "status": "ready"
     }
   ]

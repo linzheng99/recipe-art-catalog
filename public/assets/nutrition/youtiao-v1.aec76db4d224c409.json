@@ -1,0 +1,700 @@
+{
+  "schema_version": 1,
+  "id": "youtiao-v1",
+  "recipe_id": "catalog-youtiao",
+  "recipe_blob_sha": "9435fd305439fa580abec0a3726865f0d99e47e3",
+  "version": "1",
+  "serving_g": 50,
+  "data_version": "3a905e605bf1ce6e",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "usda_recipe_estimate",
+  "recipe_basis": "standardized_assumptions",
+  "estimate_confidence": "low",
+  "final_weight": {
+    "grams": 300,
+    "method": "household_recipe_assumption",
+    "basis": "standard_recipe_assumption",
+    "is_measured": false,
+    "servings": {
+      "min": 2,
+      "max": 3
+    },
+    "evidence": "本批成品参考 300 克，单份参考 50 克。重量为家庭配方假设，实际记录时按可食成品称重。"
+  },
+  "retention_correction": "not_applied",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "仅对应本项目家庭版油条，按全部可食成品每100克估算，单份参考50克。",
+  "match": {
+    "food_identity": "家庭版油条",
+    "state": "cooked",
+    "cooking_method": "deep_fry",
+    "edible_part": "食用的成品及随餐酱汁",
+    "oil_added": true,
+    "sugar_added": true,
+    "sauce_added": false,
+    "brand": null,
+    "excludes": [
+      "不同商家配方或其他同名变体",
+      "未食用的剩余油和酱料"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 370.926667,
+    "protein_g": 7.957333,
+    "carbohydrate_g": 58.032,
+    "fat_g": 11.461433
+  },
+  "source": {
+    "name": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+    "version": "3a905e605bf1ce6e",
+    "fdc_ids": [
+      169761,
+      173647,
+      175043,
+      169655,
+      173468,
+      171411
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": true,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/youtiao.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "9435fd305439fa580abec0a3726865f0d99e47e3"
+  },
+  "profile": {
+    "id": "youtiao-v1",
+    "version": "1",
+    "recipe_id": "catalog-youtiao",
+    "recipe_blob_sha": "9435fd305439fa580abec0a3726865f0d99e47e3",
+    "recipe_basis": "standardized_assumptions",
+    "estimate_confidence": "low",
+    "default_for_artwork": true,
+    "serving_g": 50,
+    "method": "usda_recipe_estimate",
+    "ingredients": [
+      {
+        "name": "中筋小麦面粉",
+        "source_state": "raw",
+        "quantity": {
+          "value": 220,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 169761,
+          "description": "Wheat flour, white, all-purpose, unenriched",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9529ab04b7250be51b5c0c07f0d2d05640567e599995014ea39182b5ea0641d7"
+        }
+      },
+      {
+        "name": "饮用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 142,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 173647,
+          "description": "Beverages, water, tap, drinking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+        }
+      },
+      {
+        "name": "干酵母",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 3,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 175043,
+          "description": "Leavening agents, yeast, baker's, active dry",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "25040227b967dc0e7bf81470b74785c63c8f072e51768cdbe633f8f7b93b3c6c"
+        }
+      },
+      {
+        "name": "白砂糖",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 5,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 169655,
+          "description": "Sugars, granulated",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf"
+        }
+      },
+      {
+        "name": "食盐",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 3,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 173468,
+          "description": "Salt, table",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+        }
+      },
+      {
+        "name": "大豆食用油",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 32,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "估算炸后沥油的成品保留量。",
+          "role": "retained_frying_oil"
+        },
+        "food": {
+          "fdc_id": 171411,
+          "description": "Oil, soybean, salad or cooking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+        }
+      }
+    ],
+    "final_weight": {
+      "grams": 300,
+      "method": "household_recipe_assumption",
+      "basis": "standard_recipe_assumption",
+      "is_measured": false,
+      "servings": {
+        "min": 2,
+        "max": 3
+      },
+      "evidence": "本批成品参考 300 克，单份参考 50 克。重量为家庭配方假设，实际记录时按可食成品称重。"
+    },
+    "process": {
+      "method": "deep_fry",
+      "retention_correction": "not_applied",
+      "macronutrient_retention": "assumed_full",
+      "no_nutrient_bearing_liquid_discarded": true,
+      "all_added_fat_retained": true,
+      "oil_is_retained_portion": true,
+      "assumed_retained_oil_g": 32,
+      "breading_is_retained_portion": true
+    },
+    "scope": "仅对应本项目家庭版油条，按全部可食成品每100克估算，单份参考50克。",
+    "match": {
+      "food_identity": "家庭版油条",
+      "state": "cooked",
+      "cooking_method": "deep_fry",
+      "edible_part": "食用的成品及随餐酱汁",
+      "oil_added": true,
+      "sugar_added": true,
+      "sauce_added": false,
+      "brand": null,
+      "excludes": [
+        "不同商家配方或其他同名变体",
+        "未食用的剩余油和酱料"
+      ]
+    },
+    "assumptions": [
+      "本批成品参考 300 克，单份参考 50 克。重量为家庭配方假设，实际记录时按可食成品称重。",
+      "约6根，每根参考50克。32克是整批假设吸油量；炸油按锅具另备，剩余炸油不计。"
+    ],
+    "uncertainty": [
+      "出成率、吸油量和配方会使实际营养变化。未做烹饪损失校正。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-15",
+      "checks": {
+        "food_identity": "成分表与配方列出的用料逐项对应。",
+        "state_and_cooking": "按可食生熟重量和默认加工方式建模。",
+        "edible_part": "仅按食用部分计量。",
+        "additions": "约6根，每根参考50克。32克是整批假设吸油量；炸油按锅具另备，剩余炸油不计。",
+        "brand": "家庭版通用配方。",
+        "recipe_version": "9435fd305439fa580abec0a3726865f0d99e47e3"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/youtiao.md",
+          "note": "项目配方、重量和加工做法。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+          "note": "Wheat flour, white, all-purpose, unenriched"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+          "note": "Beverages, water, tap, drinking"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/175043/nutrients",
+          "note": "Leavening agents, yeast, baker's, active dry"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+          "note": "Sugars, granulated"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+          "note": "Salt, table"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+          "note": "Oil, soybean, salad or cooking"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 364,
+        "protein_g": 10.3,
+        "carbohydrate_g": 76.3,
+        "fat_g": 0.98
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 364
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 10.3
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 76.3
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.98
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169761,
+        "description": "Wheat flour, white, all-purpose, unenriched",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:00:19.187Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 9529ab04b7250be5",
+        "raw_sha256": "9529ab04b7250be51b5c0c07f0d2d05640567e599995014ea39182b5ea0641d7",
+        "transport": "api_search_snapshot",
+        "query_sha256": "584f44e58bba84cc2fe4255b026f59a5b940636c3725b5ed2c101a93c3a67df9"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 0,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 0
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 0
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 173647,
+        "description": "Beverages, water, tap, drinking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:44:44.623Z",
+        "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 9b571683e1495690",
+        "raw_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+        "transport": "api_search_snapshot",
+        "query_sha256": "d0226ae1cba70a38d6c16dd9c6d4a74a3da4008eb3971e9d0ae8ce010d0666f1"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 325,
+        "protein_g": 40.4,
+        "carbohydrate_g": 41.2,
+        "fat_g": 7.61
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 325
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 40.4
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 41.2
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 7.61
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 175043,
+        "description": "Leavening agents, yeast, baker's, active dry",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:03:09.152Z",
+        "url": "https://fdc.nal.usda.gov/food-details/175043/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 25040227b967dc0e",
+        "raw_sha256": "25040227b967dc0e7bf81470b74785c63c8f072e51768cdbe633f8f7b93b3c6c",
+        "transport": "api_search_snapshot",
+        "query_sha256": "f0d6284fa6869c1bc2f119789b8002ff77c3bc8f8ef58550730a21ee71c78652"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 387,
+        "protein_g": 0,
+        "carbohydrate_g": 100,
+        "fat_g": 0
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 387
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 100
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169655,
+        "description": "Sugars, granulated",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-27T14:54:03.575Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 2be356829c925592",
+        "raw_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf",
+        "transport": "api_search_snapshot",
+        "query_sha256": "8aee09fb612eda4162c0f1704253129675177d813d0711818bf592e685adf9de"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 0,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 0
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 0
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 173468,
+        "description": "Salt, table",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:06:29.343Z",
+        "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+        "version": "SR Legacy / 2019-04-01 / ac568d3b3b1111f4",
+        "raw_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc",
+        "transport": "api_search_snapshot",
+        "query_sha256": "8ec891215cf4085bf50721964945ea9f539f0d34945fa9a51920288f4bce172d"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 884,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 100
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 884
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 100
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 171411,
+        "description": "Oil, soybean, salad or cooking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T02:58:38.318Z",
+        "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 423fa32257e06f85",
+        "raw_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a",
+        "transport": "api_search_snapshot",
+        "query_sha256": "96c9e56e7b079c64bac9405209c4b4264e9d118e15026454759231ddc475aeba"
+      }
+    }
+  ],
+  "calculation": {
+    "ingredients": [
+      {
+        "name": "中筋小麦面粉",
+        "source_state": "raw",
+        "quantity": {
+          "value": 220,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 169761,
+          "description": "Wheat flour, white, all-purpose, unenriched",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9529ab04b7250be51b5c0c07f0d2d05640567e599995014ea39182b5ea0641d7"
+        },
+        "per_100g": {
+          "energy_kcal": 364,
+          "protein_g": 10.3,
+          "carbohydrate_g": 76.3,
+          "fat_g": 0.98
+        },
+        "edible_g": 220
+      },
+      {
+        "name": "饮用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 142,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 173647,
+          "description": "Beverages, water, tap, drinking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+        },
+        "per_100g": {
+          "energy_kcal": 0,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 0
+        },
+        "edible_g": 142
+      },
+      {
+        "name": "干酵母",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 3,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 175043,
+          "description": "Leavening agents, yeast, baker's, active dry",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "25040227b967dc0e7bf81470b74785c63c8f072e51768cdbe633f8f7b93b3c6c"
+        },
+        "per_100g": {
+          "energy_kcal": 325,
+          "protein_g": 40.4,
+          "carbohydrate_g": 41.2,
+          "fat_g": 7.61
+        },
+        "edible_g": 3
+      },
+      {
+        "name": "白砂糖",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 5,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 169655,
+          "description": "Sugars, granulated",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf"
+        },
+        "per_100g": {
+          "energy_kcal": 387,
+          "protein_g": 0,
+          "carbohydrate_g": 100,
+          "fat_g": 0
+        },
+        "edible_g": 5
+      },
+      {
+        "name": "食盐",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 3,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 173468,
+          "description": "Salt, table",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+        },
+        "per_100g": {
+          "energy_kcal": 0,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 0
+        },
+        "edible_g": 3
+      },
+      {
+        "name": "大豆食用油",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 32,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "估算炸后沥油的成品保留量。",
+          "role": "retained_frying_oil"
+        },
+        "food": {
+          "fdc_id": 171411,
+          "description": "Oil, soybean, salad or cooking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+        },
+        "per_100g": {
+          "energy_kcal": 884,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 100
+        },
+        "edible_g": 32
+      }
+    ],
+    "total": {
+      "energy_kcal": 1112.78,
+      "protein_g": 23.872,
+      "carbohydrate_g": 174.096,
+      "fat_g": 34.3843
+    },
+    "final_edible_g": 300,
+    "per_100g": {
+      "energy_kcal": 370.926667,
+      "protein_g": 7.957333,
+      "carbohydrate_g": 58.032,
+      "fat_g": 11.461433
+    }
+  },
+  "quality_checks": {
+    "energy_from_macros_kcal": 367.110229,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

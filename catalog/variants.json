@@ -12570,6 +12570,256 @@
         }
       },
       "original_sha256": "dc79a2ebaa3354d6455ad2b72b78a755df4fc065918fe87a699e425e7e9f8a16"
+    },
+    {
+      "key": "jiangxiang-flatbread",
+      "name": "酱香饼",
+      "aliases": [
+        "土家酱香饼"
+      ],
+      "recipe_ids": [
+        "catalog-jiangxiang-flatbread"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/jiangxiang-flatbread.4c417dfedfba9968.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 24534,
+          "sha256": "4c417dfedfba9968b233b58659785db71a45042cdfaacb74ca1f36bbdc77b4cc"
+        },
+        "512": {
+          "path": "assets/food-artwork/jiangxiang-flatbread.336f87dabcf94e22.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 62946,
+          "sha256": "336f87dabcf94e223cedb1271247de87246c4a5f79e2098f559d216280d359ae"
+        }
+      },
+      "original_sha256": "ba87204be5a7e60ce796ba5c4caad847f20019d013ab8019cc8907bb31615c4e"
+    },
+    {
+      "key": "youtiao",
+      "name": "油条",
+      "aliases": [
+        "炸油条"
+      ],
+      "recipe_ids": [
+        "catalog-youtiao"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/youtiao.0a7d887cfd93eb5c.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17768,
+          "sha256": "0a7d887cfd93eb5cf10e6399debad0d36e83d0cf21e83ca43539e511f3b56cbe"
+        },
+        "512": {
+          "path": "assets/food-artwork/youtiao.f93113d867be7a96.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 53076,
+          "sha256": "f93113d867be7a9693e51c782746ca83f401426b134d4ef5838fbd1bee1ecc64"
+        }
+      },
+      "original_sha256": "31018d7abb4d45c0198e035fb5a2845e74beeda5aba6a9b41a5d87dd557be67b"
+    },
+    {
+      "key": "cold-mung-bean-jelly",
+      "name": "凉拌凉粉",
+      "aliases": [
+        "拌凉粉",
+        "凉拌绿豆凉粉"
+      ],
+      "recipe_ids": [
+        "catalog-cold-mung-bean-jelly"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/cold-mung-bean-jelly.60411497cca56772.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 21898,
+          "sha256": "60411497cca567725371d3bffb3661602acad33ea393e11dcea88ae6a4bd1b32"
+        },
+        "512": {
+          "path": "assets/food-artwork/cold-mung-bean-jelly.0e8437a8087e309e.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 64908,
+          "sha256": "0e8437a8087e309ed1af24d40af063d10f012c988d27aac2d5f25630097597ac"
+        }
+      },
+      "original_sha256": "b61aa6b693a43d84aea243df166662c80a78b398ef81f635d54bcf29ed646c58"
+    },
+    {
+      "key": "cold-liangpi",
+      "name": "凉拌凉皮",
+      "aliases": [
+        "拌凉皮",
+        "红油凉皮"
+      ],
+      "recipe_ids": [
+        "catalog-cold-liangpi"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/cold-liangpi.43d8d7ab47df5a06.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 23078,
+          "sha256": "43d8d7ab47df5a06429012a1fd155bc7dcd28af047e73d4fafe1d1d8eefd994d"
+        },
+        "512": {
+          "path": "assets/food-artwork/cold-liangpi.54a8bbb8d1c2c1b1.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 60892,
+          "sha256": "54a8bbb8d1c2c1b11f57190e4505cdf70ebe9a78f1e314b13475a61def0e3a7b"
+        }
+      },
+      "original_sha256": "42c886dbb6ee46107abe3946887fbc485749e16d3bf84018cd948c02164c90c2"
+    },
+    {
+      "key": "jianbing-guozi",
+      "name": "煎饼果子",
+      "aliases": [
+        "煎饼馃子",
+        "天津煎饼果子"
+      ],
+      "recipe_ids": [
+        "catalog-jianbing-guozi"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/jianbing-guozi.8bc05940834b5839.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 21050,
+          "sha256": "8bc05940834b58397ddf8f3bbfd9d5d084f48f328cf8ce8dc20603498a805b1f"
+        },
+        "512": {
+          "path": "assets/food-artwork/jianbing-guozi.ee38932e0dff9585.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 65106,
+          "sha256": "ee38932e0dff95859df600aef1879ca29de631a55bf562bcf7010172a38e2b56"
+        }
+      },
+      "original_sha256": "f12b500a498301a20d82b7530167fcc7b2874df24169f1e7ac76aace530d680a"
+    },
+    {
+      "key": "pork-baozi",
+      "name": "猪肉包子",
+      "aliases": [
+        "猪肉包"
+      ],
+      "recipe_ids": [
+        "catalog-pork-baozi"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/pork-baozi.fcfb4476588017b2.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 15856,
+          "sha256": "fcfb4476588017b2e0ea37ac8208b3e4bff77c8c80b92b0806aeec4a0c000a01"
+        },
+        "512": {
+          "path": "assets/food-artwork/pork-baozi.abb22476b02b04ea.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 43026,
+          "sha256": "abb22476b02b04ea335cd384fc8d1f9ab7b950805c67d9fdd893b0d0ad777036"
+        }
+      },
+      "original_sha256": "589b193ab4fc2db06062253010f36e47e4facccc112c335750759a0db19f5ecf"
+    },
+    {
+      "key": "glutinous-rice-shumai",
+      "name": "糯米烧麦",
+      "aliases": [
+        "糯米烧卖",
+        "香菇糯米烧麦"
+      ],
+      "recipe_ids": [
+        "catalog-glutinous-rice-shumai"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/glutinous-rice-shumai.f9dacf19fdf76a84.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 20686,
+          "sha256": "f9dacf19fdf76a84371cbb7beb8887b4770fe71357bd03697007a7944582d155"
+        },
+        "512": {
+          "path": "assets/food-artwork/glutinous-rice-shumai.420f98033bf10d13.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 57296,
+          "sha256": "420f98033bf10d134e0ae34e794f46f0fb620357e694054ed0794d6b99eb1e1f"
+        }
+      },
+      "original_sha256": "c260aae3d27452ea997262046a325b60647957d27dc55566a39dcbad0816eea2"
+    },
+    {
+      "key": "sesame-jian-dui",
+      "name": "麻团",
+      "aliases": [
+        "麻圆",
+        "煎堆",
+        "芝麻球"
+      ],
+      "recipe_ids": [
+        "catalog-sesame-jian-dui"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/sesame-jian-dui.056c6cb821eff830.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 19810,
+          "sha256": "056c6cb821eff830df0527cd84cd85565ba96961237ee671b8705c48e1a4dad9"
+        },
+        "512": {
+          "path": "assets/food-artwork/sesame-jian-dui.f3617ab8a5787110.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 54270,
+          "sha256": "f3617ab8a57871102162f101f133045701597da441abde1495645f9699dd9421"
+        }
+      },
+      "original_sha256": "97d95094c935d26bb1ef2106b19c23524e996c2144e2c2454384e17a33995419"
+    },
+    {
+      "key": "red-bean-fried-cake",
+      "name": "炸红豆糖糕",
+      "aliases": [
+        "红豆油炸糕",
+        "红豆糖糕"
+      ],
+      "recipe_ids": [
+        "catalog-red-bean-fried-cake"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/red-bean-fried-cake.9f73ae85a2cff571.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 18530,
+          "sha256": "9f73ae85a2cff5712715ad17c8191d9d9a291670dc09cd5d0afc23578f16a999"
+        },
+        "512": {
+          "path": "assets/food-artwork/red-bean-fried-cake.89690fbd2fe77ffe.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 58672,
+          "sha256": "89690fbd2fe77ffe394d3bfc532a198d06a7579c6683917d367529b35e965970"
+        }
+      },
+      "original_sha256": "69fe8d2eacd7b40ad220805126d1f64900552e7771f841f022a0a76c726d7837"
     }
   ]
 }

@@ -120,9 +120,9 @@ test("真实来源复核保留玉米值，全熟蛋按recipe_id与分支发布�
     legacy,
   );
   assert.deepEqual(result.index.coverage, {
-    total: 497,
+    total: 506,
     direct_reference: 47,
-    recipe_estimate: 439,
+    recipe_estimate: 448,
     candidate_pending: 0,
     missing_evidence: 11,
     no_match: 0,
@@ -131,7 +131,7 @@ test("真实来源复核保留玉米值，全熟蛋按recipe_id与分支发布�
   });
   assert.equal(
     new Set(result.index.recipes.map((row) => row.recipe_id)).size,
-    497,
+    506,
   );
   assert.deepEqual(
     result.defaults["dish-853f4dcc16af"].per_100g,
@@ -843,7 +843,7 @@ test("全部菜谱有逐篇结论，未发布条目有具体缺项与下一步�
     config,
     legacy,
   );
-  assert.equal(assessments.recipes.length, 497);
+  assert.equal(assessments.recipes.length, 506);
   const unresolved = result.index.recipes.filter(
     (row) => !row.profile_ids.length,
   );
@@ -1007,7 +1007,7 @@ test("标准配方和缺项结论可重复应用，无重复方案、不改变�
       assert.equal((await applyNutritionPlans({ root })).added, 0);
       assert.equal(
         (await applyUnresolvedReviews({ root })).assessment_count,
-        497,
+        506,
       );
     }
     assert.deepEqual(

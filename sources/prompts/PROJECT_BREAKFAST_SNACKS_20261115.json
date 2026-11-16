@@ -1,0 +1,231 @@
+{
+  "schema_version": 1,
+  "batch_id": "project-breakfast-snacks-20261115",
+  "tool": "image_gen",
+  "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和真实透明背景。",
+  "artworks": [
+    {
+      "key": "jiangxiang-flatbread",
+      "name": "酱香饼",
+      "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style detailed food illustration, crisp deep navy outlines, pale-blue rim white ceramic plate, soft warm painted highlights. Entire dish centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin on all sides, genuinely transparent RGBA. No text, people, utensils, logo, floor or exterior shadow. Draw only square bite-sized pieces of Chinese flaky fried wheat flatbread, brushed with rusty red savory bean sauce and sprinkled with scallions and white sesame, stacked loosely.",
+      "original": "sources/artwork/originals/jiangxiang-flatbread.png",
+      "status": "approved",
+      "recipe_id": "catalog-jiangxiang-flatbread",
+      "aliases": [
+        "土家酱香饼"
+      ],
+      "category": "breakfast",
+      "review": "sources/artwork/reviews/fe2047545707.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-15",
+        "original_sha256": "ba87204be5a7e60ce796ba5c4caad847f20019d013ab8019cc8907bb31615c4e",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "食品主体完整，符合配方示意",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "youtiao",
+      "name": "油条",
+      "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style detailed food illustration, crisp deep navy outlines, pale-blue rim white ceramic plate, soft warm painted highlights. Entire dish centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin on all sides, genuinely transparent RGBA. No text, people, utensils, logo, floor or exterior shadow. Draw only two long Chinese golden deep fried paired dough sticks, one torn to show airy hollow interior, no dip.",
+      "original": "sources/artwork/originals/youtiao.png",
+      "status": "approved",
+      "recipe_id": "catalog-youtiao",
+      "aliases": [
+        "炸油条"
+      ],
+      "category": "breakfast",
+      "review": "sources/artwork/reviews/fe2047545707.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-15",
+        "original_sha256": "31018d7abb4d45c0198e035fb5a2845e74beeda5aba6a9b41a5d87dd557be67b",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "食品主体完整，符合配方示意",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "cold-mung-bean-jelly",
+      "name": "凉拌凉粉",
+      "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style detailed food illustration, crisp deep navy outlines, pale-blue rim white ceramic plate, soft warm painted highlights. Entire dish centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin on all sides, genuinely transparent RGBA. No text, people, utensils, logo, floor or exterior shadow. Draw only white translucent thick rectangular mung bean jelly batons with red chili oil, minced garlic, cilantro and scallion.",
+      "original": "sources/artwork/originals/cold-mung-bean-jelly.png",
+      "status": "approved",
+      "recipe_id": "catalog-cold-mung-bean-jelly",
+      "aliases": [
+        "拌凉粉",
+        "凉拌绿豆凉粉"
+      ],
+      "category": "staple",
+      "review": "sources/artwork/reviews/fe2047545707.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-15",
+        "original_sha256": "b61aa6b693a43d84aea243df166662c80a78b398ef81f635d54bcf29ed646c58",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "食品主体完整，符合配方示意",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "cold-liangpi",
+      "name": "凉拌凉皮",
+      "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style detailed food illustration, crisp deep navy outlines, pale-blue rim white ceramic plate, soft warm painted highlights. Entire dish centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin on all sides, genuinely transparent RGBA. No text, people, utensils, logo, floor or exterior shadow. Draw only a pile of wide soft glossy off-white wheat cold-skin noodle ribbons with green cucumber matchsticks and wheat gluten sponge cubes dressed in ruby chili oil, no meat.",
+      "original": "sources/artwork/originals/cold-liangpi.png",
+      "status": "approved",
+      "recipe_id": "catalog-cold-liangpi",
+      "aliases": [
+        "拌凉皮",
+        "红油凉皮"
+      ],
+      "category": "staple",
+      "review": "sources/artwork/reviews/fe2047545707.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-15",
+        "original_sha256": "42c886dbb6ee46107abe3946887fbc485749e16d3bf84018cd948c02164c90c2",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "食品主体完整，符合配方示意",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "jianbing-guozi",
+      "name": "煎饼果子",
+      "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style detailed food illustration, crisp deep navy outlines, pale-blue rim white ceramic plate, soft warm painted highlights. Entire dish centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin on all sides, genuinely transparent RGBA. No text, people, utensils, logo, floor or exterior shadow. Draw only one folded golden Tianjin mung bean and wheat crepe with visible cooked egg, cilantro, scallion and one length of youtiao tucked inside, shown cut in half.",
+      "original": "sources/artwork/originals/jianbing-guozi.png",
+      "status": "approved",
+      "recipe_id": "catalog-jianbing-guozi",
+      "aliases": [
+        "煎饼馃子",
+        "天津煎饼果子"
+      ],
+      "category": "breakfast",
+      "review": "sources/artwork/reviews/fe2047545707.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-15",
+        "original_sha256": "f12b500a498301a20d82b7530167fcc7b2874df24169f1e7ac76aace530d680a",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "食品主体完整，符合配方示意",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "pork-baozi",
+      "name": "猪肉包子",
+      "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style detailed food illustration, crisp deep navy outlines, pale-blue rim white ceramic plate, soft warm painted highlights. Entire dish centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin on all sides, genuinely transparent RGBA. No text, people, utensils, logo, floor or exterior shadow. Draw only two steamed fluffy white pleated Chinese bao, one split to expose a compact juicy minced pork filling.",
+      "original": "sources/artwork/originals/pork-baozi.png",
+      "status": "approved",
+      "recipe_id": "catalog-pork-baozi",
+      "aliases": [
+        "猪肉包"
+      ],
+      "category": "breakfast",
+      "review": "sources/artwork/reviews/fe2047545707.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-15",
+        "original_sha256": "589b193ab4fc2db06062253010f36e47e4facccc112c335750759a0db19f5ecf",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "食品主体完整，符合配方示意",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "glutinous-rice-shumai",
+      "name": "糯米烧麦",
+      "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style detailed food illustration, crisp deep navy outlines, pale-blue rim white ceramic plate, soft warm painted highlights. Entire dish centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin on all sides, genuinely transparent RGBA. No text, people, utensils, logo, floor or exterior shadow. Draw only three Jiangnan open-topped shumai with thin pale fluted wrappers filled with glossy brown sticky rice and diced shiitake.",
+      "original": "sources/artwork/originals/glutinous-rice-shumai.png",
+      "status": "approved",
+      "recipe_id": "catalog-glutinous-rice-shumai",
+      "aliases": [
+        "糯米烧卖",
+        "香菇糯米烧麦"
+      ],
+      "category": "breakfast",
+      "review": "sources/artwork/reviews/fe2047545707.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-15",
+        "original_sha256": "c260aae3d27452ea997262046a325b60647957d27dc55566a39dcbad0816eea2",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "食品主体完整，符合配方示意",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "sesame-jian-dui",
+      "name": "麻团",
+      "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style detailed food illustration, crisp deep navy outlines, pale-blue rim white ceramic plate, soft warm painted highlights. Entire dish centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin on all sides, genuinely transparent RGBA. No text, people, utensils, logo, floor or exterior shadow. Draw only three spherical deep fried golden glutinous rice sesame balls, one cut open with a small red bean paste center.",
+      "original": "sources/artwork/originals/sesame-jian-dui.png",
+      "status": "approved",
+      "recipe_id": "catalog-sesame-jian-dui",
+      "aliases": [
+        "麻圆",
+        "煎堆",
+        "芝麻球"
+      ],
+      "category": "dessert",
+      "review": "sources/artwork/reviews/fe2047545707.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-15",
+        "original_sha256": "97d95094c935d26bb1ef2106b19c23524e996c2144e2c2454384e17a33995419",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "食品主体完整，符合配方示意",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    },
+    {
+      "key": "red-bean-fried-cake",
+      "name": "炸红豆糖糕",
+      "prompt": "One standalone transparent Chinese food sticker, Recipe Art Catalog. Rounded Q-style detailed food illustration, crisp deep navy outlines, pale-blue rim white ceramic plate, soft warm painted highlights. Entire dish centered and fully visible, square framing, elevated three-quarter view, legible at 44px, ample clear margin on all sides, genuinely transparent RGBA. No text, people, utensils, logo, floor or exterior shadow. Draw only three flattened round golden Chinese crispy fried wheat dough cakes, one torn to reveal smooth dark red bean paste.",
+      "original": "sources/artwork/originals/red-bean-fried-cake.png",
+      "status": "approved",
+      "recipe_id": "catalog-red-bean-fried-cake",
+      "aliases": [
+        "红豆油炸糕",
+        "红豆糖糕"
+      ],
+      "category": "dessert",
+      "review": "sources/artwork/reviews/fe2047545707.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-15",
+        "original_sha256": "69fe8d2eacd7b40ad220805126d1f64900552e7771f841f022a0a76c726d7837",
+        "checks": [
+          "已查看原稿主体与44像素缩略图",
+          "食品主体完整，符合配方示意",
+          "透明背景与统一图鉴画风"
+        ]
+      }
+    }
+  ]
+}

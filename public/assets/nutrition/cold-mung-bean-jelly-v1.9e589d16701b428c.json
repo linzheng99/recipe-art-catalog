@@ -1,0 +1,901 @@
+{
+  "schema_version": 1,
+  "id": "cold-mung-bean-jelly-v1",
+  "recipe_id": "catalog-cold-mung-bean-jelly",
+  "recipe_blob_sha": "a844fcadd955f71cacfc8bff14a0fa181de51bb3",
+  "version": "1",
+  "serving_g": 256,
+  "data_version": "297d2a25a3044f72",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "recipe_estimate",
+  "recipe_basis": "source_recipe",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "仅对应本项目家庭版凉拌凉粉，按全部可食成品每100克估算，单份参考256克。",
+  "match": {
+    "food_identity": "家庭版凉拌凉粉",
+    "state": "cooked",
+    "cooking_method": "boiled_chilled_and_dressed",
+    "edible_part": "食用的成品及随餐酱汁",
+    "oil_added": true,
+    "sugar_added": false,
+    "sauce_added": true,
+    "brand": null,
+    "excludes": [
+      "不同商家配方或其他同名变体",
+      "未食用的剩余油和酱料"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 62.150391,
+    "protein_g": 0.553086,
+    "carbohydrate_g": 9.637207,
+    "fat_g": 2.472285
+  },
+  "source": {
+    "name": "韩国 RDA 国家标准食物成分 DB + USDA FoodData Central",
+    "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+    "version": "297d2a25a3044f72",
+    "fdc_ids": [
+      171411,
+      174277,
+      172237,
+      169230,
+      169997,
+      170005,
+      170932
+    ],
+    "providers": [
+      "krda",
+      "usda"
+    ],
+    "food_ids": [
+      {
+        "provider": "krda",
+        "id": "D0050000009a"
+      }
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": true,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cold-mung-bean-jelly.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "a844fcadd955f71cacfc8bff14a0fa181de51bb3"
+  },
+  "profile": {
+    "id": "cold-mung-bean-jelly-v1",
+    "version": "1",
+    "recipe_id": "catalog-cold-mung-bean-jelly",
+    "recipe_blob_sha": "a844fcadd955f71cacfc8bff14a0fa181de51bb3",
+    "recipe_basis": "source_recipe",
+    "estimate_confidence": "low",
+    "default_for_artwork": true,
+    "serving_g": 256,
+    "method": "recipe_estimate",
+    "ingredients": [
+      {
+        "name": "原味绿豆淀粉凉粉",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 450,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "provider": "krda",
+          "food_id": "D0050000009a",
+          "description": "녹두묵",
+          "data_type": "KRDA Standard Food Composition DB",
+          "snapshot_sha256": "6e0eef141b55512857f9b9860abb1b64f1553c89b79a8518d61a31430a106258"
+        }
+      },
+      {
+        "name": "大豆食用油",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 12,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 171411,
+          "description": "Oil, soybean, salad or cooking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+        }
+      },
+      {
+        "name": "通用酱油",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 16,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 174277,
+          "description": "Soy sauce made from soy and wheat (shoyu)",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+        }
+      },
+      {
+        "name": "白醋",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 12,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 172237,
+          "description": "Vinegar, distilled",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "0af051d2e90836282f6b2b53e24830595706ebd304570d9690124fddeb679b4d"
+        }
+      },
+      {
+        "name": "去皮大蒜",
+        "source_state": "raw",
+        "quantity": {
+          "value": 8,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 169230,
+          "description": "Garlic, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "7ad29963a8d95feb5fd761577cabf9eab47fad6040084b28d0865865918c4eb2"
+        }
+      },
+      {
+        "name": "香菜叶",
+        "source_state": "raw",
+        "quantity": {
+          "value": 7,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 169997,
+          "description": "Coriander (cilantro) leaves, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "71f7e26c46f4cbee54db0bdf93faaaac6d739c8f83d88af4a604ca46963969de"
+        }
+      },
+      {
+        "name": "葱",
+        "source_state": "raw",
+        "quantity": {
+          "value": 5,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 170005,
+          "description": "Onions, spring or scallions (includes tops and bulb), raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec"
+        }
+      },
+      {
+        "name": "干红辣椒碎",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 2,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 170932,
+          "description": "Spices, pepper, red or cayenne",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "571f1aae4c88b5c9dfc5c54ef9153eafdace080b540146f2ea859b252e1e0dc2"
+        }
+      }
+    ],
+    "final_weight": {
+      "grams": 512,
+      "method": "cold_mix_mass_balance",
+      "evidence": "原味熟凉粉和全部拌料的净可食量相加。"
+    },
+    "process": {
+      "method": "cold_mix",
+      "retention_correction": "not_applied",
+      "no_heating_after_weighing": true,
+      "all_edible_material_retained": true
+    },
+    "scope": "仅对应本项目家庭版凉拌凉粉，按全部可食成品每100克估算，单份参考256克。",
+    "match": {
+      "food_identity": "家庭版凉拌凉粉",
+      "state": "cooked",
+      "cooking_method": "boiled_chilled_and_dressed",
+      "edible_part": "食用的成品及随餐酱汁",
+      "oil_added": true,
+      "sugar_added": false,
+      "sauce_added": true,
+      "brand": null,
+      "excludes": [
+        "不同商家配方或其他同名变体",
+        "未食用的剩余油和酱料"
+      ]
+    },
+    "assumptions": [
+      "本批成品参考 512 克，单份参考 256 克。重量为家庭配方假设，实际记录时按可食成品称重。",
+      "凉粉基底采用韩国 RDA 的原味绿豆淀粉凝胶成分数据，只适用绿豆淀粉基底；市售含水量和配料有差异。"
+    ],
+    "uncertainty": [
+      "出成率、吸油量和配方会使实际营养变化。未做烹饪损失校正。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-15",
+      "checks": {
+        "food_identity": "成分表与配方列出的用料逐项对应。",
+        "state_and_cooking": "按可食生熟重量和默认加工方式建模。",
+        "edible_part": "仅按食用部分计量。",
+        "additions": "凉粉基底采用韩国 RDA 的原味绿豆淀粉凝胶成分数据，只适用绿豆淀粉基底；市售含水量和配料有差异。",
+        "brand": "家庭版通用配方。",
+        "recipe_version": "a844fcadd955f71cacfc8bff14a0fa181de51bb3"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cold-mung-bean-jelly.md",
+          "note": "项目配方、重量和加工做法。"
+        },
+        {
+          "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/downloadImg.do",
+          "note": "녹두묵"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+          "note": "Oil, soybean, salad or cooking"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+          "note": "Soy sauce made from soy and wheat (shoyu)"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/172237/nutrients",
+          "note": "Vinegar, distilled"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+          "note": "Garlic, raw"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169997/nutrients",
+          "note": "Coriander (cilantro) leaves, raw"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+          "note": "Onions, spring or scallions (includes tops and bulb), raw"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/170932/nutrients",
+          "note": "Spices, pepper, red or cayenne"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 40,
+        "protein_g": 0.12,
+        "carbohydrate_g": 9.81,
+        "fat_g": 0.03
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "column": "F",
+          "identifier": "에너지",
+          "cell": "F591",
+          "unit": "kcal",
+          "raw_value": "40",
+          "amount_per_100g": 40
+        },
+        "protein_g": {
+          "column": "H",
+          "identifier": "단백질",
+          "cell": "H591",
+          "unit": "g",
+          "raw_value": "0.12",
+          "amount_per_100g": 0.12
+        },
+        "carbohydrate_g": {
+          "column": "K",
+          "identifier": "탄수화물",
+          "cell": "K591",
+          "unit": "g",
+          "raw_value": "9.81",
+          "amount_per_100g": 9.81
+        },
+        "fat_g": {
+          "column": "I",
+          "identifier": "지방",
+          "cell": "I591",
+          "unit": "g",
+          "raw_value": "0.03",
+          "amount_per_100g": 0.03
+        }
+      },
+      "source": {
+        "provider": "krda",
+        "name": "韩国 RDA 国家标准食物成分 DB",
+        "food_id": "D0050000009a",
+        "description": "녹두묵",
+        "english_name": "Nokdumuk, Mungbean starch jelly",
+        "scientific_name": null,
+        "data_type": "KRDA Standard Food Composition DB",
+        "retrieved_at": "2026-11-15T09:34:09.334Z",
+        "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+        "version": "국가표준식품성분 Database 10.4 / 6e0eef141b555128",
+        "raw_sha256": "6e0eef141b55512857f9b9860abb1b64f1553c89b79a8518d61a31430a106258",
+        "transport": "official_bulk_xlsx",
+        "dataset_url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/downloadImg.do",
+        "dataset_sha256": "271cc431f2991b3c0c049ec6e05fb59a040319e984ab71468184530de61dec50",
+        "sheet_name": "국가표준식품성분 Database 10.4",
+        "row_number": 591,
+        "original_source": "농진청('18)",
+        "identity_evidence": {
+          "sheet_name": "부록2)식품코드,국문명,영문명,학명 정보 ",
+          "row_number": 589,
+          "cells": {
+            "A": "548",
+            "B": "D0050000009a",
+            "C": "녹두묵",
+            "D": "Nokdumuk, Mungbean starch jelly"
+          }
+        },
+        "license": {
+          "name": "KOGL Type 1 (attribution)",
+          "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+          "attribution": "출처: 농촌진흥청 국가표준식품성분 DB 10.4. 本项目提取并计算，非韩国官方产品。"
+        },
+        "nutrient_definition": {
+          "carbohydrate_g": "保留韩国成分表总碳水口径",
+          "energy_kcal": "保留韩国成分表热量；不按4/4/9改写"
+        }
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 884,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 100
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 884
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 100
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 171411,
+        "description": "Oil, soybean, salad or cooking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T02:58:38.318Z",
+        "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 423fa32257e06f85",
+        "raw_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a",
+        "transport": "api_search_snapshot",
+        "query_sha256": "96c9e56e7b079c64bac9405209c4b4264e9d118e15026454759231ddc475aeba"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 53,
+        "protein_g": 8.14,
+        "carbohydrate_g": 4.93,
+        "fat_g": 0.57
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 53
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 8.14
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 4.93
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.57
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 174277,
+        "description": "Soy sauce made from soy and wheat (shoyu)",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:05:13.868Z",
+        "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 2f447d1325755a78",
+        "raw_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330",
+        "transport": "api_search_snapshot",
+        "query_sha256": "c3c53d6c22e3b94c55453de004da9da67f117c3128f034754e3135f8d2f4520a"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 18,
+        "protein_g": 0,
+        "carbohydrate_g": 0.04,
+        "fat_g": 0
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 18
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0.04
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 172237,
+        "description": "Vinegar, distilled",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:05:21.901Z",
+        "url": "https://fdc.nal.usda.gov/food-details/172237/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 0af051d2e9083628",
+        "raw_sha256": "0af051d2e90836282f6b2b53e24830595706ebd304570d9690124fddeb679b4d",
+        "transport": "api_search_snapshot",
+        "query_sha256": "9902e57ba3c67e16fb8d820a0fddefe4b9652a63b30338cfef7e79a76d2bafa3"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 149,
+        "protein_g": 6.36,
+        "carbohydrate_g": 33.1,
+        "fat_g": 0.5
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 149
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 6.36
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 33.1
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.5
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169230,
+        "description": "Garlic, raw",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:05:07.095Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 7ad29963a8d95feb",
+        "raw_sha256": "7ad29963a8d95feb5fd761577cabf9eab47fad6040084b28d0865865918c4eb2",
+        "transport": "api_search_snapshot",
+        "query_sha256": "ebdbd8f51a93d4a85a5a518466fff186e7ff349410e9078b86e5eddfabf4474f"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 23,
+        "protein_g": 2.13,
+        "carbohydrate_g": 3.67,
+        "fat_g": 0.52
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 23
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 2.13
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 3.67
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.52
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169997,
+        "description": "Coriander (cilantro) leaves, raw",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:12:03.383Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169997/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 71f7e26c46f4cbee",
+        "raw_sha256": "71f7e26c46f4cbee54db0bdf93faaaac6d739c8f83d88af4a604ca46963969de",
+        "transport": "api_search_snapshot",
+        "query_sha256": "264a96ea127cc09f4e1debbfd42c19523f8d0ea8285edb896cb2aa26b7abedde"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 32,
+        "protein_g": 1.83,
+        "carbohydrate_g": 7.34,
+        "fat_g": 0.19
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 32
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 1.83
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 7.34
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.19
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 170005,
+        "description": "Onions, spring or scallions (includes tops and bulb), raw",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:01:01.945Z",
+        "url": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 03035a02e7636a80",
+        "raw_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec",
+        "transport": "api_search_snapshot",
+        "query_sha256": "416b8b0bce821dae5c07e19da1ce978c892bc5a9ebdd2b571af1842bcb1490ac"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 318,
+        "protein_g": 12,
+        "carbohydrate_g": 56.6,
+        "fat_g": 17.3
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 318
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 12
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 56.6
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 17.3
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 170932,
+        "description": "Spices, pepper, red or cayenne",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T02:59:53.493Z",
+        "url": "https://fdc.nal.usda.gov/food-details/170932/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 571f1aae4c88b5c9",
+        "raw_sha256": "571f1aae4c88b5c9dfc5c54ef9153eafdace080b540146f2ea859b252e1e0dc2",
+        "transport": "api_search_snapshot",
+        "query_sha256": "fe45fa93933bb33f66d7f2133294743c43a2ce3f8e4f89cfab9e4e55df34502b"
+      }
+    }
+  ],
+  "calculation": {
+    "ingredients": [
+      {
+        "name": "原味绿豆淀粉凉粉",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 450,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "provider": "krda",
+          "food_id": "D0050000009a",
+          "description": "녹두묵",
+          "data_type": "KRDA Standard Food Composition DB",
+          "snapshot_sha256": "6e0eef141b55512857f9b9860abb1b64f1553c89b79a8518d61a31430a106258"
+        },
+        "per_100g": {
+          "energy_kcal": 40,
+          "protein_g": 0.12,
+          "carbohydrate_g": 9.81,
+          "fat_g": 0.03
+        },
+        "edible_g": 450
+      },
+      {
+        "name": "大豆食用油",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 12,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 171411,
+          "description": "Oil, soybean, salad or cooking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+        },
+        "per_100g": {
+          "energy_kcal": 884,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 100
+        },
+        "edible_g": 12
+      },
+      {
+        "name": "通用酱油",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 16,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 174277,
+          "description": "Soy sauce made from soy and wheat (shoyu)",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+        },
+        "per_100g": {
+          "energy_kcal": 53,
+          "protein_g": 8.14,
+          "carbohydrate_g": 4.93,
+          "fat_g": 0.57
+        },
+        "edible_g": 16
+      },
+      {
+        "name": "白醋",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 12,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 172237,
+          "description": "Vinegar, distilled",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "0af051d2e90836282f6b2b53e24830595706ebd304570d9690124fddeb679b4d"
+        },
+        "per_100g": {
+          "energy_kcal": 18,
+          "protein_g": 0,
+          "carbohydrate_g": 0.04,
+          "fat_g": 0
+        },
+        "edible_g": 12
+      },
+      {
+        "name": "去皮大蒜",
+        "source_state": "raw",
+        "quantity": {
+          "value": 8,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 169230,
+          "description": "Garlic, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "7ad29963a8d95feb5fd761577cabf9eab47fad6040084b28d0865865918c4eb2"
+        },
+        "per_100g": {
+          "energy_kcal": 149,
+          "protein_g": 6.36,
+          "carbohydrate_g": 33.1,
+          "fat_g": 0.5
+        },
+        "edible_g": 8
+      },
+      {
+        "name": "香菜叶",
+        "source_state": "raw",
+        "quantity": {
+          "value": 7,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 169997,
+          "description": "Coriander (cilantro) leaves, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "71f7e26c46f4cbee54db0bdf93faaaac6d739c8f83d88af4a604ca46963969de"
+        },
+        "per_100g": {
+          "energy_kcal": 23,
+          "protein_g": 2.13,
+          "carbohydrate_g": 3.67,
+          "fat_g": 0.52
+        },
+        "edible_g": 7
+      },
+      {
+        "name": "葱",
+        "source_state": "raw",
+        "quantity": {
+          "value": 5,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 170005,
+          "description": "Onions, spring or scallions (includes tops and bulb), raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec"
+        },
+        "per_100g": {
+          "energy_kcal": 32,
+          "protein_g": 1.83,
+          "carbohydrate_g": 7.34,
+          "fat_g": 0.19
+        },
+        "edible_g": 5
+      },
+      {
+        "name": "干红辣椒碎",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 2,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "家庭配方设定的可食净重。"
+        },
+        "food": {
+          "fdc_id": 170932,
+          "description": "Spices, pepper, red or cayenne",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "571f1aae4c88b5c9dfc5c54ef9153eafdace080b540146f2ea859b252e1e0dc2"
+        },
+        "per_100g": {
+          "energy_kcal": 318,
+          "protein_g": 12,
+          "carbohydrate_g": 56.6,
+          "fat_g": 17.3
+        },
+        "edible_g": 2
+      }
+    ],
+    "total": {
+      "energy_kcal": 318.21,
+      "protein_g": 2.8318,
+      "carbohydrate_g": 49.3425,
+      "fat_g": 12.6581
+    },
+    "final_edible_g": 512,
+    "per_100g": {
+      "energy_kcal": 62.150391,
+      "protein_g": 0.553086,
+      "carbohydrate_g": 9.637207,
+      "fat_g": 2.472285
+    }
+  },
+  "quality_checks": {
+    "energy_from_macros_kcal": 63.011737,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}
