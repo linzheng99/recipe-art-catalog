@@ -1,0 +1,953 @@
+{
+  "schema_version": 1,
+  "id": "lean-pork-meatball-soup-with-broth-v1",
+  "recipe_id": "catalog-lean-pork-meatball-soup",
+  "recipe_blob_sha": "33f4ede9465601b3fb87c351c8cfbae0c0c04369",
+  "version": "1",
+  "serving_g": 435,
+  "per_serving": {
+    "label": "一人份",
+    "grams": 435,
+    "nutrients": {
+      "energy_kcal": 224.58,
+      "protein_g": 27.3972,
+      "carbohydrate_g": 19.9736,
+      "fat_g": 2.8766
+    }
+  },
+  "data_version": "675fa150f7bb4f55",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "recipe_estimate",
+  "recipe_basis": "standardized_assumptions",
+  "estimate_confidence": "low",
+  "final_weight": {
+    "grams": 435,
+    "method": "household_recipe_assumption",
+    "basis": "standard_recipe_assumption",
+    "servings": {
+      "min": 1,
+      "max": 1
+    },
+    "is_measured": false,
+    "evidence": "按正文所列操作和食材克重模拟约 435 克可食成品，非实测或官方出成率。"
+  },
+  "retention_correction": "not_applied",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "一人份连葱盐清汤吃，假设成品约 435 克；不含辣油、高汤或额外调味。 家庭假设，非实测。",
+  "match": {
+    "food_identity": "红薯淀粉和瘦里脊制丸，配葱盐清汤",
+    "state": "cooked",
+    "cooking_method": "steam_and_serve_in_clear_broth",
+    "edible_part": "熟肉丸、蒸汁与葱盐清汤",
+    "oil_added": false,
+    "sugar_added": false,
+    "sauce_added": false,
+    "brand": null,
+    "excludes": [
+      "辣椒油、调味粉或高汤",
+      "只吃丸子的吃法"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 51.627586,
+    "protein_g": 6.298207,
+    "carbohydrate_g": 4.591632,
+    "fat_g": 0.661287
+  },
+  "additional_nutrients": {
+    "rules_version": "additional-nutrients-1.0.0",
+    "per_100g": {
+      "total_sugars_g": null,
+      "added_sugars_g": null,
+      "fiber_g": 0.023908,
+      "sodium_mg": 107.949425,
+      "saturated_fat_g": null
+    },
+    "recipe_total": {
+      "total_sugars_g": null,
+      "added_sugars_g": null,
+      "fiber_g": 0.104,
+      "sodium_mg": 469.58,
+      "saturated_fat_g": null
+    },
+    "retention_correction": "not_applied"
+  },
+  "source": {
+    "name": "USDA FoodData Central + MEXT 日本食品標準成分表",
+    "url": "https://fdc.nal.usda.gov/food-details/168249/nutrients",
+    "version": "675fa150f7bb4f55",
+    "fdc_ids": [
+      168249,
+      173647,
+      173647,
+      173468,
+      170005
+    ],
+    "providers": [
+      "usda",
+      "mext"
+    ],
+    "food_ids": [
+      {
+        "provider": "mext",
+        "id": "02033"
+      }
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": true,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/lean-pork-meatball-soup.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "33f4ede9465601b3fb87c351c8cfbae0c0c04369"
+  },
+  "profile": {
+    "id": "lean-pork-meatball-soup-with-broth-v1",
+    "version": "1",
+    "recipe_id": "catalog-lean-pork-meatball-soup",
+    "recipe_blob_sha": "33f4ede9465601b3fb87c351c8cfbae0c0c04369",
+    "recipe_basis": "standardized_assumptions",
+    "estimate_confidence": "low",
+    "default_for_artwork": true,
+    "method": "recipe_estimate",
+    "serving_g": 435,
+    "scope": "一人份连葱盐清汤吃，假设成品约 435 克；不含辣油、高汤或额外调味。 家庭假设，非实测。",
+    "match": {
+      "food_identity": "红薯淀粉和瘦里脊制丸，配葱盐清汤",
+      "state": "cooked",
+      "cooking_method": "steam_and_serve_in_clear_broth",
+      "edible_part": "熟肉丸、蒸汁与葱盐清汤",
+      "oil_added": false,
+      "sugar_added": false,
+      "sauce_added": false,
+      "brand": null,
+      "excludes": [
+        "辣椒油、调味粉或高汤",
+        "只吃丸子的吃法"
+      ]
+    },
+    "ingredients": [
+      {
+        "key": "pork",
+        "name": "去筋膜生猪里脊",
+        "source_state": "raw",
+        "quantity": {
+          "value": 130,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+        },
+        "food": {
+          "description": "Pork, fresh, loin, tenderloin, separable lean only, raw",
+          "snapshot_sha256": "b04c119ef19e062456cc68c825a6c375ad4862756630d29e55cce535c18175e7",
+          "data_type": "SR Legacy",
+          "fdc_id": 168249
+        }
+      },
+      {
+        "key": "sweet-potato-starch",
+        "name": "红薯淀粉",
+        "source_state": "raw",
+        "quantity": {
+          "value": 24,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+        },
+        "food": {
+          "description": "＜でん粉・でん粉製品＞　（でん粉類）　さつまいもでん粉",
+          "snapshot_sha256": "94572fc8b5297c2c8df9efd816ea3316d0d9ad4cd5c1a1ffb9cb1a061200466b",
+          "data_type": "MEXT Standard Tables",
+          "provider": "mext",
+          "food_id": "02033"
+        }
+      },
+      {
+        "key": "meat-water",
+        "name": "调肉糜用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 20,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+        },
+        "food": {
+          "description": "Beverages, water, tap, drinking",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+          "data_type": "SR Legacy",
+          "fdc_id": 173647
+        }
+      },
+      {
+        "key": "broth-water",
+        "name": "清汤用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 275,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+        },
+        "food": {
+          "description": "Beverages, water, tap, drinking",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+          "data_type": "SR Legacy",
+          "fdc_id": 173647
+        }
+      },
+      {
+        "key": "salt",
+        "name": "食盐",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 1,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+        },
+        "food": {
+          "description": "Salt, table",
+          "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc",
+          "data_type": "SR Legacy",
+          "fdc_id": 173468
+        }
+      },
+      {
+        "key": "scallion",
+        "name": "生葱花",
+        "source_state": "raw",
+        "quantity": {
+          "value": 4,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+        },
+        "food": {
+          "description": "Onions, spring or scallions (includes tops and bulb), raw",
+          "snapshot_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec",
+          "data_type": "SR Legacy",
+          "fdc_id": 170005
+        }
+      }
+    ],
+    "final_weight": {
+      "grams": 435,
+      "method": "household_recipe_assumption",
+      "basis": "standard_recipe_assumption",
+      "servings": {
+        "min": 1,
+        "max": 1
+      },
+      "is_measured": false,
+      "evidence": "按正文所列操作和食材克重模拟约 435 克可食成品，非实测或官方出成率。"
+    },
+    "process": {
+      "method": "covered_steaming",
+      "retention_correction": "not_applied",
+      "macronutrient_retention": "assumed_full",
+      "no_nutrient_bearing_liquid_discarded": true,
+      "all_added_fat_retained": true
+    },
+    "assumptions": [
+      "肉丸先蒸，蒸汁与葱盐清汤均计入。",
+      "未做烹饪损失校正。"
+    ],
+    "uncertainty": [
+      "清汤余量和蒸制失水量改变实际食用的克重与钠。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-27",
+      "checks": {
+        "food_identity": "红薯淀粉和瘦里脊制丸，配葱盐清汤",
+        "state_and_cooking": "steam_and_serve_in_clear_broth",
+        "edible_part": "熟肉丸、蒸汁与葱盐清汤",
+        "additions": "肉丸先蒸，蒸汁与葱盐清汤均计入。",
+        "brand": "家庭做法，无指定品牌。",
+        "recipe_version": "33f4ede9465601b3fb87c351c8cfbae0c0c04369"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/lean-pork-meatball-soup.md",
+          "note": "本项目家庭配方、配料分支和重量假设。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/168249/nutrients",
+          "note": "已核对成分表食品 168249 的身份、可食状态及快照摘要。"
+        },
+        {
+          "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02033_7",
+          "note": "已核对成分表食品 02033 的身份、可食状态及快照摘要。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+          "note": "已核对成分表食品 173647 的身份、可食状态及快照摘要。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+          "note": "已核对成分表食品 173468 的身份、可食状态及快照摘要。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+          "note": "已核对成分表食品 170005 的身份、可食状态及快照摘要。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 109,
+        "protein_g": 21,
+        "carbohydrate_g": 0,
+        "fat_g": 2.17
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 53,
+          "saturated_fat_g": 0.698
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 53
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.698
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 109
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 21
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 2.17
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 168249,
+        "description": "Pork, fresh, loin, tenderloin, separable lean only, raw",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:05:32.483Z",
+        "url": "https://fdc.nal.usda.gov/food-details/168249/nutrients",
+        "version": "SR Legacy / 2019-04-01 / b04c119ef19e0624",
+        "raw_sha256": "b04c119ef19e062456cc68c825a6c375ad4862756630d29e55cce535c18175e7",
+        "transport": "api_search_snapshot",
+        "query_sha256": "31487d672abceb9f59f91888b3a839348fbd1a1dad5872850748e11faba0f4c4"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 340,
+        "protein_g": 0.1,
+        "carbohydrate_g": 82,
+        "fat_g": 0.2
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 1,
+          "saturated_fat_g": null
+        },
+        "evidence": {
+          "fiber_g": {
+            "column": "S",
+            "unit": "g",
+            "raw_value": "(0)",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "column": "X",
+            "unit": "mg",
+            "raw_value": "1",
+            "amount_per_100g": 1
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "identifier": "ENERC_KCAL",
+          "column": "G",
+          "cell": "G276",
+          "unit": "kcal",
+          "raw_value": "340",
+          "amount_per_100g": 340,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "protein_g": {
+          "identifier": "PROT-",
+          "column": "J",
+          "cell": "J276",
+          "unit": "g",
+          "raw_value": "0.1",
+          "amount_per_100g": 0.1,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "carbohydrate_g": {
+          "identifier": "CHOCDF-",
+          "column": "U",
+          "cell": "U276",
+          "unit": "g",
+          "raw_value": "82.0",
+          "amount_per_100g": 82,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "fat_g": {
+          "identifier": "FAT-",
+          "column": "M",
+          "cell": "M276",
+          "unit": "g",
+          "raw_value": "0.2",
+          "amount_per_100g": 0.2,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        }
+      },
+      "source": {
+        "provider": "mext",
+        "name": "MEXT 日本食品標準成分表",
+        "food_id": "02033",
+        "description": "＜でん粉・でん粉製品＞　（でん粉類）　さつまいもでん粉",
+        "data_type": "MEXT Standard Tables",
+        "publication_date": "2026-03-27",
+        "retrieved_at": "2026-11-27T00:49:38.602Z",
+        "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02033_7",
+        "version": "日本食品標準成分表（八訂）増補2023年 / 正誤表2026-03-27 / 94572fc8b5297c2c",
+        "raw_sha256": "94572fc8b5297c2c8df9efd816ea3316d0d9ad4cd5c1a1ffb9cb1a061200466b",
+        "transport": "official_bulk_xlsx",
+        "dataset_url": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_02.xlsx",
+        "dataset_sha256": "0d5a77077dd6cd91cbc2e6e317b8b218a38728c409eed452f1c10635a0d3099c",
+        "sheet_name": "表全体",
+        "row_number": 276,
+        "license": {
+          "name": "MEXT food composition data reuse with attribution",
+          "url": "https://www.mext.go.jp/a_menu/syokuhinseibun/",
+          "attribution": "出典：日本食品標準成分表（八訂）増補2023年（文部科学省）。本项目加工计算。"
+        },
+        "nutrient_definition": {
+          "carbohydrate_g": "CHOCDF-: 差减法总碳水，保留来源口径，不替换为可利用碳水",
+          "energy_kcal": "保留日本成分表能量值，未按4/4/9改写"
+        }
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 0,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 0
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 4,
+          "saturated_fat_g": 0
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 4
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 0
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 173647,
+        "description": "Beverages, water, tap, drinking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:44:44.623Z",
+        "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 9b571683e1495690",
+        "raw_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+        "transport": "api_search_snapshot",
+        "query_sha256": "d0226ae1cba70a38d6c16dd9c6d4a74a3da4008eb3971e9d0ae8ce010d0666f1"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 0,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 0
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 4,
+          "saturated_fat_g": 0
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 4
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 0
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 173647,
+        "description": "Beverages, water, tap, drinking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:44:44.623Z",
+        "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 9b571683e1495690",
+        "raw_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+        "transport": "api_search_snapshot",
+        "query_sha256": "d0226ae1cba70a38d6c16dd9c6d4a74a3da4008eb3971e9d0ae8ce010d0666f1"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 0,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 0
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 38800,
+          "saturated_fat_g": 0
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 38800
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 0
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 173468,
+        "description": "Salt, table",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:06:29.343Z",
+        "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+        "version": "SR Legacy / 2019-04-01 / ac568d3b3b1111f4",
+        "raw_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc",
+        "transport": "api_search_snapshot",
+        "query_sha256": "8ec891215cf4085bf50721964945ea9f539f0d34945fa9a51920288f4bce172d"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 32,
+        "protein_g": 1.83,
+        "carbohydrate_g": 7.34,
+        "fat_g": 0.19
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 2.33,
+          "added_sugars_g": null,
+          "fiber_g": 2.6,
+          "sodium_mg": 16,
+          "saturated_fat_g": 0.032
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 2.33
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 2.6
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 16
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.032
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 32
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 1.83
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 7.34
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.19
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 170005,
+        "description": "Onions, spring or scallions (includes tops and bulb), raw",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:01:01.945Z",
+        "url": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 03035a02e7636a80",
+        "raw_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec",
+        "transport": "api_search_snapshot",
+        "query_sha256": "416b8b0bce821dae5c07e19da1ce978c892bc5a9ebdd2b571af1842bcb1490ac"
+      }
+    }
+  ],
+  "calculation": {
+    "ingredients": [
+      {
+        "key": "pork",
+        "name": "去筋膜生猪里脊",
+        "source_state": "raw",
+        "quantity": {
+          "value": 130,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+        },
+        "food": {
+          "description": "Pork, fresh, loin, tenderloin, separable lean only, raw",
+          "snapshot_sha256": "b04c119ef19e062456cc68c825a6c375ad4862756630d29e55cce535c18175e7",
+          "data_type": "SR Legacy",
+          "fdc_id": 168249
+        },
+        "per_100g": {
+          "energy_kcal": 109,
+          "protein_g": 21,
+          "carbohydrate_g": 0,
+          "fat_g": 2.17
+        },
+        "edible_g": 130
+      },
+      {
+        "key": "sweet-potato-starch",
+        "name": "红薯淀粉",
+        "source_state": "raw",
+        "quantity": {
+          "value": 24,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+        },
+        "food": {
+          "description": "＜でん粉・でん粉製品＞　（でん粉類）　さつまいもでん粉",
+          "snapshot_sha256": "94572fc8b5297c2c8df9efd816ea3316d0d9ad4cd5c1a1ffb9cb1a061200466b",
+          "data_type": "MEXT Standard Tables",
+          "provider": "mext",
+          "food_id": "02033"
+        },
+        "per_100g": {
+          "energy_kcal": 340,
+          "protein_g": 0.1,
+          "carbohydrate_g": 82,
+          "fat_g": 0.2
+        },
+        "edible_g": 24
+      },
+      {
+        "key": "meat-water",
+        "name": "调肉糜用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 20,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+        },
+        "food": {
+          "description": "Beverages, water, tap, drinking",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+          "data_type": "SR Legacy",
+          "fdc_id": 173647
+        },
+        "per_100g": {
+          "energy_kcal": 0,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 0
+        },
+        "edible_g": 20
+      },
+      {
+        "key": "broth-water",
+        "name": "清汤用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 275,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+        },
+        "food": {
+          "description": "Beverages, water, tap, drinking",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+          "data_type": "SR Legacy",
+          "fdc_id": 173647
+        },
+        "per_100g": {
+          "energy_kcal": 0,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 0
+        },
+        "edible_g": 275
+      },
+      {
+        "key": "salt",
+        "name": "食盐",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 1,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+        },
+        "food": {
+          "description": "Salt, table",
+          "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc",
+          "data_type": "SR Legacy",
+          "fdc_id": 173468
+        },
+        "per_100g": {
+          "energy_kcal": 0,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 0
+        },
+        "edible_g": 1
+      },
+      {
+        "key": "scallion",
+        "name": "生葱花",
+        "source_state": "raw",
+        "quantity": {
+          "value": 4,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+        },
+        "food": {
+          "description": "Onions, spring or scallions (includes tops and bulb), raw",
+          "snapshot_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec",
+          "data_type": "SR Legacy",
+          "fdc_id": 170005
+        },
+        "per_100g": {
+          "energy_kcal": 32,
+          "protein_g": 1.83,
+          "carbohydrate_g": 7.34,
+          "fat_g": 0.19
+        },
+        "edible_g": 4
+      }
+    ],
+    "total": {
+      "energy_kcal": 224.58,
+      "protein_g": 27.3972,
+      "carbohydrate_g": 19.9736,
+      "fat_g": 2.8766
+    },
+    "final_edible_g": 435,
+    "per_100g": {
+      "energy_kcal": 51.627586,
+      "protein_g": 6.298207,
+      "carbohydrate_g": 4.591632,
+      "fat_g": 0.661287
+    }
+  },
+  "quality_checks": {
+    "energy_from_macros_kcal": 49.51093899999999,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

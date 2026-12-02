@@ -2,8 +2,14 @@ import { useCallback, useEffect, useRef } from "react";
 import { useCatalogStore } from "@/stores/catalog-store";
 
 import { getPage } from "@/lib/site-navigation";
+import type { Catalog } from "@/lib/catalog";
 
 const entryMarker = "recipe-art-catalog:dish";
+const hasDish = (catalog: Catalog, key: string) =>
+  catalog.artworks.some(
+    (item) =>
+      item.key === key || item.product_cards?.some((card) => card.id === key),
+  );
 
 function historyState() {
   const state: unknown = window.history.state;
@@ -25,7 +31,7 @@ export function useDishNavigation() {
       if (getPage() !== "catalog") return;
       const url = new URL(window.location.href);
       const key = url.searchParams.get("dish");
-      if (key !== null && !catalog.artworks.some((item) => item.key === key)) {
+      if (key !== null && !hasDish(catalog, key)) {
         url.searchParams.delete("dish");
         const state = historyState();
         delete state[entryMarker];
@@ -48,7 +54,7 @@ export function useDishNavigation() {
       const currentKey = url.searchParams.get("dish");
       const state = historyState();
       if (key !== null) {
-        if (!catalog?.artworks.some((item) => item.key === key)) return;
+        if (!catalog || !hasDish(catalog, key)) return;
         closing.current = false;
         if (currentKey !== key) {
           url.searchParams.set("dish", key);

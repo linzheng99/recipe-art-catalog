@@ -449,6 +449,398 @@
           }
         ]
       }
+    },
+    {
+      "id": "food-master-kong-cn-braised-beef-110g",
+      "name": "康师傅 红烧牛肉面（经典桶 110 克）",
+      "kind": "branded_food",
+      "artwork_key": "regular-instant-noodle-cup",
+      "brand": "康师傅",
+      "market": "CN-mainland",
+      "source_status": "official_data_unavailable",
+      "reason": "已核对中国大陆桶装规格，暂缺对应包装的完整营养表。可展开查看按商品净含量计算的干态整桶参考。",
+      "review": {
+        "status": "reviewed_without_reference",
+        "reviewer": "Codex evidence review; no human or brand sign-off claimed",
+        "reviewed_at": "2026-11-18",
+        "evidence": [
+          {
+            "url": "https://csbidding.csair.cn/cms/nfhk/webfile/zbcg/zbgg/20241128/1046843609426427904.html",
+            "note": "南方航空采购公告第110项列出康师傅经典桶红烧牛肉，110克/桶。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01057_7",
+            "note": "日本文部科学省 01057，干态油炸方便面含随附调料，用于规格净重换算。只作通用代理。"
+          }
+        ]
+      },
+      "packaged_reference": {
+        "grams": 110,
+        "food": {
+          "provider": "mext",
+          "food_id": "01057",
+          "description": "こむぎ　［即席めん類］　即席中華めん　油揚げ　乾　（添付調味料等を含むもの）",
+          "data_type": "MEXT Standard Tables",
+          "snapshot_sha256": "bcd889f502b24c8c5dcaf670746182d1019f6b0117b99014d89b19d37404cdf7"
+        }
+      },
+      "catalog_card": true
+    },
+    {
+      "id": "food-master-kong-cn-spicy-beef-102g",
+      "name": "康师傅 香辣牛肉面（经典桶 102 克）",
+      "kind": "branded_food",
+      "artwork_key": "regular-instant-noodle-cup",
+      "brand": "康师傅",
+      "market": "CN-mainland",
+      "source_status": "official_data_unavailable",
+      "reason": "已核对中国大陆桶装规格，暂缺对应包装的完整营养表。可展开查看按商品净含量计算的干态整桶参考。",
+      "review": {
+        "status": "reviewed_without_reference",
+        "reviewer": "Codex evidence review; no human or brand sign-off claimed",
+        "reviewed_at": "2026-11-18",
+        "evidence": [
+          {
+            "url": "https://csbidding.csair.cn/cms/nfhk/webfile/zbcg/zbgg/20241128/1046843609426427904.html",
+            "note": "南方航空采购公告第111项列出康师傅经典桶香辣牛肉，102克/桶。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01057_7",
+            "note": "日本文部科学省 01057，干态油炸方便面含随附调料，用于规格净重换算。只作通用代理。"
+          }
+        ]
+      },
+      "packaged_reference": {
+        "grams": 102,
+        "food": {
+          "provider": "mext",
+          "food_id": "01057",
+          "description": "こむぎ　［即席めん類］　即席中華めん　油揚げ　乾　（添付調味料等を含むもの）",
+          "data_type": "MEXT Standard Tables",
+          "snapshot_sha256": "bcd889f502b24c8c5dcaf670746182d1019f6b0117b99014d89b19d37404cdf7"
+        }
+      },
+      "catalog_card": true
+    },
+    {
+      "id": "food-master-kong-cn-mushroom-chicken-102g",
+      "name": "康师傅 香菇炖鸡面（桶装 102 克）",
+      "kind": "branded_food",
+      "artwork_key": "regular-instant-noodle-cup",
+      "brand": "康师傅",
+      "market": "CN-mainland",
+      "source_status": "official_data_unavailable",
+      "reason": "已核对中国大陆桶装规格，暂缺对应包装的完整营养表。可展开查看按商品净含量计算的干态整桶参考。",
+      "review": {
+        "status": "reviewed_without_reference",
+        "reviewer": "Codex evidence review; no human or brand sign-off claimed",
+        "reviewed_at": "2026-11-18",
+        "evidence": [
+          {
+            "url": "https://csbidding.csair.cn/cms/nfhk/webfile/zbcg/zbgg/20241128/1046843609426427904.html",
+            "note": "南方航空采购公告第114项列出康师傅桶装香菇炖鸡，102克/桶。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01057_7",
+            "note": "日本文部科学省 01057，干态油炸方便面含随附调料，用于规格净重换算。只作通用代理。"
+          }
+        ]
+      },
+      "packaged_reference": {
+        "grams": 102,
+        "food": {
+          "provider": "mext",
+          "food_id": "01057",
+          "description": "こむぎ　［即席めん類］　即席中華めん　油揚げ　乾　（添付調味料等を含むもの）",
+          "data_type": "MEXT Standard Tables",
+          "snapshot_sha256": "bcd889f502b24c8c5dcaf670746182d1019f6b0117b99014d89b19d37404cdf7"
+        }
+      },
+      "catalog_card": true
+    },
+    {
+      "id": "food-master-kong-cn-shrimp-fishcake-102g",
+      "name": "康师傅 鲜虾鱼板面（桶装 102 克）",
+      "kind": "branded_food",
+      "artwork_key": "regular-instant-noodle-cup",
+      "brand": "康师傅",
+      "market": "CN-mainland",
+      "source_status": "official_data_unavailable",
+      "reason": "已核对中国大陆桶装规格，暂缺对应包装的完整营养表。可展开查看按商品净含量计算的干态整桶参考。",
+      "review": {
+        "status": "reviewed_without_reference",
+        "reviewer": "Codex evidence review; no human or brand sign-off claimed",
+        "reviewed_at": "2026-11-18",
+        "evidence": [
+          {
+            "url": "https://csbidding.csair.cn/cms/nfhk/webfile/zbcg/zbgg/20241128/1046843609426427904.html",
+            "note": "南方航空采购公告第113项列出康师傅桶装鲜虾鱼板，102克/桶。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01057_7",
+            "note": "日本文部科学省 01057，干态油炸方便面含随附调料，用于规格净重换算。只作通用代理。"
+          }
+        ]
+      },
+      "packaged_reference": {
+        "grams": 102,
+        "food": {
+          "provider": "mext",
+          "food_id": "01057",
+          "description": "こむぎ　［即席めん類］　即席中華めん　油揚げ　乾　（添付調味料等を含むもの）",
+          "data_type": "MEXT Standard Tables",
+          "snapshot_sha256": "bcd889f502b24c8c5dcaf670746182d1019f6b0117b99014d89b19d37404cdf7"
+        }
+      },
+      "catalog_card": true
+    },
+    {
+      "id": "food-master-kong-cn-pickled-cabbage-beef-big-159g",
+      "name": "康师傅 老坛酸菜牛肉面（大食桶 159 克）",
+      "kind": "branded_food",
+      "artwork_key": "regular-instant-noodle-cup",
+      "brand": "康师傅",
+      "market": "CN-mainland",
+      "source_status": "official_data_unavailable",
+      "reason": "已核对中国大陆桶装规格，暂缺对应包装的完整营养表。可展开查看按商品净含量计算的干态整桶参考。",
+      "review": {
+        "status": "reviewed_without_reference",
+        "reviewer": "Codex evidence review; no human or brand sign-off claimed",
+        "reviewed_at": "2026-11-18",
+        "evidence": [
+          {
+            "url": "https://www.chinapost.com.cn/res/ChinaPostJT/2412/43d9812f45ab2d08cfaa365c67405525.pdf",
+            "note": "中国邮政采购附件第183项列出康师傅老坛酸菜牛肉BIG大食桶159克，条码6920152424285。"
+          },
+          {
+            "url": "https://hiyou.co/products/master-kong-big-bowl-noodle-pickled-cabbage-159g",
+            "note": "英国零售商条码、口味和净含量与采购资料匹配。每100克数据可作参考，未核对到中国大陆桶身原标签。"
+          }
+        ]
+      },
+      "packaged_reference": {
+        "grams": 159,
+        "listing": {
+          "snapshot": "master-kong-hiyou-6920152424285-20261118",
+          "barcode": "6920152424285",
+          "snapshot_sha256": "7e72a32bfd1039d894ac04d8094e2cbda9d339bf3d395afffe01e0a7137a11a3"
+        }
+      },
+      "catalog_card": true
+    },
+    {
+      "id": "food-yogurt-plain-whole",
+      "name": "全脂原味酸奶",
+      "kind": "generic_food",
+      "artwork_key": "plain-unsweetened-greek-yogurt",
+      "food": {
+        "fdc_id": 171284,
+        "description": "Yogurt, plain, whole milk",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "2b4f166797d9a13be4be7c63c439f22c980d7bad374319ebf1d59dc77f55742d"
+      },
+      "scope": "每100克可直接食用的牛乳酸奶。普通酸奶、全脂牛乳发酵，未浓缩。不含额外糖、蜂蜜、果酱或配料；乳中天然糖仍计入。不适用于酸奶饮品或具体品牌。",
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or USDA sign-off claimed",
+        "reviewed_at": "2026-11-18",
+        "evidence": [
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171284/nutrients",
+            "note": "Yogurt, plain, whole milk；核对脂肪类型、风味及每100克可食成品基准，记录 USDA 版本与原始响应摘要。"
+          },
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-unsweetened-greek-yogurt.md",
+            "note": "沿用现有无品牌酸奶示意图；图片不代表本条与原方案的配方相同。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "food-yogurt-plain-lowfat",
+      "name": "低脂原味酸奶",
+      "kind": "generic_food",
+      "artwork_key": "plain-unsweetened-greek-yogurt",
+      "food": {
+        "fdc_id": 170886,
+        "description": "Yogurt, plain, low fat",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "e3700c967829cca6460d0d5bddc90ab389ff28106ca65c89deb3bc81810dc9cd"
+      },
+      "scope": "每100克可直接食用的牛乳酸奶。普通酸奶、低脂牛乳发酵，未浓缩。不含额外糖、蜂蜜、果酱或配料；乳中天然糖仍计入。不适用于酸奶饮品或具体品牌。",
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or USDA sign-off claimed",
+        "reviewed_at": "2026-11-18",
+        "evidence": [
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170886/nutrients",
+            "note": "Yogurt, plain, low fat；核对脂肪类型、风味及每100克可食成品基准，记录 USDA 版本与原始响应摘要。"
+          },
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-unsweetened-greek-yogurt.md",
+            "note": "沿用现有无品牌酸奶示意图；图片不代表本条与原方案的配方相同。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "food-yogurt-plain-nonfat",
+      "name": "脱脂原味酸奶",
+      "kind": "generic_food",
+      "artwork_key": "plain-unsweetened-greek-yogurt",
+      "food": {
+        "fdc_id": 170887,
+        "description": "Yogurt, plain, skim milk",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "d31b950383174f124a8a812e7c92a9f1fc29a8fb5a026a7db7c3f7bf674ded54"
+      },
+      "scope": "每100克可直接食用的牛乳酸奶。普通酸奶、脱脂牛乳发酵，未浓缩。不含额外糖、蜂蜜、果酱或配料；乳中天然糖仍计入。不适用于酸奶饮品或具体品牌。",
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or USDA sign-off claimed",
+        "reviewed_at": "2026-11-18",
+        "evidence": [
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170887/nutrients",
+            "note": "Yogurt, plain, skim milk；核对脂肪类型、风味及每100克可食成品基准，记录 USDA 版本与原始响应摘要。"
+          },
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-unsweetened-greek-yogurt.md",
+            "note": "沿用现有无品牌酸奶示意图；图片不代表本条与原方案的配方相同。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "food-yogurt-greek-plain-whole",
+      "name": "全脂原味希腊酸奶",
+      "kind": "generic_food",
+      "artwork_key": "plain-unsweetened-greek-yogurt",
+      "food": {
+        "fdc_id": 171304,
+        "description": "Yogurt, Greek, plain, whole milk",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "c57fd61a5101f3152ba8f80f8973823cab21e33bbbbc3434f254beb4becf81d6"
+      },
+      "scope": "每100克可直接食用的牛乳酸奶。全脂原味希腊酸奶，此条目每100克约含5克脂肪。不含额外糖、蜂蜜、果酱或配料；乳中天然糖仍计入。不适用于酸奶饮品或具体品牌。",
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or USDA sign-off claimed",
+        "reviewed_at": "2026-11-18",
+        "evidence": [
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171304/nutrients",
+            "note": "Yogurt, Greek, plain, whole milk；核对脂肪类型、风味及每100克可食成品基准，记录 USDA 版本与原始响应摘要。"
+          },
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-unsweetened-greek-yogurt.md",
+            "note": "沿用现有无品牌酸奶示意图；图片不代表本条与原方案的配方相同。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "food-yogurt-greek-plain-lowfat",
+      "name": "低脂原味希腊酸奶",
+      "kind": "generic_food",
+      "artwork_key": "plain-unsweetened-greek-yogurt",
+      "food": {
+        "fdc_id": 170903,
+        "description": "Yogurt, Greek, plain, lowfat",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "8751d03845e797b7d6b94fe6240725d2c77c1e376780fae0e7573af0239190eb"
+      },
+      "scope": "每100克可直接食用的牛乳酸奶。低脂原味希腊酸奶，此条目每100克约含2克脂肪。不含额外糖、蜂蜜、果酱或配料；乳中天然糖仍计入。不适用于酸奶饮品或具体品牌。",
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or USDA sign-off claimed",
+        "reviewed_at": "2026-11-18",
+        "evidence": [
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170903/nutrients",
+            "note": "Yogurt, Greek, plain, lowfat；核对脂肪类型、风味及每100克可食成品基准，记录 USDA 版本与原始响应摘要。"
+          },
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-unsweetened-greek-yogurt.md",
+            "note": "沿用现有无品牌酸奶示意图；图片不代表本条与原方案的配方相同。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "food-yogurt-greek-plain-nonfat",
+      "name": "脱脂原味希腊酸奶",
+      "kind": "generic_food",
+      "artwork_key": "plain-unsweetened-greek-yogurt",
+      "profile_id": "plain-unsweetened-greek-yogurt-v1",
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or USDA sign-off claimed",
+        "reviewed_at": "2026-11-18",
+        "evidence": [
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/330137/nutrients",
+            "note": "Yogurt, Greek, plain, nonfat；核对脂肪类型、风味及每100克可食成品基准，记录 USDA 版本与原始响应摘要。"
+          },
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-unsweetened-greek-yogurt.md",
+            "note": "复用现有脱脂原味方案。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "food-yogurt-greek-vanilla-nonfat",
+      "name": "脱脂香草味希腊酸奶",
+      "kind": "generic_food",
+      "artwork_key": "plain-unsweetened-greek-yogurt",
+      "food": {
+        "fdc_id": 170902,
+        "description": "Yogurt, Greek, vanilla, nonfat",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "f77e005c445ffc2e4449aec23076827a2f5dc376a21378cf06bd372687948392"
+      },
+      "scope": "每100克可直接食用的牛乳酸奶。仅适用于 USDA 的通用脱脂香草风味希腊酸奶。风味配料已含在成品营养中，不作为无添加糖、其他口味或品牌酸奶的参考。",
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or USDA sign-off claimed",
+        "reviewed_at": "2026-11-18",
+        "evidence": [
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170902/nutrients",
+            "note": "Yogurt, Greek, vanilla, nonfat；核对脂肪类型、风味及每100克可食成品基准，记录 USDA 版本与原始响应摘要。"
+          },
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-unsweetened-greek-yogurt.md",
+            "note": "沿用现有无品牌酸奶示意图；图片不代表本条与原方案的配方相同。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "food-yogurt-strained-dry-plain",
+      "name": "干噎酸奶（原味）",
+      "kind": "generic_food",
+      "artwork_key": "plain-unsweetened-greek-yogurt",
+      "source_status": "direct_data_unavailable",
+      "fallback_food_id": "food-yogurt-greek-plain-whole",
+      "reason": "只在原味、无额外糖和配料、乳脂类型不明时用全脂原味希腊酸奶作同类粗估。乳清滤除程度会改变每100克成分；很干的自制品和加糖、加奶油或加果料的产品不适用。已知品牌、规格或乳脂类型时优先采用实际标签或匹配的来源。",
+      "review": {
+        "status": "reviewed_without_reference",
+        "reviewer": "Codex evidence review; no human or USDA sign-off claimed",
+        "reviewed_at": "2026-11-18",
+        "evidence": [
+          {
+            "url": "https://news.cau.edu.cn/mtndnew/8ab975cff00d4851852d9c3ace6af8bf.htm",
+            "note": "沥除乳清可做成浓稠酸奶，不同市售产品配料与营养值不统一。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171304/nutrients",
+            "note": "同类代理是 USDA 全脂原味希腊酸奶；未核实干噎酸奶与该成品等同，保留直接营养未知。"
+          }
+        ]
+      }
     }
   ]
 }

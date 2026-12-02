@@ -1,0 +1,314 @@
+{
+  "schema_version": 1,
+  "id": "regular-instant-noodle-cup-v1",
+  "recipe_id": "catalog-regular-instant-noodle-cup",
+  "recipe_blob_sha": "c2b1e915bfc2ca60ca1c768ce47d975a3e713855",
+  "version": "1",
+  "data_version": "1fccc3ea8fa5b3ed",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "recipe_estimate",
+  "reference_kind": "single_food_composition",
+  "recipe_basis": "source_recipe",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "普通油炸型桶装汤面，含随附调味料，冲泡后连面和汤作为整体计重。",
+  "match": {
+    "food_identity": "通用油炸式桶装方便汤面",
+    "state": "cooked",
+    "cooking_method": "hot_water_rehydrated",
+    "edible_part": "冲泡后方便面、调味料及全部面汤",
+    "oil_added": false,
+    "sugar_added": false,
+    "sauce_added": true,
+    "brand": null,
+    "excludes": [
+      "干面饼或沥汤拌面",
+      "另加蛋、肉或调料",
+      "指定品牌、规格及不同用水量"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 100,
+    "protein_g": 2.3,
+    "carbohydrate_g": 13.4,
+    "fat_g": 4.4
+  },
+  "additional_nutrients": {
+    "rules_version": "additional-nutrients-1.0.0",
+    "per_100g": {
+      "total_sugars_g": null,
+      "added_sugars_g": null,
+      "fiber_g": 0.5,
+      "sodium_mg": 430,
+      "saturated_fat_g": null
+    },
+    "recipe_total": {
+      "total_sugars_g": null,
+      "added_sugars_g": null,
+      "fiber_g": 0.5,
+      "sodium_mg": 430,
+      "saturated_fat_g": null
+    },
+    "retention_correction": "not_applied"
+  },
+  "source": {
+    "name": "MEXT 日本食品標準成分表",
+    "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01198_7",
+    "version": "1fccc3ea8fa5b3ed",
+    "fdc_ids": [],
+    "providers": [
+      "mext"
+    ],
+    "food_ids": [
+      {
+        "provider": "mext",
+        "id": "01198"
+      }
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": false,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/regular-instant-noodle-cup.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "c2b1e915bfc2ca60ca1c768ce47d975a3e713855"
+  },
+  "profile": {
+    "id": "regular-instant-noodle-cup-v1",
+    "version": "1",
+    "recipe_id": "catalog-regular-instant-noodle-cup",
+    "recipe_blob_sha": "c2b1e915bfc2ca60ca1c768ce47d975a3e713855",
+    "recipe_basis": "source_recipe",
+    "default_for_artwork": true,
+    "method": "recipe_estimate",
+    "ingredients": [
+      {
+        "key": "regular-instant-noodle-cup",
+        "name": "普通油炸型桶装汤面，含随附调味料，冲泡后连面和汤作为整体计重。",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 100,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "官方成分表冲泡后整体、含随附调味料，每100克可食部。"
+        },
+        "food": {
+          "provider": "mext",
+          "food_id": "01198",
+          "description": "こむぎ　［即席めん類］　即席中華めん　油揚げ　調理後全体　（添付調味料等を含むもの）",
+          "data_type": "MEXT Standard Tables",
+          "snapshot_sha256": "4e86a74e9349ad3fc3e27fb2b5dacd6374fee52177845b265231394ad44a9b28"
+        }
+      }
+    ],
+    "final_weight": {
+      "grams": 100,
+      "method": "prepared_mix_mass_balance",
+      "evidence": "同一成品依官方数据按每100克归一。"
+    },
+    "process": {
+      "method": "edible_weight_normalization",
+      "retention_correction": "not_applied",
+      "no_heating_after_weighing": true,
+      "all_edible_material_retained": true
+    },
+    "scope": "普通油炸型桶装汤面，含随附调味料，冲泡后连面和汤作为整体计重。",
+    "match": {
+      "food_identity": "通用油炸式桶装方便汤面",
+      "state": "cooked",
+      "cooking_method": "hot_water_rehydrated",
+      "edible_part": "冲泡后方便面、调味料及全部面汤",
+      "oil_added": false,
+      "sugar_added": false,
+      "sauce_added": true,
+      "brand": null,
+      "excludes": [
+        "干面饼或沥汤拌面",
+        "另加蛋、肉或调料",
+        "指定品牌、规格及不同用水量"
+      ]
+    },
+    "assumptions": [
+      "按冲泡后的面与汤实际称重，去掉包装和桶盖。随附料包已含在成分表参考内，冲泡时不额外添加鸡蛋、肉或油。"
+    ],
+    "uncertainty": [
+      "MEXT 01198 为按干品条目推计的冲泡成品参考。品牌、规格、加水量和喝汤比例会影响实际值；具体商品使用对应包装标签。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-17",
+      "checks": {
+        "food_identity": "来源表的油炸型方便面及随附调味料。",
+        "state_and_cooking": "冲泡后整体。",
+        "edible_part": "连面和汤计重，排除容器。",
+        "additions": "按冲泡后的面与汤实际称重，去掉包装和桶盖。随附料包已含在成分表参考内，冲泡时不额外添加鸡蛋、肉或油。",
+        "brand": "通用食品，无指定品牌。",
+        "recipe_version": "c2b1e915bfc2ca60ca1c768ce47d975a3e713855"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/regular-instant-noodle-cup.md",
+          "note": "项目通用食品范围和冲泡方式。"
+        },
+        {
+          "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01198_7",
+          "note": "MEXT 01198 油炸方便面冲泡后整体，含随附调味料；沿用来源推计值。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 100,
+        "protein_g": 2.3,
+        "carbohydrate_g": 13.4,
+        "fat_g": 4.4
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "fiber_g": 0.5,
+          "sodium_mg": 430,
+          "saturated_fat_g": null
+        },
+        "evidence": {
+          "fiber_g": {
+            "column": "S",
+            "unit": "g",
+            "raw_value": "(0.5)",
+            "amount_per_100g": 0.5
+          },
+          "sodium_mg": {
+            "column": "X",
+            "unit": "mg",
+            "raw_value": "(430)",
+            "amount_per_100g": 430
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "identifier": "ENERC_KCAL",
+          "column": "G",
+          "cell": "G85",
+          "unit": "kcal",
+          "raw_value": "100",
+          "amount_per_100g": 100,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "protein_g": {
+          "identifier": "PROT-",
+          "column": "J",
+          "cell": "J85",
+          "unit": "g",
+          "raw_value": "(2.3)",
+          "amount_per_100g": 2.3,
+          "estimated_in_source": true,
+          "trace_in_source": false
+        },
+        "carbohydrate_g": {
+          "identifier": "CHOCDF-",
+          "column": "U",
+          "cell": "U85",
+          "unit": "g",
+          "raw_value": "(13.4)",
+          "amount_per_100g": 13.4,
+          "estimated_in_source": true,
+          "trace_in_source": false
+        },
+        "fat_g": {
+          "identifier": "FAT-",
+          "column": "M",
+          "cell": "M85",
+          "unit": "g",
+          "raw_value": "(4.4)",
+          "amount_per_100g": 4.4,
+          "estimated_in_source": true,
+          "trace_in_source": false
+        }
+      },
+      "source": {
+        "provider": "mext",
+        "name": "MEXT 日本食品標準成分表",
+        "food_id": "01198",
+        "description": "こむぎ　［即席めん類］　即席中華めん　油揚げ　調理後全体　（添付調味料等を含むもの）",
+        "data_type": "MEXT Standard Tables",
+        "publication_date": "2026-03-27",
+        "retrieved_at": "2026-11-17T13:53:23.110Z",
+        "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01198_7",
+        "version": "日本食品標準成分表（八訂）増補2023年 / 正誤表2026-03-27 / 4e86a74e9349ad3f",
+        "raw_sha256": "4e86a74e9349ad3fc3e27fb2b5dacd6374fee52177845b265231394ad44a9b28",
+        "transport": "official_bulk_xlsx",
+        "dataset_url": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_02.xlsx",
+        "dataset_sha256": "0d5a77077dd6cd91cbc2e6e317b8b218a38728c409eed452f1c10635a0d3099c",
+        "sheet_name": "表全体",
+        "row_number": 85,
+        "license": {
+          "name": "MEXT food composition data reuse with attribution",
+          "url": "https://www.mext.go.jp/a_menu/syokuhinseibun/",
+          "attribution": "出典：日本食品標準成分表（八訂）増補2023年（文部科学省）。本项目加工计算。"
+        },
+        "nutrient_definition": {
+          "carbohydrate_g": "CHOCDF-: 差减法总碳水，保留来源口径，不替换为可利用碳水",
+          "energy_kcal": "保留日本成分表能量值，未按4/4/9改写"
+        }
+      }
+    }
+  ],
+  "calculation": {
+    "ingredients": [
+      {
+        "key": "regular-instant-noodle-cup",
+        "name": "普通油炸型桶装汤面，含随附调味料，冲泡后连面和汤作为整体计重。",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 100,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "官方成分表冲泡后整体、含随附调味料，每100克可食部。"
+        },
+        "food": {
+          "provider": "mext",
+          "food_id": "01198",
+          "description": "こむぎ　［即席めん類］　即席中華めん　油揚げ　調理後全体　（添付調味料等を含むもの）",
+          "data_type": "MEXT Standard Tables",
+          "snapshot_sha256": "4e86a74e9349ad3fc3e27fb2b5dacd6374fee52177845b265231394ad44a9b28"
+        },
+        "per_100g": {
+          "energy_kcal": 100,
+          "protein_g": 2.3,
+          "carbohydrate_g": 13.4,
+          "fat_g": 4.4
+        },
+        "edible_g": 100
+      }
+    ],
+    "total": {
+      "energy_kcal": 100,
+      "protein_g": 2.3,
+      "carbohydrate_g": 13.4,
+      "fat_g": 4.4
+    },
+    "final_edible_g": 100,
+    "per_100g": {
+      "energy_kcal": 100,
+      "protein_g": 2.3,
+      "carbohydrate_g": 13.4,
+      "fat_g": 4.4
+    }
+  },
+  "quality_checks": {
+    "energy_from_macros_kcal": 102.4,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

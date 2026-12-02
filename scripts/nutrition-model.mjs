@@ -1,6 +1,7 @@
 import { sha256 } from "./nutrition-usda.mjs";
 import { readCompositionSnapshot } from "./nutrition-composition.mjs";
 import { validKRDAID } from "./nutrition-krda.mjs";
+import { readAdditional } from "./nutrition-additional.mjs";
 
 export const RULES_VERSION = "nutrition-1.6.0";
 export const nutrientFields = {
@@ -130,6 +131,7 @@ export function readFoodSnapshot(snapshot, expected) {
   checkNutrientMass(values);
   return {
     per_100g: values,
+    additional_nutrients: readAdditional(snapshot),
     nutrient_evidence: evidence,
     source: {
       name: "USDA FoodData Central",

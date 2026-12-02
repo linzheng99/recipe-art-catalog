@@ -1,0 +1,315 @@
+{
+  "schema_version": 1,
+  "id": "boiled-king-oyster-v1",
+  "recipe_id": "catalog-boiled-king-oyster",
+  "recipe_blob_sha": "02a448deafb793aba75920df15ca272e8ac386c3",
+  "version": "1",
+  "data_version": "937637bce527dc86",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "recipe_estimate",
+  "reference_kind": "single_food_composition",
+  "recipe_basis": "source_recipe",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "每100克清水煮杏鲍菇的可食熟重，沥水称量。仅计鲜杏鲍菇可食部分和清水。",
+  "match": {
+    "food_identity": "鲜杏鲍菇可食部分",
+    "state": "cooked",
+    "cooking_method": "boiled_drained",
+    "edible_part": "鲜杏鲍菇可食部分",
+    "oil_added": false,
+    "sugar_added": false,
+    "sauce_added": false,
+    "brand": null,
+    "excludes": [
+      "额外油、糖和酱料",
+      "不同加工或称重状态"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 32,
+    "protein_g": 3.2,
+    "carbohydrate_g": 6.5,
+    "fat_g": 0.5
+  },
+  "additional_nutrients": {
+    "rules_version": "additional-nutrients-1.0.0",
+    "per_100g": {
+      "total_sugars_g": null,
+      "added_sugars_g": null,
+      "fiber_g": 4.8,
+      "sodium_mg": 2,
+      "saturated_fat_g": null
+    },
+    "recipe_total": {
+      "total_sugars_g": null,
+      "added_sugars_g": null,
+      "fiber_g": 4.8,
+      "sodium_mg": 2,
+      "saturated_fat_g": null
+    },
+    "retention_correction": "not_applied"
+  },
+  "source": {
+    "name": "MEXT 日本食品標準成分表",
+    "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08048_7",
+    "version": "937637bce527dc86",
+    "fdc_ids": [],
+    "providers": [
+      "mext"
+    ],
+    "food_ids": [
+      {
+        "provider": "mext",
+        "id": "08048"
+      }
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": false,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-king-oyster.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "02a448deafb793aba75920df15ca272e8ac386c3"
+  },
+  "profile": {
+    "id": "boiled-king-oyster-v1",
+    "version": "1",
+    "recipe_id": "catalog-boiled-king-oyster",
+    "recipe_blob_sha": "02a448deafb793aba75920df15ca272e8ac386c3",
+    "recipe_basis": "source_recipe",
+    "default_for_artwork": true,
+    "method": "recipe_estimate",
+    "scope": "每100克清水煮杏鲍菇的可食熟重，沥水称量。仅计鲜杏鲍菇可食部分和清水。",
+    "match": {
+      "food_identity": "鲜杏鲍菇可食部分",
+      "state": "cooked",
+      "cooking_method": "boiled_drained",
+      "edible_part": "鲜杏鲍菇可食部分",
+      "oil_added": false,
+      "sugar_added": false,
+      "sauce_added": false,
+      "brand": null,
+      "excludes": [
+        "额外油、糖和酱料",
+        "不同加工或称重状态"
+      ]
+    },
+    "assumptions": [
+      "出锅后沥水称重。食用油、盐和蘸汁按实际用量另计。",
+      "直接按成分表同状态的100克可食部分归一。"
+    ],
+    "uncertainty": [
+      "产地、品种和含水量会影响实际成分。"
+    ],
+    "ingredients": [
+      {
+        "key": "boiled-king-oyster",
+        "name": "鲜杏鲍菇可食部分",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 100,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "采用成分表每100克可食部分口径。"
+        },
+        "food": {
+          "provider": "mext",
+          "food_id": "08048",
+          "description": "（ひらたけ類）　エリンギ　ゆで",
+          "data_type": "MEXT Standard Tables",
+          "snapshot_sha256": "0158e83e00d25f21d51af7b9e7460f4770b53f67a5fa45fc93a2217b3b57a8d0"
+        }
+      }
+    ],
+    "final_weight": {
+      "grams": 100,
+      "method": "cold_mix_mass_balance",
+      "evidence": "单项食物按官方成分表对应的可食重量归一。"
+    },
+    "process": {
+      "method": "edible_weight_normalization",
+      "retention_correction": "not_applied",
+      "no_heating_after_weighing": true,
+      "all_edible_material_retained": true
+    },
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-14",
+      "checks": {
+        "food_identity": "（ひらたけ類）　エリンギ　ゆで",
+        "state_and_cooking": "boiled_drained",
+        "edible_part": "鲜杏鲍菇可食部分",
+        "additions": "原味清水或鲜果，额外调料另计。",
+        "brand": "通用来源",
+        "recipe_version": "02a448deafb793aba75920df15ca272e8ac386c3"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/boiled-king-oyster.md",
+          "note": "项目条目称重基准。"
+        },
+        {
+          "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08048_7",
+          "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 32,
+        "protein_g": 3.2,
+        "carbohydrate_g": 6.5,
+        "fat_g": 0.5
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "fiber_g": 4.8,
+          "sodium_mg": 2,
+          "saturated_fat_g": null
+        },
+        "evidence": {
+          "fiber_g": {
+            "column": "S",
+            "unit": "g",
+            "raw_value": "4.8",
+            "amount_per_100g": 4.8
+          },
+          "sodium_mg": {
+            "column": "X",
+            "unit": "mg",
+            "raw_value": "2",
+            "amount_per_100g": 2
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "identifier": "ENERC_KCAL",
+          "column": "G",
+          "cell": "G1119",
+          "unit": "kcal",
+          "raw_value": "32",
+          "amount_per_100g": 32,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "protein_g": {
+          "identifier": "PROT-",
+          "column": "J",
+          "cell": "J1119",
+          "unit": "g",
+          "raw_value": "3.2",
+          "amount_per_100g": 3.2,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "carbohydrate_g": {
+          "identifier": "CHOCDF-",
+          "column": "U",
+          "cell": "U1119",
+          "unit": "g",
+          "raw_value": "6.5",
+          "amount_per_100g": 6.5,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "fat_g": {
+          "identifier": "FAT-",
+          "column": "M",
+          "cell": "M1119",
+          "unit": "g",
+          "raw_value": "0.5",
+          "amount_per_100g": 0.5,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        }
+      },
+      "source": {
+        "provider": "mext",
+        "name": "MEXT 日本食品標準成分表",
+        "food_id": "08048",
+        "description": "（ひらたけ類）　エリンギ　ゆで",
+        "data_type": "MEXT Standard Tables",
+        "publication_date": "2026-03-27",
+        "retrieved_at": "2026-11-14T00:00:00.000Z",
+        "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=8_08048_7",
+        "version": "日本食品標準成分表（八訂）増補2023年 / 正誤表2026-03-27 / 0158e83e00d25f21",
+        "raw_sha256": "0158e83e00d25f21d51af7b9e7460f4770b53f67a5fa45fc93a2217b3b57a8d0",
+        "transport": "official_bulk_xlsx",
+        "dataset_url": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_02.xlsx",
+        "dataset_sha256": "0d5a77077dd6cd91cbc2e6e317b8b218a38728c409eed452f1c10635a0d3099c",
+        "sheet_name": "表全体",
+        "row_number": 1119,
+        "license": {
+          "name": "MEXT food composition data reuse with attribution",
+          "url": "https://www.mext.go.jp/a_menu/syokuhinseibun/",
+          "attribution": "出典：日本食品標準成分表（八訂）増補2023年（文部科学省）。本项目加工计算。"
+        },
+        "nutrient_definition": {
+          "carbohydrate_g": "CHOCDF-: 差减法总碳水，保留来源口径，不替换为可利用碳水",
+          "energy_kcal": "保留日本成分表能量值，未按4/4/9改写"
+        }
+      }
+    }
+  ],
+  "calculation": {
+    "ingredients": [
+      {
+        "key": "boiled-king-oyster",
+        "name": "鲜杏鲍菇可食部分",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 100,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "采用成分表每100克可食部分口径。"
+        },
+        "food": {
+          "provider": "mext",
+          "food_id": "08048",
+          "description": "（ひらたけ類）　エリンギ　ゆで",
+          "data_type": "MEXT Standard Tables",
+          "snapshot_sha256": "0158e83e00d25f21d51af7b9e7460f4770b53f67a5fa45fc93a2217b3b57a8d0"
+        },
+        "per_100g": {
+          "energy_kcal": 32,
+          "protein_g": 3.2,
+          "carbohydrate_g": 6.5,
+          "fat_g": 0.5
+        },
+        "edible_g": 100
+      }
+    ],
+    "total": {
+      "energy_kcal": 32,
+      "protein_g": 3.2,
+      "carbohydrate_g": 6.5,
+      "fat_g": 0.5
+    },
+    "final_edible_g": 100,
+    "per_100g": {
+      "energy_kcal": 32,
+      "protein_g": 3.2,
+      "carbohydrate_g": 6.5,
+      "fat_g": 0.5
+    }
+  },
+  "quality_checks": {
+    "energy_from_macros_kcal": 43.3,
+    "warnings": [
+      "4/4/9粗略折算与来源热量差异较大，保留来源热量，请复核"
+    ]
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

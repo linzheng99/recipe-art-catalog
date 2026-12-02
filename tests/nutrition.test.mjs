@@ -120,18 +120,18 @@ test("真实来源复核保留玉米值，全熟蛋按recipe_id与分支发布�
     legacy,
   );
   assert.deepEqual(result.index.coverage, {
-    total: 527,
-    direct_reference: 52,
-    recipe_estimate: 464,
+    total: 547,
+    direct_reference: 57,
+    recipe_estimate: 476,
     candidate_pending: 0,
-    missing_evidence: 11,
+    missing_evidence: 14,
     no_match: 0,
     request_failed: 0,
     not_assessed: 0,
   });
   assert.equal(
     new Set(result.index.recipes.map((row) => row.recipe_id)).size,
-    527,
+    547,
   );
   assert.deepEqual(
     result.defaults["dish-853f4dcc16af"].per_100g,
@@ -843,7 +843,7 @@ test("全部菜谱有逐篇结论，未发布条目有具体缺项与下一步�
     config,
     legacy,
   );
-  assert.equal(assessments.recipes.length, 527);
+  assert.equal(assessments.recipes.length, 547);
   const unresolved = result.index.recipes.filter(
     (row) => !row.profile_ids.length,
   );
@@ -861,6 +861,9 @@ test("全部菜谱有逐篇结论，未发布条目有具体缺项与下一步�
       "catalog-steamed-eggplant",
       "catalog-steamed-zucchini",
       "catalog-steamed-loofah",
+      "catalog-wikibooks-quinoa-shiitake-adzuki",
+      "catalog-wikibooks-khichdi",
+      "catalog-wikibooks-ragi-dosa",
     ].sort(),
   );
   for (const row of unresolved) {
@@ -920,7 +923,7 @@ test("一人餐与单杯饮品保留独立份重、配方营养总量和每100g�
   );
   const servings = index.recipes.filter((row) => row.nutrition.per_serving);
   const meals = servings.filter((row) => !drinkKeys.has(row.artwork_key));
-  assert.equal(meals.length, 4);
+  assert.equal(meals.length, 6);
   assert.equal(
     servings.filter((row) => drinkKeys.has(row.artwork_key)).length,
     4,
@@ -947,6 +950,36 @@ test("一人餐与单杯饮品保留独立份重、配方营养总量和每100g�
   assert.deepEqual(
     chicken.nutrition.source.fdc_ids.slice(0, 3),
     [171478, 169704, 169967],
+  );
+});
+
+test("瘦肉丸连葱盐汤和只吃肉丸是独立的每份方案", async () => {
+  const index = await load("public/nutrition/index-lite.json");
+  const row = index.recipes.find(
+    (recipe) => recipe.recipe_id === "catalog-lean-pork-meatball-soup",
+  );
+  assert.equal(row.nutrition.reason, "multiple_scoped_profiles");
+  const [withBroth, meatballsOnly] = row.nutrition_profiles;
+  assert.equal(withBroth.per_serving.grams, 435);
+  assert.equal(meatballsOnly.per_serving.grams, 165);
+  assert.equal(meatballsOnly.per_serving.nutrients.energy_kcal, 223.3);
+  assert.ok(
+    withBroth.per_100g.energy_kcal < meatballsOnly.per_100g.energy_kcal,
+  );
+  const recipes = await Promise.all(
+    row.nutrition_profiles.map((profile) =>
+      load(`public/${profile.details.path}`),
+    ),
+  );
+  assert.ok(
+    recipes[0].profile.ingredients.some(
+      (ingredient) => ingredient.key === "salt",
+    ),
+  );
+  assert.ok(
+    !recipes[1].profile.ingredients.some(
+      (ingredient) => ingredient.key === "salt",
+    ),
   );
 });
 
@@ -1016,7 +1049,7 @@ test("标准配方和缺项结论可重复应用，无重复方案、不改变�
       assert.equal((await applyNutritionPlans({ root })).added, 0);
       assert.equal(
         (await applyUnresolvedReviews({ root })).assessment_count,
-        527,
+        547,
       );
     }
     assert.deepEqual(

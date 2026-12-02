@@ -3,6 +3,7 @@ import { readFile, copyFile, mkdir } from "node:fs/promises";
 import { spawnSync } from "node:child_process";
 import { pathToFileURL } from "node:url";
 import { readKRDASnapshot } from "./nutrition-krda.mjs";
+import { readAdditional } from "./nutrition-additional.mjs";
 import {
   atomicJSON,
   readJSON,
@@ -117,6 +118,7 @@ export function readCompositionSnapshot(snapshot, expected) {
   );
   return {
     per_100g: per100g,
+    additional_nutrients: readAdditional(snapshot),
     nutrient_evidence: evidence,
     source: {
       provider: "mext",

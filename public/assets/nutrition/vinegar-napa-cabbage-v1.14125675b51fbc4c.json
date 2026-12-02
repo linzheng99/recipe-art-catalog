@@ -1,0 +1,908 @@
+{
+  "schema_version": 1,
+  "id": "vinegar-napa-cabbage-v1",
+  "recipe_id": "catalog-vinegar-napa-cabbage",
+  "recipe_blob_sha": "809a4d48afcc63add58f90cf3aad2cbb81509e5f",
+  "version": "1",
+  "data_version": "51c6054bcd8a5c39",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "usda_recipe_estimate",
+  "recipe_basis": "standardized_assumptions",
+  "estimate_confidence": "low",
+  "final_weight": {
+    "grams": 380,
+    "method": "household_recipe_assumption",
+    "basis": "standard_recipe_assumption",
+    "is_measured": false,
+    "servings": {
+      "min": 2,
+      "max": 3
+    },
+    "evidence": "项目家庭份的成品可食重量假设，未实测。"
+  },
+  "retention_correction": "not_applied",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "家庭配方，大白菜400克、大豆食用油12克、白醋20克、白砂糖4克、食盐2克、干辣椒1克。假设成品可食重380克。",
+  "match": {
+    "food_identity": "醋溜白菜家庭做法",
+    "state": "cooked",
+    "cooking_method": "stir_fry",
+    "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+    "oil_added": true,
+    "sugar_added": true,
+    "sauce_added": true,
+    "brand": null,
+    "excludes": [
+      "未食用的油、汤底和不可食部分",
+      "改配、加料及未注明份量"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 50.615789,
+    "protein_g": 1.294737,
+    "carbohydrate_g": 4.603684,
+    "fat_g": 3.413947
+  },
+  "additional_nutrients": {
+    "rules_version": "additional-nutrients-1.0.0",
+    "per_100g": {
+      "total_sugars_g": 2.563947,
+      "added_sugars_g": null,
+      "fiber_g": 1.334737,
+      "sodium_mg": 213.878947,
+      "saturated_fat_g": 0.546474
+    },
+    "recipe_total": {
+      "total_sugars_g": 9.743,
+      "added_sugars_g": null,
+      "fiber_g": 5.072,
+      "sodium_mg": 812.74,
+      "saturated_fat_g": 2.0766
+    },
+    "retention_correction": "not_applied"
+  },
+  "source": {
+    "name": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/169979/nutrients",
+    "version": "51c6054bcd8a5c39",
+    "fdc_ids": [
+      169979,
+      171411,
+      172237,
+      169655,
+      173468,
+      170932
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": true,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/vinegar-napa-cabbage.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "809a4d48afcc63add58f90cf3aad2cbb81509e5f"
+  },
+  "profile": {
+    "id": "vinegar-napa-cabbage-v1",
+    "version": "1",
+    "recipe_id": "catalog-vinegar-napa-cabbage",
+    "recipe_blob_sha": "809a4d48afcc63add58f90cf3aad2cbb81509e5f",
+    "recipe_basis": "standardized_assumptions",
+    "default_for_artwork": true,
+    "method": "usda_recipe_estimate",
+    "estimate_confidence": "low",
+    "ingredients": [
+      {
+        "key": "napa",
+        "name": "大白菜",
+        "food": {
+          "fdc_id": 169979,
+          "description": "Cabbage, chinese (pe-tsai), raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "468226740907eebf24e666ff99604376ebba34f70e4fcc0f7202caea8ab2c7f0"
+        },
+        "source_state": "raw",
+        "quantity": {
+          "value": 400,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "项目约 2–3 人份配方的可食克数。"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "大豆食用油",
+        "food": {
+          "fdc_id": 171411,
+          "description": "Oil, soybean, salad or cooking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 12,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "以本份成品实际食用油量作为家庭估算输入。"
+        }
+      },
+      {
+        "key": "vinegar",
+        "name": "白醋",
+        "food": {
+          "fdc_id": 172237,
+          "description": "Vinegar, distilled",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "0af051d2e90836282f6b2b53e24830595706ebd304570d9690124fddeb679b4d"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 20,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "项目约 2–3 人份配方的可食克数。"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "food": {
+          "fdc_id": 169655,
+          "description": "Sugars, granulated",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 4,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "项目约 2–3 人份配方的可食克数。"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "食盐",
+        "food": {
+          "fdc_id": 173468,
+          "description": "Salt, table",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 2,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "项目约 2–3 人份配方的可食克数。"
+        }
+      },
+      {
+        "key": "chili_dry",
+        "name": "干辣椒",
+        "food": {
+          "fdc_id": 170932,
+          "description": "Spices, pepper, red or cayenne",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "571f1aae4c88b5c9dfc5c54ef9153eafdace080b540146f2ea859b252e1e0dc2"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 1,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "项目约 2–3 人份配方的可食克数。"
+        }
+      }
+    ],
+    "final_weight": {
+      "grams": 380,
+      "method": "household_recipe_assumption",
+      "basis": "standard_recipe_assumption",
+      "is_measured": false,
+      "servings": {
+        "min": 2,
+        "max": 3
+      },
+      "evidence": "项目家庭份的成品可食重量假设，未实测。"
+    },
+    "process": {
+      "method": "stir_fry",
+      "retention_correction": "not_applied",
+      "macronutrient_retention": "assumed_full",
+      "no_nutrient_bearing_liquid_discarded": true,
+      "all_added_fat_retained": true
+    },
+    "scope": "家庭配方，大白菜400克、大豆食用油12克、白醋20克、白砂糖4克、食盐2克、干辣椒1克。假设成品可食重380克。",
+    "match": {
+      "food_identity": "醋溜白菜家庭做法",
+      "state": "cooked",
+      "cooking_method": "stir_fry",
+      "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+      "oil_added": true,
+      "sugar_added": true,
+      "sauce_added": true,
+      "brand": null,
+      "excludes": [
+        "未食用的油、汤底和不可食部分",
+        "改配、加料及未注明份量"
+      ]
+    },
+    "assumptions": [
+      "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。"
+    ],
+    "uncertainty": [
+      "成品净重与实际保留的油汁会改变每 100 克结果。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-11",
+      "checks": {
+        "food_identity": "醋溜白菜",
+        "state_and_cooking": "stir_fry",
+        "edible_part": "已核对生熟及可食克数",
+        "additions": "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。",
+        "brand": "通用来源，具体品牌另行核对",
+        "recipe_version": "809a4d48afcc63add58f90cf3aad2cbb81509e5f"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/vinegar-napa-cabbage.md",
+          "note": "对应项目食品范围或家庭配方。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169979/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/172237/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/170932/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 16,
+        "protein_g": 1.2,
+        "carbohydrate_g": 3.23,
+        "fat_g": 0.2
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 1.41,
+          "added_sugars_g": null,
+          "fiber_g": 1.2,
+          "sodium_mg": 9,
+          "saturated_fat_g": 0.043
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 1.41
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 1.2
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 9
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.043
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 16
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 1.2
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 3.23
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.2
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169979,
+        "description": "Cabbage, chinese (pe-tsai), raw",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:01:23.773Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169979/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 468226740907eebf",
+        "raw_sha256": "468226740907eebf24e666ff99604376ebba34f70e4fcc0f7202caea8ab2c7f0",
+        "transport": "api_search_snapshot",
+        "query_sha256": "0f35685a8e98d27263503110e42c9aca15a5a5f481a8f7b5d55bb079a7072d4d"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 884,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 100
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 0,
+          "saturated_fat_g": 15.6
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 0
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 15.6
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 884
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 100
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 171411,
+        "description": "Oil, soybean, salad or cooking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T02:58:38.318Z",
+        "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 423fa32257e06f85",
+        "raw_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a",
+        "transport": "api_search_snapshot",
+        "query_sha256": "96c9e56e7b079c64bac9405209c4b4264e9d118e15026454759231ddc475aeba"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 18,
+        "protein_g": 0,
+        "carbohydrate_g": 0.04,
+        "fat_g": 0
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0.04,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 2,
+          "saturated_fat_g": 0
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0.04
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 2
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 18
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0.04
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 172237,
+        "description": "Vinegar, distilled",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:05:21.901Z",
+        "url": "https://fdc.nal.usda.gov/food-details/172237/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 0af051d2e9083628",
+        "raw_sha256": "0af051d2e90836282f6b2b53e24830595706ebd304570d9690124fddeb679b4d",
+        "transport": "api_search_snapshot",
+        "query_sha256": "9902e57ba3c67e16fb8d820a0fddefe4b9652a63b30338cfef7e79a76d2bafa3"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 387,
+        "protein_g": 0,
+        "carbohydrate_g": 100,
+        "fat_g": 0
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 99.8,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 1,
+          "saturated_fat_g": 0
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 99.8
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 1
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 387
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 100
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169655,
+        "description": "Sugars, granulated",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-27T14:54:03.575Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 2be356829c925592",
+        "raw_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf",
+        "transport": "api_search_snapshot",
+        "query_sha256": "8aee09fb612eda4162c0f1704253129675177d813d0711818bf592e685adf9de"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 0,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 0
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 38800,
+          "saturated_fat_g": 0
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 38800
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 0
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 173468,
+        "description": "Salt, table",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:06:29.343Z",
+        "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+        "version": "SR Legacy / 2019-04-01 / ac568d3b3b1111f4",
+        "raw_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc",
+        "transport": "api_search_snapshot",
+        "query_sha256": "8ec891215cf4085bf50721964945ea9f539f0d34945fa9a51920288f4bce172d"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 318,
+        "protein_g": 12,
+        "carbohydrate_g": 56.6,
+        "fat_g": 17.3
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 10.3,
+          "added_sugars_g": null,
+          "fiber_g": 27.2,
+          "sodium_mg": 30,
+          "saturated_fat_g": 3.26
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 10.3
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 27.2
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 30
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 3.26
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 318
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 12
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 56.6
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 17.3
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 170932,
+        "description": "Spices, pepper, red or cayenne",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T02:59:53.493Z",
+        "url": "https://fdc.nal.usda.gov/food-details/170932/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 571f1aae4c88b5c9",
+        "raw_sha256": "571f1aae4c88b5c9dfc5c54ef9153eafdace080b540146f2ea859b252e1e0dc2",
+        "transport": "api_search_snapshot",
+        "query_sha256": "fe45fa93933bb33f66d7f2133294743c43a2ce3f8e4f89cfab9e4e55df34502b"
+      }
+    }
+  ],
+  "calculation": {
+    "ingredients": [
+      {
+        "key": "napa",
+        "name": "大白菜",
+        "food": {
+          "fdc_id": 169979,
+          "description": "Cabbage, chinese (pe-tsai), raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "468226740907eebf24e666ff99604376ebba34f70e4fcc0f7202caea8ab2c7f0"
+        },
+        "source_state": "raw",
+        "quantity": {
+          "value": 400,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "项目约 2–3 人份配方的可食克数。"
+        },
+        "per_100g": {
+          "energy_kcal": 16,
+          "protein_g": 1.2,
+          "carbohydrate_g": 3.23,
+          "fat_g": 0.2
+        },
+        "edible_g": 400
+      },
+      {
+        "key": "oil",
+        "name": "大豆食用油",
+        "food": {
+          "fdc_id": 171411,
+          "description": "Oil, soybean, salad or cooking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 12,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "以本份成品实际食用油量作为家庭估算输入。"
+        },
+        "per_100g": {
+          "energy_kcal": 884,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 100
+        },
+        "edible_g": 12
+      },
+      {
+        "key": "vinegar",
+        "name": "白醋",
+        "food": {
+          "fdc_id": 172237,
+          "description": "Vinegar, distilled",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "0af051d2e90836282f6b2b53e24830595706ebd304570d9690124fddeb679b4d"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 20,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "项目约 2–3 人份配方的可食克数。"
+        },
+        "per_100g": {
+          "energy_kcal": 18,
+          "protein_g": 0,
+          "carbohydrate_g": 0.04,
+          "fat_g": 0
+        },
+        "edible_g": 20
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "food": {
+          "fdc_id": 169655,
+          "description": "Sugars, granulated",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 4,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "项目约 2–3 人份配方的可食克数。"
+        },
+        "per_100g": {
+          "energy_kcal": 387,
+          "protein_g": 0,
+          "carbohydrate_g": 100,
+          "fat_g": 0
+        },
+        "edible_g": 4
+      },
+      {
+        "key": "salt",
+        "name": "食盐",
+        "food": {
+          "fdc_id": 173468,
+          "description": "Salt, table",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 2,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "项目约 2–3 人份配方的可食克数。"
+        },
+        "per_100g": {
+          "energy_kcal": 0,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 0
+        },
+        "edible_g": 2
+      },
+      {
+        "key": "chili_dry",
+        "name": "干辣椒",
+        "food": {
+          "fdc_id": 170932,
+          "description": "Spices, pepper, red or cayenne",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "571f1aae4c88b5c9dfc5c54ef9153eafdace080b540146f2ea859b252e1e0dc2"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 1,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "项目约 2–3 人份配方的可食克数。"
+        },
+        "per_100g": {
+          "energy_kcal": 318,
+          "protein_g": 12,
+          "carbohydrate_g": 56.6,
+          "fat_g": 17.3
+        },
+        "edible_g": 1
+      }
+    ],
+    "total": {
+      "energy_kcal": 192.34,
+      "protein_g": 4.92,
+      "carbohydrate_g": 17.494,
+      "fat_g": 12.973
+    },
+    "final_edible_g": 380,
+    "per_100g": {
+      "energy_kcal": 50.615789,
+      "protein_g": 1.294737,
+      "carbohydrate_g": 4.603684,
+      "fat_g": 3.413947
+    }
+  },
+  "quality_checks": {
+    "energy_from_macros_kcal": 54.319207000000006,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

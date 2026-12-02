@@ -1,0 +1,312 @@
+{
+  "schema_version": 1,
+  "id": "steamed-sweet-potato-v1",
+  "recipe_id": "catalog-steamed-sweet-potato",
+  "recipe_blob_sha": "71cfdcae7fd75430b0ccef9c9d9608b9a0f03d56",
+  "version": "1",
+  "data_version": "89bd8a18e7056d40",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "recipe_estimate",
+  "reference_kind": "single_food_composition",
+  "recipe_basis": "source_recipe",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "每 100 克清蒸红薯去皮后的熟薯肉。",
+  "match": {
+    "food_identity": "清蒸红薯去皮后的熟薯肉",
+    "state": "cooked",
+    "cooking_method": "plain_steamed",
+    "edible_part": "清蒸红薯去皮后的熟薯肉",
+    "oil_added": false,
+    "sugar_added": false,
+    "sauce_added": false,
+    "brand": null,
+    "excludes": [
+      "额外油、糖和酱料",
+      "不同生熟状态、部位或品种"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 131,
+    "protein_g": 1.2,
+    "carbohydrate_g": 31.9,
+    "fat_g": 0.2
+  },
+  "additional_nutrients": {
+    "rules_version": "additional-nutrients-1.0.0",
+    "per_100g": {
+      "total_sugars_g": null,
+      "added_sugars_g": null,
+      "fiber_g": 2.3,
+      "sodium_mg": 11,
+      "saturated_fat_g": null
+    },
+    "recipe_total": {
+      "total_sugars_g": null,
+      "added_sugars_g": null,
+      "fiber_g": 2.3,
+      "sodium_mg": 11,
+      "saturated_fat_g": null
+    },
+    "retention_correction": "not_applied"
+  },
+  "source": {
+    "name": "MEXT 日本食品標準成分表",
+    "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02007_7",
+    "version": "89bd8a18e7056d40",
+    "fdc_ids": [],
+    "providers": [
+      "mext"
+    ],
+    "food_ids": [
+      {
+        "provider": "mext",
+        "id": "02007"
+      }
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": false,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/steamed-sweet-potato.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "71cfdcae7fd75430b0ccef9c9d9608b9a0f03d56"
+  },
+  "profile": {
+    "id": "steamed-sweet-potato-v1",
+    "version": "1",
+    "recipe_id": "catalog-steamed-sweet-potato",
+    "recipe_blob_sha": "71cfdcae7fd75430b0ccef9c9d9608b9a0f03d56",
+    "recipe_basis": "source_recipe",
+    "default_for_artwork": true,
+    "method": "recipe_estimate",
+    "ingredients": [
+      {
+        "key": "steamed-sweet-potato",
+        "name": "清蒸红薯去皮后的熟薯肉",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 100,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "来源表的每 100 克可食部分基准。"
+        },
+        "food": {
+          "provider": "mext",
+          "food_id": "02007",
+          "description": "＜いも類＞　（さつまいも類）　さつまいも　塊根　皮なし　蒸し",
+          "data_type": "MEXT Standard Tables",
+          "snapshot_sha256": "78b91db5fb5900dd6e7ccc33465f0e7efbb367b87d25edba1c37b2367aee9395"
+        }
+      }
+    ],
+    "final_weight": {
+      "grams": 100,
+      "method": "cold_mix_mass_balance",
+      "evidence": "同一食材按成分表 100 克可食口径归一。"
+    },
+    "process": {
+      "method": "edible_weight_normalization",
+      "retention_correction": "not_applied",
+      "no_heating_after_weighing": true,
+      "all_edible_material_retained": true
+    },
+    "scope": "每 100 克清蒸红薯去皮后的熟薯肉。",
+    "match": {
+      "food_identity": "清蒸红薯去皮后的熟薯肉",
+      "state": "cooked",
+      "cooking_method": "plain_steamed",
+      "edible_part": "清蒸红薯去皮后的熟薯肉",
+      "oil_added": false,
+      "sugar_added": false,
+      "sauce_added": false,
+      "brand": null,
+      "excludes": [
+        "额外油、糖和酱料",
+        "不同生熟状态、部位或品种"
+      ]
+    },
+    "assumptions": [
+      "按上述可食部分实际称重。调味和用油按实际用量单独计算。数值由官方成分表按每 100 克归一，沿用来源的能量与碳水口径。"
+    ],
+    "uncertainty": [
+      "品种、部位、加工和含水量会改变实际成分。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-11",
+      "checks": {
+        "food_identity": "清蒸红薯去皮后的熟薯肉",
+        "state_and_cooking": "plain_steamed",
+        "edible_part": "已核对生熟及可食克数",
+        "additions": "按上述可食部分实际称重。调味和用油按实际用量单独计算。数值由官方成分表按每 100 克归一，沿用来源的能量与碳水口径。",
+        "brand": "通用来源，具体品牌另行核对",
+        "recipe_version": "71cfdcae7fd75430b0ccef9c9d9608b9a0f03d56"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/steamed-sweet-potato.md",
+          "note": "对应项目食品范围或家庭配方。"
+        },
+        {
+          "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02007_7",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 131,
+        "protein_g": 1.2,
+        "carbohydrate_g": 31.9,
+        "fat_g": 0.2
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "fiber_g": 2.3,
+          "sodium_mg": 11,
+          "saturated_fat_g": null
+        },
+        "evidence": {
+          "fiber_g": {
+            "column": "S",
+            "unit": "g",
+            "raw_value": "2.2999999999999998",
+            "amount_per_100g": 2.3
+          },
+          "sodium_mg": {
+            "column": "X",
+            "unit": "mg",
+            "raw_value": "11",
+            "amount_per_100g": 11
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "identifier": "ENERC_KCAL",
+          "column": "G",
+          "cell": "G236",
+          "unit": "kcal",
+          "raw_value": "131",
+          "amount_per_100g": 131,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "protein_g": {
+          "identifier": "PROT-",
+          "column": "J",
+          "cell": "J236",
+          "unit": "g",
+          "raw_value": "1.2",
+          "amount_per_100g": 1.2,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "carbohydrate_g": {
+          "identifier": "CHOCDF-",
+          "column": "U",
+          "cell": "U236",
+          "unit": "g",
+          "raw_value": "31.9",
+          "amount_per_100g": 31.9,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "fat_g": {
+          "identifier": "FAT-",
+          "column": "M",
+          "cell": "M236",
+          "unit": "g",
+          "raw_value": "0.2",
+          "amount_per_100g": 0.2,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        }
+      },
+      "source": {
+        "provider": "mext",
+        "name": "MEXT 日本食品標準成分表",
+        "food_id": "02007",
+        "description": "＜いも類＞　（さつまいも類）　さつまいも　塊根　皮なし　蒸し",
+        "data_type": "MEXT Standard Tables",
+        "publication_date": "2026-03-27",
+        "retrieved_at": "2026-11-11T02:38:33.359Z",
+        "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02007_7",
+        "version": "日本食品標準成分表（八訂）増補2023年 / 正誤表2026-03-27 / 78b91db5fb5900dd",
+        "raw_sha256": "78b91db5fb5900dd6e7ccc33465f0e7efbb367b87d25edba1c37b2367aee9395",
+        "transport": "official_bulk_xlsx",
+        "dataset_url": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_02.xlsx",
+        "dataset_sha256": "0d5a77077dd6cd91cbc2e6e317b8b218a38728c409eed452f1c10635a0d3099c",
+        "sheet_name": "表全体",
+        "row_number": 236,
+        "license": {
+          "name": "MEXT food composition data reuse with attribution",
+          "url": "https://www.mext.go.jp/a_menu/syokuhinseibun/",
+          "attribution": "出典：日本食品標準成分表（八訂）増補2023年（文部科学省）。本项目加工计算。"
+        },
+        "nutrient_definition": {
+          "carbohydrate_g": "CHOCDF-: 差减法总碳水，保留来源口径，不替换为可利用碳水",
+          "energy_kcal": "保留日本成分表能量值，未按4/4/9改写"
+        }
+      }
+    }
+  ],
+  "calculation": {
+    "ingredients": [
+      {
+        "key": "steamed-sweet-potato",
+        "name": "清蒸红薯去皮后的熟薯肉",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 100,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "来源表的每 100 克可食部分基准。"
+        },
+        "food": {
+          "provider": "mext",
+          "food_id": "02007",
+          "description": "＜いも類＞　（さつまいも類）　さつまいも　塊根　皮なし　蒸し",
+          "data_type": "MEXT Standard Tables",
+          "snapshot_sha256": "78b91db5fb5900dd6e7ccc33465f0e7efbb367b87d25edba1c37b2367aee9395"
+        },
+        "per_100g": {
+          "energy_kcal": 131,
+          "protein_g": 1.2,
+          "carbohydrate_g": 31.9,
+          "fat_g": 0.2
+        },
+        "edible_g": 100
+      }
+    ],
+    "total": {
+      "energy_kcal": 131,
+      "protein_g": 1.2,
+      "carbohydrate_g": 31.9,
+      "fat_g": 0.2
+    },
+    "final_edible_g": 100,
+    "per_100g": {
+      "energy_kcal": 131,
+      "protein_g": 1.2,
+      "carbohydrate_g": 31.9,
+      "fat_g": 0.2
+    }
+  },
+  "quality_checks": {
+    "energy_from_macros_kcal": 134.20000000000002,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

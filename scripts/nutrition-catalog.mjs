@@ -2,6 +2,11 @@ import path from "node:path";
 import { readdir, readFile } from "node:fs/promises";
 import { MEXT_DATASET } from "./nutrition-composition.mjs";
 import { KRDA_DATASET } from "./nutrition-krda.mjs";
+import {
+  additionalForProfile,
+  additionalFields,
+  ADDITIONAL_RULES_VERSION,
+} from "./nutrition-additional.mjs";
 import { readJSON, sha256 } from "./nutrition-usda.mjs";
 import {
   RULES_VERSION,
@@ -247,6 +252,7 @@ export function compileNutrition({
         profile,
         sources: foodRecords.map((food) => food.source.raw_sha256),
         rules: RULES_VERSION,
+        additional_rules: ADDITIONAL_RULES_VERSION,
       }),
     ).slice(0, 16);
     const compositionReference =
@@ -295,6 +301,7 @@ export function compileNutrition({
       scope: profile.scope,
       match: profile.match,
       per_100g: values,
+      additional_nutrients: additionalForProfile(foodRecords, calculation),
       source: {
         name: [...new Set(foodRecords.map((food) => food.source.name))].join(
           " + ",
@@ -379,6 +386,7 @@ export function compileNutrition({
         per_100g: values,
         source: summary.source,
         ...previous,
+        additional_nutrients: summary.additional_nutrients,
         profile_id: profile.id,
         recipe_id: profile.recipe_id,
         review_status: "approved",
@@ -498,6 +506,14 @@ export function compileNutrition({
       ).length,
     },
     profiles: summaries,
+    additional_nutrient_coverage: Object.fromEntries(
+      Object.keys(additionalFields).map((key) => [
+        key,
+        rows.filter(
+          (row) => row.nutrition.additional_nutrients?.per_100g[key] != null,
+        ).length,
+      ]),
+    ),
     recipes: rows,
     usage:
       "按recipe_id、配方版本和match条件独立核对；food_group_proxy是同类食物粗估，不代表原食材实测；候选与未知不可用于计算，不匹配时查询其他来源。",
@@ -524,6 +540,14 @@ export function compileNutrition({
       ([key, label]) => `- ${label}：${coverage[key]}篇`,
     ),
     `- 其中同类食物代理粗估：${rows.filter((row) => row.nutrition.estimation_level === "food_group_proxy").length}篇（已计入配方估算，非新增菜谱或原食材精确匹配）`,
+    "",
+    "## 额外营养素",
+    "",
+    ...Object.entries(index.additional_nutrient_coverage).map(
+      ([key, count]) => `- ${key}：${count}篇有可用值，其他保留null。`,
+    ),
+    "",
+    "额外营养素沿用各方案的食材来源、可食重量和成品重量；热加工未做保留率校正。添加糖只取来源明确提供的数值。",
     "",
     "| 批次 | 菜谱数 | 有可用方案 | 待核验或补充 |",
     "| --- | --- | --- | --- |",

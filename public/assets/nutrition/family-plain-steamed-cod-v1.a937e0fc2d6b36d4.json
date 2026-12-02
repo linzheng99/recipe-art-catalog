@@ -1,0 +1,332 @@
+{
+  "schema_version": 1,
+  "id": "family-plain-steamed-cod-v1",
+  "recipe_id": "catalog-plain-steamed-cod",
+  "recipe_blob_sha": "62d7904f0515aa3f31dc362acb80366001282e46",
+  "version": "1",
+  "data_version": "77cd3dec3c485d63",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "recipe_estimate",
+  "recipe_basis": "standardized_assumptions",
+  "estimate_confidence": "low",
+  "final_weight": {
+    "grams": 300,
+    "method": "household_recipe_assumption",
+    "basis": "standard_recipe_assumption",
+    "is_measured": false,
+    "servings": {
+      "min": 2,
+      "max": 2
+    },
+    "evidence": "项目家庭份的成品可食重量假设，未实测。"
+  },
+  "retention_correction": "not_applied",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "家庭配方，生太平洋真鳕鱼净肉350克。假设成品可食重300克。",
+  "match": {
+    "food_identity": "清蒸鳕鱼家庭做法",
+    "state": "cooked",
+    "cooking_method": "covered_steaming",
+    "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+    "oil_added": false,
+    "sugar_added": false,
+    "sauce_added": false,
+    "brand": null,
+    "excludes": [
+      "未食用的油、汤底和不可食部分",
+      "改配、加料及未注明份量"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 84,
+    "protein_g": 20.533333,
+    "carbohydrate_g": 0.116667,
+    "fat_g": 0.233333
+  },
+  "additional_nutrients": {
+    "rules_version": "additional-nutrients-1.0.0",
+    "per_100g": {
+      "total_sugars_g": null,
+      "added_sugars_g": null,
+      "fiber_g": 0,
+      "sodium_mg": 128.333333,
+      "saturated_fat_g": null
+    },
+    "recipe_total": {
+      "total_sugars_g": null,
+      "added_sugars_g": null,
+      "fiber_g": 0,
+      "sodium_mg": 385,
+      "saturated_fat_g": null
+    },
+    "retention_correction": "not_applied"
+  },
+  "source": {
+    "name": "MEXT 日本食品標準成分表",
+    "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10205_7",
+    "version": "77cd3dec3c485d63",
+    "fdc_ids": [],
+    "providers": [
+      "mext"
+    ],
+    "food_ids": [
+      {
+        "provider": "mext",
+        "id": "10205"
+      }
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": true,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-steamed-cod.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "62d7904f0515aa3f31dc362acb80366001282e46"
+  },
+  "profile": {
+    "id": "family-plain-steamed-cod-v1",
+    "version": "1",
+    "recipe_id": "catalog-plain-steamed-cod",
+    "recipe_blob_sha": "62d7904f0515aa3f31dc362acb80366001282e46",
+    "recipe_basis": "standardized_assumptions",
+    "default_for_artwork": true,
+    "method": "recipe_estimate",
+    "estimate_confidence": "low",
+    "ingredients": [
+      {
+        "key": "mext-10205",
+        "name": "生太平洋真鳕鱼净肉",
+        "food": {
+          "provider": "mext",
+          "food_id": "10205",
+          "description": "＜魚類＞　（たら類）　まだら　生",
+          "data_type": "MEXT Standard Tables",
+          "snapshot_sha256": "684dfa8970410393e56338af83b8111b2c788d35300dff4430f4fbe8a1152a3a"
+        },
+        "source_state": "raw",
+        "quantity": {
+          "value": 350,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        }
+      }
+    ],
+    "final_weight": {
+      "grams": 300,
+      "method": "household_recipe_assumption",
+      "basis": "standard_recipe_assumption",
+      "is_measured": false,
+      "servings": {
+        "min": 2,
+        "max": 2
+      },
+      "evidence": "项目家庭份的成品可食重量假设，未实测。"
+    },
+    "process": {
+      "method": "covered_steaming",
+      "retention_correction": "not_applied",
+      "macronutrient_retention": "assumed_full",
+      "no_nutrient_bearing_liquid_discarded": true,
+      "all_added_fat_retained": true
+    },
+    "scope": "家庭配方，生太平洋真鳕鱼净肉350克。假设成品可食重300克。",
+    "match": {
+      "food_identity": "清蒸鳕鱼家庭做法",
+      "state": "cooked",
+      "cooking_method": "covered_steaming",
+      "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+      "oil_added": false,
+      "sugar_added": false,
+      "sauce_added": false,
+      "brand": null,
+      "excludes": [
+        "未食用的油、汤底和不可食部分",
+        "改配、加料及未注明份量"
+      ]
+    },
+    "assumptions": [
+      "成品可食重量为两人份的家庭估算，未做烹饪损失校正。"
+    ],
+    "uncertainty": [
+      "成品净重与实际保留的油汁会改变每 100 克结果。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-11",
+      "checks": {
+        "food_identity": "清蒸鳕鱼",
+        "state_and_cooking": "covered_steaming",
+        "edible_part": "已核对生熟及可食克数",
+        "additions": "成品可食重量为两人份的家庭估算，未做烹饪损失校正。",
+        "brand": "通用来源，具体品牌另行核对",
+        "recipe_version": "62d7904f0515aa3f31dc362acb80366001282e46"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-steamed-cod.md",
+          "note": "对应项目食品范围或家庭配方。"
+        },
+        {
+          "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10205_7",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 72,
+        "protein_g": 17.6,
+        "carbohydrate_g": 0.1,
+        "fat_g": 0.2
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 110,
+          "saturated_fat_g": null
+        },
+        "evidence": {
+          "fiber_g": {
+            "column": "S",
+            "unit": "g",
+            "raw_value": "(0)",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "column": "X",
+            "unit": "mg",
+            "raw_value": "110",
+            "amount_per_100g": 110
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "identifier": "ENERC_KCAL",
+          "column": "G",
+          "cell": "G1436",
+          "unit": "kcal",
+          "raw_value": "72",
+          "amount_per_100g": 72,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "protein_g": {
+          "identifier": "PROT-",
+          "column": "J",
+          "cell": "J1436",
+          "unit": "g",
+          "raw_value": "17.600000000000001",
+          "amount_per_100g": 17.6,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "carbohydrate_g": {
+          "identifier": "CHOCDF-",
+          "column": "U",
+          "cell": "U1436",
+          "unit": "g",
+          "raw_value": "0.1",
+          "amount_per_100g": 0.1,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "fat_g": {
+          "identifier": "FAT-",
+          "column": "M",
+          "cell": "M1436",
+          "unit": "g",
+          "raw_value": "0.2",
+          "amount_per_100g": 0.2,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        }
+      },
+      "source": {
+        "provider": "mext",
+        "name": "MEXT 日本食品標準成分表",
+        "food_id": "10205",
+        "description": "＜魚類＞　（たら類）　まだら　生",
+        "data_type": "MEXT Standard Tables",
+        "publication_date": "2026-03-27",
+        "retrieved_at": "2026-11-11T03:16:26.996Z",
+        "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10205_7",
+        "version": "日本食品標準成分表（八訂）増補2023年 / 正誤表2026-03-27 / 684dfa8970410393",
+        "raw_sha256": "684dfa8970410393e56338af83b8111b2c788d35300dff4430f4fbe8a1152a3a",
+        "transport": "official_bulk_xlsx",
+        "dataset_url": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_02.xlsx",
+        "dataset_sha256": "0d5a77077dd6cd91cbc2e6e317b8b218a38728c409eed452f1c10635a0d3099c",
+        "sheet_name": "表全体",
+        "row_number": 1436,
+        "license": {
+          "name": "MEXT food composition data reuse with attribution",
+          "url": "https://www.mext.go.jp/a_menu/syokuhinseibun/",
+          "attribution": "出典：日本食品標準成分表（八訂）増補2023年（文部科学省）。本项目加工计算。"
+        },
+        "nutrient_definition": {
+          "carbohydrate_g": "CHOCDF-: 差减法总碳水，保留来源口径，不替换为可利用碳水",
+          "energy_kcal": "保留日本成分表能量值，未按4/4/9改写"
+        }
+      }
+    }
+  ],
+  "calculation": {
+    "ingredients": [
+      {
+        "key": "mext-10205",
+        "name": "生太平洋真鳕鱼净肉",
+        "food": {
+          "provider": "mext",
+          "food_id": "10205",
+          "description": "＜魚類＞　（たら類）　まだら　生",
+          "data_type": "MEXT Standard Tables",
+          "snapshot_sha256": "684dfa8970410393e56338af83b8111b2c788d35300dff4430f4fbe8a1152a3a"
+        },
+        "source_state": "raw",
+        "quantity": {
+          "value": 350,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        },
+        "per_100g": {
+          "energy_kcal": 72,
+          "protein_g": 17.6,
+          "carbohydrate_g": 0.1,
+          "fat_g": 0.2
+        },
+        "edible_g": 350
+      }
+    ],
+    "total": {
+      "energy_kcal": 252,
+      "protein_g": 61.6,
+      "carbohydrate_g": 0.35,
+      "fat_g": 0.7
+    },
+    "final_edible_g": 300,
+    "per_100g": {
+      "energy_kcal": 84,
+      "protein_g": 20.533333,
+      "carbohydrate_g": 0.116667,
+      "fat_g": 0.233333
+    }
+  },
+  "quality_checks": {
+    "energy_from_macros_kcal": 84.699997,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

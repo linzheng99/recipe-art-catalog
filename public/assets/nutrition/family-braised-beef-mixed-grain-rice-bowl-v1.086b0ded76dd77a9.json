@@ -1,0 +1,1127 @@
+{
+  "schema_version": 1,
+  "id": "family-braised-beef-mixed-grain-rice-bowl-v1",
+  "recipe_id": "catalog-braised-beef-mixed-grain-rice-bowl",
+  "recipe_blob_sha": "1564bb7797dc385d0d543e97555025c17bf6aa4f",
+  "version": "1",
+  "serving_g": 360,
+  "per_serving": {
+    "label": "一人份",
+    "grams": 360,
+    "nutrients": {
+      "energy_kcal": 424.69,
+      "protein_g": 43.5085,
+      "carbohydrate_g": 43.144,
+      "fat_g": 8.217
+    }
+  },
+  "data_version": "033a9b4dbd999d8f",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "usda_recipe_estimate",
+  "recipe_basis": "source_recipe",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "一人份配方，卤煮后沥水的牛腱瘦肉（熟重）110克、熟白米饭60克、熟长粒糙米饭45克、熟小米饭15克、清水煮西兰花（熟重）120克、随餐食用的酱油5克、白糖2克、清水3克。合计可食重量360克。",
+  "match": {
+    "food_identity": "卤牛肉杂粮饭家庭做法",
+    "state": "cooked",
+    "cooking_method": "assemble_after_cooking",
+    "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+    "oil_added": false,
+    "sugar_added": true,
+    "sauce_added": true,
+    "brand": null,
+    "excludes": [
+      "未食用的油、汤底和不可食部分",
+      "改配、加料及未注明份量"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 117.969444,
+    "protein_g": 12.085694,
+    "carbohydrate_g": 11.984444,
+    "fat_g": 2.2825
+  },
+  "additional_nutrients": {
+    "rules_version": "additional-nutrients-1.0.0",
+    "per_100g": {
+      "total_sugars_g": null,
+      "added_sugars_g": null,
+      "fiber_g": null,
+      "sodium_mg": 110.094444,
+      "saturated_fat_g": 0.775236
+    },
+    "recipe_total": {
+      "total_sugars_g": null,
+      "added_sugars_g": null,
+      "fiber_g": null,
+      "sodium_mg": 396.34,
+      "saturated_fat_g": 2.79085
+    },
+    "retention_correction": "not_applied"
+  },
+  "source": {
+    "name": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/169442/nutrients",
+    "version": "033a9b4dbd999d8f",
+    "fdc_ids": [
+      169442,
+      168932,
+      169704,
+      168871,
+      169967,
+      174277,
+      169655,
+      173647
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": true,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/braised-beef-mixed-grain-rice-bowl.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "1564bb7797dc385d0d543e97555025c17bf6aa4f"
+  },
+  "profile": {
+    "id": "family-braised-beef-mixed-grain-rice-bowl-v1",
+    "version": "1",
+    "recipe_id": "catalog-braised-beef-mixed-grain-rice-bowl",
+    "recipe_blob_sha": "1564bb7797dc385d0d543e97555025c17bf6aa4f",
+    "recipe_basis": "source_recipe",
+    "default_for_artwork": true,
+    "serving_g": 360,
+    "method": "usda_recipe_estimate",
+    "ingredients": [
+      {
+        "key": "beef_shank_cooked",
+        "name": "卤煮后沥水的牛腱瘦肉（熟重）",
+        "food": {
+          "fdc_id": 169442,
+          "description": "Beef, shank crosscuts, separable lean only, trimmed to 1/4\" fat, choice, cooked, simmered",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "19ab59b3dac00632f3fd78e3f1306507bbd1037e1c0e8a714c4dad48b2755a21"
+        },
+        "source_state": "cooked",
+        "quantity": {
+          "value": 110,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        }
+      },
+      {
+        "key": "168932",
+        "name": "熟白米饭",
+        "food": {
+          "fdc_id": 168932,
+          "description": "Rice, white, short-grain, cooked, unenriched",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2cdddef83f4c9042ac6245d63990ccb98bad2dc24f3bc66e441656588f1a0148"
+        },
+        "source_state": "cooked",
+        "quantity": {
+          "value": 60,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        }
+      },
+      {
+        "key": "169704",
+        "name": "熟长粒糙米饭",
+        "food": {
+          "fdc_id": 169704,
+          "description": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "025234202ba7a41c117276da8b75268ce4d54a96d8c3d27726923d2aa242f16a"
+        },
+        "source_state": "cooked",
+        "quantity": {
+          "value": 45,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        }
+      },
+      {
+        "key": "168871",
+        "name": "熟小米饭",
+        "food": {
+          "fdc_id": 168871,
+          "description": "Millet, cooked",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2dfb5c2a5e7b8ff535a3bf274b5b83c34ec3282176569fb899c28fd32c5e4617"
+        },
+        "source_state": "cooked",
+        "quantity": {
+          "value": 15,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        }
+      },
+      {
+        "key": "169967",
+        "name": "清水煮西兰花（熟重）",
+        "food": {
+          "fdc_id": 169967,
+          "description": "Broccoli, cooked, boiled, drained, without salt",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "11c0f8ddfd91f662dedd647f5ae21d153d9b0115d46344e3c95d148c45df2fa8"
+        },
+        "source_state": "cooked",
+        "quantity": {
+          "value": 120,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        }
+      },
+      {
+        "key": "soy",
+        "name": "随餐食用的酱油",
+        "food": {
+          "fdc_id": 174277,
+          "description": "Soy sauce made from soy and wheat (shoyu)",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 5,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "白糖",
+        "food": {
+          "fdc_id": 169655,
+          "description": "Sugars, granulated",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 2,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        }
+      },
+      {
+        "key": "173647",
+        "name": "清水",
+        "food": {
+          "fdc_id": 173647,
+          "description": "Beverages, water, tap, drinking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 3,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        }
+      }
+    ],
+    "final_weight": {
+      "grams": 360,
+      "method": "cold_mix_mass_balance",
+      "is_measured": false,
+      "evidence": "配方写明的熟食及可食配料克数之和，仅称量组装，非成品实测。"
+    },
+    "process": {
+      "method": "assemble_after_cooking",
+      "retention_correction": "not_applied",
+      "no_heating_after_weighing": true,
+      "all_edible_material_retained": true
+    },
+    "scope": "一人份配方，卤煮后沥水的牛腱瘦肉（熟重）110克、熟白米饭60克、熟长粒糙米饭45克、熟小米饭15克、清水煮西兰花（熟重）120克、随餐食用的酱油5克、白糖2克、清水3克。合计可食重量360克。",
+    "match": {
+      "food_identity": "卤牛肉杂粮饭家庭做法",
+      "state": "cooked",
+      "cooking_method": "assemble_after_cooking",
+      "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+      "oil_added": false,
+      "sugar_added": true,
+      "sauce_added": true,
+      "brand": null,
+      "excludes": [
+        "未食用的油、汤底和不可食部分",
+        "改配、加料及未注明份量"
+      ]
+    },
+    "assumptions": [
+      "称量各项熟食及食用配料后组装，按注明克数计算。卤煮参考沥水熟牛腱，留在肉中的少量卤味成分未量化。随餐另称调味汁，剩卤和浮油另计。 酱油按来源所列的 shoyu 配方计算，换用其他酱油时会有差异。"
+    ],
+    "uncertainty": [
+      "品种、部位、加工和含水量会改变实际成分。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-11",
+      "checks": {
+        "food_identity": "卤牛肉杂粮饭",
+        "state_and_cooking": "assemble_after_cooking",
+        "edible_part": "已核对生熟及可食克数",
+        "additions": "称量各项熟食及食用配料后组装，按注明克数计算。卤煮参考沥水熟牛腱，留在肉中的少量卤味成分未量化。随餐另称调味汁，剩卤和浮油另计。 酱油按来源所列的 shoyu 配方计算，换用其他酱油时会有差异。",
+        "brand": "通用来源，具体品牌另行核对",
+        "recipe_version": "1564bb7797dc385d0d543e97555025c17bf6aa4f"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/braised-beef-mixed-grain-rice-bowl.md",
+          "note": "对应项目食品范围或家庭配方。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169442/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169704/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/168871/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169967/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 201,
+        "protein_g": 33.7,
+        "carbohydrate_g": 0,
+        "fat_g": 6.36
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 64,
+          "saturated_fat_g": 2.29
+        },
+        "evidence": {
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 64
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 2.29
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 201
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 33.7
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 6.36
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169442,
+        "description": "Beef, shank crosscuts, separable lean only, trimmed to 1/4\" fat, choice, cooked, simmered",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T06:52:14.476Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169442/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 19ab59b3dac00632",
+        "raw_sha256": "19ab59b3dac00632f3fd78e3f1306507bbd1037e1c0e8a714c4dad48b2755a21",
+        "transport": "api_search_snapshot",
+        "query_sha256": "7bf882b125530c15659be09299f811278c0ec8212094909c4a7ec282afafec2f"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 130,
+        "protein_g": 2.36,
+        "carbohydrate_g": 28.7,
+        "fat_g": 0.19
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "fiber_g": null,
+          "sodium_mg": 0,
+          "saturated_fat_g": 0.051
+        },
+        "evidence": {
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 0
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.051
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 130
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 2.36
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 28.7
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.19
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 168932,
+        "description": "Rice, white, short-grain, cooked, unenriched",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-27T14:53:54.123Z",
+        "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 2cdddef83f4c9042",
+        "raw_sha256": "2cdddef83f4c9042ac6245d63990ccb98bad2dc24f3bc66e441656588f1a0148",
+        "transport": "api_search_snapshot",
+        "query_sha256": "99ddda4919b5c7b96835c629d67d17e0169643730843c6bcd7bae4eebc84db80"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 123,
+        "protein_g": 2.74,
+        "carbohydrate_g": 25.58,
+        "fat_g": 0.97
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0.24,
+          "added_sugars_g": null,
+          "fiber_g": 1.6,
+          "sodium_mg": 4,
+          "saturated_fat_g": 0.26
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0.24
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 1.6
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 4
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.26
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 123
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 2.74
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 25.58
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.97
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169704,
+        "description": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",
+        "data_type": "SR Legacy",
+        "publication_date": "4/1/2019",
+        "retrieved_at": "2026-11-11T03:16:34.735Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169704/nutrients",
+        "version": "SR Legacy / 4/1/2019 / 025234202ba7a41c",
+        "raw_sha256": "025234202ba7a41c117276da8b75268ce4d54a96d8c3d27726923d2aa242f16a",
+        "transport": "api"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 119,
+        "protein_g": 3.51,
+        "carbohydrate_g": 23.67,
+        "fat_g": 1
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0.13,
+          "added_sugars_g": null,
+          "fiber_g": 1.3,
+          "sodium_mg": 2,
+          "saturated_fat_g": 0.172
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0.13
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 1.3
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 2
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.172
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 119
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 3.51
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 23.67
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 1
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 168871,
+        "description": "Millet, cooked",
+        "data_type": "SR Legacy",
+        "publication_date": "4/1/2019",
+        "retrieved_at": "2026-11-11T03:16:36.491Z",
+        "url": "https://fdc.nal.usda.gov/food-details/168871/nutrients",
+        "version": "SR Legacy / 4/1/2019 / 2dfb5c2a5e7b8ff5",
+        "raw_sha256": "2dfb5c2a5e7b8ff535a3bf274b5b83c34ec3282176569fb899c28fd32c5e4617",
+        "transport": "api"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 35,
+        "protein_g": 2.38,
+        "carbohydrate_g": 7.18,
+        "fat_g": 0.41
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 1.39,
+          "added_sugars_g": null,
+          "fiber_g": 3.3,
+          "sodium_mg": 41,
+          "saturated_fat_g": 0.079
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 1.39
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 3.3
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 41
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.079
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 35
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 2.38
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 7.18
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.41
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169967,
+        "description": "Broccoli, cooked, boiled, drained, without salt",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-27T14:53:43.217Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169967/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 11c0f8ddfd91f662",
+        "raw_sha256": "11c0f8ddfd91f662dedd647f5ae21d153d9b0115d46344e3c95d148c45df2fa8",
+        "transport": "api_search_snapshot",
+        "query_sha256": "9a7fa9c068f2b659e0f04002a18985649eb4aa14af5d8c15b6ca29c33316a106"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 53,
+        "protein_g": 8.14,
+        "carbohydrate_g": 4.93,
+        "fat_g": 0.57
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0.4,
+          "added_sugars_g": null,
+          "fiber_g": 0.8,
+          "sodium_mg": 5490,
+          "saturated_fat_g": 0.073
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0.4
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0.8
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 5490
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.073
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 53
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 8.14
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 4.93
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.57
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 174277,
+        "description": "Soy sauce made from soy and wheat (shoyu)",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:05:13.868Z",
+        "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 2f447d1325755a78",
+        "raw_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330",
+        "transport": "api_search_snapshot",
+        "query_sha256": "c3c53d6c22e3b94c55453de004da9da67f117c3128f034754e3135f8d2f4520a"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 387,
+        "protein_g": 0,
+        "carbohydrate_g": 100,
+        "fat_g": 0
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 99.8,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 1,
+          "saturated_fat_g": 0
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 99.8
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 1
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 387
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 100
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169655,
+        "description": "Sugars, granulated",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-27T14:54:03.575Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 2be356829c925592",
+        "raw_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf",
+        "transport": "api_search_snapshot",
+        "query_sha256": "8aee09fb612eda4162c0f1704253129675177d813d0711818bf592e685adf9de"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 0,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 0
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 4,
+          "saturated_fat_g": 0
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 4
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 0
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 173647,
+        "description": "Beverages, water, tap, drinking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:44:44.623Z",
+        "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 9b571683e1495690",
+        "raw_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+        "transport": "api_search_snapshot",
+        "query_sha256": "d0226ae1cba70a38d6c16dd9c6d4a74a3da4008eb3971e9d0ae8ce010d0666f1"
+      }
+    }
+  ],
+  "calculation": {
+    "ingredients": [
+      {
+        "key": "beef_shank_cooked",
+        "name": "卤煮后沥水的牛腱瘦肉（熟重）",
+        "food": {
+          "fdc_id": 169442,
+          "description": "Beef, shank crosscuts, separable lean only, trimmed to 1/4\" fat, choice, cooked, simmered",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "19ab59b3dac00632f3fd78e3f1306507bbd1037e1c0e8a714c4dad48b2755a21"
+        },
+        "source_state": "cooked",
+        "quantity": {
+          "value": 110,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        },
+        "per_100g": {
+          "energy_kcal": 201,
+          "protein_g": 33.7,
+          "carbohydrate_g": 0,
+          "fat_g": 6.36
+        },
+        "edible_g": 110
+      },
+      {
+        "key": "168932",
+        "name": "熟白米饭",
+        "food": {
+          "fdc_id": 168932,
+          "description": "Rice, white, short-grain, cooked, unenriched",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2cdddef83f4c9042ac6245d63990ccb98bad2dc24f3bc66e441656588f1a0148"
+        },
+        "source_state": "cooked",
+        "quantity": {
+          "value": 60,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        },
+        "per_100g": {
+          "energy_kcal": 130,
+          "protein_g": 2.36,
+          "carbohydrate_g": 28.7,
+          "fat_g": 0.19
+        },
+        "edible_g": 60
+      },
+      {
+        "key": "169704",
+        "name": "熟长粒糙米饭",
+        "food": {
+          "fdc_id": 169704,
+          "description": "Rice, brown, long-grain, cooked (Includes foods for USDA's Food Distribution Program)",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "025234202ba7a41c117276da8b75268ce4d54a96d8c3d27726923d2aa242f16a"
+        },
+        "source_state": "cooked",
+        "quantity": {
+          "value": 45,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        },
+        "per_100g": {
+          "energy_kcal": 123,
+          "protein_g": 2.74,
+          "carbohydrate_g": 25.58,
+          "fat_g": 0.97
+        },
+        "edible_g": 45
+      },
+      {
+        "key": "168871",
+        "name": "熟小米饭",
+        "food": {
+          "fdc_id": 168871,
+          "description": "Millet, cooked",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2dfb5c2a5e7b8ff535a3bf274b5b83c34ec3282176569fb899c28fd32c5e4617"
+        },
+        "source_state": "cooked",
+        "quantity": {
+          "value": 15,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        },
+        "per_100g": {
+          "energy_kcal": 119,
+          "protein_g": 3.51,
+          "carbohydrate_g": 23.67,
+          "fat_g": 1
+        },
+        "edible_g": 15
+      },
+      {
+        "key": "169967",
+        "name": "清水煮西兰花（熟重）",
+        "food": {
+          "fdc_id": 169967,
+          "description": "Broccoli, cooked, boiled, drained, without salt",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "11c0f8ddfd91f662dedd647f5ae21d153d9b0115d46344e3c95d148c45df2fa8"
+        },
+        "source_state": "cooked",
+        "quantity": {
+          "value": 120,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        },
+        "per_100g": {
+          "energy_kcal": 35,
+          "protein_g": 2.38,
+          "carbohydrate_g": 7.18,
+          "fat_g": 0.41
+        },
+        "edible_g": 120
+      },
+      {
+        "key": "soy",
+        "name": "随餐食用的酱油",
+        "food": {
+          "fdc_id": 174277,
+          "description": "Soy sauce made from soy and wheat (shoyu)",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 5,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        },
+        "per_100g": {
+          "energy_kcal": 53,
+          "protein_g": 8.14,
+          "carbohydrate_g": 4.93,
+          "fat_g": 0.57
+        },
+        "edible_g": 5
+      },
+      {
+        "key": "sugar",
+        "name": "白糖",
+        "food": {
+          "fdc_id": 169655,
+          "description": "Sugars, granulated",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 2,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        },
+        "per_100g": {
+          "energy_kcal": 387,
+          "protein_g": 0,
+          "carbohydrate_g": 100,
+          "fat_g": 0
+        },
+        "edible_g": 2
+      },
+      {
+        "key": "173647",
+        "name": "清水",
+        "food": {
+          "fdc_id": 173647,
+          "description": "Beverages, water, tap, drinking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 3,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        },
+        "per_100g": {
+          "energy_kcal": 0,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 0
+        },
+        "edible_g": 3
+      }
+    ],
+    "total": {
+      "energy_kcal": 424.69,
+      "protein_g": 43.5085,
+      "carbohydrate_g": 43.144,
+      "fat_g": 8.217
+    },
+    "final_edible_g": 360,
+    "per_100g": {
+      "energy_kcal": 117.969444,
+      "protein_g": 12.085694,
+      "carbohydrate_g": 11.984444,
+      "fat_g": 2.2825
+    }
+  },
+  "quality_checks": {
+    "energy_from_macros_kcal": 116.823052,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

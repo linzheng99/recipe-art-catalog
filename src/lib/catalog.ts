@@ -2,8 +2,10 @@ import { siteURL } from "@/lib/site-navigation";
 import type {
   FoodReference,
   NutritionProfile as PublishedNutritionProfile,
+  AdditionalNutrition,
 } from "./nutrition-client.mjs";
 import { parseFoodReferences } from "./food-reference";
+import { validAdditionalNutrition } from "./nutrition-portion";
 
 export const categories: Record<string, string> = {
   meat_dish: "家常荤菜",
@@ -13,6 +15,7 @@ export const categories: Record<string, string> = {
   simple_vegetables: "简做蔬菜",
   breakfast: "早餐",
   staple: "主食",
+  nuts: "坚果",
   dessert: "甜点",
   drink: "饮品",
   condiment: "调味",
@@ -40,10 +43,12 @@ export interface ReferenceRecipe {
   origin?: "project";
   version?: string;
   entry_type?: "generic_food";
+  license?: "CC-BY-SA-4.0";
   details?: RecipeContent | null;
 }
 
 export interface NutritionReference {
+  additional_nutrients?: AdditionalNutrition;
   final_weight?: { grams: number; is_measured?: boolean };
   match?: {
     brand?: string | null;
@@ -97,6 +102,33 @@ export interface Artwork {
   food_ids?: string[];
   food_count?: number;
   food_references?: FoodReference[];
+  product_cards?: ProductCard[];
+}
+
+export interface ProductCard {
+  id: string;
+  name: string;
+  search_terms: string[];
+}
+
+export type GalleryCard = Artwork & {
+  product?: { artwork: Artwork; card: ProductCard };
+};
+
+export function galleryCards(artworks: Artwork[]): GalleryCard[] {
+  return artworks.flatMap<GalleryCard>((artwork) =>
+    artwork.product_cards?.length
+      ? artwork.product_cards.map((card) => ({
+          ...artwork,
+          key: card.id,
+          name: card.name,
+          aliases: artwork.aliases,
+          search_terms: card.search_terms,
+          difficulty: [],
+          product: { artwork, card },
+        }))
+      : [artwork],
+  );
 }
 
 export interface Catalog {
@@ -123,8 +155,8 @@ export function matchesCategory(item: Artwork, category: string) {
   );
 }
 
-export function filterArtworks(
-  artworks: Artwork[],
+export function filterArtworks<T extends Artwork>(
+  artworks: T[],
   query: string,
   category: string,
   difficulty = "all",
@@ -214,6 +246,12 @@ export function parseReferenceRecipes(value: unknown): ReferenceRecipe[] {
     if (recipe.entry_type !== undefined && recipe.entry_type !== "generic_food")
       throw new Error("Invalid entry type");
     if (
+      recipe.license !== undefined &&
+      (recipe.license !== "CC-BY-SA-4.0" ||
+        !safeExternalURL(recipe.url as string, "en.wikibooks.org"))
+    )
+      throw new Error("Invalid recipe license");
+    if (
       recipe.origin !== undefined &&
       (recipe.origin !== "project" || typeof recipe.version !== "string")
     )
@@ -258,6 +296,8 @@ export function parseRecipeDescriptor(
 
 export function parseNutrition(nutrition: unknown): NutritionReference {
   if (record(nutrition)) {
+    if (!validAdditionalNutrition(nutrition.additional_nutrients))
+      throw new Error("Invalid additional nutrients");
     if (
       nutrition.final_weight !== undefined &&
       (!record(nutrition.final_weight) ||
@@ -458,6 +498,37 @@ export function parseCatalog(value: unknown): Catalog {
         item.key,
         item.food_ids as string[] | undefined,
       );
+    if (
+      item.product_cards !== undefined &&
+      (!Array.isArray(item.product_cards) ||
+        item.product_cards.length === 0 ||
+        item.product_cards.length >
+          (Array.isArray(item.food_references)
+            ? item.food_references.length
+            : Number(item.food_count ?? 0)) ||
+        item.product_cards.some(
+          (card) =>
+            !record(card) ||
+            typeof card.id !== "string" ||
+            !/^food-[a-z0-9-]+$/.test(card.id) ||
+            keys.has(card.id) ||
+            typeof card.name !== "string" ||
+            !card.name.trim() ||
+            (Array.isArray(item.food_references) &&
+              !item.food_references.some(
+                (food) => food.id === card.id && food.name === card.name,
+              )) ||
+            !Array.isArray(card.search_terms) ||
+            card.search_terms.some(
+              (term) => typeof term !== "string" || !term.trim(),
+            ),
+        ) ||
+        new Set(item.product_cards.map((card) => card.id)).size !==
+          item.product_cards.length)
+    )
+      throw new Error("Invalid product cards");
+    if (Array.isArray(item.product_cards))
+      for (const card of item.product_cards) keys.add(card.id);
     if (
       item.search_terms !== undefined &&
       (!Array.isArray(item.search_terms) ||

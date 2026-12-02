@@ -3,12 +3,99 @@ import { readJSON, sha256 } from "./nutrition-usda.mjs";
 import {
   emptyNutrients,
   ensure,
+  foodReferenceKey,
   readFoodSnapshot,
+  round,
 } from "./nutrition-model.mjs";
+import { additionalForProfile } from "./nutrition-additional.mjs";
 export { calculateFoodServings } from "../src/lib/nutrition-client.mjs";
 
 export const FOOD_RULES_VERSION = "food-reference-1.0.0";
 const keys = Object.keys(emptyNutrients());
+
+function compilePackagedFallback(entry, snapshots) {
+  const { grams, food, listing } = entry.packaged_reference;
+  ensure(
+    entry.kind === "branded_food" &&
+      entry.market === "CN-mainland" &&
+      entry.artwork_key === "regular-instant-noodle-cup" &&
+      entry.source_status === "official_data_unavailable" &&
+      !entry.source &&
+      !entry.fallback_food_id &&
+      Number.isSafeInteger(grams) &&
+      grams > 0 &&
+      entry.name.includes(` ${grams} 克）`) &&
+      Boolean(food) !== Boolean(listing),
+    "整桶粗估的商品规格或来源无效",
+  );
+  let per100g, source, referenceName, reason;
+  if (food) {
+    ensure(foodReferenceKey(food) === "mext:01057", "干态方便面来源基准错误");
+    ({ per_100g: per100g, source } = readFoodSnapshot(
+      snapshots.get(foodReferenceKey(food)) ?? {},
+      food,
+    ));
+    referenceName = "MEXT 通用油炸方便面，干态含随附调料";
+    reason = "按同类干态方便面与商品净重粗估，无法区分各口味的品牌配方。";
+  } else {
+    const snapshot = snapshots.get(listing.snapshot);
+    const label = snapshot?.response;
+    ensure(
+      snapshot?.schema_version === 1 &&
+        snapshot.provider === "hiyou_listing" &&
+        snapshot.url ===
+          "https://hiyou.co/products/master-kong-big-bowl-noodle-pickled-cabbage-159g" &&
+        Number.isFinite(Date.parse(snapshot.retrieved_at)) &&
+        snapshot.raw_sha256 === sha256(JSON.stringify(label)) &&
+        snapshot.raw_sha256 === listing.snapshot_sha256 &&
+        label?.barcode === listing.barcode &&
+        label.name === entry.name &&
+        label.net_g === grams &&
+        label.basis === "per_100g_as_sold" &&
+        keys.every(
+          (key) =>
+            Number.isFinite(label.per_100g?.[key]) && label.per_100g[key] >= 0,
+        ),
+      "零售商营养记录与条码、规格或快照不一致",
+    );
+    per100g = label.per_100g;
+    source = {
+      name: "HiYou 同条码商品页",
+      url: snapshot.url,
+      version: `${snapshot.retrieved_at.slice(0, 10)} / ${snapshot.raw_sha256.slice(0, 16)}`,
+      retrieved_at: snapshot.retrieved_at,
+      raw_sha256: snapshot.raw_sha256,
+      barcode: label.barcode,
+      evidence_type: "retailer_listing",
+    };
+    referenceName = `HiYou 同条码 ${grams} 克商品数据`;
+    reason =
+      "条码与净含量匹配，但数据来自英国零售商商品页，仍需核对中国大陆包装原标签。";
+  }
+  return {
+    requires_explicit_acceptance: true,
+    estimation_level: "food_group_proxy",
+    target_food_id: entry.id,
+    basis: "per_100g_as_sold",
+    notice: `${reason} 整桶值按冲泡前净含量换算，假设用完面饼和全部料包。`,
+    per_100g: per100g,
+    per_package: {
+      grams,
+      nutrients: Object.fromEntries(
+        keys.map((key) => [
+          key,
+          per100g[key] === null ? null : round((per100g[key] * grams) / 100),
+        ]),
+      ),
+    },
+    match: {
+      food_proxies: [
+        { target: entry.name, reference_name: referenceName, reason },
+      ],
+    },
+    source,
+  };
+}
 
 function validateReview(review, usable) {
   ensure(
@@ -99,7 +186,10 @@ export function compileFoodCatalog(
       "食品类型错误",
     );
     let nutrition;
-    if (entry.kind === "generic_food") {
+    const pendingGeneric =
+      entry.kind === "generic_food" &&
+      entry.source_status === "direct_data_unavailable";
+    if (entry.kind === "generic_food" && !pendingGeneric) {
       validateReview(entry.review, true);
       const profile =
         entry.profile_id && profiles.find((p) => p.id === entry.profile_id);
@@ -119,6 +209,9 @@ export function compileFoodCatalog(
         method: "usda_direct",
         basis: "per_100g",
         per_100g: reference.per_100g,
+        additional_nutrients:
+          profile?.additional_nutrients ??
+          additionalForProfile([reference], null),
         per_serving: null,
         scope: profile?.scope ?? entry.scope,
         source: reference.source,
@@ -225,11 +318,16 @@ export function compileFoodCatalog(
     } else {
       validateReview(entry.review, false);
       ensure(
-        entry.brand?.trim() &&
-          entry.market === "CN-mainland" &&
-          entry.source_status === "official_data_unavailable" &&
-          entry.reason?.trim(),
-        "品牌未知参考缺少具体原因",
+        entry.reason?.trim() &&
+          (pendingGeneric
+            ? !entry.brand &&
+              !entry.food &&
+              !entry.profile_id &&
+              Boolean(entry.fallback_food_id)
+            : entry.brand?.trim() &&
+              entry.market === "CN-mainland" &&
+              entry.source_status === "official_data_unavailable"),
+        "未知食品参考缺少具体原因或同类代理",
       );
       nutrition = {
         status: "unknown",
@@ -254,6 +352,9 @@ export function compileFoodCatalog(
         ["256", "512"].map((size) => [size, artwork.variants[size].path]),
       ),
       illustration_only: true,
+      ...(entry.kind === "branded_food" && entry.catalog_card === true
+        ? { catalog_card: true }
+        : {}),
       illustration_match:
         entry.kind === "branded_food"
           ? "generic_visual_reference"
@@ -262,6 +363,9 @@ export function compileFoodCatalog(
       ...(entry.fallback_food_id
         ? { fallback_food_id: entry.fallback_food_id }
         : {}),
+      ...(entry.packaged_reference
+        ? { fallback: compilePackagedFallback(entry, snapshots) }
+        : {}),
       review: entry.review,
     };
   });
@@ -269,23 +373,29 @@ export function compileFoodCatalog(
     if (!food.fallback_food_id) continue;
     const generic = foods.find((f) => f.id === food.fallback_food_id);
     ensure(
-      generic?.kind === "generic_food" &&
+      (food.kind === "branded_food" || food.nutrition.status === "unknown") &&
+        generic?.kind === "generic_food" &&
         generic.nutrition.status === "reference" &&
         generic.artwork_key === food.artwork_key,
-      "品牌回退必须明确指向同类通用食品，不可循环或跨类",
+      "回退必须明确指向同类通用食品，不可覆盖有效营养、循环或跨类",
     );
+    const isBrand = food.kind === "branded_food";
     food.fallback = {
       requires_explicit_acceptance: true,
       estimation_level: "food_group_proxy",
       target_food_id: food.id,
       reference_food_id: generic.id,
-      notice: `可选择${generic.name}作同类粗估，不代表${food.name}的官方数值；须自行提供实际可食克数，不能按品牌名称自动套用。`,
+      notice: isBrand
+        ? `可选择${generic.name}作同类粗估，不代表${food.name}的官方数值；须自行提供实际可食克数，不能按品牌名称自动套用。`
+        : `可选择${generic.name}作同类粗估。${food.nutrition.scope} 只按实际可食克数换算。`,
       match: {
         food_proxies: [
           {
             target: food.name,
             reference_name: generic.name,
-            reason: "品牌与通用配方不等价；仅供使用方明确接受的同类粗估。",
+            reason: isBrand
+              ? "品牌与通用配方不等价；仅供使用方明确接受的同类粗估。"
+              : food.nutrition.scope,
           },
         ],
       },
@@ -295,11 +405,16 @@ export function compileFoodCatalog(
   }
   const coverage = {
     total: foods.length,
-    generic_reference: foods.filter((f) => f.kind === "generic_food").length,
+    generic_reference: foods.filter(
+      (f) => f.kind === "generic_food" && f.nutrition.status === "reference",
+    ).length,
+    generic_proxy_only: foods.filter(
+      (f) => f.kind === "generic_food" && f.nutrition.status === "unknown",
+    ).length,
     official_label: foods.filter((f) => f.nutrition.method === "official_label")
       .length,
     official_data_unavailable: foods.filter(
-      (f) => f.nutrition.status === "unknown",
+      (f) => f.kind === "branded_food" && f.nutrition.status === "unknown",
     ).length,
   };
   return { foods, coverage };
@@ -326,17 +441,31 @@ export async function loadFoodCatalog(root, profiles, artworks) {
           ),
         ),
       );
-    if (entry.source) {
-      ensure(/^[a-z0-9-]+$/.test(entry.source.snapshot), "非法品牌缓存路径");
-      if (!snapshots.has(entry.source.snapshot))
+    const composition = entry.packaged_reference?.food;
+    if (composition) {
+      const key = foodReferenceKey(composition);
+      if (!snapshots.has(key))
         snapshots.set(
-          entry.source.snapshot,
+          key,
           await readJSON(
             path.join(
               root,
-              "sources/nutrition/restaurant",
-              `${entry.source.snapshot}.json`,
+              "sources/nutrition",
+              composition.provider,
+              `${composition.food_id}.json`,
             ),
+          ),
+        );
+    }
+    const snapshot =
+      entry.source?.snapshot ?? entry.packaged_reference?.listing?.snapshot;
+    if (snapshot) {
+      ensure(/^[a-z0-9-]+$/.test(snapshot), "非法品牌缓存路径");
+      if (!snapshots.has(snapshot))
+        snapshots.set(
+          snapshot,
+          await readJSON(
+            path.join(root, "sources/nutrition/restaurant", `${snapshot}.json`),
           ),
         );
     }

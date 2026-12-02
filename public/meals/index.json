@@ -1,12 +1,41 @@
 {
   "schema_version": 1,
-  "nutrition_version": "a46543436e8d7f2a",
+  "nutrition_version": "9b58efc64d5fc766",
   "scenes": {
     "weekday-breakfast": "工作日早餐",
     "canteen-lunch": "食堂午餐",
     "overtime-delivery": "加班外卖",
     "convenience": "便利店应急",
     "quick-dinner": "回家快手饭"
+  },
+  "guidance": {
+    "schema_version": 1,
+    "version": "2026-11-25",
+    "reviewed_at": "2026-11-25",
+    "references": [
+      {
+        "id": "usda-fnic",
+        "title": "USDA 食品与营养信息中心",
+        "url": "https://www.nal.usda.gov/programs/fnic",
+        "version": "网页核对 2026-11-25",
+        "use": "食物成分数据检索入口，数值引用具体 FoodData Central 食品与快照。"
+      },
+      {
+        "id": "dga-2025-2030",
+        "title": "美国居民膳食指南 2025–2030",
+        "url": "https://cdn.realfood.gov/DGA.pdf",
+        "version": "第10版，2026年1月",
+        "verification_url": "https://odphp.health.gov/our-work/nutrition-physical-activity/dietary-guidelines/current-dietary-guidelines",
+        "use": "借鉴全谷物、完整蔬果和多样化蛋白来源的搭配原则。示例搭配与份量由项目整理。"
+      },
+      {
+        "id": "fda-nutrition-label",
+        "title": "FDA 营养成分标签说明",
+        "url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label",
+        "version": "网页核对 2026-11-25",
+        "use": "规范每份与整包装的基准，以及总糖、添加糖、纤维、钠和饱和脂肪的含义。"
+      }
+    ]
   },
   "items": {
     "oats": {
@@ -19,7 +48,10 @@
         "carbohydrate_g": 12,
         "fat_g": 1.52,
         "sodium_mg": 4,
-        "fiber_g": 1.7
+        "fiber_g": 1.7,
+        "total_sugars_g": 0.27,
+        "added_sugars_g": null,
+        "saturated_fat_g": 0.31
       },
       "serving_g": null,
       "artwork_key": "plain-oatmeal",
@@ -34,7 +66,7 @@
       "source": {
         "name": "USDA FoodData Central",
         "url": "https://fdc.nal.usda.gov/food-details/173905/nutrients",
-        "version": "498553a9c15a175f",
+        "version": "a6f27545a26d5c7d",
         "fdc_ids": [
           173905
         ]
@@ -70,7 +102,10 @@
         "carbohydrate_g": 1.12,
         "fat_g": 10.61,
         "sodium_mg": 124,
-        "fiber_g": 0
+        "fiber_g": 0,
+        "total_sugars_g": 1.12,
+        "added_sugars_g": null,
+        "saturated_fat_g": 3.267
       },
       "serving_g": null,
       "artwork_key": "dish-2a9c58483b71",
@@ -84,7 +119,7 @@
       "source": {
         "name": "USDA FoodData Central",
         "url": "https://fdc.nal.usda.gov/food-details/173424/nutrients",
-        "version": "ff3f3065b9800055",
+        "version": "a872528d3e5fd6d9",
         "fdc_ids": [
           173424
         ]
@@ -127,7 +162,10 @@
         "carbohydrate_g": 22.8,
         "fat_g": 0.33,
         "sodium_mg": 1,
-        "fiber_g": 2.6
+        "fiber_g": 2.6,
+        "total_sugars_g": 12.2,
+        "added_sugars_g": null,
+        "saturated_fat_g": 0.112
       },
       "serving_g": null,
       "artwork_key": "raw-banana",
@@ -139,7 +177,7 @@
       "source": {
         "name": "USDA FoodData Central",
         "url": "https://fdc.nal.usda.gov/food-details/173944/nutrients",
-        "version": "cb1d503fa1a69b82",
+        "version": "20d3318273681bae",
         "fdc_ids": [
           173944
         ]
@@ -174,7 +212,10 @@
         "carbohydrate_g": 7.68,
         "fat_g": 0.3,
         "sodium_mg": 1,
-        "fiber_g": 2
+        "fiber_g": 2,
+        "total_sugars_g": 4.89,
+        "added_sugars_g": null,
+        "saturated_fat_g": 0.015
       },
       "serving_g": null,
       "artwork_key": "raw-strawberry",
@@ -186,7 +227,7 @@
       "source": {
         "name": "USDA FoodData Central",
         "url": "https://fdc.nal.usda.gov/food-details/167762/nutrients",
-        "version": "26ae532d3c32f2fa",
+        "version": "ec00f836799ec5b5",
         "fdc_ids": [
           167762
         ]
@@ -220,8 +261,11 @@
         "protein_g": 7.136,
         "carbohydrate_g": 51.141333,
         "fat_g": 0.704067,
-        "sodium_mg": null,
-        "fiber_g": null
+        "sodium_mg": 3.051111,
+        "fiber_g": 1.979333,
+        "total_sugars_g": 0.18,
+        "added_sugars_g": null,
+        "saturated_fat_g": 0.11
       },
       "serving_g": null,
       "artwork_key": "plain-mantou",
@@ -237,7 +281,7 @@
       "source": {
         "name": "USDA FoodData Central",
         "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
-        "version": "fa34f9b9a5390263",
+        "version": "4f60fa3c898695ac",
         "fdc_ids": [
           169761,
           175043,
@@ -274,7 +318,10 @@
         "carbohydrate_g": 1.29,
         "fat_g": 2.12,
         "sodium_mg": 34.3,
-        "fiber_g": 0
+        "fiber_g": 0,
+        "total_sugars_g": 0.557,
+        "added_sugars_g": null,
+        "saturated_fat_g": 0.314
       },
       "serving_g": null,
       "artwork_key": "unsweetened-soy-milk",
@@ -289,7 +336,7 @@
       "source": {
         "name": "USDA FoodData Central",
         "url": "https://fdc.nal.usda.gov/food-details/1999630/nutrients",
-        "version": "362551dd69f943d3",
+        "version": "38f36079a03eeb93",
         "fdc_ids": [
           1999630
         ]
@@ -324,7 +371,10 @@
         "carbohydrate_g": 3.64,
         "fat_g": 0.37,
         "sodium_mg": 36,
-        "fiber_g": null
+        "fiber_g": null,
+        "total_sugars_g": 3.27,
+        "added_sugars_g": null,
+        "saturated_fat_g": 0.108
       },
       "serving_g": null,
       "artwork_key": "plain-unsweetened-greek-yogurt",
@@ -338,7 +388,7 @@
       "source": {
         "name": "USDA FoodData Central",
         "url": "https://fdc.nal.usda.gov/food-details/330137/nutrients",
-        "version": "5e1621fd4bdfa7b1",
+        "version": "747c30fd7c78768a",
         "fdc_ids": [
           330137
         ]
@@ -373,7 +423,10 @@
         "carbohydrate_g": 28.7,
         "fat_g": 0.19,
         "sodium_mg": 0,
-        "fiber_g": null
+        "fiber_g": null,
+        "total_sugars_g": null,
+        "added_sugars_g": null,
+        "saturated_fat_g": 0.051
       },
       "serving_g": null,
       "artwork_key": "dish-cf3dabc066de",
@@ -386,7 +439,7 @@
       "source": {
         "name": "USDA FoodData Central",
         "url": "https://fdc.nal.usda.gov/food-details/168932/nutrients",
-        "version": "c101fc44e43054d4",
+        "version": "a0bd84c77c4b0bb0",
         "fdc_ids": [
           168932
         ]
@@ -423,7 +476,10 @@
         "carbohydrate_g": 25.58,
         "fat_g": 0.97,
         "sodium_mg": 4,
-        "fiber_g": 1.6
+        "fiber_g": 1.6,
+        "total_sugars_g": 0.24,
+        "added_sugars_g": null,
+        "saturated_fat_g": 0.26
       },
       "serving_g": null,
       "artwork_key": "cooked-brown-rice",
@@ -436,7 +492,7 @@
       "source": {
         "name": "USDA FoodData Central",
         "url": "https://fdc.nal.usda.gov/food-details/169704/nutrients",
-        "version": "42fd5a8820721d3e",
+        "version": "311b4eb5bd2bfc4a",
         "fdc_ids": [
           169704
         ]
@@ -471,7 +527,10 @@
         "carbohydrate_g": 20.98,
         "fat_g": 1.5,
         "sodium_mg": 1,
-        "fiber_g": 2.4
+        "fiber_g": 2.4,
+        "total_sugars_g": 4.54,
+        "added_sugars_g": null,
+        "saturated_fat_g": 0.197
       },
       "serving_g": null,
       "artwork_key": "dish-853f4dcc16af",
@@ -483,7 +542,7 @@
       "source": {
         "name": "USDA FoodData Central",
         "url": "https://fdc.nal.usda.gov/food-details/169999/nutrients",
-        "version": "11733c29f9eac874",
+        "version": "b1610ec49d4ea2d9",
         "fdc_ids": [
           169999
         ]
@@ -520,7 +579,10 @@
         "carbohydrate_g": 31.9,
         "fat_g": 0.2,
         "sodium_mg": 11,
-        "fiber_g": 2.3
+        "fiber_g": 2.3,
+        "total_sugars_g": null,
+        "added_sugars_g": null,
+        "saturated_fat_g": null
       },
       "serving_g": null,
       "artwork_key": "steamed-sweet-potato",
@@ -532,7 +594,7 @@
       "source": {
         "name": "MEXT 日本食品標準成分表",
         "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02007_7",
-        "version": "f3999c631063270e",
+        "version": "89bd8a18e7056d40",
         "fdc_ids": [],
         "providers": [
           "mext"
@@ -574,7 +636,10 @@
         "carbohydrate_g": 7.18,
         "fat_g": 0.41,
         "sodium_mg": 41,
-        "fiber_g": 3.3
+        "fiber_g": 3.3,
+        "total_sugars_g": 1.39,
+        "added_sugars_g": null,
+        "saturated_fat_g": 0.079
       },
       "serving_g": null,
       "artwork_key": "plain-boiled-broccoli",
@@ -587,7 +652,7 @@
       "source": {
         "name": "USDA FoodData Central",
         "url": "https://fdc.nal.usda.gov/food-details/169967/nutrients",
-        "version": "e24fe5136c2c8b5d",
+        "version": "b2b3d09989760b47",
         "fdc_ids": [
           169967
         ]
@@ -622,7 +687,10 @@
         "carbohydrate_g": 3.63,
         "fat_g": 0.11,
         "sodium_mg": 2,
-        "fiber_g": 0.5
+        "fiber_g": 0.5,
+        "total_sugars_g": 1.67,
+        "added_sugars_g": null,
+        "saturated_fat_g": 0.037
       },
       "serving_g": null,
       "artwork_key": "raw-cucumber",
@@ -634,7 +702,7 @@
       "source": {
         "name": "USDA FoodData Central",
         "url": "https://fdc.nal.usda.gov/food-details/168409/nutrients",
-        "version": "61aed78634e4f1bf",
+        "version": "fa138da20cc9b6e4",
         "fdc_ids": [
           168409
         ]
@@ -668,7 +736,10 @@
         "carbohydrate_g": 3.89,
         "fat_g": 0.2,
         "sodium_mg": 5,
-        "fiber_g": 1.2
+        "fiber_g": 1.2,
+        "total_sugars_g": 2.63,
+        "added_sugars_g": null,
+        "saturated_fat_g": 0.028
       },
       "serving_g": null,
       "artwork_key": "raw-tomato",
@@ -680,7 +751,7 @@
       "source": {
         "name": "USDA FoodData Central",
         "url": "https://fdc.nal.usda.gov/food-details/170457/nutrients",
-        "version": "7e4b0f2c257de214",
+        "version": "cb2082a03116802a",
         "fdc_ids": [
           170457
         ]
@@ -714,7 +785,10 @@
         "carbohydrate_g": 0,
         "fat_g": 3.03,
         "sodium_mg": 63,
-        "fiber_g": 0
+        "fiber_g": 0,
+        "total_sugars_g": 0,
+        "added_sugars_g": null,
+        "saturated_fat_g": 0.85
       },
       "serving_g": null,
       "artwork_key": "poached-chicken-breast",
@@ -727,7 +801,7 @@
       "source": {
         "name": "USDA FoodData Central",
         "url": "https://fdc.nal.usda.gov/food-details/171478/nutrients",
-        "version": "8207923ec6aefbbd",
+        "version": "d0fb5e5e5d96ef38",
         "fdc_ids": [
           171478
         ]
@@ -761,8 +835,11 @@
         "protein_g": 29.347826,
         "carbohydrate_g": 0,
         "fat_g": 6.026087,
-        "sodium_mg": null,
-        "fiber_g": null
+        "sodium_mg": 58.695652,
+        "fiber_g": 0,
+        "total_sugars_g": 0,
+        "added_sugars_g": null,
+        "saturated_fat_g": 1.141304
       },
       "serving_g": null,
       "artwork_key": "pan-seared-chicken-breast",
@@ -775,7 +852,7 @@
       "source": {
         "name": "USDA FoodData Central",
         "url": "https://fdc.nal.usda.gov/food-details/171077/nutrients",
-        "version": "4b8f279b418755fd",
+        "version": "b679c1573911d8d3",
         "fdc_ids": [
           171077,
           171411
@@ -811,7 +888,10 @@
         "carbohydrate_g": 8.9,
         "fat_g": 6.1,
         "sodium_mg": 2,
-        "fiber_g": 4.6
+        "fiber_g": 4.6,
+        "total_sugars_g": null,
+        "added_sugars_g": null,
+        "saturated_fat_g": null
       },
       "serving_g": null,
       "artwork_key": "plain-boiled-edamame",
@@ -825,7 +905,7 @@
       "source": {
         "name": "MEXT 日本食品標準成分表",
         "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06016_7",
-        "version": "4e2bfcc4b2ccd500",
+        "version": "b4b7e9c67a3d5870",
         "fdc_ids": [],
         "providers": [
           "mext"
@@ -867,7 +947,10 @@
         "carbohydrate_g": 2.78,
         "fat_g": 8.72,
         "sodium_mg": 14,
-        "fiber_g": 2.3
+        "fiber_g": 2.3,
+        "total_sugars_g": null,
+        "added_sugars_g": null,
+        "saturated_fat_g": 1.26
       },
       "serving_g": null,
       "artwork_key": "plain-firm-tofu",
@@ -883,7 +966,7 @@
       "source": {
         "name": "USDA FoodData Central",
         "url": "https://fdc.nal.usda.gov/food-details/172475/nutrients",
-        "version": "ac6a41b1e91a31fe",
+        "version": "521e445e685f26c0",
         "fdc_ids": [
           172475
         ]
@@ -917,8 +1000,11 @@
         "protein_g": 32.004941,
         "carbohydrate_g": 1.056353,
         "fat_g": 6.006,
-        "sodium_mg": null,
-        "fiber_g": null
+        "sodium_mg": 254.067647,
+        "fiber_g": 0.028235,
+        "total_sugars_g": null,
+        "added_sugars_g": null,
+        "saturated_fat_g": 2.157871
       },
       "serving_g": null,
       "artwork_key": "soy-braised-beef-shank",
@@ -936,7 +1022,7 @@
       "source": {
         "name": "USDA FoodData Central",
         "url": "https://fdc.nal.usda.gov/food-details/169442/nutrients",
-        "version": "552ad861f5c383e9",
+        "version": "dcc51ebbdd59d476",
         "fdc_ids": [
           169442,
           174277,
@@ -973,8 +1059,11 @@
         "protein_g": 4.50596,
         "carbohydrate_g": 4.21608,
         "fat_g": 5.41528,
-        "sodium_mg": null,
-        "fiber_g": null
+        "sodium_mg": 279.6,
+        "fiber_g": 0.9912,
+        "total_sugars_g": 3.04136,
+        "added_sugars_g": null,
+        "saturated_fat_g": 1.336184
       },
       "serving_g": null,
       "artwork_key": "tomato-egg",
@@ -993,7 +1082,7 @@
       "source": {
         "name": "USDA FoodData Central",
         "url": "https://fdc.nal.usda.gov/food-details/170457/nutrients",
-        "version": "828c1d73588f1d8f",
+        "version": "d40e5ba821a3461c",
         "fdc_ids": [
           170457,
           171287,
@@ -1060,8 +1149,11 @@
         "protein_g": 16.744833,
         "carbohydrate_g": 8.874167,
         "fat_g": 11.788417,
-        "sodium_mg": null,
-        "fiber_g": null
+        "sodium_mg": 407.525,
+        "fiber_g": 1.8585,
+        "total_sugars_g": 2.803333,
+        "added_sugars_g": null,
+        "saturated_fat_g": 1.933925
       },
       "serving_g": null,
       "artwork_key": "kung-pao-chicken",
@@ -1087,7 +1179,7 @@
       "source": {
         "name": "USDA FoodData Central",
         "url": "https://fdc.nal.usda.gov/food-details/171077/nutrients",
-        "version": "7e5a47da0047d5e7",
+        "version": "9366a7483e14b624",
         "fdc_ids": [
           171077,
           170005,
@@ -1179,8 +1271,11 @@
         "protein_g": 20.533333,
         "carbohydrate_g": 0.116667,
         "fat_g": 0.233333,
-        "sodium_mg": null,
-        "fiber_g": null
+        "sodium_mg": 128.333333,
+        "fiber_g": 0,
+        "total_sugars_g": null,
+        "added_sugars_g": null,
+        "saturated_fat_g": null
       },
       "serving_g": null,
       "artwork_key": "plain-steamed-cod",
@@ -1194,7 +1289,7 @@
       "source": {
         "name": "MEXT 日本食品標準成分表",
         "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10205_7",
-        "version": "b61fe71e1ad7dc44",
+        "version": "77cd3dec3c485d63",
         "fdc_ids": [],
         "providers": [
           "mext"
@@ -1236,7 +1331,10 @@
         "carbohydrate_g": 0.2,
         "fat_g": 0.28,
         "sodium_mg": 111,
-        "fiber_g": null
+        "fiber_g": null,
+        "total_sugars_g": null,
+        "added_sugars_g": null,
+        "saturated_fat_g": 0.056
       },
       "serving_g": null,
       "artwork_key": "dish-61ffbcb05ceb",
@@ -1250,7 +1348,7 @@
       "source": {
         "name": "USDA FoodData Central",
         "url": "https://fdc.nal.usda.gov/food-details/175180/nutrients",
-        "version": "700f8d3a23245f1b",
+        "version": "83682b5d535ed718",
         "fdc_ids": [
           175180
         ]
@@ -1293,7 +1391,10 @@
         "carbohydrate_g": 4.93,
         "fat_g": 0.57,
         "sodium_mg": 5490,
-        "fiber_g": 0.8
+        "fiber_g": 0.8,
+        "total_sugars_g": 0.4,
+        "added_sugars_g": null,
+        "saturated_fat_g": 0.073
       },
       "serving_g": null,
       "ingredients": [
@@ -1334,7 +1435,10 @@
         "carbohydrate_g": 0,
         "fat_g": 100,
         "sodium_mg": 0,
-        "fiber_g": 0
+        "fiber_g": 0,
+        "total_sugars_g": 0,
+        "added_sugars_g": null,
+        "saturated_fat_g": 15.6
       },
       "serving_g": null,
       "ingredients": [
@@ -1370,7 +1474,10 @@
         "carbohydrate_g": 0,
         "fat_g": 0.82,
         "sodium_mg": 50,
-        "fiber_g": 0
+        "fiber_g": 0,
+        "total_sugars_g": 0,
+        "added_sugars_g": null,
+        "saturated_fat_g": 0.234
       },
       "serving_g": null,
       "ingredients": [
@@ -1409,7 +1516,10 @@
         "carbohydrate_g": 29,
         "fat_g": 8,
         "sodium_mg": null,
-        "fiber_g": null
+        "fiber_g": null,
+        "total_sugars_g": null,
+        "added_sugars_g": null,
+        "saturated_fat_g": null
       },
       "serving_g": null,
       "serving_label": "1个",
@@ -1444,7 +1554,10 @@
         "carbohydrate_g": 13,
         "fat_g": 12,
         "sodium_mg": null,
-        "fiber_g": null
+        "fiber_g": null,
+        "total_sugars_g": null,
+        "added_sugars_g": null,
+        "saturated_fat_g": null
       },
       "serving_g": null,
       "serving_label": "5块",
@@ -1479,7 +1592,10 @@
         "carbohydrate_g": 28,
         "fat_g": 9,
         "sodium_mg": null,
-        "fiber_g": null
+        "fiber_g": null,
+        "total_sugars_g": null,
+        "added_sugars_g": null,
+        "saturated_fat_g": null
       },
       "serving_g": null,
       "serving_label": "小",
@@ -1514,7 +1630,10 @@
         "carbohydrate_g": 0,
         "fat_g": 11.4,
         "sodium_mg": 307,
-        "fiber_g": 0
+        "fiber_g": 0,
+        "total_sugars_g": 0,
+        "added_sugars_g": null,
+        "saturated_fat_g": 1.53
       },
       "serving_g": null,
       "ingredients": [
@@ -1553,7 +1672,10 @@
         "carbohydrate_g": 4.78,
         "fat_g": 3.27,
         "sodium_mg": 43,
-        "fiber_g": 0
+        "fiber_g": 0,
+        "total_sugars_g": 5.05,
+        "added_sugars_g": null,
+        "saturated_fat_g": 1.86
       },
       "serving_g": null,
       "ingredients": [
@@ -1591,7 +1713,10 @@
         "carbohydrate_g": 14.7,
         "fat_g": 0.52,
         "sodium_mg": 3,
-        "fiber_g": 3
+        "fiber_g": 3,
+        "total_sugars_g": 8.99,
+        "added_sugars_g": null,
+        "saturated_fat_g": 0.029
       },
       "serving_g": null,
       "artwork_key": "raw-kiwi",
@@ -1603,7 +1728,7 @@
       "source": {
         "name": "USDA FoodData Central",
         "url": "https://fdc.nal.usda.gov/food-details/168153/nutrients",
-        "version": "6e87dd0ae9dcdcd8",
+        "version": "544525c44f8e6c30",
         "fdc_ids": [
           168153
         ]
@@ -1638,7 +1763,10 @@
         "carbohydrate_g": 12.9,
         "fat_g": 0.1,
         "sodium_mg": 1,
-        "fiber_g": 3.3
+        "fiber_g": 3.3,
+        "total_sugars_g": null,
+        "added_sugars_g": null,
+        "saturated_fat_g": null
       },
       "serving_g": null,
       "artwork_key": "raw-blueberry",
@@ -1650,7 +1778,7 @@
       "source": {
         "name": "MEXT 日本食品標準成分表",
         "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07124_7",
-        "version": "e5bfcfdd52d0a47c",
+        "version": "4b2dba49d6b40dbe",
         "fdc_ids": [],
         "providers": [
           "mext"
@@ -1692,7 +1820,10 @@
         "carbohydrate_g": 16.9,
         "fat_g": 0.1,
         "sodium_mg": 1,
-        "fiber_g": 1.3
+        "fiber_g": 1.3,
+        "total_sugars_g": null,
+        "added_sugars_g": null,
+        "saturated_fat_g": null
       },
       "serving_g": null,
       "artwork_key": "raw-mango",
@@ -1704,7 +1835,7 @@
       "source": {
         "name": "MEXT 日本食品標準成分表",
         "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=7_07132_7",
-        "version": "b029f06f646a6467",
+        "version": "a775f49d069c4167",
         "fdc_ids": [],
         "providers": [
           "mext"
@@ -1746,7 +1877,10 @@
         "carbohydrate_g": 5.1,
         "fat_g": 0.1,
         "sodium_mg": 8,
-        "fiber_g": 3.2
+        "fiber_g": 3.2,
+        "total_sugars_g": null,
+        "added_sugars_g": null,
+        "saturated_fat_g": null
       },
       "serving_g": null,
       "artwork_key": "boiled-cauliflower",
@@ -1759,7 +1893,7 @@
       "source": {
         "name": "MEXT 日本食品標準成分表",
         "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06055_7",
-        "version": "a2ff464b104127db",
+        "version": "a84da588805104ce",
         "fdc_ids": [],
         "providers": [
           "mext"
@@ -1801,7 +1935,10 @@
         "carbohydrate_g": 8.5,
         "fat_g": 0.1,
         "sodium_mg": 27,
-        "fiber_g": 2.8
+        "fiber_g": 2.8,
+        "total_sugars_g": null,
+        "added_sugars_g": null,
+        "saturated_fat_g": null
       },
       "serving_g": null,
       "artwork_key": "boiled-carrot",
@@ -1814,7 +1951,7 @@
       "source": {
         "name": "MEXT 日本食品標準成分表",
         "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06215_7",
-        "version": "cf296ab79263643d",
+        "version": "400dceeda63588d5",
         "fdc_ids": [],
         "providers": [
           "mext"
@@ -1856,7 +1993,10 @@
         "carbohydrate_g": 18.5,
         "fat_g": 0.2,
         "sodium_mg": 3,
-        "fiber_g": 8.6
+        "fiber_g": 8.6,
+        "total_sugars_g": null,
+        "added_sugars_g": null,
+        "saturated_fat_g": null
       },
       "serving_g": null,
       "artwork_key": "boiled-peas",
@@ -1869,7 +2009,7 @@
       "source": {
         "name": "MEXT 日本食品標準成分表",
         "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=6_06024_7",
-        "version": "1025a7b1c8b720d0",
+        "version": "d75b0442173462af",
         "fdc_ids": [],
         "providers": [
           "mext"
@@ -1899,6 +2039,229 @@
             "不同加工或称重状态"
           ]
         }
+      }
+    },
+    "cooked-millet": {
+      "name": "清水煮熟小米",
+      "scope": "适用于只用水煮熟、没有多余汤水的小米，按可食熟重记录；不适用于干小米或稀粥。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 119,
+        "protein_g": 3.51,
+        "carbohydrate_g": 23.67,
+        "fat_g": 1,
+        "sodium_mg": 2,
+        "fiber_g": 1.3,
+        "total_sugars_g": 0.13,
+        "added_sugars_g": null,
+        "saturated_fat_g": 0.172
+      },
+      "serving_g": null,
+      "ingredients": [
+        "小米",
+        "水"
+      ],
+      "contains": [],
+      "ingredient_status": "listed",
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 168871,
+        "description": "Millet, cooked",
+        "data_type": "SR Legacy",
+        "publication_date": "4/1/2019",
+        "retrieved_at": "2026-11-11T03:16:36.491Z",
+        "url": "https://fdc.nal.usda.gov/food-details/168871/nutrients",
+        "version": "SR Legacy / 4/1/2019 / 2dfb5c2a5e7b8ff5",
+        "raw_sha256": "2dfb5c2a5e7b8ff535a3bf274b5b83c34ec3282176569fb899c28fd32c5e4617",
+        "transport": "api"
+      },
+      "reference": {
+        "kind": "ingredient",
+        "fdc_id": 168871
+      }
+    },
+    "plain-walnuts": {
+      "name": "原味核桃仁",
+      "scope": "通用普通核桃仁参考，按去壳可食净重记录；不适用于加盐、裹糖、油炸或混合坚果。预包装食品需另核对配料标签。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 654,
+        "protein_g": 15.2,
+        "carbohydrate_g": 13.7,
+        "fat_g": 65.2,
+        "sodium_mg": 2,
+        "fiber_g": 6.7,
+        "total_sugars_g": 2.61,
+        "added_sugars_g": null,
+        "saturated_fat_g": 6.13
+      },
+      "serving_g": null,
+      "ingredients": [
+        "核桃仁"
+      ],
+      "contains": [
+        "tree_nut"
+      ],
+      "ingredient_status": "listed",
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 170187,
+        "description": "Nuts, walnuts, english",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:05:03.449Z",
+        "url": "https://fdc.nal.usda.gov/food-details/170187/nutrients",
+        "version": "SR Legacy / 2019-04-01 / a12db107763ce9d3",
+        "raw_sha256": "a12db107763ce9d3a410f4b561971e4c9354b51c502e76def7a3ab5afcfb32b1",
+        "transport": "api_search_snapshot",
+        "query_sha256": "bcbe5fe232f4f7a245ced18e62f209aba63d659734b8e236a25d96eb0ba37d34"
+      },
+      "reference": {
+        "kind": "ingredient",
+        "fdc_id": 170187
+      }
+    },
+    "blanched-spinach": {
+      "name": "焯菠菜",
+      "scope": "每100克焯菠菜的可食熟重，沥水称量。仅计菠菜叶和嫩茎和清水。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 34,
+        "protein_g": 4.02,
+        "carbohydrate_g": 5.26,
+        "fat_g": 0.61,
+        "sodium_mg": null,
+        "fiber_g": null,
+        "total_sugars_g": null,
+        "added_sugars_g": null,
+        "saturated_fat_g": null
+      },
+      "serving_g": null,
+      "artwork_key": "blanched-spinach",
+      "ingredients": [
+        "菠菜",
+        "水"
+      ],
+      "contains": [],
+      "ingredient_status": "listed",
+      "source": {
+        "name": "韩国 RDA 国家标准食物成分 DB",
+        "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+        "version": "16ab05592665e4da",
+        "fdc_ids": [],
+        "providers": [
+          "krda"
+        ],
+        "food_ids": [
+          {
+            "provider": "krda",
+            "id": "F1150000009c"
+          }
+        ]
+      },
+      "reference": {
+        "kind": "recipe",
+        "recipe_id": "catalog-blanched-spinach",
+        "profile_id": "blanched-spinach-v1",
+        "match": {
+          "food_identity": "菠菜叶和嫩茎",
+          "state": "cooked",
+          "cooking_method": "blanched_drained",
+          "edible_part": "菠菜叶和嫩茎",
+          "oil_added": false,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "额外油、糖和酱料",
+            "不同加工或称重状态"
+          ]
+        }
+      }
+    },
+    "yogurt-whole": {
+      "name": "全脂原味酸奶",
+      "scope": "每100克可直接食用的牛乳酸奶。普通酸奶、全脂牛乳发酵，未浓缩。不含额外糖、蜂蜜、果酱或配料；乳中天然糖仍计入。不适用于酸奶饮品或具体品牌。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 61,
+        "protein_g": 3.47,
+        "carbohydrate_g": 4.66,
+        "fat_g": 3.25,
+        "sodium_mg": 46,
+        "fiber_g": 0,
+        "total_sugars_g": 4.66,
+        "added_sugars_g": null,
+        "saturated_fat_g": 2.1
+      },
+      "serving_g": null,
+      "artwork_key": "plain-unsweetened-greek-yogurt",
+      "ingredients": [
+        "牛乳",
+        "发酵菌种"
+      ],
+      "contains": [
+        "milk"
+      ],
+      "ingredient_status": "unknown",
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 171284,
+        "description": "Yogurt, plain, whole milk",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:01:54.831Z",
+        "url": "https://fdc.nal.usda.gov/food-details/171284/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 2b4f166797d9a13b",
+        "raw_sha256": "2b4f166797d9a13be4be7c63c439f22c980d7bad374319ebf1d59dc77f55742d",
+        "transport": "api_search_snapshot",
+        "query_sha256": "cff3d77cb4c14920d4d9142224e81bf2096648b54e171c94ba12e6b611535ccc"
+      },
+      "reference": {
+        "kind": "generic_food",
+        "food_id": "food-yogurt-plain-whole"
+      }
+    },
+    "yogurt-lowfat": {
+      "name": "低脂原味希腊酸奶",
+      "scope": "每100克可直接食用的牛乳酸奶。低脂原味希腊酸奶，此条目每100克约含2克脂肪。不含额外糖、蜂蜜、果酱或配料；乳中天然糖仍计入。不适用于酸奶饮品或具体品牌。",
+      "unit": "g",
+      "nutrients": {
+        "energy_kcal": 73,
+        "protein_g": 9.95,
+        "carbohydrate_g": 3.94,
+        "fat_g": 1.92,
+        "sodium_mg": 34,
+        "fiber_g": 0,
+        "total_sugars_g": 3.56,
+        "added_sugars_g": null,
+        "saturated_fat_g": 1.23
+      },
+      "serving_g": null,
+      "artwork_key": "plain-unsweetened-greek-yogurt",
+      "ingredients": [
+        "牛乳",
+        "发酵菌种"
+      ],
+      "contains": [
+        "milk"
+      ],
+      "ingredient_status": "unknown",
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 170903,
+        "description": "Yogurt, Greek, plain, lowfat",
+        "data_type": "SR Legacy",
+        "publication_date": "4/1/2019",
+        "retrieved_at": "2026-11-18T13:34:20.859Z",
+        "url": "https://fdc.nal.usda.gov/food-details/170903/nutrients",
+        "version": "SR Legacy / 4/1/2019 / 8751d03845e797b7",
+        "raw_sha256": "8751d03845e797b7d6b94fe6240725d2c77c1e376780fae0e7573af0239190eb",
+        "transport": "api"
+      },
+      "reference": {
+        "kind": "generic_food",
+        "food_id": "food-yogurt-greek-plain-lowfat"
       }
     }
   },
@@ -1934,6 +2297,14 @@
             {
               "item_id": "soy-milk",
               "amount": 220
+            },
+            {
+              "item_id": "yogurt-whole",
+              "amount": 150
+            },
+            {
+              "item_id": "yogurt-lowfat",
+              "amount": 150
             }
           ],
           "optional": false,
@@ -1947,10 +2318,84 @@
             {
               "item_id": "banana",
               "amount": 90
+            },
+            {
+              "item_id": "raw-blueberry",
+              "amount": 100
             }
           ],
           "optional": false,
           "id": "produce"
+        }
+      ],
+      "variations": [
+        {
+          "id": "oats-whole-yogurt-blueberry",
+          "name": "燕麦全脂酸奶蓝莓",
+          "changes": {
+            "protein": {
+              "item_id": "yogurt-whole",
+              "amount": 150
+            },
+            "produce": {
+              "item_id": "raw-blueberry",
+              "amount": 100
+            }
+          },
+          "default_portion": {
+            "grams": 430,
+            "nutrients": {
+              "energy_kcal": 267.3,
+              "protein_g": 10.277,
+              "carbohydrate_g": 41.49,
+              "fat_g": 7.711,
+              "sodium_mg": 77.2,
+              "fiber_g": 6.36,
+              "total_sugars_g": null,
+              "added_sugars_g": null,
+              "saturated_fat_g": null
+            },
+            "allergens": {
+              "contains": [
+                "milk",
+                "oats"
+              ],
+              "ingredient_status": "unknown",
+              "cross_contact": "unknown"
+            }
+          }
+        },
+        {
+          "id": "oats-lowfat-yogurt-strawberries",
+          "name": "燕麦低脂希腊酸奶草莓",
+          "changes": {
+            "protein": {
+              "item_id": "yogurt-lowfat",
+              "amount": 150
+            }
+          },
+          "default_portion": {
+            "grams": 430,
+            "nutrients": {
+              "energy_kcal": 269.3,
+              "protein_g": 20.167,
+              "carbohydrate_g": 35.19,
+              "fat_g": 5.916,
+              "sodium_mg": 59.2,
+              "fiber_g": 5.06,
+              "total_sugars_g": 10.716,
+              "added_sugars_g": null,
+              "saturated_fat_g": 2.418
+            },
+            "allergens": {
+              "contains": [
+                "milk",
+                "oats"
+              ],
+              "ingredient_status": "unknown",
+              "cross_contact": "unknown"
+            }
+          }
         }
       ],
       "artwork": {
@@ -1979,7 +2424,10 @@
           "carbohydrate_g": 34.74,
           "fat_g": 3.591,
           "sodium_mg": 62.2,
-          "fiber_g": null
+          "fiber_g": null,
+          "total_sugars_g": 10.281,
+          "added_sugars_g": null,
+          "saturated_fat_g": 0.735
         },
         "allergens": {
           "contains": [
@@ -2056,8 +2504,11 @@
           "protein_g": 22.2164,
           "carbohydrate_g": 49.8682,
           "fat_g": 11.76916,
-          "sodium_mg": null,
-          "fiber_g": null
+          "sodium_mg": 156.696,
+          "fiber_g": 1.7814,
+          "total_sugars_g": 2.1705,
+          "added_sugars_g": null,
+          "saturated_fat_g": 2.68085
         },
         "allergens": {
           "contains": [
@@ -2136,7 +2587,10 @@
           "carbohydrate_g": 52.834,
           "fat_g": 6.5795,
           "sodium_mg": 127.9,
-          "fiber_g": null
+          "fiber_g": null,
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "saturated_fat_g": null
         },
         "allergens": {
           "contains": [
@@ -2231,7 +2685,10 @@
           "carbohydrate_g": 53.3978,
           "fat_g": 4.5292,
           "sodium_mg": 462.4,
-          "fiber_g": null
+          "fiber_g": null,
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "saturated_fat_g": 1.21148
         },
         "allergens": {
           "contains": [
@@ -2321,8 +2778,11 @@
           "protein_g": 28.25094,
           "carbohydrate_g": 56.90412,
           "fat_g": 16.68792,
-          "sodium_mg": null,
-          "fiber_g": null
+          "sodium_mg": 477.1,
+          "fiber_g": null,
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "saturated_fat_g": 3.296576
         },
         "allergens": {
           "contains": [
@@ -2407,8 +2867,11 @@
           "protein_g": 46.610188,
           "carbohydrate_g": 50.428171,
           "fat_g": 12.1743,
-          "sodium_mg": null,
-          "fiber_g": null
+          "sodium_mg": 276.771029,
+          "fiber_g": 6.299647,
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "saturated_fat_g": null
         },
         "allergens": {
           "contains": [
@@ -2490,8 +2953,11 @@
           "protein_g": 29.838766,
           "carbohydrate_g": 64.089834,
           "fat_g": 17.280784,
-          "sodium_mg": null,
-          "fiber_g": null
+          "sodium_mg": 619.735,
+          "fiber_g": null,
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "saturated_fat_g": 2.878795
         },
         "allergens": {
           "contains": [
@@ -2577,8 +3043,11 @@
           "protein_g": 48.409423,
           "carbohydrate_g": 53.285759,
           "fat_g": 8.6133,
-          "sodium_mg": null,
-          "fiber_g": null
+          "sodium_mg": 653.987941,
+          "fiber_g": null,
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "saturated_fat_g": 2.980182
         },
         "allergens": {
           "contains": [
@@ -2659,7 +3128,10 @@
           "carbohydrate_g": 62.52,
           "fat_g": 20.297,
           "sodium_mg": null,
-          "fiber_g": null
+          "fiber_g": null,
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "saturated_fat_g": null
         },
         "allergens": {
           "contains": [],
@@ -2739,7 +3211,10 @@
           "carbohydrate_g": 36.552,
           "fat_g": 3.224,
           "sodium_mg": 54.3,
-          "fiber_g": 4.3
+          "fiber_g": 4.3,
+          "total_sugars_g": 9.148,
+          "added_sugars_g": null,
+          "saturated_fat_g": 0.5813
         },
         "allergens": {
           "contains": [
@@ -2821,7 +3296,10 @@
           "carbohydrate_g": 58.575,
           "fat_g": 16.25,
           "sodium_mg": 228.45,
-          "fiber_g": 3.91
+          "fiber_g": 3.91,
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "saturated_fat_g": null
         },
         "allergens": {
           "contains": [
@@ -2898,8 +3376,11 @@
           "protein_g": 25.3792,
           "carbohydrate_g": 77.572266,
           "fat_g": 1.627864,
-          "sodium_mg": null,
-          "fiber_g": null
+          "sodium_mg": 65.098555,
+          "fiber_g": null,
+          "total_sugars_g": 17.93,
+          "added_sugars_g": null,
+          "saturated_fat_g": 0.4001
         },
         "allergens": {
           "contains": [
@@ -2998,7 +3479,10 @@
           "carbohydrate_g": 44.3198,
           "fat_g": 9.8492,
           "sodium_mg": 478,
-          "fiber_g": 7.078
+          "fiber_g": 7.078,
+          "total_sugars_g": 2.421,
+          "added_sugars_g": null,
+          "saturated_fat_g": 2.18988
         },
         "allergens": {
           "contains": [
@@ -3088,8 +3572,11 @@
           "protein_g": 35.550333,
           "carbohydrate_g": 59.035667,
           "fat_g": 1.281833,
-          "sodium_mg": null,
-          "fiber_g": null
+          "sodium_mg": 538.583333,
+          "fiber_g": 8.44,
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "saturated_fat_g": null
         },
         "allergens": {
           "contains": [
@@ -3154,6 +3641,10 @@
             {
               "item_id": "cucumber",
               "amount": 100
+            },
+            {
+              "item_id": "boiled-peas",
+              "amount": 100
             }
           ],
           "optional": false,
@@ -3166,6 +3657,44 @@
           "alternatives": [],
           "optional": true,
           "id": "sauce"
+        }
+      ],
+      "variations": [
+        {
+          "id": "brown-rice-tofu-peas",
+          "name": "糙米豆腐豌豆碗",
+          "changes": {
+            "staple": {
+              "item_id": "brown-rice",
+              "amount": 150
+            },
+            "side": {
+              "item_id": "boiled-peas",
+              "amount": 100
+            }
+          },
+          "default_portion": {
+            "grams": 546,
+            "nutrients": {
+              "energy_kcal": 515.28,
+              "protein_g": 38.4384,
+              "carbohydrate_g": 66.8928,
+              "fat_g": 14.1972,
+              "sodium_mg": 365.5,
+              "fiber_g": 16.068,
+              "total_sugars_g": null,
+              "added_sugars_g": null,
+              "saturated_fat_g": null
+            },
+            "allergens": {
+              "contains": [
+                "soy",
+                "wheat"
+              ],
+              "ingredient_status": "unknown",
+              "cross_contact": "unknown"
+            }
+          }
         }
       ],
       "artwork": {
@@ -3194,7 +3723,10 @@
           "carbohydrate_g": 50.3408,
           "fat_g": 17.8167,
           "sodium_mg": 363.2,
-          "fiber_g": 10.218
+          "fiber_g": 10.218,
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "saturated_fat_g": null
         },
         "allergens": {
           "contains": [
@@ -3282,7 +3814,10 @@
           "carbohydrate_g": 45.428,
           "fat_g": 3.989,
           "sodium_mg": 72,
-          "fiber_g": null
+          "fiber_g": null,
+          "total_sugars_g": 16.833,
+          "added_sugars_g": null,
+          "saturated_fat_g": 0.7764
         },
         "allergens": {
           "contains": [
@@ -3334,7 +3869,12 @@
           "role": "produce",
           "item_id": "broccoli",
           "amount": 120,
-          "alternatives": [],
+          "alternatives": [
+            {
+              "item_id": "boiled-carrot",
+              "amount": 100
+            }
+          ],
           "optional": false,
           "id": "produce"
         },
@@ -3345,6 +3885,43 @@
           "alternatives": [],
           "optional": false,
           "id": "side"
+        }
+      ],
+      "variations": [
+        {
+          "id": "tuna-brown-rice-carrot",
+          "name": "金枪鱼糙米胡萝卜碗",
+          "changes": {
+            "staple": {
+              "item_id": "brown-rice",
+              "amount": 150
+            },
+            "produce": {
+              "item_id": "boiled-carrot",
+              "amount": 100
+            }
+          },
+          "default_portion": {
+            "grams": 415,
+            "nutrients": {
+              "energy_kcal": 333.2,
+              "protein_g": 29.49,
+              "carbohydrate_g": 49.411,
+              "fat_g": 2.411,
+              "sodium_mg": 81.9,
+              "fiber_g": 5.55,
+              "total_sugars_g": null,
+              "added_sugars_g": null,
+              "saturated_fat_g": null
+            },
+            "allergens": {
+              "contains": [
+                "fish"
+              ],
+              "ingredient_status": "unknown",
+              "cross_contact": "unknown"
+            }
+          }
         }
       ],
       "artwork": {
@@ -3373,7 +3950,10 @@
           "carbohydrate_g": 54.207,
           "fat_g": 1.633,
           "sodium_mg": 98.1,
-          "fiber_g": null
+          "fiber_g": null,
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "saturated_fat_g": 0.4195
         },
         "allergens": {
           "contains": [
@@ -3468,7 +4048,10 @@
           "carbohydrate_g": 44.158,
           "fat_g": 3.039,
           "sodium_mg": 68.5,
-          "fiber_g": null
+          "fiber_g": null,
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "saturated_fat_g": null
         },
         "allergens": {
           "contains": [
@@ -3555,8 +4138,11 @@
           "protein_g": 46.312174,
           "carbohydrate_g": 46.02,
           "fat_g": 9.438913,
-          "sodium_mg": null,
-          "fiber_g": null
+          "sodium_mg": 94.304348,
+          "fiber_g": 7.2,
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "saturated_fat_g": null
         },
         "allergens": {
           "contains": [],
@@ -3640,8 +4226,11 @@
           "protein_g": 31.143333,
           "carbohydrate_g": 54.251667,
           "fat_g": 0.718333,
-          "sodium_mg": null,
-          "fiber_g": null
+          "sodium_mg": 201.933333,
+          "fiber_g": null,
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "saturated_fat_g": null
         },
         "allergens": {
           "contains": [
@@ -3728,7 +4317,10 @@
           "carbohydrate_g": 70.66,
           "fat_g": 11.13,
           "sodium_mg": 144.6,
-          "fiber_g": 12.28
+          "fiber_g": 12.28,
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "saturated_fat_g": null
         },
         "allergens": {
           "contains": [
@@ -3738,7 +4330,198 @@
           "cross_contact": "unknown"
         }
       }
+    },
+    {
+      "id": "meal-millet-walnut-yogurt",
+      "name": "小米核桃酸奶碗",
+      "scene": "weekday-breakfast",
+      "method": "home_recipe",
+      "heat": "none",
+      "prep_minutes": 5,
+      "channel": "家中备餐／超市",
+      "member_note": "提前把小米用清水煮熟成粒，冷藏备用，不用稀小米粥代替。取一份熟小米，拌入原味无糖希腊酸奶和去皮猕猴桃，撒上称好的原味核桃仁。默认不加蜂蜜或糖。",
+      "slots": [
+        {
+          "id": "staple",
+          "role": "staple",
+          "item_id": "cooked-millet",
+          "amount": 100,
+          "alternatives": [
+            {
+              "item_id": "oats",
+              "amount": 150
+            }
+          ],
+          "optional": false
+        },
+        {
+          "id": "protein",
+          "role": "protein",
+          "item_id": "yogurt",
+          "amount": 170,
+          "alternatives": [
+            {
+              "item_id": "yogurt-lowfat",
+              "amount": 170
+            }
+          ],
+          "optional": false
+        },
+        {
+          "id": "fruit",
+          "role": "produce",
+          "item_id": "kiwi",
+          "amount": 80,
+          "alternatives": [
+            {
+              "item_id": "strawberries",
+              "amount": 100
+            }
+          ],
+          "optional": false
+        },
+        {
+          "id": "nuts",
+          "role": "side",
+          "item_id": "plain-walnuts",
+          "amount": 10,
+          "alternatives": [],
+          "optional": true
+        }
+      ],
+      "artwork": {
+        "variants": {
+          "256": {
+            "path": "assets/food-artwork/meal-meal-millet-walnut-yogurt.fdd2eb23c1738395.256.webp",
+            "width": 256,
+            "height": 256,
+            "bytes": 22392,
+            "sha256": "fdd2eb23c173839569efbd52f4eec202e8350b738e549595fdd0feaa4405cd92"
+          },
+          "512": {
+            "path": "assets/food-artwork/meal-meal-millet-walnut-yogurt.630dcdafa239c7da.512.webp",
+            "width": 512,
+            "height": 512,
+            "bytes": 57744,
+            "sha256": "630dcdafa239c7dab81ba996fcba64da427835918c233e5a94af5e530114f09b"
+          }
+        }
+      },
+      "default_portion": {
+        "grams": 360,
+        "nutrients": {
+          "energy_kcal": 336.9,
+          "protein_g": 23.452,
+          "carbohydrate_g": 42.988,
+          "fat_g": 8.565,
+          "sodium_mg": 65.8,
+          "fiber_g": null,
+          "total_sugars_g": 13.142,
+          "added_sugars_g": null,
+          "saturated_fat_g": 0.9918
+        },
+        "allergens": {
+          "contains": [
+            "milk",
+            "tree_nut"
+          ],
+          "ingredient_status": "unknown",
+          "cross_contact": "unknown"
+        }
+      }
+    },
+    {
+      "id": "meal-sweet-potato-chicken-spinach",
+      "name": "红薯鸡胸菠菜盘",
+      "scene": "quick-dinner",
+      "method": "home_recipe",
+      "heat": "microwave",
+      "prep_minutes": 8,
+      "channel": "家中备餐／超市",
+      "member_note": "提前把红薯蒸软去皮、鸡胸少油煎熟、菠菜白灼后沥水。按可食熟重装盘并复热，红薯作为主食。默认鸡胸已计煎制用油，不另外加油或酱。",
+      "slots": [
+        {
+          "id": "staple",
+          "role": "staple",
+          "item_id": "sweet-potato",
+          "amount": 160,
+          "alternatives": [
+            {
+              "item_id": "cooked-millet",
+              "amount": 150
+            },
+            {
+              "item_id": "brown-rice",
+              "amount": 150
+            }
+          ],
+          "optional": false
+        },
+        {
+          "id": "protein",
+          "role": "protein",
+          "item_id": "seared-chicken",
+          "amount": 120,
+          "alternatives": [
+            {
+              "item_id": "chicken",
+              "amount": 120
+            }
+          ],
+          "optional": false
+        },
+        {
+          "id": "vegetable",
+          "role": "produce",
+          "item_id": "blanched-spinach",
+          "amount": 150,
+          "alternatives": [
+            {
+              "item_id": "broccoli",
+              "amount": 150
+            }
+          ],
+          "optional": false
+        }
+      ],
+      "artwork": {
+        "variants": {
+          "256": {
+            "path": "assets/food-artwork/meal-meal-sweet-potato-chicken-spinach.4625e95e72e39e2b.256.webp",
+            "width": 256,
+            "height": 256,
+            "bytes": 17644,
+            "sha256": "4625e95e72e39e2ba75e997021feab16cf087246b27c3fe68c246e3af314255c"
+          },
+          "512": {
+            "path": "assets/food-artwork/meal-meal-sweet-potato-chicken-spinach.d58358c06ab0a179.512.webp",
+            "width": 512,
+            "height": 512,
+            "bytes": 48810,
+            "sha256": "d58358c06ab0a179664cc54fd7eb396795b36e2c3897d64ec072406bf558ea65"
+          }
+        }
+      },
+      "default_portion": {
+        "grams": 430,
+        "nutrients": {
+          "energy_kcal": 476.099131,
+          "protein_g": 43.167391,
+          "carbohydrate_g": 58.93,
+          "fat_g": 8.466304,
+          "sodium_mg": null,
+          "fiber_g": null,
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "saturated_fat_g": null
+        },
+        "allergens": {
+          "contains": [],
+          "ingredient_status": "unknown",
+          "cross_contact": "unknown"
+        }
+      }
     }
   ],
-  "version": "3bebc755e59e5369"
+  "version": "8dc89ee7ac938963"
 }

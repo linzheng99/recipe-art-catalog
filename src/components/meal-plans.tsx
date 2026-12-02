@@ -62,6 +62,9 @@ const nutrients = [
   ["fat_g", "脂肪", "g"],
   ["sodium_mg", "钠", "mg"],
   ["fiber_g", "膳食纤维", "g"],
+  ["total_sugars_g", "总糖", "g"],
+  ["added_sugars_g", "添加糖", "g"],
+  ["saturated_fat_g", "饱和脂肪", "g"],
 ] as const;
 
 function mealArtworkURLs(plan: MealPlan) {
@@ -103,11 +106,13 @@ function MealDetail({
   plan,
   items,
   scene,
+  guidance,
   restoreFocus,
 }: {
   plan: MealPlan;
   items: MealCatalog["items"];
   scene: string;
+  guidance?: MealCatalog["guidance"];
   restoreFocus: () => void;
 }) {
   const [changes, setChanges] = useState<MealChanges>({});
@@ -173,6 +178,29 @@ function MealDetail({
               恢复默认份量
             </Button>
           </div>
+          {plan.variations && (
+            <div className="space-y-2" aria-label="其他搭配">
+              <p className="text-sm font-medium">试试其他搭配</p>
+              <div className="flex flex-wrap gap-2">
+                {plan.variations.map((variation) => (
+                  <Button
+                    key={variation.id}
+                    size="sm"
+                    variant="outline"
+                    onClick={() => {
+                      setChanges(variation.changes);
+                      setHalf(false);
+                    }}
+                  >
+                    {variation.name}
+                  </Button>
+                ))}
+              </div>
+              <p className="text-sm text-muted-foreground">
+                插画示意默认搭配，下方用量与营养随替换更新。
+              </p>
+            </div>
+          )}
           {half && (
             <p className="text-sm text-muted-foreground">
               下方用量仍按整份编辑，营养结果按各项的一半计算。
@@ -370,6 +398,34 @@ function MealDetail({
           })}
         </ul>
       </section>
+      {guidance && (
+        <Collapsible className="recipe-details text-sm">
+          <CollapsibleTrigger className="inline-flex items-center gap-1">
+            搭配与标签参考
+            <ChevronDown className="size-4" aria-hidden="true" />
+          </CollapsibleTrigger>
+          <CollapsibleContent className="space-y-3">
+            {guidance.references.map(
+              (reference) =>
+                safeExternalURL(reference.url) && (
+                  <p key={reference.id}>
+                    <a
+                      className="underline"
+                      href={reference.url}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                    >
+                      {reference.title}
+                    </a>{" "}
+                    · {reference.version}
+                    <br />
+                    {reference.use}
+                  </p>
+                ),
+            )}
+          </CollapsibleContent>
+        </Collapsible>
+      )}
     </ArtworkDialog>
   );
 }
@@ -615,6 +671,7 @@ export function MealPlans() {
                 plan={activePlan}
                 scene={data.scenes[activePlan.scene]}
                 items={data.items}
+                guidance={data.guidance}
                 restoreFocus={() => trigger.current?.focus()}
               />
             )}

@@ -1,0 +1,957 @@
+{
+  "schema_version": 1,
+  "id": "chicken-vegetable-wrap-v1",
+  "recipe_id": "catalog-chicken-vegetable-wrap",
+  "recipe_blob_sha": "62fc5ed103dc1135512027629781bf663fe74fb3",
+  "version": "1",
+  "serving_g": 233,
+  "per_serving": {
+    "label": "一人份",
+    "grams": 233,
+    "nutrients": {
+      "energy_kcal": 354.97,
+      "protein_g": 35.1575,
+      "carbohydrate_g": 39.498,
+      "fat_g": 7.5495
+    }
+  },
+  "data_version": "d142b0b7f86af114",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "recipe_estimate",
+  "recipe_basis": "standardized_assumptions",
+  "estimate_confidence": "low",
+  "final_weight": {
+    "grams": 233,
+    "method": "household_recipe_assumption",
+    "basis": "standard_recipe_assumption",
+    "servings": {
+      "min": 1,
+      "max": 1
+    },
+    "is_measured": false,
+    "evidence": "按正文所列操作和食材克重模拟约 233 克可食成品，非实测或官方出成率。"
+  },
+  "retention_correction": "not_applied",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "一卷约 233 克，含假设熟重 78 克的自制全麦饼皮、熟鸡胸 95 克和生蔬菜 60 克；不含另配酱。 家庭假设，非实测。",
+  "match": {
+    "food_identity": "自制全麦薄饼卷熟去皮鸡胸、生菜及黄瓜",
+    "state": "cooked",
+    "cooking_method": "griddle_flatbread_then_assemble",
+    "edible_part": "卷饼皮和全部可食夹料",
+    "oil_added": true,
+    "sugar_added": false,
+    "sauce_added": false,
+    "brand": null,
+    "excludes": [
+      "市售饼皮、手抓饼皮",
+      "额外油、沙拉酱或其他酱汁"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 152.347639,
+    "protein_g": 15.089056,
+    "carbohydrate_g": 16.951931,
+    "fat_g": 3.240129
+  },
+  "additional_nutrients": {
+    "rules_version": "additional-nutrients-1.0.0",
+    "per_100g": {
+      "total_sugars_g": null,
+      "added_sugars_g": null,
+      "fiber_g": 2.858369,
+      "sodium_mg": 30.081545,
+      "saturated_fat_g": null
+    },
+    "recipe_total": {
+      "total_sugars_g": null,
+      "added_sugars_g": null,
+      "fiber_g": 6.66,
+      "sodium_mg": 70.09,
+      "saturated_fat_g": null
+    },
+    "retention_correction": "not_applied"
+  },
+  "source": {
+    "name": "MEXT 日本食品標準成分表 + USDA FoodData Central",
+    "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01023_7",
+    "version": "d142b0b7f86af114",
+    "fdc_ids": [
+      173647,
+      171411,
+      171478,
+      169249,
+      168409
+    ],
+    "providers": [
+      "mext",
+      "usda"
+    ],
+    "food_ids": [
+      {
+        "provider": "mext",
+        "id": "01023"
+      }
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": true,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/chicken-vegetable-wrap.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "62fc5ed103dc1135512027629781bf663fe74fb3"
+  },
+  "profile": {
+    "id": "chicken-vegetable-wrap-v1",
+    "version": "1",
+    "recipe_id": "catalog-chicken-vegetable-wrap",
+    "recipe_blob_sha": "62fc5ed103dc1135512027629781bf663fe74fb3",
+    "recipe_basis": "standardized_assumptions",
+    "estimate_confidence": "low",
+    "default_for_artwork": true,
+    "method": "recipe_estimate",
+    "serving_g": 233,
+    "scope": "一卷约 233 克，含假设熟重 78 克的自制全麦饼皮、熟鸡胸 95 克和生蔬菜 60 克；不含另配酱。 家庭假设，非实测。",
+    "match": {
+      "food_identity": "自制全麦薄饼卷熟去皮鸡胸、生菜及黄瓜",
+      "state": "cooked",
+      "cooking_method": "griddle_flatbread_then_assemble",
+      "edible_part": "卷饼皮和全部可食夹料",
+      "oil_added": true,
+      "sugar_added": false,
+      "sauce_added": false,
+      "brand": null,
+      "excludes": [
+        "市售饼皮、手抓饼皮",
+        "额外油、沙拉酱或其他酱汁"
+      ]
+    },
+    "ingredients": [
+      {
+        "key": "whole-wheat",
+        "name": "强力全麦面粉",
+        "source_state": "raw",
+        "quantity": {
+          "value": 55,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+        },
+        "food": {
+          "description": "こむぎ　［小麦粉］　強力粉　全粒粉",
+          "snapshot_sha256": "ffd18047526026837b1fabd9e2225a73b42629cde2bdac9d6e12ff0589ea24db",
+          "data_type": "MEXT Standard Tables",
+          "provider": "mext",
+          "food_id": "01023"
+        }
+      },
+      {
+        "key": "dough-water",
+        "name": "和面用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 36,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+        },
+        "food": {
+          "description": "Beverages, water, tap, drinking",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+          "data_type": "SR Legacy",
+          "fdc_id": 173647
+        }
+      },
+      {
+        "key": "oil",
+        "name": "大豆食用油",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 3,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+        },
+        "food": {
+          "description": "Oil, soybean, salad or cooking",
+          "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a",
+          "data_type": "SR Legacy",
+          "fdc_id": 171411
+        }
+      },
+      {
+        "key": "chicken",
+        "name": "清水煮去皮鸡胸肉",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 95,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+        },
+        "food": {
+          "description": "Chicken, broilers or fryers, breast, meat only, cooked, stewed",
+          "snapshot_sha256": "b4b97d48d8b41aca60d51bcdc2cdab20a7ee6c3ea335791716854c3db1b6c01e",
+          "data_type": "SR Legacy",
+          "fdc_id": 171478
+        }
+      },
+      {
+        "key": "lettuce",
+        "name": "生菜净重",
+        "source_state": "raw",
+        "quantity": {
+          "value": 25,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+        },
+        "food": {
+          "description": "Lettuce, green leaf, raw",
+          "snapshot_sha256": "f43b29f47af06d2143a4f97c320cdeb20e42abfdaeed6536e8582c0897c00484",
+          "data_type": "SR Legacy",
+          "fdc_id": 169249
+        }
+      },
+      {
+        "key": "cucumber",
+        "name": "带皮黄瓜净重",
+        "source_state": "raw",
+        "quantity": {
+          "value": 35,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+        },
+        "food": {
+          "description": "Cucumber, with peel, raw",
+          "snapshot_sha256": "5b2f14993c985d167d196fe527257c5d64d0560545de642606ced194a6303f1b",
+          "data_type": "SR Legacy",
+          "fdc_id": 168409
+        }
+      }
+    ],
+    "final_weight": {
+      "grams": 233,
+      "method": "household_recipe_assumption",
+      "basis": "standard_recipe_assumption",
+      "servings": {
+        "min": 1,
+        "max": 1
+      },
+      "is_measured": false,
+      "evidence": "按正文所列操作和食材克重模拟约 233 克可食成品，非实测或官方出成率。"
+    },
+    "process": {
+      "method": "pan_fry",
+      "retention_correction": "not_applied",
+      "macronutrient_retention": "assumed_full",
+      "no_nutrient_bearing_liquid_discarded": true,
+      "all_added_fat_retained": true
+    },
+    "assumptions": [
+      "仅饼皮需烙熟，熟皮假设 78 克，饼皮中的 3 克油计入；鸡胸和蔬菜按组装时的可食克数。",
+      "未做烹饪损失校正。"
+    ],
+    "uncertainty": [
+      "饼皮的受热蒸发量、熟鸡胸和蔬菜含水量改变每百克营养。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-27",
+      "checks": {
+        "food_identity": "自制全麦薄饼卷熟去皮鸡胸、生菜及黄瓜",
+        "state_and_cooking": "griddle_flatbread_then_assemble",
+        "edible_part": "卷饼皮和全部可食夹料",
+        "additions": "仅饼皮需烙熟，熟皮假设 78 克，饼皮中的 3 克油计入；鸡胸和蔬菜按组装时的可食克数。",
+        "brand": "家庭做法，无指定品牌。",
+        "recipe_version": "62fc5ed103dc1135512027629781bf663fe74fb3"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/chicken-vegetable-wrap.md",
+          "note": "本项目家庭配方、配料分支和重量假设。"
+        },
+        {
+          "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01023_7",
+          "note": "已核对成分表食品 01023 的身份、可食状态及快照摘要。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+          "note": "已核对成分表食品 173647 的身份、可食状态及快照摘要。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+          "note": "已核对成分表食品 171411 的身份、可食状态及快照摘要。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/171478/nutrients",
+          "note": "已核对成分表食品 171478 的身份、可食状态及快照摘要。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169249/nutrients",
+          "note": "已核对成分表食品 169249 的身份、可食状态及快照摘要。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/168409/nutrients",
+          "note": "已核对成分表食品 168409 的身份、可食状态及快照摘要。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 320,
+        "protein_g": 12.8,
+        "carbohydrate_g": 68.2,
+        "fat_g": 2.9
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "fiber_g": 11.2,
+          "sodium_mg": 2,
+          "saturated_fat_g": null
+        },
+        "evidence": {
+          "fiber_g": {
+            "column": "S",
+            "unit": "g",
+            "raw_value": "11.2",
+            "amount_per_100g": 11.2
+          },
+          "sodium_mg": {
+            "column": "X",
+            "unit": "mg",
+            "raw_value": "2",
+            "amount_per_100g": 2
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "identifier": "ENERC_KCAL",
+          "column": "G",
+          "cell": "G35",
+          "unit": "kcal",
+          "raw_value": "320",
+          "amount_per_100g": 320,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "protein_g": {
+          "identifier": "PROT-",
+          "column": "J",
+          "cell": "J35",
+          "unit": "g",
+          "raw_value": "12.8",
+          "amount_per_100g": 12.8,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "carbohydrate_g": {
+          "identifier": "CHOCDF-",
+          "column": "U",
+          "cell": "U35",
+          "unit": "g",
+          "raw_value": "68.2",
+          "amount_per_100g": 68.2,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "fat_g": {
+          "identifier": "FAT-",
+          "column": "M",
+          "cell": "M35",
+          "unit": "g",
+          "raw_value": "2.9",
+          "amount_per_100g": 2.9,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        }
+      },
+      "source": {
+        "provider": "mext",
+        "name": "MEXT 日本食品標準成分表",
+        "food_id": "01023",
+        "description": "こむぎ　［小麦粉］　強力粉　全粒粉",
+        "data_type": "MEXT Standard Tables",
+        "publication_date": "2026-03-27",
+        "retrieved_at": "2026-11-27T00:49:38.602Z",
+        "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01023_7",
+        "version": "日本食品標準成分表（八訂）増補2023年 / 正誤表2026-03-27 / ffd1804752602683",
+        "raw_sha256": "ffd18047526026837b1fabd9e2225a73b42629cde2bdac9d6e12ff0589ea24db",
+        "transport": "official_bulk_xlsx",
+        "dataset_url": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_02.xlsx",
+        "dataset_sha256": "0d5a77077dd6cd91cbc2e6e317b8b218a38728c409eed452f1c10635a0d3099c",
+        "sheet_name": "表全体",
+        "row_number": 35,
+        "license": {
+          "name": "MEXT food composition data reuse with attribution",
+          "url": "https://www.mext.go.jp/a_menu/syokuhinseibun/",
+          "attribution": "出典：日本食品標準成分表（八訂）増補2023年（文部科学省）。本项目加工计算。"
+        },
+        "nutrient_definition": {
+          "carbohydrate_g": "CHOCDF-: 差减法总碳水，保留来源口径，不替换为可利用碳水",
+          "energy_kcal": "保留日本成分表能量值，未按4/4/9改写"
+        }
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 0,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 0
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 4,
+          "saturated_fat_g": 0
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 4
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 0
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 173647,
+        "description": "Beverages, water, tap, drinking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:44:44.623Z",
+        "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 9b571683e1495690",
+        "raw_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+        "transport": "api_search_snapshot",
+        "query_sha256": "d0226ae1cba70a38d6c16dd9c6d4a74a3da4008eb3971e9d0ae8ce010d0666f1"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 884,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 100
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 0,
+          "saturated_fat_g": 15.6
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 0
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 15.6
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 884
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 100
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 171411,
+        "description": "Oil, soybean, salad or cooking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T02:58:38.318Z",
+        "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 423fa32257e06f85",
+        "raw_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a",
+        "transport": "api_search_snapshot",
+        "query_sha256": "96c9e56e7b079c64bac9405209c4b4264e9d118e15026454759231ddc475aeba"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 151,
+        "protein_g": 29,
+        "carbohydrate_g": 0,
+        "fat_g": 3.03
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 63,
+          "saturated_fat_g": 0.85
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 63
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.85
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 151
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 29
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 3.03
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 171478,
+        "description": "Chicken, broilers or fryers, breast, meat only, cooked, stewed",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:05:49.048Z",
+        "url": "https://fdc.nal.usda.gov/food-details/171478/nutrients",
+        "version": "SR Legacy / 2019-04-01 / b4b97d48d8b41aca",
+        "raw_sha256": "b4b97d48d8b41aca60d51bcdc2cdab20a7ee6c3ea335791716854c3db1b6c01e",
+        "transport": "api_search_snapshot",
+        "query_sha256": "83be84c295aba75df30f65729ad59730dc08d221a14b83d442ffb1537fb9ed09"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 15,
+        "protein_g": 1.36,
+        "carbohydrate_g": 2.87,
+        "fat_g": 0.15
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0.78,
+          "added_sugars_g": null,
+          "fiber_g": 1.3,
+          "sodium_mg": 28,
+          "saturated_fat_g": 0.02
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0.78
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 1.3
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 28
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.02
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 15
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 1.36
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 2.87
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.15
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169249,
+        "description": "Lettuce, green leaf, raw",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:01:01.945Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169249/nutrients",
+        "version": "SR Legacy / 2019-04-01 / f43b29f47af06d21",
+        "raw_sha256": "f43b29f47af06d2143a4f97c320cdeb20e42abfdaeed6536e8582c0897c00484",
+        "transport": "api_search_snapshot",
+        "query_sha256": "416b8b0bce821dae5c07e19da1ce978c892bc5a9ebdd2b571af1842bcb1490ac"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 15,
+        "protein_g": 0.65,
+        "carbohydrate_g": 3.63,
+        "fat_g": 0.11
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 1.67,
+          "added_sugars_g": null,
+          "fiber_g": 0.5,
+          "sodium_mg": 2,
+          "saturated_fat_g": 0.037
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 1.67
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0.5
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 2
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.037
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 15
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0.65
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 3.63
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.11
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 168409,
+        "description": "Cucumber, with peel, raw",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-27T14:54:08.879Z",
+        "url": "https://fdc.nal.usda.gov/food-details/168409/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 5b2f14993c985d16",
+        "raw_sha256": "5b2f14993c985d167d196fe527257c5d64d0560545de642606ced194a6303f1b",
+        "transport": "api_search_snapshot",
+        "query_sha256": "ff61b34129b9b3955f69129cb234252f6a4d49a7005ceede7c49e7edf0fd3bfd"
+      }
+    }
+  ],
+  "calculation": {
+    "ingredients": [
+      {
+        "key": "whole-wheat",
+        "name": "强力全麦面粉",
+        "source_state": "raw",
+        "quantity": {
+          "value": 55,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+        },
+        "food": {
+          "description": "こむぎ　［小麦粉］　強力粉　全粒粉",
+          "snapshot_sha256": "ffd18047526026837b1fabd9e2225a73b42629cde2bdac9d6e12ff0589ea24db",
+          "data_type": "MEXT Standard Tables",
+          "provider": "mext",
+          "food_id": "01023"
+        },
+        "per_100g": {
+          "energy_kcal": 320,
+          "protein_g": 12.8,
+          "carbohydrate_g": 68.2,
+          "fat_g": 2.9
+        },
+        "edible_g": 55
+      },
+      {
+        "key": "dough-water",
+        "name": "和面用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 36,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+        },
+        "food": {
+          "description": "Beverages, water, tap, drinking",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+          "data_type": "SR Legacy",
+          "fdc_id": 173647
+        },
+        "per_100g": {
+          "energy_kcal": 0,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 0
+        },
+        "edible_g": 36
+      },
+      {
+        "key": "oil",
+        "name": "大豆食用油",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 3,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+        },
+        "food": {
+          "description": "Oil, soybean, salad or cooking",
+          "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a",
+          "data_type": "SR Legacy",
+          "fdc_id": 171411
+        },
+        "per_100g": {
+          "energy_kcal": 884,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 100
+        },
+        "edible_g": 3
+      },
+      {
+        "key": "chicken",
+        "name": "清水煮去皮鸡胸肉",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 95,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+        },
+        "food": {
+          "description": "Chicken, broilers or fryers, breast, meat only, cooked, stewed",
+          "snapshot_sha256": "b4b97d48d8b41aca60d51bcdc2cdab20a7ee6c3ea335791716854c3db1b6c01e",
+          "data_type": "SR Legacy",
+          "fdc_id": 171478
+        },
+        "per_100g": {
+          "energy_kcal": 151,
+          "protein_g": 29,
+          "carbohydrate_g": 0,
+          "fat_g": 3.03
+        },
+        "edible_g": 95
+      },
+      {
+        "key": "lettuce",
+        "name": "生菜净重",
+        "source_state": "raw",
+        "quantity": {
+          "value": 25,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+        },
+        "food": {
+          "description": "Lettuce, green leaf, raw",
+          "snapshot_sha256": "f43b29f47af06d2143a4f97c320cdeb20e42abfdaeed6536e8582c0897c00484",
+          "data_type": "SR Legacy",
+          "fdc_id": 169249
+        },
+        "per_100g": {
+          "energy_kcal": 15,
+          "protein_g": 1.36,
+          "carbohydrate_g": 2.87,
+          "fat_g": 0.15
+        },
+        "edible_g": 25
+      },
+      {
+        "key": "cucumber",
+        "name": "带皮黄瓜净重",
+        "source_state": "raw",
+        "quantity": {
+          "value": 35,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+        },
+        "food": {
+          "description": "Cucumber, with peel, raw",
+          "snapshot_sha256": "5b2f14993c985d167d196fe527257c5d64d0560545de642606ced194a6303f1b",
+          "data_type": "SR Legacy",
+          "fdc_id": 168409
+        },
+        "per_100g": {
+          "energy_kcal": 15,
+          "protein_g": 0.65,
+          "carbohydrate_g": 3.63,
+          "fat_g": 0.11
+        },
+        "edible_g": 35
+      }
+    ],
+    "total": {
+      "energy_kcal": 354.97,
+      "protein_g": 35.1575,
+      "carbohydrate_g": 39.498,
+      "fat_g": 7.5495
+    },
+    "final_edible_g": 233,
+    "per_100g": {
+      "energy_kcal": 152.347639,
+      "protein_g": 15.089056,
+      "carbohydrate_g": 16.951931,
+      "fat_g": 3.240129
+    }
+  },
+  "quality_checks": {
+    "energy_from_macros_kcal": 157.325109,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

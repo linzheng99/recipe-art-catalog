@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "id": "raw-avocado-v1",
+  "recipe_id": "catalog-raw-avocado",
+  "recipe_blob_sha": "2cbd21eeb91025230d2289d38be5b7a694ef83f2",
+  "version": "1",
+  "data_version": "6c4be6dc16ae79d7",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "usda_direct",
+  "recipe_basis": "source_recipe",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "每100克去皮去核的鲜牛油果果肉。",
+  "match": {
+    "food_identity": "去皮去核的鲜牛油果果肉",
+    "state": "raw",
+    "cooking_method": "uncooked",
+    "edible_part": "去皮去核的鲜牛油果果肉",
+    "oil_added": false,
+    "sugar_added": false,
+    "sauce_added": false,
+    "brand": null,
+    "excludes": [
+      "额外油、糖和酱料",
+      "不同加工或称重状态"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 160,
+    "protein_g": 2,
+    "carbohydrate_g": 8.53,
+    "fat_g": 14.7
+  },
+  "additional_nutrients": {
+    "rules_version": "additional-nutrients-1.0.0",
+    "per_100g": {
+      "total_sugars_g": 0.66,
+      "added_sugars_g": null,
+      "fiber_g": 6.7,
+      "sodium_mg": 7,
+      "saturated_fat_g": 2.13
+    },
+    "recipe_total": null,
+    "retention_correction": "source_food"
+  },
+  "source": {
+    "name": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/171705/nutrients",
+    "version": "6c4be6dc16ae79d7",
+    "fdc_ids": [
+      171705
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": false,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-avocado.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "2cbd21eeb91025230d2289d38be5b7a694ef83f2"
+  },
+  "profile": {
+    "id": "raw-avocado-v1",
+    "version": "1",
+    "recipe_id": "catalog-raw-avocado",
+    "recipe_blob_sha": "2cbd21eeb91025230d2289d38be5b7a694ef83f2",
+    "recipe_basis": "source_recipe",
+    "default_for_artwork": true,
+    "method": "usda_direct",
+    "scope": "每100克去皮去核的鲜牛油果果肉。",
+    "match": {
+      "food_identity": "去皮去核的鲜牛油果果肉",
+      "state": "raw",
+      "cooking_method": "uncooked",
+      "edible_part": "去皮去核的鲜牛油果果肉",
+      "oil_added": false,
+      "sugar_added": false,
+      "sauce_added": false,
+      "brand": null,
+      "excludes": [
+        "额外油、糖和酱料",
+        "不同加工或称重状态"
+      ]
+    },
+    "assumptions": [
+      "剔除不可食部分后称重，糖水罐头、果汁和果干单独记录。"
+    ],
+    "uncertainty": [
+      "产地、品种和含水量会影响实际成分。"
+    ],
+    "food": {
+      "fdc_id": 171705,
+      "description": "Avocados, raw, all commercial varieties",
+      "data_type": "SR Legacy",
+      "snapshot_sha256": "443efe28dd64dceae7cb620cb736f7800be15bd5b4ba81500ad75df0b6b27bd3"
+    },
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-14",
+      "checks": {
+        "food_identity": "Avocados, raw, all commercial varieties",
+        "state_and_cooking": "uncooked",
+        "edible_part": "去皮去核的鲜牛油果果肉",
+        "additions": "原味清水或鲜果，额外调料另计。",
+        "brand": "通用来源",
+        "recipe_version": "2cbd21eeb91025230d2289d38be5b7a694ef83f2"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-avocado.md",
+          "note": "项目条目称重基准。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/171705/nutrients",
+          "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 160,
+        "protein_g": 2,
+        "carbohydrate_g": 8.53,
+        "fat_g": 14.7
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0.66,
+          "added_sugars_g": null,
+          "fiber_g": 6.7,
+          "sodium_mg": 7,
+          "saturated_fat_g": 2.13
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0.66
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 6.7
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 7
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 2.13
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 160
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 2
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 8.53
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 14.7
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 171705,
+        "description": "Avocados, raw, all commercial varieties",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:02:20.395Z",
+        "url": "https://fdc.nal.usda.gov/food-details/171705/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 443efe28dd64dcea",
+        "raw_sha256": "443efe28dd64dceae7cb620cb736f7800be15bd5b4ba81500ad75df0b6b27bd3",
+        "transport": "api_search_snapshot",
+        "query_sha256": "56befb1009b650677df8d560b99c8eaa9196fa8306c8bcd5501c42a4b6b012ed"
+      }
+    }
+  ],
+  "calculation": null,
+  "quality_checks": {
+    "energy_from_macros_kcal": 174.42,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

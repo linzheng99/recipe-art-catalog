@@ -86,11 +86,16 @@ export function RecipeDetails({
       )}
       {recipes.map((recipe) => {
         const details = recipe.details;
-        const url = safeExternalURL(recipe.url, "github.com");
+        const wikibooks = recipe.license === "CC-BY-SA-4.0";
+        const url = safeExternalURL(
+          recipe.url,
+          wikibooks ? "en.wikibooks.org" : "github.com",
+        );
         const label = `recipe-${recipe.id}`;
         const stars = details?.difficulty?.match(/^★+$/)?.[0];
-        const sourceName =
-          recipe.entry_type === "generic_food"
+        const sourceName = wikibooks
+          ? "Wikibooks 中文改编 · CC BY-SA 4.0"
+          : recipe.entry_type === "generic_food"
             ? "项目整理食品参考"
             : recipe.origin === "project"
               ? "项目整理菜谱"

@@ -5,9 +5,20 @@ export const mealNutrients: readonly [
   "fat_g",
   "sodium_mg",
   "fiber_g",
+  "total_sugars_g",
+  "added_sugars_g",
+  "saturated_fat_g",
 ];
 export const allergenLabels: Record<
-  "egg" | "milk" | "soy" | "wheat" | "oats" | "peanut" | "fish" | "crustacean",
+  | "egg"
+  | "milk"
+  | "soy"
+  | "wheat"
+  | "oats"
+  | "peanut"
+  | "tree_nut"
+  | "fish"
+  | "crustacean",
   string
 >;
 export type Allergen = keyof typeof allergenLabels;
@@ -87,10 +98,25 @@ export interface MealPlan {
       }
     >;
   };
+  variations?: {
+    id: string;
+    name: string;
+    changes: MealChanges;
+    default_portion: MealPortion;
+  }[];
   slots: MealSlot[];
   default_portion: MealPortion;
 }
 export interface MealCatalog {
+  guidance?: {
+    references: {
+      id: string;
+      title: string;
+      url: string;
+      version: string;
+      use: string;
+    }[];
+  };
   schema_version: 1;
   version: string;
   nutrition_version: string;

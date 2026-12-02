@@ -5,6 +5,9 @@ export const mealNutrients = [
   "fat_g",
   "sodium_mg",
   "fiber_g",
+  "total_sugars_g",
+  "added_sugars_g",
+  "saturated_fat_g",
 ];
 
 export const allergenLabels = {
@@ -14,6 +17,7 @@ export const allergenLabels = {
   wheat: "小麦",
   oats: "燕麦",
   peanut: "花生",
+  tree_nut: "树坚果",
   fish: "鱼",
   crustacean: "甲壳类",
 };
@@ -73,7 +77,7 @@ export function calculateMeal(plan, items, changes = {}, multiplier = 1) {
     for (const key of mealNutrients) {
       const value = item.nutrients[key];
       totals[key] =
-        totals[key] === null || value === null
+        totals[key] === null || value == null
           ? null
           : totals[key] + value * factor;
     }

@@ -21,7 +21,20 @@ const document = await load("catalog/nutrition/foods.json");
 const manifest = await load("public/manifest.json");
 const index = await load("public/nutrition/index.json");
 const snapshots = new Map([
+  ...(await Promise.all(
+    [171284, 170886, 170887, 171304, 170903, 170902].map(async (id) => [
+      id,
+      await load(`sources/nutrition/usda/${id}.json`),
+    ]),
+  )),
   [170698, await load("sources/nutrition/usda/170698.json")],
+  ["mext:01057", await load("sources/nutrition/mext/01057.json")],
+  [
+    "master-kong-hiyou-6920152424285-20261118",
+    await load(
+      "sources/nutrition/restaurant/master-kong-hiyou-6920152424285-20261118.json",
+    ),
+  ],
   [
     "mcdonalds-cn-20261106",
     await load("sources/nutrition/restaurant/mcdonalds-cn-20261106.json"),
@@ -37,6 +50,26 @@ const options = {
   snapshots,
 };
 
+test("康师傅桶面以干品净重单独换算，品牌官方字段仍为未知", () => {
+  const products = index.foods.filter((food) => food.brand === "康师傅");
+  assert.equal(products.length, 5);
+  for (const food of products) {
+    assert.equal(food.nutrition.status, "unknown");
+    const dry = food.fallback;
+    assert.equal(dry.basis, "per_100g_as_sold");
+    assert.equal(dry.requires_explicit_acceptance, true);
+    assert.ok(
+      Math.abs(
+        dry.per_package.nutrients.energy_kcal -
+          (dry.per_100g.energy_kcal * dry.per_package.grams) / 100,
+      ) < 0.00001,
+    );
+  }
+  const retail = products.find((food) => food.id.endsWith("159g")).fallback;
+  assert.equal(retail.source.barcode, "6920152424285");
+  assert.equal(retail.per_package.nutrients.energy_kcal, 698.5347);
+});
+
 test("通用与品牌分开生成，重跑无重复，轻重JSON均包含食品及图片映射", async () => {
   const first = compileFoodCatalog(document, options);
   assert.deepEqual(first, compileFoodCatalog(document, options));
@@ -45,10 +78,11 @@ test("通用与品牌分开生成，重跑无重复，轻重JSON均包含食品�
     await loadFoodCatalog(root, index.profiles, manifest.artworks),
   );
   assert.deepEqual(first.coverage, {
-    total: 15,
-    generic_reference: 4,
+    total: 28,
+    generic_reference: 11,
+    generic_proxy_only: 1,
     official_label: 9,
-    official_data_unavailable: 2,
+    official_data_unavailable: 7,
   });
   assert.deepEqual(first.foods, index.foods);
   const lite = await load("public/nutrition/index-lite.json");
@@ -77,11 +111,56 @@ test("通用与品牌分开生成，重跑无重复，轻重JSON均包含食品�
       maxBuffer: 16 * 1024 * 1024,
     }),
   );
-  for (const row of previous.recipes)
-    assert.deepEqual(
-      index.recipes.find((r) => r.recipe_id === row.recipe_id),
-      row,
-    );
+  for (const row of previous.recipes) {
+    const current = index.recipes.find((r) => r.recipe_id === row.recipe_id);
+    for (const key of ["artwork_key", "name", "status", "profile_ids"])
+      assert.deepEqual(current[key], row[key]);
+    for (const key of [
+      "status",
+      "method",
+      "basis",
+      "scope",
+      "match",
+      "per_100g",
+    ])
+      assert.deepEqual(current.nutrition[key], row.nutrition[key]);
+  }
+});
+
+test("酸奶按脂肪与风味分开；干噎酸奶的粗估不成为默认营养", () => {
+  const yogurts = index.foods.filter((food) =>
+    food.id.startsWith("food-yogurt-"),
+  );
+  assert.equal(yogurts.length, 8);
+  for (const [slug, kcal, protein] of [
+    ["plain-whole", 61, 3.47],
+    ["plain-lowfat", 63, 5.25],
+    ["plain-nonfat", 56, 5.73],
+    ["greek-plain-whole", 97, 9],
+    ["greek-plain-lowfat", 73, 9.95],
+    ["greek-plain-nonfat", 61, 10.3],
+    ["greek-vanilla-nonfat", 78, 8.64],
+  ]) {
+    const n = yogurts.find((f) => f.id === `food-yogurt-${slug}`).nutrition;
+    assert.equal(n.basis, "per_100g");
+    assert.equal(n.per_100g.energy_kcal, kcal);
+    assert.equal(n.per_100g.protein_g, protein);
+  }
+  const dry = yogurts.find((f) => f.id === "food-yogurt-strained-dry-plain");
+  assert.equal(dry.nutrition.status, "unknown");
+  assert.ok(Object.values(dry.nutrition.per_100g).every((v) => v === null));
+  assert.equal(dry.fallback.requires_explicit_acceptance, true);
+  assert.equal(dry.fallback.estimation_level, "food_group_proxy");
+  assert.equal(dry.fallback.source.fdc_id, 171304);
+  assert.equal(dry.fallback.per_100g.energy_kcal, 97);
+  assert.match(dry.fallback.match.food_proxies[0].reason, /乳清滤除程度/);
+
+  const bad = structuredClone(document);
+  bad.foods.find((f) => f.id === dry.id).fallback_food_id = dry.id;
+  assert.throws(
+    () => compileFoodCatalog(bad, options),
+    /不可覆盖有效营养、循环或跨类/,
+  );
 });
 
 test("品牌按官方每份独立换算，未知份重不冒充每100g，确认品牌地区规格后才能计算", () => {

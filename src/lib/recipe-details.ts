@@ -31,7 +31,8 @@ export function parseRecipeDetails(value: unknown, item: Artwork) {
       return (
         recipe.id !== expected.id ||
         recipe.name !== expected.name ||
-        recipe.url !== expected.url
+        recipe.url !== expected.url ||
+        recipe.license !== expected.license
       );
     })
   )
@@ -63,6 +64,15 @@ export function parseRecipeData(value: unknown, item: Artwork): RecipeData {
     result.food_references?.length !== item.food_count
   )
     throw new Error("Food reference count mismatch");
+  if (
+    item.product_cards?.some(
+      (card) =>
+        !result.food_references?.some(
+          (food) => food.id === card.id && food.name === card.name,
+        ),
+    )
+  )
+    throw new Error("Product card mapping mismatch");
   const profileID = (nutrition: Artwork["nutrition"]) =>
     nutrition.profile_id ?? ("id" in nutrition ? nutrition.id : undefined);
   const sameReference = (

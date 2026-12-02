@@ -1,0 +1,1066 @@
+{
+  "schema_version": 1,
+  "id": "braised-hairtail-v1",
+  "recipe_id": "catalog-braised-hairtail",
+  "recipe_blob_sha": "48bdbe8646a264961ca21826f8b13b3780179cff",
+  "version": "1",
+  "data_version": "7b0ddbd668260dbe",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "recipe_estimate",
+  "recipe_basis": "standardized_assumptions",
+  "estimate_confidence": "low",
+  "final_weight": {
+    "grams": 405,
+    "method": "household_recipe_assumption",
+    "basis": "standard_recipe_assumption",
+    "is_measured": false,
+    "servings": {
+      "min": 2,
+      "max": 3
+    },
+    "evidence": "项目家庭份的成品可食重量假设，未实测。"
+  },
+  "retention_correction": "not_applied",
+  "basis": "per_100g",
+  "completeness": "partial",
+  "scope": "家庭配方，生带鱼去头、骨和内脏后的鱼肉350克、大豆食用油12克、通用酱油（shoyu近似）16克、白砂糖6克、姜8克、小葱8克、清水80克。假设成品可食重405克。",
+  "match": {
+    "food_identity": "红烧带鱼家庭做法",
+    "state": "cooked",
+    "cooking_method": "braise",
+    "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+    "oil_added": true,
+    "sugar_added": true,
+    "sauce_added": true,
+    "brand": null,
+    "excludes": [
+      "未食用的油、汤底和不可食部分",
+      "改配、加料及未注明份量"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 241.911111,
+    "protein_g": 14.652938,
+    "carbohydrate_g": null,
+    "fat_g": 21.065778
+  },
+  "additional_nutrients": {
+    "rules_version": "additional-nutrients-1.0.0",
+    "per_100g": {
+      "total_sugars_g": null,
+      "added_sugars_g": null,
+      "fiber_g": 0.122469,
+      "sodium_mg": 294.316049,
+      "saturated_fat_g": null
+    },
+    "recipe_total": {
+      "total_sugars_g": null,
+      "added_sugars_g": null,
+      "fiber_g": 0.496,
+      "sodium_mg": 1191.98,
+      "saturated_fat_g": null
+    },
+    "retention_correction": "not_applied"
+  },
+  "source": {
+    "name": "MEXT 日本食品標準成分表 + USDA FoodData Central",
+    "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10198_7",
+    "version": "7b0ddbd668260dbe",
+    "fdc_ids": [
+      171411,
+      174277,
+      169655,
+      169231,
+      170005,
+      173647
+    ],
+    "providers": [
+      "mext",
+      "usda"
+    ],
+    "food_ids": [
+      {
+        "provider": "mext",
+        "id": "10198"
+      }
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": true,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/braised-hairtail.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "48bdbe8646a264961ca21826f8b13b3780179cff"
+  },
+  "profile": {
+    "id": "braised-hairtail-v1",
+    "version": "1",
+    "recipe_id": "catalog-braised-hairtail",
+    "recipe_blob_sha": "48bdbe8646a264961ca21826f8b13b3780179cff",
+    "recipe_basis": "standardized_assumptions",
+    "default_for_artwork": true,
+    "method": "recipe_estimate",
+    "estimate_confidence": "low",
+    "ingredients": [
+      {
+        "key": "mext-10198",
+        "name": "生带鱼去头、骨和内脏后的鱼肉",
+        "food": {
+          "provider": "mext",
+          "food_id": "10198",
+          "description": "＜魚類＞　たちうお　生",
+          "data_type": "MEXT Standard Tables",
+          "snapshot_sha256": "7ffbfa9472a85788266b8db9bc993c6c2ac3ccdf0140ad5b2be53a5afbf6ab90"
+        },
+        "source_state": "raw",
+        "quantity": {
+          "value": 350,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "项目约 2–3 人份配方的可食克数。"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "大豆食用油",
+        "food": {
+          "fdc_id": 171411,
+          "description": "Oil, soybean, salad or cooking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 12,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "以本份成品实际食用油量作为家庭估算输入。"
+        }
+      },
+      {
+        "key": "soy",
+        "name": "通用酱油（shoyu近似）",
+        "food": {
+          "fdc_id": 174277,
+          "description": "Soy sauce made from soy and wheat (shoyu)",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 16,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "项目约 2–3 人份配方的可食克数。"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "food": {
+          "fdc_id": 169655,
+          "description": "Sugars, granulated",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 6,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "项目约 2–3 人份配方的可食克数。"
+        }
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "food": {
+          "fdc_id": 169231,
+          "description": "Ginger root, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "f8c5161cfeef99a8d4c84d13680d5758a3a6bddebbe993dbc39b45364c5ae677"
+        },
+        "source_state": "raw",
+        "quantity": {
+          "value": 8,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "项目约 2–3 人份配方的可食克数。"
+        }
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "food": {
+          "fdc_id": 170005,
+          "description": "Onions, spring or scallions (includes tops and bulb), raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec"
+        },
+        "source_state": "raw",
+        "quantity": {
+          "value": 8,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "项目约 2–3 人份配方的可食克数。"
+        }
+      },
+      {
+        "key": "173647",
+        "name": "清水",
+        "food": {
+          "fdc_id": 173647,
+          "description": "Beverages, water, tap, drinking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 80,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "项目约 2–3 人份配方的可食克数。"
+        }
+      }
+    ],
+    "final_weight": {
+      "grams": 405,
+      "method": "household_recipe_assumption",
+      "basis": "standard_recipe_assumption",
+      "is_measured": false,
+      "servings": {
+        "min": 2,
+        "max": 3
+      },
+      "evidence": "项目家庭份的成品可食重量假设，未实测。"
+    },
+    "process": {
+      "method": "braise",
+      "retention_correction": "not_applied",
+      "macronutrient_retention": "assumed_full",
+      "no_nutrient_bearing_liquid_discarded": true,
+      "all_added_fat_retained": true
+    },
+    "scope": "家庭配方，生带鱼去头、骨和内脏后的鱼肉350克、大豆食用油12克、通用酱油（shoyu近似）16克、白砂糖6克、姜8克、小葱8克、清水80克。假设成品可食重405克。",
+    "match": {
+      "food_identity": "红烧带鱼家庭做法",
+      "state": "cooked",
+      "cooking_method": "braise",
+      "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+      "oil_added": true,
+      "sugar_added": true,
+      "sauce_added": true,
+      "brand": null,
+      "excludes": [
+        "未食用的油、汤底和不可食部分",
+        "改配、加料及未注明份量"
+      ]
+    },
+    "assumptions": [
+      "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。 酱油按来源所列的 shoyu 配方计算，换用其他酱油时会有差异。"
+    ],
+    "uncertainty": [
+      "成品净重与实际保留的油汁会改变每 100 克结果。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-11",
+      "checks": {
+        "food_identity": "红烧带鱼",
+        "state_and_cooking": "braise",
+        "edible_part": "已核对生熟及可食克数",
+        "additions": "配方为 2–3 人份。成品可食重量是用于换算的家庭假设，实际请称重。估算未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。 酱油按来源所列的 shoyu 配方计算，换用其他酱油时会有差异。",
+        "brand": "通用来源，具体品牌另行核对",
+        "recipe_version": "48bdbe8646a264961ca21826f8b13b3780179cff"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/braised-hairtail.md",
+          "note": "对应项目食品范围或家庭配方。"
+        },
+        {
+          "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10198_7",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169231/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 238,
+        "protein_g": 16.5,
+        "carbohydrate_g": null,
+        "fat_g": 20.9
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 88,
+          "saturated_fat_g": null
+        },
+        "evidence": {
+          "fiber_g": {
+            "column": "S",
+            "unit": "g",
+            "raw_value": "(0)",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "column": "X",
+            "unit": "mg",
+            "raw_value": "88",
+            "amount_per_100g": 88
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "identifier": "ENERC_KCAL",
+          "column": "G",
+          "cell": "G1428",
+          "unit": "kcal",
+          "raw_value": "238",
+          "amount_per_100g": 238,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "protein_g": {
+          "identifier": "PROT-",
+          "column": "J",
+          "cell": "J1428",
+          "unit": "g",
+          "raw_value": "16.5",
+          "amount_per_100g": 16.5,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "carbohydrate_g": {
+          "identifier": "CHOCDF-",
+          "column": "U",
+          "cell": "U1428",
+          "unit": "g",
+          "raw_value": "Tr",
+          "amount_per_100g": null,
+          "estimated_in_source": false,
+          "trace_in_source": true
+        },
+        "fat_g": {
+          "identifier": "FAT-",
+          "column": "M",
+          "cell": "M1428",
+          "unit": "g",
+          "raw_value": "20.9",
+          "amount_per_100g": 20.9,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        }
+      },
+      "source": {
+        "provider": "mext",
+        "name": "MEXT 日本食品標準成分表",
+        "food_id": "10198",
+        "description": "＜魚類＞　たちうお　生",
+        "data_type": "MEXT Standard Tables",
+        "publication_date": "2026-03-27",
+        "retrieved_at": "2026-11-11T02:38:33.359Z",
+        "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=10_10198_7",
+        "version": "日本食品標準成分表（八訂）増補2023年 / 正誤表2026-03-27 / 7ffbfa9472a85788",
+        "raw_sha256": "7ffbfa9472a85788266b8db9bc993c6c2ac3ccdf0140ad5b2be53a5afbf6ab90",
+        "transport": "official_bulk_xlsx",
+        "dataset_url": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_02.xlsx",
+        "dataset_sha256": "0d5a77077dd6cd91cbc2e6e317b8b218a38728c409eed452f1c10635a0d3099c",
+        "sheet_name": "表全体",
+        "row_number": 1428,
+        "license": {
+          "name": "MEXT food composition data reuse with attribution",
+          "url": "https://www.mext.go.jp/a_menu/syokuhinseibun/",
+          "attribution": "出典：日本食品標準成分表（八訂）増補2023年（文部科学省）。本项目加工计算。"
+        },
+        "nutrient_definition": {
+          "carbohydrate_g": "CHOCDF-: 差减法总碳水，保留来源口径，不替换为可利用碳水",
+          "energy_kcal": "保留日本成分表能量值，未按4/4/9改写"
+        }
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 884,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 100
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 0,
+          "saturated_fat_g": 15.6
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 0
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 15.6
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 884
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 100
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 171411,
+        "description": "Oil, soybean, salad or cooking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T02:58:38.318Z",
+        "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 423fa32257e06f85",
+        "raw_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a",
+        "transport": "api_search_snapshot",
+        "query_sha256": "96c9e56e7b079c64bac9405209c4b4264e9d118e15026454759231ddc475aeba"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 53,
+        "protein_g": 8.14,
+        "carbohydrate_g": 4.93,
+        "fat_g": 0.57
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0.4,
+          "added_sugars_g": null,
+          "fiber_g": 0.8,
+          "sodium_mg": 5490,
+          "saturated_fat_g": 0.073
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0.4
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0.8
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 5490
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.073
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 53
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 8.14
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 4.93
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.57
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 174277,
+        "description": "Soy sauce made from soy and wheat (shoyu)",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:05:13.868Z",
+        "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 2f447d1325755a78",
+        "raw_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330",
+        "transport": "api_search_snapshot",
+        "query_sha256": "c3c53d6c22e3b94c55453de004da9da67f117c3128f034754e3135f8d2f4520a"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 387,
+        "protein_g": 0,
+        "carbohydrate_g": 100,
+        "fat_g": 0
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 99.8,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 1,
+          "saturated_fat_g": 0
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 99.8
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 1
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 387
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 100
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169655,
+        "description": "Sugars, granulated",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-27T14:54:03.575Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 2be356829c925592",
+        "raw_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf",
+        "transport": "api_search_snapshot",
+        "query_sha256": "8aee09fb612eda4162c0f1704253129675177d813d0711818bf592e685adf9de"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 80,
+        "protein_g": 1.82,
+        "carbohydrate_g": 17.8,
+        "fat_g": 0.75
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 1.7,
+          "added_sugars_g": null,
+          "fiber_g": 2,
+          "sodium_mg": 13,
+          "saturated_fat_g": 0.203
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 1.7
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 2
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 13
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.203
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 80
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 1.82
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 17.8
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.75
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169231,
+        "description": "Ginger root, raw",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T02:59:57.102Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169231/nutrients",
+        "version": "SR Legacy / 2019-04-01 / f8c5161cfeef99a8",
+        "raw_sha256": "f8c5161cfeef99a8d4c84d13680d5758a3a6bddebbe993dbc39b45364c5ae677",
+        "transport": "api_search_snapshot",
+        "query_sha256": "3ed0beff1be476911c0e6250c641fa95241e2baad9a5169294d889fb94927fc0"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 32,
+        "protein_g": 1.83,
+        "carbohydrate_g": 7.34,
+        "fat_g": 0.19
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 2.33,
+          "added_sugars_g": null,
+          "fiber_g": 2.6,
+          "sodium_mg": 16,
+          "saturated_fat_g": 0.032
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 2.33
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 2.6
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 16
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.032
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 32
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 1.83
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 7.34
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.19
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 170005,
+        "description": "Onions, spring or scallions (includes tops and bulb), raw",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:01:01.945Z",
+        "url": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 03035a02e7636a80",
+        "raw_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec",
+        "transport": "api_search_snapshot",
+        "query_sha256": "416b8b0bce821dae5c07e19da1ce978c892bc5a9ebdd2b571af1842bcb1490ac"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 0,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 0
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 4,
+          "saturated_fat_g": 0
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 4
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 0
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 173647,
+        "description": "Beverages, water, tap, drinking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:44:44.623Z",
+        "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 9b571683e1495690",
+        "raw_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+        "transport": "api_search_snapshot",
+        "query_sha256": "d0226ae1cba70a38d6c16dd9c6d4a74a3da4008eb3971e9d0ae8ce010d0666f1"
+      }
+    }
+  ],
+  "calculation": {
+    "ingredients": [
+      {
+        "key": "mext-10198",
+        "name": "生带鱼去头、骨和内脏后的鱼肉",
+        "food": {
+          "provider": "mext",
+          "food_id": "10198",
+          "description": "＜魚類＞　たちうお　生",
+          "data_type": "MEXT Standard Tables",
+          "snapshot_sha256": "7ffbfa9472a85788266b8db9bc993c6c2ac3ccdf0140ad5b2be53a5afbf6ab90"
+        },
+        "source_state": "raw",
+        "quantity": {
+          "value": 350,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "项目约 2–3 人份配方的可食克数。"
+        },
+        "per_100g": {
+          "energy_kcal": 238,
+          "protein_g": 16.5,
+          "carbohydrate_g": null,
+          "fat_g": 20.9
+        },
+        "edible_g": 350
+      },
+      {
+        "key": "oil",
+        "name": "大豆食用油",
+        "food": {
+          "fdc_id": 171411,
+          "description": "Oil, soybean, salad or cooking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 12,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "以本份成品实际食用油量作为家庭估算输入。"
+        },
+        "per_100g": {
+          "energy_kcal": 884,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 100
+        },
+        "edible_g": 12
+      },
+      {
+        "key": "soy",
+        "name": "通用酱油（shoyu近似）",
+        "food": {
+          "fdc_id": 174277,
+          "description": "Soy sauce made from soy and wheat (shoyu)",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 16,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "项目约 2–3 人份配方的可食克数。"
+        },
+        "per_100g": {
+          "energy_kcal": 53,
+          "protein_g": 8.14,
+          "carbohydrate_g": 4.93,
+          "fat_g": 0.57
+        },
+        "edible_g": 16
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "food": {
+          "fdc_id": 169655,
+          "description": "Sugars, granulated",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 6,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "项目约 2–3 人份配方的可食克数。"
+        },
+        "per_100g": {
+          "energy_kcal": 387,
+          "protein_g": 0,
+          "carbohydrate_g": 100,
+          "fat_g": 0
+        },
+        "edible_g": 6
+      },
+      {
+        "key": "ginger",
+        "name": "姜",
+        "food": {
+          "fdc_id": 169231,
+          "description": "Ginger root, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "f8c5161cfeef99a8d4c84d13680d5758a3a6bddebbe993dbc39b45364c5ae677"
+        },
+        "source_state": "raw",
+        "quantity": {
+          "value": 8,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "项目约 2–3 人份配方的可食克数。"
+        },
+        "per_100g": {
+          "energy_kcal": 80,
+          "protein_g": 1.82,
+          "carbohydrate_g": 17.8,
+          "fat_g": 0.75
+        },
+        "edible_g": 8
+      },
+      {
+        "key": "scallion",
+        "name": "小葱",
+        "food": {
+          "fdc_id": 170005,
+          "description": "Onions, spring or scallions (includes tops and bulb), raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec"
+        },
+        "source_state": "raw",
+        "quantity": {
+          "value": 8,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "项目约 2–3 人份配方的可食克数。"
+        },
+        "per_100g": {
+          "energy_kcal": 32,
+          "protein_g": 1.83,
+          "carbohydrate_g": 7.34,
+          "fat_g": 0.19
+        },
+        "edible_g": 8
+      },
+      {
+        "key": "173647",
+        "name": "清水",
+        "food": {
+          "fdc_id": 173647,
+          "description": "Beverages, water, tap, drinking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 80,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "项目约 2–3 人份配方的可食克数。"
+        },
+        "per_100g": {
+          "energy_kcal": 0,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 0
+        },
+        "edible_g": 80
+      }
+    ],
+    "total": {
+      "energy_kcal": 979.74,
+      "protein_g": 59.3444,
+      "carbohydrate_g": null,
+      "fat_g": 85.3164
+    },
+    "final_edible_g": 405,
+    "per_100g": {
+      "energy_kcal": 241.911111,
+      "protein_g": 14.652938,
+      "carbohydrate_g": null,
+      "fat_g": 21.065778
+    }
+  },
+  "quality_checks": {
+    "energy_from_macros_kcal": null,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

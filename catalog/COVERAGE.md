@@ -1,6 +1,6 @@
 # 菜谱插画覆盖进度
 
-插画 526 张，覆盖 527 道菜，待生成 0 道。
+插画 546 张，覆盖 547 道菜，待生成 0 道。
 
 | 菜名 | 分类 | 状态 | 来源 |
 | --- | --- | --- | --- |
@@ -532,3 +532,23 @@
 | 无糖可乐 | drink | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/zero-sugar-cola.md) |
 | 柠檬青柠汽水 | drink | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/lemon-lime-soda.md) |
 | 鲜榨橙汁 | drink | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/fresh-orange-juice.md) |
+| 红烧牛肉味泡面 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/braised-beef-instant-noodles.md) |
+| 香菇鸡汤泡面 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/mushroom-chicken-instant-noodles.md) |
+| 鲜虾海鲜泡面 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shrimp-seafood-instant-noodles.md) |
+| 韩式辣拌泡面 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/korean-spicy-dry-instant-noodles.md) |
+| 桶装泡面 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/regular-instant-noodle-cup.md) |
+| 熟小米饭 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cooked-millet.md) |
+| 原味核桃仁 | nuts | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-walnuts.md) |
+| 清水煮藜麦 | staple | ready | [源文档](https://en.wikibooks.org/w/index.php?title=Cookbook:Quinoa_(Cooked)&oldid=4513251) |
+| 原味烤红薯 | staple | ready | [源文档](https://en.wikibooks.org/w/index.php?title=Cookbook:Baked_Sweet_Potatoes&oldid=4527285) |
+| 扁豆大麦番茄汤 | soup | ready | [源文档](https://en.wikibooks.org/w/index.php?title=Cookbook:Lentil,_Barley,_and_Tomato_Soup&oldid=4518430) |
+| 香菇赤小豆藜麦饭 | staple | ready | [源文档](https://en.wikibooks.org/w/index.php?title=Cookbook:Quinoa,_Shiitake_Mushrooms_and_Adzuki_Beans&oldid=4610400) |
+| 印度绿豆姜黄饭 | staple | ready | [源文档](https://en.wikibooks.org/w/index.php?title=Cookbook:Khichdi_(South_Asian_Rice_and_Lentils)&oldid=4515103) |
+| 清煮鹰嘴豆 | vegetable_dish | ready | [源文档](https://en.wikibooks.org/w/index.php?title=Cookbook:Simple_Boiled_Chickpeas&oldid=4515564) |
+| 黎巴嫩扁豆糙米炖饭 | staple | ready | [源文档](https://en.wikibooks.org/w/index.php?title=Cookbook:Lentils_and_Rice_(Mjeddrah)&oldid=4518799) |
+| 南印度指粟米薄饼 | breakfast | ready | [源文档](https://en.wikibooks.org/w/index.php?title=Cookbook:Ragi_Dosa_(South_Indian_Millet_and_Rice_Pancake)&oldid=4526639) |
+| 家常黑米蒸糕 | dessert | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/homemade-black-rice-steamed-cake.md) |
+| 豆沙松糕 | dessert | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/red-bean-songgao.md) |
+| 瘦肉丸汤 | soup | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/lean-pork-meatball-soup.md) |
+| 鸡胸蔬菜卷饼 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/chicken-vegetable-wrap.md) |
+| 杂粮鸡蛋煎饼 | breakfast | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/multigrain-egg-jianbing.md) |

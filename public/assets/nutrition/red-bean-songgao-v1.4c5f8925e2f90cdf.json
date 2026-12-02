@@ -1,0 +1,831 @@
+{
+  "schema_version": 1,
+  "id": "red-bean-songgao-v1",
+  "recipe_id": "catalog-red-bean-songgao",
+  "recipe_blob_sha": "940d7b19ae97dd85a82397cf4287dd6e55a75a3d",
+  "version": "1",
+  "data_version": "5e61c1b65a806ec1",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "recipe_estimate",
+  "recipe_basis": "standardized_assumptions",
+  "estimate_confidence": "low",
+  "final_weight": {
+    "grams": 335,
+    "method": "household_recipe_assumption",
+    "basis": "standard_recipe_assumption",
+    "servings": {
+      "min": 2,
+      "max": 3
+    },
+    "is_measured": false,
+    "evidence": "按 2–3 人家庭蒸制示例估算，熟糕净重假设 335 克，非实测或官方出成率。"
+  },
+  "retention_correction": "not_applied",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "每 100 克豆沙松糕。限本家庭配方，整盘熟糕假设 335 克，非实测；不加油。",
+  "match": {
+    "food_identity": "夹自制无油赤豆沙的江南风味松糕",
+    "state": "cooked",
+    "cooking_method": "covered_steaming",
+    "edible_part": "脱模后的可食熟糕",
+    "oil_added": false,
+    "sugar_added": true,
+    "sauce_added": false,
+    "brand": null,
+    "excludes": [
+      "市售豆沙、油脂、坚果及其他馅料",
+      "发糕、紧实年糕和韩式松片"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 227.865672,
+    "protein_g": 4.939104,
+    "carbohydrate_g": 51.265373,
+    "fat_g": 0.368955
+  },
+  "additional_nutrients": {
+    "rules_version": "additional-nutrients-1.0.0",
+    "per_100g": {
+      "total_sugars_g": null,
+      "added_sugars_g": null,
+      "fiber_g": null,
+      "sodium_mg": null,
+      "saturated_fat_g": null
+    },
+    "recipe_total": {
+      "total_sugars_g": null,
+      "added_sugars_g": null,
+      "fiber_g": null,
+      "sodium_mg": null,
+      "saturated_fat_g": null
+    },
+    "retention_correction": "not_applied"
+  },
+  "source": {
+    "name": "MEXT 日本食品標準成分表 + 韩国 RDA 国家标准食物成分 DB + USDA FoodData Central",
+    "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01158_7",
+    "version": "5e61c1b65a806ec1",
+    "fdc_ids": [
+      169655,
+      173647,
+      173728
+    ],
+    "providers": [
+      "mext",
+      "krda",
+      "usda"
+    ],
+    "food_ids": [
+      {
+        "provider": "mext",
+        "id": "01158"
+      },
+      {
+        "provider": "krda",
+        "id": "A0380000005a"
+      }
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": true,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/red-bean-songgao.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "940d7b19ae97dd85a82397cf4287dd6e55a75a3d"
+  },
+  "profile": {
+    "id": "red-bean-songgao-v1",
+    "version": "1",
+    "recipe_id": "catalog-red-bean-songgao",
+    "recipe_blob_sha": "940d7b19ae97dd85a82397cf4287dd6e55a75a3d",
+    "recipe_basis": "standardized_assumptions",
+    "estimate_confidence": "low",
+    "default_for_artwork": true,
+    "method": "recipe_estimate",
+    "scope": "每 100 克豆沙松糕。限本家庭配方，整盘熟糕假设 335 克，非实测；不加油。",
+    "match": {
+      "food_identity": "夹自制无油赤豆沙的江南风味松糕",
+      "state": "cooked",
+      "cooking_method": "covered_steaming",
+      "edible_part": "脱模后的可食熟糕",
+      "oil_added": false,
+      "sugar_added": true,
+      "sauce_added": false,
+      "brand": null,
+      "excludes": [
+        "市售豆沙、油脂、坚果及其他馅料",
+        "发糕、紧实年糕和韩式松片"
+      ]
+    },
+    "ingredients": [
+      {
+        "key": "rice-flour",
+        "name": "非糯米粉",
+        "source_state": "raw",
+        "quantity": {
+          "value": 100,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本项目家庭示例实际用入配方的可食净重。"
+        },
+        "food": {
+          "description": "こめ　［うるち米製品］　米粉",
+          "snapshot_sha256": "bb63c9fd89acb95ad86d71832c936510278e413b5e4f1beb7aa3fe1bd5f2666d",
+          "data_type": "MEXT Standard Tables",
+          "provider": "mext",
+          "food_id": "01158"
+        }
+      },
+      {
+        "key": "glutinous-rice-flour",
+        "name": "白糯米粉",
+        "source_state": "raw",
+        "quantity": {
+          "value": 45,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本项目家庭示例实际用入配方的可食净重。"
+        },
+        "food": {
+          "description": "찹쌀, 백미, 가루",
+          "snapshot_sha256": "8c612902ad255255e3edd4a1557d3e4e617d6e8a88d061013e03f11fa2d646fb",
+          "data_type": "KRDA Standard Food Composition DB",
+          "provider": "krda",
+          "food_id": "A0380000005a"
+        }
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 30,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本项目家庭示例实际用入配方的可食净重。"
+        },
+        "food": {
+          "description": "Sugars, granulated",
+          "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf",
+          "data_type": "SR Legacy",
+          "fdc_id": 169655
+        }
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 75,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本项目家庭示例实际用入配方的可食净重。"
+        },
+        "food": {
+          "description": "Beverages, water, tap, drinking",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+          "data_type": "SR Legacy",
+          "fdc_id": 173647
+        }
+      },
+      {
+        "key": "adzuki",
+        "name": "熟无盐赤小豆（沥水）",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 95,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本项目家庭示例实际用入配方的可食净重。"
+        },
+        "food": {
+          "description": "Beans, adzuki, mature seeds, cooked, boiled, without salt",
+          "snapshot_sha256": "3e9cb0d8282e85c938c8cbda7a73a846e041c0a07f13cc3a4583d84888a2601d",
+          "data_type": "SR Legacy",
+          "fdc_id": 173728
+        }
+      }
+    ],
+    "final_weight": {
+      "grams": 335,
+      "method": "household_recipe_assumption",
+      "basis": "standard_recipe_assumption",
+      "servings": {
+        "min": 2,
+        "max": 3
+      },
+      "is_measured": false,
+      "evidence": "按 2–3 人家庭蒸制示例估算，熟糕净重假设 335 克，非实测或官方出成率。"
+    },
+    "process": {
+      "method": "covered_steaming",
+      "retention_correction": "not_applied",
+      "macronutrient_retention": "assumed_full",
+      "no_nutrient_bearing_liquid_discarded": true,
+      "all_added_fat_retained": true
+    },
+    "assumptions": [
+      "计入糕粉用糖18克和豆沙用糖12克，赤小豆按煮熟沥水后的克数。",
+      "按熟糕模拟重量归一；蒸锅用水不计，未做烹饪损失校正。"
+    ],
+    "uncertainty": [
+      "豆沙收水程度、米粉吸水和蒸制水分变化会影响实际营养。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-27",
+      "checks": {
+        "food_identity": "夹自制无油赤豆沙的江南风味松糕",
+        "state_and_cooking": "米粉与其他原料按各自生熟状态计入，成品为带盖蒸制。",
+        "edible_part": "以脱模熟糕可食净重作为分母，非实测。",
+        "additions": "计入糕粉用糖18克和豆沙用糖12克，赤小豆按煮熟沥水后的克数。",
+        "brand": "家庭做法，无指定品牌；不用于品牌标签。",
+        "recipe_version": "940d7b19ae97dd85a82397cf4287dd6e55a75a3d"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/red-bean-songgao.md",
+          "note": "本项目原始家庭配方和成品重量假设。"
+        },
+        {
+          "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01158_7",
+          "note": "已核对成分表食品编号 01158、可食状态及快照摘要。"
+        },
+        {
+          "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+          "note": "已核对成分表食品编号 A0380000005a、可食状态及快照摘要。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+          "note": "已核对成分表食品编号 169655、可食状态及快照摘要。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+          "note": "已核对成分表食品编号 173647、可食状态及快照摘要。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173728/nutrients",
+          "note": "已核对成分表食品编号 173728、可食状态及快照摘要。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 356,
+        "protein_g": 6,
+        "carbohydrate_g": 81.9,
+        "fat_g": 0.7
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "fiber_g": 0.6,
+          "sodium_mg": 1,
+          "saturated_fat_g": null
+        },
+        "evidence": {
+          "fiber_g": {
+            "column": "S",
+            "unit": "g",
+            "raw_value": "0.6",
+            "amount_per_100g": 0.6
+          },
+          "sodium_mg": {
+            "column": "X",
+            "unit": "mg",
+            "raw_value": "1",
+            "amount_per_100g": 1
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "identifier": "ENERC_KCAL",
+          "column": "G",
+          "cell": "G180",
+          "unit": "kcal",
+          "raw_value": "356",
+          "amount_per_100g": 356,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "protein_g": {
+          "identifier": "PROT-",
+          "column": "J",
+          "cell": "J180",
+          "unit": "g",
+          "raw_value": "6.0",
+          "amount_per_100g": 6,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "carbohydrate_g": {
+          "identifier": "CHOCDF-",
+          "column": "U",
+          "cell": "U180",
+          "unit": "g",
+          "raw_value": "81.900000000000006",
+          "amount_per_100g": 81.9,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "fat_g": {
+          "identifier": "FAT-",
+          "column": "M",
+          "cell": "M180",
+          "unit": "g",
+          "raw_value": "0.7",
+          "amount_per_100g": 0.7,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        }
+      },
+      "source": {
+        "provider": "mext",
+        "name": "MEXT 日本食品標準成分表",
+        "food_id": "01158",
+        "description": "こめ　［うるち米製品］　米粉",
+        "data_type": "MEXT Standard Tables",
+        "publication_date": "2026-03-27",
+        "retrieved_at": "2026-11-27T00:40:12.911Z",
+        "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01158_7",
+        "version": "日本食品標準成分表（八訂）増補2023年 / 正誤表2026-03-27 / bb63c9fd89acb95a",
+        "raw_sha256": "bb63c9fd89acb95ad86d71832c936510278e413b5e4f1beb7aa3fe1bd5f2666d",
+        "transport": "official_bulk_xlsx",
+        "dataset_url": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_02.xlsx",
+        "dataset_sha256": "0d5a77077dd6cd91cbc2e6e317b8b218a38728c409eed452f1c10635a0d3099c",
+        "sheet_name": "表全体",
+        "row_number": 180,
+        "license": {
+          "name": "MEXT food composition data reuse with attribution",
+          "url": "https://www.mext.go.jp/a_menu/syokuhinseibun/",
+          "attribution": "出典：日本食品標準成分表（八訂）増補2023年（文部科学省）。本项目加工计算。"
+        },
+        "nutrient_definition": {
+          "carbohydrate_g": "CHOCDF-: 差减法总碳水，保留来源口径，不替换为可利用碳水",
+          "energy_kcal": "保留日本成分表能量值，未按4/4/9改写"
+        }
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 377,
+        "protein_g": 7.56,
+        "carbohydrate_g": 80.62,
+        "fat_g": 0.98
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "column": "F",
+          "identifier": "에너지",
+          "cell": "F420",
+          "unit": "kcal",
+          "raw_value": "377",
+          "amount_per_100g": 377
+        },
+        "protein_g": {
+          "column": "H",
+          "identifier": "단백질",
+          "cell": "H420",
+          "unit": "g",
+          "raw_value": "7.56",
+          "amount_per_100g": 7.56
+        },
+        "carbohydrate_g": {
+          "column": "K",
+          "identifier": "탄수화물",
+          "cell": "K420",
+          "unit": "g",
+          "raw_value": "80.62",
+          "amount_per_100g": 80.62
+        },
+        "fat_g": {
+          "column": "I",
+          "identifier": "지방",
+          "cell": "I420",
+          "unit": "g",
+          "raw_value": "0.98",
+          "amount_per_100g": 0.98
+        }
+      },
+      "source": {
+        "provider": "krda",
+        "name": "韩国 RDA 国家标准食物成分 DB",
+        "food_id": "A0380000005a",
+        "description": "찹쌀, 백미, 가루",
+        "english_name": "Rice(Ssal), Glutinous, White, Powder",
+        "scientific_name": "Oryza sativa var. glutinosa Blanco",
+        "data_type": "KRDA Standard Food Composition DB",
+        "retrieved_at": "2026-11-27T00:40:11.461Z",
+        "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+        "version": "국가표준식품성분 Database 10.4 / 8c612902ad255255",
+        "raw_sha256": "8c612902ad255255e3edd4a1557d3e4e617d6e8a88d061013e03f11fa2d646fb",
+        "transport": "official_bulk_xlsx",
+        "dataset_url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/downloadImg.do",
+        "dataset_sha256": "271cc431f2991b3c0c049ec6e05fb59a040319e984ab71468184530de61dec50",
+        "sheet_name": "국가표준식품성분 Database 10.4",
+        "row_number": 420,
+        "original_source": "농진청('21)",
+        "identity_evidence": {
+          "sheet_name": "부록2)식품코드,국문명,영문명,학명 정보 ",
+          "row_number": 418,
+          "cells": {
+            "A": "392",
+            "B": "A0380000005a",
+            "C": "찹쌀, 백미, 가루",
+            "D": "Rice(Ssal), Glutinous, White, Powder",
+            "E": "Oryza sativa var. glutinosa Blanco"
+          }
+        },
+        "license": {
+          "name": "KOGL Type 1 (attribution)",
+          "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+          "attribution": "출처: 농촌진흥청 국가표준식품성분 DB 10.4. 本项目提取并计算，非韩国官方产品。"
+        },
+        "nutrient_definition": {
+          "carbohydrate_g": "保留韩国成分表总碳水口径",
+          "energy_kcal": "保留韩国成分表热量；不按4/4/9改写"
+        }
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 387,
+        "protein_g": 0,
+        "carbohydrate_g": 100,
+        "fat_g": 0
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 99.8,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 1,
+          "saturated_fat_g": 0
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 99.8
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 1
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 387
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 100
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169655,
+        "description": "Sugars, granulated",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-27T14:54:03.575Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 2be356829c925592",
+        "raw_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf",
+        "transport": "api_search_snapshot",
+        "query_sha256": "8aee09fb612eda4162c0f1704253129675177d813d0711818bf592e685adf9de"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 0,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 0
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 4,
+          "saturated_fat_g": 0
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 4
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 0
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 173647,
+        "description": "Beverages, water, tap, drinking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:44:44.623Z",
+        "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 9b571683e1495690",
+        "raw_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+        "transport": "api_search_snapshot",
+        "query_sha256": "d0226ae1cba70a38d6c16dd9c6d4a74a3da4008eb3971e9d0ae8ce010d0666f1"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 128,
+        "protein_g": 7.52,
+        "carbohydrate_g": 24.8,
+        "fat_g": 0.1
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "fiber_g": 7.3,
+          "sodium_mg": 8,
+          "saturated_fat_g": 0.036
+        },
+        "evidence": {
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 7.3
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 8
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.036
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 128
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 7.52
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 24.8
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.1
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 173728,
+        "description": "Beans, adzuki, mature seeds, cooked, boiled, without salt",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T05:55:16.976Z",
+        "url": "https://fdc.nal.usda.gov/food-details/173728/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 3e9cb0d8282e85c9",
+        "raw_sha256": "3e9cb0d8282e85c938c8cbda7a73a846e041c0a07f13cc3a4583d84888a2601d",
+        "transport": "api_search_snapshot",
+        "query_sha256": "7874dd4f22b51eba7f4882aef45686f94fda6f6b746daaf55c1d3c8a73c7e6cd"
+      }
+    }
+  ],
+  "calculation": {
+    "ingredients": [
+      {
+        "key": "rice-flour",
+        "name": "非糯米粉",
+        "source_state": "raw",
+        "quantity": {
+          "value": 100,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本项目家庭示例实际用入配方的可食净重。"
+        },
+        "food": {
+          "description": "こめ　［うるち米製品］　米粉",
+          "snapshot_sha256": "bb63c9fd89acb95ad86d71832c936510278e413b5e4f1beb7aa3fe1bd5f2666d",
+          "data_type": "MEXT Standard Tables",
+          "provider": "mext",
+          "food_id": "01158"
+        },
+        "per_100g": {
+          "energy_kcal": 356,
+          "protein_g": 6,
+          "carbohydrate_g": 81.9,
+          "fat_g": 0.7
+        },
+        "edible_g": 100
+      },
+      {
+        "key": "glutinous-rice-flour",
+        "name": "白糯米粉",
+        "source_state": "raw",
+        "quantity": {
+          "value": 45,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本项目家庭示例实际用入配方的可食净重。"
+        },
+        "food": {
+          "description": "찹쌀, 백미, 가루",
+          "snapshot_sha256": "8c612902ad255255e3edd4a1557d3e4e617d6e8a88d061013e03f11fa2d646fb",
+          "data_type": "KRDA Standard Food Composition DB",
+          "provider": "krda",
+          "food_id": "A0380000005a"
+        },
+        "per_100g": {
+          "energy_kcal": 377,
+          "protein_g": 7.56,
+          "carbohydrate_g": 80.62,
+          "fat_g": 0.98
+        },
+        "edible_g": 45
+      },
+      {
+        "key": "sugar",
+        "name": "白砂糖",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 30,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本项目家庭示例实际用入配方的可食净重。"
+        },
+        "food": {
+          "description": "Sugars, granulated",
+          "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf",
+          "data_type": "SR Legacy",
+          "fdc_id": 169655
+        },
+        "per_100g": {
+          "energy_kcal": 387,
+          "protein_g": 0,
+          "carbohydrate_g": 100,
+          "fat_g": 0
+        },
+        "edible_g": 30
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 75,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本项目家庭示例实际用入配方的可食净重。"
+        },
+        "food": {
+          "description": "Beverages, water, tap, drinking",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+          "data_type": "SR Legacy",
+          "fdc_id": 173647
+        },
+        "per_100g": {
+          "energy_kcal": 0,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 0
+        },
+        "edible_g": 75
+      },
+      {
+        "key": "adzuki",
+        "name": "熟无盐赤小豆（沥水）",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 95,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本项目家庭示例实际用入配方的可食净重。"
+        },
+        "food": {
+          "description": "Beans, adzuki, mature seeds, cooked, boiled, without salt",
+          "snapshot_sha256": "3e9cb0d8282e85c938c8cbda7a73a846e041c0a07f13cc3a4583d84888a2601d",
+          "data_type": "SR Legacy",
+          "fdc_id": 173728
+        },
+        "per_100g": {
+          "energy_kcal": 128,
+          "protein_g": 7.52,
+          "carbohydrate_g": 24.8,
+          "fat_g": 0.1
+        },
+        "edible_g": 95
+      }
+    ],
+    "total": {
+      "energy_kcal": 763.35,
+      "protein_g": 16.546,
+      "carbohydrate_g": 171.739,
+      "fat_g": 1.236
+    },
+    "final_edible_g": 335,
+    "per_100g": {
+      "energy_kcal": 227.865672,
+      "protein_g": 4.939104,
+      "carbohydrate_g": 51.265373,
+      "fat_g": 0.368955
+    }
+  },
+  "quality_checks": {
+    "energy_from_macros_kcal": 228.138503,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

@@ -1,0 +1,1047 @@
+{
+  "schema_version": 1,
+  "id": "korean-spicy-dry-instant-noodles-v1",
+  "recipe_id": "catalog-korean-spicy-dry-instant-noodles",
+  "recipe_blob_sha": "e66e59c8a747de7adfe110572eea9e8e22d530ff",
+  "version": "1",
+  "serving_g": 226.5,
+  "data_version": "602b648a972849cd",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "recipe_estimate",
+  "recipe_basis": "source_recipe",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "仅适用于本项目家庭版韩式辣拌泡面，以成品可食部分为准。整批约 453 克，分两份时每份约 226.5 克。按沥水熟面和拌入的全部调味料计算，未加入商品辣油包或另配汤。酱料随面全吃时适用。",
+  "match": {
+    "food_identity": "家庭版韩式辣拌泡面",
+    "state": "cooked",
+    "cooking_method": "boil_and_drain_then_mix",
+    "edible_part": "沥水后的熟方便面、全部拌酱和芝麻",
+    "oil_added": true,
+    "sugar_added": true,
+    "sauce_added": true,
+    "brand": null,
+    "excludes": [
+      "不同品牌面饼、预包装调料或饮汤量不同的版本",
+      "原料不可食部分"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 197.905077,
+    "protein_g": 3.885607,
+    "carbohydrate_g": 28.706269,
+    "fat_g": 8.579338
+  },
+  "additional_nutrients": {
+    "rules_version": "additional-nutrients-1.0.0",
+    "per_100g": {
+      "total_sugars_g": null,
+      "added_sugars_g": null,
+      "fiber_g": null,
+      "sodium_mg": null,
+      "saturated_fat_g": null
+    },
+    "recipe_total": {
+      "total_sugars_g": null,
+      "added_sugars_g": null,
+      "fiber_g": null,
+      "sodium_mg": null,
+      "saturated_fat_g": null
+    },
+    "retention_correction": "not_applied"
+  },
+  "source": {
+    "name": "MEXT 日本食品標準成分表 + 韩国 RDA 国家标准食物成分 DB + USDA FoodData Central",
+    "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01189_7",
+    "version": "602b648a972849cd",
+    "fdc_ids": [
+      174277,
+      171016,
+      170150,
+      169655,
+      173647
+    ],
+    "providers": [
+      "mext",
+      "krda",
+      "usda"
+    ],
+    "food_ids": [
+      {
+        "provider": "mext",
+        "id": "01189"
+      },
+      {
+        "provider": "krda",
+        "id": "R0050010009a"
+      }
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": true,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/korean-spicy-dry-instant-noodles.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "e66e59c8a747de7adfe110572eea9e8e22d530ff"
+  },
+  "profile": {
+    "id": "korean-spicy-dry-instant-noodles-v1",
+    "version": "1",
+    "recipe_id": "catalog-korean-spicy-dry-instant-noodles",
+    "recipe_blob_sha": "e66e59c8a747de7adfe110572eea9e8e22d530ff",
+    "recipe_basis": "source_recipe",
+    "estimate_confidence": "low",
+    "default_for_artwork": true,
+    "serving_g": 226.5,
+    "method": "recipe_estimate",
+    "ingredients": [
+      {
+        "name": "煮熟沥水的油炸方便面（无料包）",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 360,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "provider": "mext",
+          "food_id": "01189",
+          "description": "こむぎ　［即席めん類］　即席中華めん　油揚げ　ゆで　（添付調味料等を含まないもの）",
+          "data_type": "MEXT Standard Tables",
+          "snapshot_sha256": "d0ac50fab27d6e3d472af7924666ecfb67f738c73da4b581166f10b65cbd31e4"
+        }
+      },
+      {
+        "name": "韩式辣椒酱",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 42,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "provider": "krda",
+          "food_id": "R0050010009a",
+          "description": "고추장, 개량",
+          "data_type": "KRDA Standard Food Composition DB",
+          "snapshot_sha256": "ac61b02ab463a41584f132a15c7874486986e64ed0119b41b475060d0ab248a1"
+        }
+      },
+      {
+        "name": "生抽",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 14,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 174277,
+          "description": "Soy sauce made from soy and wheat (shoyu)",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+        }
+      },
+      {
+        "name": "芝麻油",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 8,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 171016,
+          "description": "Oil, sesame, salad or cooking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "eebfa5910701139f4363d7a926b3878b576c68d476b65fc1a7dff21e5d7f3591"
+        }
+      },
+      {
+        "name": "白芝麻",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 5,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 170150,
+          "description": "Seeds, sesame seeds, whole, dried",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "87220391998d507e6b77c29f15b42dc305d6201be0c7b133d9f1755869032320"
+        }
+      },
+      {
+        "name": "白砂糖",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 6,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 169655,
+          "description": "Sugars, granulated",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf"
+        }
+      },
+      {
+        "name": "饮用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 18,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 173647,
+          "description": "Beverages, water, tap, drinking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+        }
+      }
+    ],
+    "final_weight": {
+      "grams": 453,
+      "method": "prepared_mix_mass_balance",
+      "evidence": "面条煮熟沥水后称重，调味料另行称重，混合后全部食用，无继续加热。"
+    },
+    "process": {
+      "method": "boil_and_drain_then_mix",
+      "retention_correction": "not_applied",
+      "no_heating_after_weighing": true,
+      "all_edible_material_retained": true
+    },
+    "scope": "仅适用于本项目家庭版韩式辣拌泡面，以成品可食部分为准。整批约 453 克，分两份时每份约 226.5 克。按沥水熟面和拌入的全部调味料计算，未加入商品辣油包或另配汤。酱料随面全吃时适用。",
+    "match": {
+      "food_identity": "家庭版韩式辣拌泡面",
+      "state": "cooked",
+      "cooking_method": "boil_and_drain_then_mix",
+      "edible_part": "沥水后的熟方便面、全部拌酱和芝麻",
+      "oil_added": true,
+      "sugar_added": true,
+      "sauce_added": true,
+      "brand": null,
+      "excludes": [
+        "不同品牌面饼、预包装调料或饮汤量不同的版本",
+        "原料不可食部分"
+      ]
+    },
+    "assumptions": [
+      "整批约 453 克，分两份时每份约 226.5 克。面条煮熟沥水后称重，调味料另行称重，混合后全部食用，无继续加热。",
+      "按沥水熟面和拌入的全部调味料计算，未加入商品辣油包或另配汤。酱料随面全吃时适用。"
+    ],
+    "uncertainty": [
+      "家庭配方及净重量按默认值估算，原料组成和实际份量会变动。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-17",
+      "checks": {
+        "food_identity": "逐项核对食品、品种或部位与配方。",
+        "state_and_cooking": "输入分别按原料净重、直接食用净重或熟制沥水净重建模。",
+        "edible_part": "沥水后的熟方便面、全部拌酱和芝麻",
+        "additions": "按沥水熟面和拌入的全部调味料计算，未加入商品辣油包或另配汤。酱料随面全吃时适用。",
+        "brand": "无指定品牌，仅对应公开家庭配方。",
+        "recipe_version": "e66e59c8a747de7adfe110572eea9e8e22d530ff"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/korean-spicy-dry-instant-noodles.md",
+          "note": "项目家庭配方、食材重量和烹饪做法。"
+        },
+        {
+          "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01189_7",
+          "note": "煮熟沥水的油炸方便面（无料包） · 01189 · こむぎ　［即席めん類］　即席中華めん　油揚げ　ゆで　（添付調味料等を含まないもの）"
+        },
+        {
+          "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+          "note": "韩式辣椒酱 · R0050010009a · 고추장, 개량"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+          "note": "生抽 · 174277 · Soy sauce made from soy and wheat (shoyu)"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/171016/nutrients",
+          "note": "芝麻油 · 171016 · Oil, sesame, salad or cooking"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/170150/nutrients",
+          "note": "白芝麻 · 170150 · Seeds, sesame seeds, whole, dried"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+          "note": "白砂糖 · 169655 · Sugars, granulated"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+          "note": "饮用水 · 173647 · Beverages, water, tap, drinking"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 189,
+        "protein_g": 3.9,
+        "carbohydrate_g": 27.9,
+        "fat_g": 7.7
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "fiber_g": 2.6,
+          "sodium_mg": 150,
+          "saturated_fat_g": null
+        },
+        "evidence": {
+          "fiber_g": {
+            "column": "S",
+            "unit": "g",
+            "raw_value": "2.6",
+            "amount_per_100g": 2.6
+          },
+          "sodium_mg": {
+            "column": "X",
+            "unit": "mg",
+            "raw_value": "150",
+            "amount_per_100g": 150
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "identifier": "ENERC_KCAL",
+          "column": "G",
+          "cell": "G86",
+          "unit": "kcal",
+          "raw_value": "189",
+          "amount_per_100g": 189,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "protein_g": {
+          "identifier": "PROT-",
+          "column": "J",
+          "cell": "J86",
+          "unit": "g",
+          "raw_value": "3.9",
+          "amount_per_100g": 3.9,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "carbohydrate_g": {
+          "identifier": "CHOCDF-",
+          "column": "U",
+          "cell": "U86",
+          "unit": "g",
+          "raw_value": "27.9",
+          "amount_per_100g": 27.9,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "fat_g": {
+          "identifier": "FAT-",
+          "column": "M",
+          "cell": "M86",
+          "unit": "g",
+          "raw_value": "7.7",
+          "amount_per_100g": 7.7,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        }
+      },
+      "source": {
+        "provider": "mext",
+        "name": "MEXT 日本食品標準成分表",
+        "food_id": "01189",
+        "description": "こむぎ　［即席めん類］　即席中華めん　油揚げ　ゆで　（添付調味料等を含まないもの）",
+        "data_type": "MEXT Standard Tables",
+        "publication_date": "2026-03-27",
+        "retrieved_at": "2026-11-17T13:42:41.065Z",
+        "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01189_7",
+        "version": "日本食品標準成分表（八訂）増補2023年 / 正誤表2026-03-27 / d0ac50fab27d6e3d",
+        "raw_sha256": "d0ac50fab27d6e3d472af7924666ecfb67f738c73da4b581166f10b65cbd31e4",
+        "transport": "official_bulk_xlsx",
+        "dataset_url": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_02.xlsx",
+        "dataset_sha256": "0d5a77077dd6cd91cbc2e6e317b8b218a38728c409eed452f1c10635a0d3099c",
+        "sheet_name": "表全体",
+        "row_number": 86,
+        "license": {
+          "name": "MEXT food composition data reuse with attribution",
+          "url": "https://www.mext.go.jp/a_menu/syokuhinseibun/",
+          "attribution": "出典：日本食品標準成分表（八訂）増補2023年（文部科学省）。本项目加工计算。"
+        },
+        "nutrient_definition": {
+          "carbohydrate_g": "CHOCDF-: 差减法总碳水，保留来源口径，不替换为可利用碳水",
+          "energy_kcal": "保留日本成分表能量值，未按4/4/9改写"
+        }
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 205,
+        "protein_g": 3.66,
+        "carbohydrate_g": 51.76,
+        "fat_g": 1.38
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "column": "F",
+          "identifier": "에너지",
+          "cell": "F3158",
+          "unit": "kcal",
+          "raw_value": "205",
+          "amount_per_100g": 205
+        },
+        "protein_g": {
+          "column": "H",
+          "identifier": "단백질",
+          "cell": "H3158",
+          "unit": "g",
+          "raw_value": "3.66",
+          "amount_per_100g": 3.66
+        },
+        "carbohydrate_g": {
+          "column": "K",
+          "identifier": "탄수화물",
+          "cell": "K3158",
+          "unit": "g",
+          "raw_value": "51.76",
+          "amount_per_100g": 51.76
+        },
+        "fat_g": {
+          "column": "I",
+          "identifier": "지방",
+          "cell": "I3158",
+          "unit": "g",
+          "raw_value": "1.38",
+          "amount_per_100g": 1.38
+        }
+      },
+      "source": {
+        "provider": "krda",
+        "name": "韩国 RDA 国家标准食物成分 DB",
+        "food_id": "R0050010009a",
+        "description": "고추장, 개량",
+        "english_name": "Gochujang",
+        "scientific_name": null,
+        "data_type": "KRDA Standard Food Composition DB",
+        "retrieved_at": "2026-11-17T13:42:41.069Z",
+        "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+        "version": "국가표준식품성분 Database 10.4 / ac61b02ab463a415",
+        "raw_sha256": "ac61b02ab463a41584f132a15c7874486986e64ed0119b41b475060d0ab248a1",
+        "transport": "official_bulk_xlsx",
+        "dataset_url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/downloadImg.do",
+        "dataset_sha256": "271cc431f2991b3c0c049ec6e05fb59a040319e984ab71468184530de61dec50",
+        "sheet_name": "국가표준식품성분 Database 10.4",
+        "row_number": 3158,
+        "original_source": "농진청('16)",
+        "identity_evidence": {
+          "sheet_name": "부록2)식품코드,국문명,영문명,학명 정보 ",
+          "row_number": 3156,
+          "cells": {
+            "A": "3020",
+            "B": "R0050010009a",
+            "C": "고추장, 개량",
+            "D": "Gochujang"
+          }
+        },
+        "license": {
+          "name": "KOGL Type 1 (attribution)",
+          "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+          "attribution": "출처: 농촌진흥청 국가표준식품성분 DB 10.4. 本项目提取并计算，非韩国官方产品。"
+        },
+        "nutrient_definition": {
+          "carbohydrate_g": "保留韩国成分表总碳水口径",
+          "energy_kcal": "保留韩国成分表热量；不按4/4/9改写"
+        }
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 53,
+        "protein_g": 8.14,
+        "carbohydrate_g": 4.93,
+        "fat_g": 0.57
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0.4,
+          "added_sugars_g": null,
+          "fiber_g": 0.8,
+          "sodium_mg": 5490,
+          "saturated_fat_g": 0.073
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0.4
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0.8
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 5490
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.073
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 53
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 8.14
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 4.93
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.57
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 174277,
+        "description": "Soy sauce made from soy and wheat (shoyu)",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:05:13.868Z",
+        "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 2f447d1325755a78",
+        "raw_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330",
+        "transport": "api_search_snapshot",
+        "query_sha256": "c3c53d6c22e3b94c55453de004da9da67f117c3128f034754e3135f8d2f4520a"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 884,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 100
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 0,
+          "saturated_fat_g": 14.2
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 0
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 14.2
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 884
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 100
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 171016,
+        "description": "Oil, sesame, salad or cooking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:05:09.778Z",
+        "url": "https://fdc.nal.usda.gov/food-details/171016/nutrients",
+        "version": "SR Legacy / 2019-04-01 / eebfa5910701139f",
+        "raw_sha256": "eebfa5910701139f4363d7a926b3878b576c68d476b65fc1a7dff21e5d7f3591",
+        "transport": "api_search_snapshot",
+        "query_sha256": "d20d5465f440e2db2ba935a5810271aa992f6182c96fe9887a65ec34d4d85688"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 573,
+        "protein_g": 17.7,
+        "carbohydrate_g": 23.4,
+        "fat_g": 49.7
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0.3,
+          "added_sugars_g": null,
+          "fiber_g": 11.8,
+          "sodium_mg": 11,
+          "saturated_fat_g": 6.96
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0.3
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 11.8
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 11
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 6.96
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 573
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 17.7
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 23.4
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 49.7
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 170150,
+        "description": "Seeds, sesame seeds, whole, dried",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:00:06.712Z",
+        "url": "https://fdc.nal.usda.gov/food-details/170150/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 87220391998d507e",
+        "raw_sha256": "87220391998d507e6b77c29f15b42dc305d6201be0c7b133d9f1755869032320",
+        "transport": "api_search_snapshot",
+        "query_sha256": "9123fb6dd92dbc28b28c187ff4c72e67323b1ff8ae189f387dbae1b8e70cf64d"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 387,
+        "protein_g": 0,
+        "carbohydrate_g": 100,
+        "fat_g": 0
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 99.8,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 1,
+          "saturated_fat_g": 0
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 99.8
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 1
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 387
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 100
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169655,
+        "description": "Sugars, granulated",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-27T14:54:03.575Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 2be356829c925592",
+        "raw_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf",
+        "transport": "api_search_snapshot",
+        "query_sha256": "8aee09fb612eda4162c0f1704253129675177d813d0711818bf592e685adf9de"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 0,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 0
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 4,
+          "saturated_fat_g": 0
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 4
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 0
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 173647,
+        "description": "Beverages, water, tap, drinking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:44:44.623Z",
+        "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 9b571683e1495690",
+        "raw_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+        "transport": "api_search_snapshot",
+        "query_sha256": "d0226ae1cba70a38d6c16dd9c6d4a74a3da4008eb3971e9d0ae8ce010d0666f1"
+      }
+    }
+  ],
+  "calculation": {
+    "ingredients": [
+      {
+        "name": "煮熟沥水的油炸方便面（无料包）",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 360,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "provider": "mext",
+          "food_id": "01189",
+          "description": "こむぎ　［即席めん類］　即席中華めん　油揚げ　ゆで　（添付調味料等を含まないもの）",
+          "data_type": "MEXT Standard Tables",
+          "snapshot_sha256": "d0ac50fab27d6e3d472af7924666ecfb67f738c73da4b581166f10b65cbd31e4"
+        },
+        "per_100g": {
+          "energy_kcal": 189,
+          "protein_g": 3.9,
+          "carbohydrate_g": 27.9,
+          "fat_g": 7.7
+        },
+        "edible_g": 360
+      },
+      {
+        "name": "韩式辣椒酱",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 42,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "provider": "krda",
+          "food_id": "R0050010009a",
+          "description": "고추장, 개량",
+          "data_type": "KRDA Standard Food Composition DB",
+          "snapshot_sha256": "ac61b02ab463a41584f132a15c7874486986e64ed0119b41b475060d0ab248a1"
+        },
+        "per_100g": {
+          "energy_kcal": 205,
+          "protein_g": 3.66,
+          "carbohydrate_g": 51.76,
+          "fat_g": 1.38
+        },
+        "edible_g": 42
+      },
+      {
+        "name": "生抽",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 14,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 174277,
+          "description": "Soy sauce made from soy and wheat (shoyu)",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+        },
+        "per_100g": {
+          "energy_kcal": 53,
+          "protein_g": 8.14,
+          "carbohydrate_g": 4.93,
+          "fat_g": 0.57
+        },
+        "edible_g": 14
+      },
+      {
+        "name": "芝麻油",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 8,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 171016,
+          "description": "Oil, sesame, salad or cooking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "eebfa5910701139f4363d7a926b3878b576c68d476b65fc1a7dff21e5d7f3591"
+        },
+        "per_100g": {
+          "energy_kcal": 884,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 100
+        },
+        "edible_g": 8
+      },
+      {
+        "name": "白芝麻",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 5,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 170150,
+          "description": "Seeds, sesame seeds, whole, dried",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "87220391998d507e6b77c29f15b42dc305d6201be0c7b133d9f1755869032320"
+        },
+        "per_100g": {
+          "energy_kcal": 573,
+          "protein_g": 17.7,
+          "carbohydrate_g": 23.4,
+          "fat_g": 49.7
+        },
+        "edible_g": 5
+      },
+      {
+        "name": "白砂糖",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 6,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 169655,
+          "description": "Sugars, granulated",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf"
+        },
+        "per_100g": {
+          "energy_kcal": 387,
+          "protein_g": 0,
+          "carbohydrate_g": 100,
+          "fat_g": 0
+        },
+        "edible_g": 6
+      },
+      {
+        "name": "饮用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 18,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 173647,
+          "description": "Beverages, water, tap, drinking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+        },
+        "per_100g": {
+          "energy_kcal": 0,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 0
+        },
+        "edible_g": 18
+      }
+    ],
+    "total": {
+      "energy_kcal": 896.51,
+      "protein_g": 17.6018,
+      "carbohydrate_g": 130.0394,
+      "fat_g": 38.8644
+    },
+    "final_edible_g": 453,
+    "per_100g": {
+      "energy_kcal": 197.905077,
+      "protein_g": 3.885607,
+      "carbohydrate_g": 28.706269,
+      "fat_g": 8.579338
+    }
+  },
+  "quality_checks": {
+    "energy_from_macros_kcal": 207.581546,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

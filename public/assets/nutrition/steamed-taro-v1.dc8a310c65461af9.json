@@ -1,0 +1,295 @@
+{
+  "schema_version": 1,
+  "id": "steamed-taro-v1",
+  "recipe_id": "catalog-steamed-taro",
+  "recipe_blob_sha": "bc8f6698ff8335d0c922cf1df42a86ac27e44776",
+  "version": "1",
+  "data_version": "c51cdfbd8da931e0",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "recipe_estimate",
+  "reference_kind": "single_food_composition",
+  "recipe_basis": "source_recipe",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "每100克清蒸芋头的可食熟重，沥水称量。仅计去皮芋头球茎和清水。",
+  "match": {
+    "food_identity": "去皮芋头球茎",
+    "state": "cooked",
+    "cooking_method": "steamed",
+    "edible_part": "去皮芋头球茎",
+    "oil_added": false,
+    "sugar_added": false,
+    "sauce_added": false,
+    "brand": null,
+    "excludes": [
+      "额外油、糖和酱料",
+      "不同加工或称重状态"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 76,
+    "protein_g": 2.4,
+    "carbohydrate_g": 16.75,
+    "fat_g": 0.17
+  },
+  "additional_nutrients": {
+    "rules_version": "additional-nutrients-1.0.0",
+    "per_100g": {
+      "total_sugars_g": null,
+      "added_sugars_g": null,
+      "fiber_g": null,
+      "sodium_mg": null,
+      "saturated_fat_g": null
+    },
+    "recipe_total": {
+      "total_sugars_g": null,
+      "added_sugars_g": null,
+      "fiber_g": null,
+      "sodium_mg": null,
+      "saturated_fat_g": null
+    },
+    "retention_correction": "not_applied"
+  },
+  "source": {
+    "name": "韩国 RDA 国家标准食物成分 DB",
+    "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+    "version": "c51cdfbd8da931e0",
+    "fdc_ids": [],
+    "providers": [
+      "krda"
+    ],
+    "food_ids": [
+      {
+        "provider": "krda",
+        "id": "B0170000009e"
+      }
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": false,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/steamed-taro.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "bc8f6698ff8335d0c922cf1df42a86ac27e44776"
+  },
+  "profile": {
+    "id": "steamed-taro-v1",
+    "version": "1",
+    "recipe_id": "catalog-steamed-taro",
+    "recipe_blob_sha": "bc8f6698ff8335d0c922cf1df42a86ac27e44776",
+    "recipe_basis": "source_recipe",
+    "default_for_artwork": true,
+    "method": "recipe_estimate",
+    "scope": "每100克清蒸芋头的可食熟重，沥水称量。仅计去皮芋头球茎和清水。",
+    "match": {
+      "food_identity": "去皮芋头球茎",
+      "state": "cooked",
+      "cooking_method": "steamed",
+      "edible_part": "去皮芋头球茎",
+      "oil_added": false,
+      "sugar_added": false,
+      "sauce_added": false,
+      "brand": null,
+      "excludes": [
+        "额外油、糖和酱料",
+        "不同加工或称重状态"
+      ]
+    },
+    "assumptions": [
+      "出锅后沥水称重。食用油、盐和蘸汁按实际用量另计。",
+      "直接按成分表同状态的100克可食部分归一。"
+    ],
+    "uncertainty": [
+      "产地、品种和含水量会影响实际成分。"
+    ],
+    "ingredients": [
+      {
+        "key": "steamed-taro",
+        "name": "去皮芋头球茎",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 100,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "采用成分表每100克可食部分口径。"
+        },
+        "food": {
+          "provider": "krda",
+          "food_id": "B0170000009e",
+          "description": "토란, 찐것",
+          "data_type": "KRDA Standard Food Composition DB",
+          "snapshot_sha256": "e06ed668580b7ca8f50de0a463c65907fe79c5f8532990bc032a3c874faed904"
+        }
+      }
+    ],
+    "final_weight": {
+      "grams": 100,
+      "method": "cold_mix_mass_balance",
+      "evidence": "单项食物按官方成分表对应的可食重量归一。"
+    },
+    "process": {
+      "method": "edible_weight_normalization",
+      "retention_correction": "not_applied",
+      "no_heating_after_weighing": true,
+      "all_edible_material_retained": true
+    },
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-14",
+      "checks": {
+        "food_identity": "토란, 찐것",
+        "state_and_cooking": "steamed",
+        "edible_part": "去皮芋头球茎",
+        "additions": "原味清水或鲜果，额外调料另计。",
+        "brand": "通用来源",
+        "recipe_version": "bc8f6698ff8335d0c922cf1df42a86ac27e44776"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/steamed-taro.md",
+          "note": "项目条目称重基准。"
+        },
+        {
+          "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/downloadImg.do",
+          "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 76,
+        "protein_g": 2.4,
+        "carbohydrate_g": 16.75,
+        "fat_g": 0.17
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "column": "F",
+          "identifier": "에너지",
+          "cell": "F524",
+          "unit": "kcal",
+          "raw_value": "76",
+          "amount_per_100g": 76
+        },
+        "protein_g": {
+          "column": "H",
+          "identifier": "단백질",
+          "cell": "H524",
+          "unit": "g",
+          "raw_value": "2.4",
+          "amount_per_100g": 2.4
+        },
+        "carbohydrate_g": {
+          "column": "K",
+          "identifier": "탄수화물",
+          "cell": "K524",
+          "unit": "g",
+          "raw_value": "16.75",
+          "amount_per_100g": 16.75
+        },
+        "fat_g": {
+          "column": "I",
+          "identifier": "지방",
+          "cell": "I524",
+          "unit": "g",
+          "raw_value": "0.17",
+          "amount_per_100g": 0.17
+        }
+      },
+      "source": {
+        "provider": "krda",
+        "name": "韩国 RDA 国家标准食物成分 DB",
+        "food_id": "B0170000009e",
+        "description": "토란, 찐것",
+        "english_name": "Taro(Toran), Steamed",
+        "scientific_name": "Colocasia esculenta (L.) Schott",
+        "data_type": "KRDA Standard Food Composition DB",
+        "retrieved_at": "2026-11-14T00:00:00.000Z",
+        "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+        "version": "국가표준식품성분 Database 10.4 / e06ed668580b7ca8",
+        "raw_sha256": "e06ed668580b7ca8f50de0a463c65907fe79c5f8532990bc032a3c874faed904",
+        "transport": "official_bulk_xlsx",
+        "dataset_url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/downloadImg.do",
+        "dataset_sha256": "271cc431f2991b3c0c049ec6e05fb59a040319e984ab71468184530de61dec50",
+        "sheet_name": "국가표준식품성분 Database 10.4",
+        "row_number": 524,
+        "original_source": "농진청('13)",
+        "identity_evidence": {
+          "sheet_name": "부록2)식품코드,국문명,영문명,학명 정보 ",
+          "row_number": 522,
+          "cells": {
+            "A": "488",
+            "B": "B0170000009e",
+            "C": "토란, 찐것",
+            "D": "Taro(Toran), Steamed",
+            "E": "Colocasia esculenta (L.) Schott"
+          }
+        },
+        "license": {
+          "name": "KOGL Type 1 (attribution)",
+          "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+          "attribution": "출처: 농촌진흥청 국가표준식품성분 DB 10.4. 本项目提取并计算，非韩国官方产品。"
+        },
+        "nutrient_definition": {
+          "carbohydrate_g": "保留韩国成分表总碳水口径",
+          "energy_kcal": "保留韩国成分表热量；不按4/4/9改写"
+        }
+      }
+    }
+  ],
+  "calculation": {
+    "ingredients": [
+      {
+        "key": "steamed-taro",
+        "name": "去皮芋头球茎",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 100,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "采用成分表每100克可食部分口径。"
+        },
+        "food": {
+          "provider": "krda",
+          "food_id": "B0170000009e",
+          "description": "토란, 찐것",
+          "data_type": "KRDA Standard Food Composition DB",
+          "snapshot_sha256": "e06ed668580b7ca8f50de0a463c65907fe79c5f8532990bc032a3c874faed904"
+        },
+        "per_100g": {
+          "energy_kcal": 76,
+          "protein_g": 2.4,
+          "carbohydrate_g": 16.75,
+          "fat_g": 0.17
+        },
+        "edible_g": 100
+      }
+    ],
+    "total": {
+      "energy_kcal": 76,
+      "protein_g": 2.4,
+      "carbohydrate_g": 16.75,
+      "fat_g": 0.17
+    },
+    "final_edible_g": 100,
+    "per_100g": {
+      "energy_kcal": 76,
+      "protein_g": 2.4,
+      "carbohydrate_g": 16.75,
+      "fat_g": 0.17
+    }
+  },
+  "quality_checks": {
+    "energy_from_macros_kcal": 78.13,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

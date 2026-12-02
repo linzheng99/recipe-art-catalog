@@ -399,6 +399,44 @@
           "sha256": "5d70f315cf4856da700604a0ace7bc27e526a432ec232116579450bddfd34e18"
         }
       }
+    },
+    "meal-millet-walnut-yogurt": {
+      "original_sha256": "b49ffb7b6651680cf81b60c67c2d8a432deecbb45d106f813a6358dc974aea6d",
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/meal-meal-millet-walnut-yogurt.fdd2eb23c1738395.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 22392,
+          "sha256": "fdd2eb23c173839569efbd52f4eec202e8350b738e549595fdd0feaa4405cd92"
+        },
+        "512": {
+          "path": "assets/food-artwork/meal-meal-millet-walnut-yogurt.630dcdafa239c7da.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 57744,
+          "sha256": "630dcdafa239c7dab81ba996fcba64da427835918c233e5a94af5e530114f09b"
+        }
+      }
+    },
+    "meal-sweet-potato-chicken-spinach": {
+      "original_sha256": "43f2ffc0bb0bbc2bd66e7d6c85f0bdfbc338543c126c1a8832d90f7fd557b38f",
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/meal-meal-sweet-potato-chicken-spinach.4625e95e72e39e2b.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17644,
+          "sha256": "4625e95e72e39e2ba75e997021feab16cf087246b27c3fe68c246e3af314255c"
+        },
+        "512": {
+          "path": "assets/food-artwork/meal-meal-sweet-potato-chicken-spinach.d58358c06ab0a179.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 48810,
+          "sha256": "d58358c06ab0a179664cc54fd7eb396795b36e2c3897d64ec072406bf558ea65"
+        }
+      }
     }
   }
 }

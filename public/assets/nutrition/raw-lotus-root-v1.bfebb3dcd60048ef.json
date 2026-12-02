@@ -1,0 +1,198 @@
+{
+  "schema_version": 1,
+  "id": "raw-lotus-root-v1",
+  "recipe_id": "catalog-raw-lotus-root",
+  "recipe_blob_sha": "dac18dfd9c087bd303d9e2d0ef1d5244563b960c",
+  "version": "1",
+  "data_version": "bcfc64420b432f5c",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "usda_direct",
+  "recipe_basis": "source_recipe",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "每 100 克生莲藕的可食地下茎，无油、糖或酱料。",
+  "match": {
+    "food_identity": "生莲藕的可食地下茎",
+    "state": "raw",
+    "cooking_method": "uncooked",
+    "edible_part": "生莲藕的可食地下茎",
+    "oil_added": false,
+    "sugar_added": false,
+    "sauce_added": false,
+    "brand": null,
+    "excludes": [
+      "焯水藕片、炒藕及藕粉"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 74,
+    "protein_g": 2.6,
+    "carbohydrate_g": 17.2,
+    "fat_g": 0.1
+  },
+  "additional_nutrients": {
+    "rules_version": "additional-nutrients-1.0.0",
+    "per_100g": {
+      "total_sugars_g": null,
+      "added_sugars_g": null,
+      "fiber_g": 4.9,
+      "sodium_mg": 40,
+      "saturated_fat_g": 0.03
+    },
+    "recipe_total": null,
+    "retention_correction": "source_food"
+  },
+  "source": {
+    "name": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/169250/nutrients",
+    "version": "bcfc64420b432f5c",
+    "fdc_ids": [
+      169250
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": false,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-lotus-root.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "dac18dfd9c087bd303d9e2d0ef1d5244563b960c"
+  },
+  "profile": {
+    "id": "raw-lotus-root-v1",
+    "version": "1",
+    "recipe_id": "catalog-raw-lotus-root",
+    "recipe_blob_sha": "dac18dfd9c087bd303d9e2d0ef1d5244563b960c",
+    "recipe_basis": "source_recipe",
+    "default_for_artwork": true,
+    "method": "usda_direct",
+    "food": {
+      "fdc_id": 169250,
+      "description": "Lotus root, raw",
+      "data_type": "SR Legacy",
+      "snapshot_sha256": "3d683dc96d6b517f428cc1e39b1190a8f0e7ff1b979f5a3b34f9c31e7f8f897d"
+    },
+    "scope": "每 100 克生莲藕的可食地下茎，无油、糖或酱料。",
+    "match": {
+      "food_identity": "生莲藕的可食地下茎",
+      "state": "raw",
+      "cooking_method": "uncooked",
+      "edible_part": "生莲藕的可食地下茎",
+      "oil_added": false,
+      "sugar_added": false,
+      "sauce_added": false,
+      "brand": null,
+      "excludes": [
+        "焯水藕片、炒藕及藕粉"
+      ]
+    },
+    "assumptions": [
+      "以实称生可食重量换算，单独计算后续添加的油和调味料。"
+    ],
+    "uncertainty": [
+      "食材的品种、成熟度及含水量会使实际成分有差异。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-11",
+      "checks": {
+        "food_identity": "生莲藕的可食地下茎",
+        "state_and_cooking": "生可食原料",
+        "edible_part": "生莲藕的可食地下茎",
+        "additions": "无油、糖或酱料",
+        "brand": "通用食材",
+        "recipe_version": "dac18dfd9c087bd303d9e2d0ef1d5244563b960c"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-lotus-root.md",
+          "note": "项目食品范围与可食重量口径。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169250/nutrients",
+          "note": "已核对原始成分表食物描述、数据版本、部位和生重口径。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 74,
+        "protein_g": 2.6,
+        "carbohydrate_g": 17.2,
+        "fat_g": 0.1
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "fiber_g": 4.9,
+          "sodium_mg": 40,
+          "saturated_fat_g": 0.03
+        },
+        "evidence": {
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 4.9
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 40
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.03
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 74
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 2.6
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 17.2
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.1
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169250,
+        "description": "Lotus root, raw",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T02:59:57.102Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169250/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 3d683dc96d6b517f",
+        "raw_sha256": "3d683dc96d6b517f428cc1e39b1190a8f0e7ff1b979f5a3b34f9c31e7f8f897d",
+        "transport": "api_search_snapshot",
+        "query_sha256": "3ed0beff1be476911c0e6250c641fa95241e2baad9a5169294d889fb94927fc0"
+      }
+    }
+  ],
+  "calculation": null,
+  "quality_checks": {
+    "energy_from_macros_kcal": 80.10000000000001,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

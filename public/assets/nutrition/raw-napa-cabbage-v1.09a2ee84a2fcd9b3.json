@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "id": "raw-napa-cabbage-v1",
+  "recipe_id": "catalog-raw-napa-cabbage",
+  "recipe_blob_sha": "0498089b97ea678051c6d831219b8298006a1c84",
+  "version": "1",
+  "data_version": "74f403ed4f898448",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "usda_direct",
+  "recipe_basis": "source_recipe",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "每 100 克去根及不可食外叶后的生大白菜叶和叶梗。",
+  "match": {
+    "food_identity": "去根及不可食外叶后的生大白菜叶和叶梗",
+    "state": "raw",
+    "cooking_method": "uncooked",
+    "edible_part": "去根及不可食外叶后的生大白菜叶和叶梗",
+    "oil_added": false,
+    "sugar_added": false,
+    "sauce_added": false,
+    "brand": null,
+    "excludes": [
+      "额外油、糖和酱料",
+      "熟食或不同加工状态"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 16,
+    "protein_g": 1.2,
+    "carbohydrate_g": 3.23,
+    "fat_g": 0.2
+  },
+  "additional_nutrients": {
+    "rules_version": "additional-nutrients-1.0.0",
+    "per_100g": {
+      "total_sugars_g": 1.41,
+      "added_sugars_g": null,
+      "fiber_g": 1.2,
+      "sodium_mg": 9,
+      "saturated_fat_g": 0.043
+    },
+    "recipe_total": null,
+    "retention_correction": "source_food"
+  },
+  "source": {
+    "name": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/169979/nutrients",
+    "version": "74f403ed4f898448",
+    "fdc_ids": [
+      169979
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": false,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-napa-cabbage.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "0498089b97ea678051c6d831219b8298006a1c84"
+  },
+  "profile": {
+    "id": "raw-napa-cabbage-v1",
+    "version": "1",
+    "recipe_id": "catalog-raw-napa-cabbage",
+    "recipe_blob_sha": "0498089b97ea678051c6d831219b8298006a1c84",
+    "recipe_basis": "source_recipe",
+    "default_for_artwork": true,
+    "method": "usda_direct",
+    "food": {
+      "fdc_id": 169979,
+      "description": "Cabbage, chinese (pe-tsai), raw",
+      "data_type": "SR Legacy",
+      "snapshot_sha256": "468226740907eebf24e666ff99604376ebba34f70e4fcc0f7202caea8ab2c7f0"
+    },
+    "scope": "每 100 克去根及不可食外叶后的生大白菜叶和叶梗。",
+    "match": {
+      "food_identity": "去根及不可食外叶后的生大白菜叶和叶梗",
+      "state": "raw",
+      "cooking_method": "uncooked",
+      "edible_part": "去根及不可食外叶后的生大白菜叶和叶梗",
+      "oil_added": false,
+      "sugar_added": false,
+      "sauce_added": false,
+      "brand": null,
+      "excludes": [
+        "额外油、糖和酱料",
+        "熟食或不同加工状态"
+      ]
+    },
+    "assumptions": [
+      "下锅前称量净生重。成菜按具体配方记录，并另计烹调用油和调味料。"
+    ],
+    "uncertainty": [
+      "品种、成熟度及含水量会改变实际成分。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-14",
+      "checks": {
+        "food_identity": "Cabbage, chinese (pe-tsai), raw",
+        "state_and_cooking": "生食材基准",
+        "edible_part": "去根及不可食外叶后的生大白菜叶和叶梗",
+        "additions": "无额外配料",
+        "brand": "USDA 通用食物",
+        "recipe_version": "0498089b97ea678051c6d831219b8298006a1c84"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-napa-cabbage.md",
+          "note": "项目条目定义可食部分和称重口径。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169979/nutrients",
+          "note": "核对 USDA 原始缓存的食物名称、生熟状态与营养基准。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 16,
+        "protein_g": 1.2,
+        "carbohydrate_g": 3.23,
+        "fat_g": 0.2
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 1.41,
+          "added_sugars_g": null,
+          "fiber_g": 1.2,
+          "sodium_mg": 9,
+          "saturated_fat_g": 0.043
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 1.41
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 1.2
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 9
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.043
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 16
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 1.2
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 3.23
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.2
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169979,
+        "description": "Cabbage, chinese (pe-tsai), raw",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:01:23.773Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169979/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 468226740907eebf",
+        "raw_sha256": "468226740907eebf24e666ff99604376ebba34f70e4fcc0f7202caea8ab2c7f0",
+        "transport": "api_search_snapshot",
+        "query_sha256": "0f35685a8e98d27263503110e42c9aca15a5a5f481a8f7b5d55bb079a7072d4d"
+      }
+    }
+  ],
+  "calculation": null,
+  "quality_checks": {
+    "energy_from_macros_kcal": 19.52,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

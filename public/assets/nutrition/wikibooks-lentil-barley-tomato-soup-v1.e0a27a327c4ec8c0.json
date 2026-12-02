@@ -1,0 +1,908 @@
+{
+  "schema_version": 1,
+  "id": "wikibooks-lentil-barley-tomato-soup-v1",
+  "recipe_id": "catalog-wikibooks-lentil-barley-tomato-soup",
+  "recipe_blob_sha": "0ad881c7c4aeca6a2fdcbdce909b7d3fe4a497d7",
+  "version": "1",
+  "data_version": "9640785dbfc6cf8f",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "usda_recipe_estimate",
+  "recipe_basis": "standardized_assumptions",
+  "estimate_confidence": "low",
+  "final_weight": {
+    "grams": 1150,
+    "method": "household_recipe_assumption",
+    "basis": "standard_recipe_assumption",
+    "servings": {
+      "min": 2,
+      "max": 3
+    },
+    "is_measured": false,
+    "evidence": "家庭份模拟出锅可食重 1150 克，计收汁及锅壁损失，为估算参数而非实测。"
+  },
+  "retention_correction": "not_applied",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "每 100 克小扁豆大麦番茄浓汤。家庭配方假设成品 1150 克，非实测；不计另加盐或胡椒。",
+  "match": {
+    "food_identity": "小扁豆大麦番茄浓汤",
+    "state": "cooked",
+    "cooking_method": "simmer_and_puree",
+    "edible_part": "保留汤汁并打泥后的浓汤",
+    "oil_added": false,
+    "sugar_added": false,
+    "sauce_added": false,
+    "brand": null,
+    "excludes": [
+      "另加盐、胡椒、鲜奶油及装饰",
+      "弃汁或配比改变的版本"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 81.806957,
+    "protein_g": 4.568652,
+    "carbohydrate_g": 13.793948,
+    "fat_g": 1.235478
+  },
+  "additional_nutrients": {
+    "rules_version": "additional-nutrients-1.0.0",
+    "per_100g": {
+      "total_sugars_g": 1.262209,
+      "added_sugars_g": null,
+      "fiber_g": 2.49913,
+      "sodium_mg": 5.164348,
+      "saturated_fat_g": 0.654904
+    },
+    "recipe_total": {
+      "total_sugars_g": 14.5154,
+      "added_sugars_g": null,
+      "fiber_g": 28.74,
+      "sodium_mg": 59.39,
+      "saturated_fat_g": 7.5314
+    },
+    "retention_correction": "not_applied"
+  },
+  "source": {
+    "name": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/172420/nutrients",
+    "version": "9640785dbfc6cf8f",
+    "fdc_ids": [
+      172420,
+      170284,
+      173430,
+      170000,
+      170457,
+      173647
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": true,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://en.wikibooks.org/w/index.php?title=Cookbook:Lentil,_Barley,_and_Tomato_Soup&oldid=4518430",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "0ad881c7c4aeca6a2fdcbdce909b7d3fe4a497d7"
+  },
+  "profile": {
+    "id": "wikibooks-lentil-barley-tomato-soup-v1",
+    "version": "1",
+    "recipe_id": "catalog-wikibooks-lentil-barley-tomato-soup",
+    "recipe_blob_sha": "0ad881c7c4aeca6a2fdcbdce909b7d3fe4a497d7",
+    "recipe_basis": "standardized_assumptions",
+    "estimate_confidence": "low",
+    "default_for_artwork": true,
+    "method": "usda_recipe_estimate",
+    "scope": "每 100 克小扁豆大麦番茄浓汤。家庭配方假设成品 1150 克，非实测；不计另加盐或胡椒。",
+    "match": {
+      "food_identity": "小扁豆大麦番茄浓汤",
+      "state": "cooked",
+      "cooking_method": "simmer_and_puree",
+      "edible_part": "保留汤汁并打泥后的浓汤",
+      "oil_added": false,
+      "sugar_added": false,
+      "sauce_added": false,
+      "brand": null,
+      "excludes": [
+        "另加盐、胡椒、鲜奶油及装饰",
+        "弃汁或配比改变的版本"
+      ]
+    },
+    "ingredients": [
+      {
+        "key": "lentils",
+        "name": "干小扁豆",
+        "source_state": "raw",
+        "quantity": {
+          "value": 190,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本项目家庭配方示例可食克数，状态与成分来源一致。"
+        },
+        "food": {
+          "fdc_id": 172420,
+          "description": "Lentils, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "bf226233480eaf25c1f3b830c330bbeaea6a959caba0bedf604c75790294b13a"
+        }
+      },
+      {
+        "key": "barley",
+        "name": "干珍珠大麦",
+        "source_state": "raw",
+        "quantity": {
+          "value": 25,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本项目家庭配方示例可食克数，状态与成分来源一致。"
+        },
+        "food": {
+          "fdc_id": 170284,
+          "description": "Barley, pearled, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "b0023858071c109aa20bfae86a82133af4067392ee5368e120382abfb340925f"
+        }
+      },
+      {
+        "key": "butter",
+        "name": "无盐黄油",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 14,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本项目家庭配方示例可食克数，状态与成分来源一致。"
+        },
+        "food": {
+          "fdc_id": 173430,
+          "description": "Butter, without salt",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "93ff39490ae9730e69955bf83013e9390975548a8bb2b72763a98c575e2cddff"
+        }
+      },
+      {
+        "key": "onion",
+        "name": "生洋葱净重",
+        "source_state": "raw",
+        "quantity": {
+          "value": 110,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本项目家庭配方示例可食克数，状态与成分来源一致。"
+        },
+        "food": {
+          "fdc_id": 170000,
+          "description": "Onions, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "fe11efa3ee637efd359b276359909d4c0a03ac9258b645d5f12a37bb4e6998f9"
+        }
+      },
+      {
+        "key": "tomato",
+        "name": "生番茄去皮去籽净重",
+        "source_state": "raw",
+        "quantity": {
+          "value": 220,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本项目家庭配方示例可食克数，状态与成分来源一致。"
+        },
+        "food": {
+          "fdc_id": 170457,
+          "description": "Tomatoes, red, ripe, raw, year round average",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "7a6f6fda4ed26d644a4028cec1e4deb52bcd7fb31f563559468b93b55a02cf71"
+        }
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 720,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "估算使用称重的 720 克水，对应家用示例的约 720 毫升。"
+        },
+        "food": {
+          "fdc_id": 173647,
+          "description": "Beverages, water, tap, drinking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+        }
+      }
+    ],
+    "final_weight": {
+      "grams": 1150,
+      "method": "household_recipe_assumption",
+      "basis": "standard_recipe_assumption",
+      "servings": {
+        "min": 2,
+        "max": 3
+      },
+      "is_measured": false,
+      "evidence": "家庭份模拟出锅可食重 1150 克，计收汁及锅壁损失，为估算参数而非实测。"
+    },
+    "process": {
+      "method": "simmer",
+      "retention_correction": "not_applied",
+      "macronutrient_retention": "assumed_full",
+      "no_nutrient_bearing_liquid_discarded": true,
+      "all_added_fat_retained": true
+    },
+    "assumptions": [
+      "2–3 人家庭示例，按列明配方、全保留黄油和汤汁估算，未做烹饪损失校正；不计另加盐或胡椒。",
+      "番茄净重使用通用生番茄果肉成分参考，去皮去籽对实际成分有影响。"
+    ],
+    "uncertainty": [
+      "黄油保留量、番茄品种、煮制蒸发量与搅拌损耗会改变成品数值。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-26",
+      "checks": {
+        "food_identity": "小扁豆大麦番茄浓汤",
+        "state_and_cooking": "simmer_and_puree",
+        "edible_part": "保留汤汁并打泥后的浓汤",
+        "additions": "2–3 人家庭示例，按列明配方、全保留黄油和汤汁估算，未做烹饪损失校正；不计另加盐或胡椒。",
+        "brand": "通用来源，无指定品牌。",
+        "recipe_version": "0ad881c7c4aeca6a2fdcbdce909b7d3fe4a497d7"
+      },
+      "evidence": [
+        {
+          "url": "https://en.wikibooks.org/w/index.php?title=Cookbook:Lentil,_Barley,_and_Tomato_Soup&oldid=4518430",
+          "note": "Wikibooks 固定版本及本项目中文改编口径。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/172420/nutrients",
+          "note": "核对食品描述、成分状态和原始快照摘要。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/170284/nutrients",
+          "note": "核对食品描述、成分状态和原始快照摘要。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173430/nutrients",
+          "note": "核对食品描述、成分状态和原始快照摘要。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/170000/nutrients",
+          "note": "核对食品描述、成分状态和原始快照摘要。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/170457/nutrients",
+          "note": "核对食品描述、成分状态和原始快照摘要。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+          "note": "核对食品描述、成分状态和原始快照摘要。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 352,
+        "protein_g": 24.63,
+        "carbohydrate_g": 63.35,
+        "fat_g": 1.06
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 2.03,
+          "added_sugars_g": null,
+          "fiber_g": 10.7,
+          "sodium_mg": 6,
+          "saturated_fat_g": 0.154
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 2.03
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 10.7
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 6
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.154
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 352
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 24.63
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 63.35
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 1.06
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 172420,
+        "description": "Lentils, raw",
+        "data_type": "SR Legacy",
+        "publication_date": "4/1/2019",
+        "retrieved_at": "2026-11-26T08:19:46.564Z",
+        "url": "https://fdc.nal.usda.gov/food-details/172420/nutrients",
+        "version": "SR Legacy / 4/1/2019 / bf226233480eaf25",
+        "raw_sha256": "bf226233480eaf25c1f3b830c330bbeaea6a959caba0bedf604c75790294b13a",
+        "transport": "api"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 352,
+        "protein_g": 9.91,
+        "carbohydrate_g": 77.7,
+        "fat_g": 1.16
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0.8,
+          "added_sugars_g": null,
+          "fiber_g": 15.6,
+          "sodium_mg": 9,
+          "saturated_fat_g": 0.244
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0.8
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 15.6
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 9
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.244
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 352
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 9.91
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 77.7
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 1.16
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 170284,
+        "description": "Barley, pearled, raw",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T05:57:16.639Z",
+        "url": "https://fdc.nal.usda.gov/food-details/170284/nutrients",
+        "version": "SR Legacy / 2019-04-01 / b0023858071c109a",
+        "raw_sha256": "b0023858071c109aa20bfae86a82133af4067392ee5368e120382abfb340925f",
+        "transport": "api_search_snapshot",
+        "query_sha256": "661f41b49cc820db36b84ee9f7da2ead68453d14716baeae7a7f59d0f167e8c5"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 717,
+        "protein_g": 0.85,
+        "carbohydrate_g": 0.06,
+        "fat_g": 81.1
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0.06,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 11,
+          "saturated_fat_g": 50.5
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0.06
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 11
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 50.5
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 717
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0.85
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0.06
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 81.1
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 173430,
+        "description": "Butter, without salt",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:00:23.094Z",
+        "url": "https://fdc.nal.usda.gov/food-details/173430/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 93ff39490ae9730e",
+        "raw_sha256": "93ff39490ae9730e69955bf83013e9390975548a8bb2b72763a98c575e2cddff",
+        "transport": "api_search_snapshot",
+        "query_sha256": "45e6a2c30e46ea0358f19b0b1bad1bf00779e8e68a8542bf576a969b0a0a64b9"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 40,
+        "protein_g": 1.1,
+        "carbohydrate_g": 9.34,
+        "fat_g": 0.1
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 4.24,
+          "added_sugars_g": null,
+          "fiber_g": 1.7,
+          "sodium_mg": 4,
+          "saturated_fat_g": 0.042
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 4.24
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 1.7
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 4
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.042
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 40
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 1.1
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 9.34
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.1
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 170000,
+        "description": "Onions, raw",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T02:59:22.135Z",
+        "url": "https://fdc.nal.usda.gov/food-details/170000/nutrients",
+        "version": "SR Legacy / 2019-04-01 / fe11efa3ee637efd",
+        "raw_sha256": "fe11efa3ee637efd359b276359909d4c0a03ac9258b645d5f12a37bb4e6998f9",
+        "transport": "api_search_snapshot",
+        "query_sha256": "9e6bc240d3f56b6d8354fad391941b71f47fb49307a0a36c0aaa1ef78922bf41"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 18,
+        "protein_g": 0.88,
+        "carbohydrate_g": 3.89,
+        "fat_g": 0.2
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 2.63,
+          "added_sugars_g": null,
+          "fiber_g": 1.2,
+          "sodium_mg": 5,
+          "saturated_fat_g": 0.028
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 2.63
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 1.2
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 5
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.028
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 18
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0.88
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 3.89
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.2
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 170457,
+        "description": "Tomatoes, red, ripe, raw, year round average",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-27T14:53:58.142Z",
+        "url": "https://fdc.nal.usda.gov/food-details/170457/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 7a6f6fda4ed26d64",
+        "raw_sha256": "7a6f6fda4ed26d644a4028cec1e4deb52bcd7fb31f563559468b93b55a02cf71",
+        "transport": "api_search_snapshot",
+        "query_sha256": "630c1cbe9efc5ed4e5344b8a4cb4cc66a1f2dd7739ca0227140e6cec551a4148"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 0,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 0
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 4,
+          "saturated_fat_g": 0
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 4
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 0
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 173647,
+        "description": "Beverages, water, tap, drinking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:44:44.623Z",
+        "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 9b571683e1495690",
+        "raw_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+        "transport": "api_search_snapshot",
+        "query_sha256": "d0226ae1cba70a38d6c16dd9c6d4a74a3da4008eb3971e9d0ae8ce010d0666f1"
+      }
+    }
+  ],
+  "calculation": {
+    "ingredients": [
+      {
+        "key": "lentils",
+        "name": "干小扁豆",
+        "source_state": "raw",
+        "quantity": {
+          "value": 190,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本项目家庭配方示例可食克数，状态与成分来源一致。"
+        },
+        "food": {
+          "fdc_id": 172420,
+          "description": "Lentils, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "bf226233480eaf25c1f3b830c330bbeaea6a959caba0bedf604c75790294b13a"
+        },
+        "per_100g": {
+          "energy_kcal": 352,
+          "protein_g": 24.63,
+          "carbohydrate_g": 63.35,
+          "fat_g": 1.06
+        },
+        "edible_g": 190
+      },
+      {
+        "key": "barley",
+        "name": "干珍珠大麦",
+        "source_state": "raw",
+        "quantity": {
+          "value": 25,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本项目家庭配方示例可食克数，状态与成分来源一致。"
+        },
+        "food": {
+          "fdc_id": 170284,
+          "description": "Barley, pearled, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "b0023858071c109aa20bfae86a82133af4067392ee5368e120382abfb340925f"
+        },
+        "per_100g": {
+          "energy_kcal": 352,
+          "protein_g": 9.91,
+          "carbohydrate_g": 77.7,
+          "fat_g": 1.16
+        },
+        "edible_g": 25
+      },
+      {
+        "key": "butter",
+        "name": "无盐黄油",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 14,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本项目家庭配方示例可食克数，状态与成分来源一致。"
+        },
+        "food": {
+          "fdc_id": 173430,
+          "description": "Butter, without salt",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "93ff39490ae9730e69955bf83013e9390975548a8bb2b72763a98c575e2cddff"
+        },
+        "per_100g": {
+          "energy_kcal": 717,
+          "protein_g": 0.85,
+          "carbohydrate_g": 0.06,
+          "fat_g": 81.1
+        },
+        "edible_g": 14
+      },
+      {
+        "key": "onion",
+        "name": "生洋葱净重",
+        "source_state": "raw",
+        "quantity": {
+          "value": 110,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本项目家庭配方示例可食克数，状态与成分来源一致。"
+        },
+        "food": {
+          "fdc_id": 170000,
+          "description": "Onions, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "fe11efa3ee637efd359b276359909d4c0a03ac9258b645d5f12a37bb4e6998f9"
+        },
+        "per_100g": {
+          "energy_kcal": 40,
+          "protein_g": 1.1,
+          "carbohydrate_g": 9.34,
+          "fat_g": 0.1
+        },
+        "edible_g": 110
+      },
+      {
+        "key": "tomato",
+        "name": "生番茄去皮去籽净重",
+        "source_state": "raw",
+        "quantity": {
+          "value": 220,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本项目家庭配方示例可食克数，状态与成分来源一致。"
+        },
+        "food": {
+          "fdc_id": 170457,
+          "description": "Tomatoes, red, ripe, raw, year round average",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "7a6f6fda4ed26d644a4028cec1e4deb52bcd7fb31f563559468b93b55a02cf71"
+        },
+        "per_100g": {
+          "energy_kcal": 18,
+          "protein_g": 0.88,
+          "carbohydrate_g": 3.89,
+          "fat_g": 0.2
+        },
+        "edible_g": 220
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 720,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "估算使用称重的 720 克水，对应家用示例的约 720 毫升。"
+        },
+        "food": {
+          "fdc_id": 173647,
+          "description": "Beverages, water, tap, drinking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+        },
+        "per_100g": {
+          "energy_kcal": 0,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 0
+        },
+        "edible_g": 720
+      }
+    ],
+    "total": {
+      "energy_kcal": 940.78,
+      "protein_g": 52.5395,
+      "carbohydrate_g": 158.6304,
+      "fat_g": 14.208
+    },
+    "final_edible_g": 1150,
+    "per_100g": {
+      "energy_kcal": 81.806957,
+      "protein_g": 4.568652,
+      "carbohydrate_g": 13.793948,
+      "fat_g": 1.235478
+    }
+  },
+  "quality_checks": {
+    "energy_from_macros_kcal": 84.569702,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

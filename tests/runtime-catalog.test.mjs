@@ -30,6 +30,7 @@ test("轻量目录保持全部图片与来源标识，正文可按摘要还原�
       nutrition,
       nutrition_profiles,
       food_references,
+      product_cards: fullProductCards,
       ...fields
     } = original;
     const {
@@ -39,6 +40,7 @@ test("轻量目录保持全部图片与来源标识，正文可按摘要还原�
       nutrition: compactNutrition,
       nutrition_profiles: compactProfiles,
       food_count,
+      product_cards,
       ...summary
     } = item;
     assert.ok(
@@ -63,6 +65,13 @@ test("轻量目录保持全部图片与来源标识，正文可按摘要还原�
       ),
     });
     assert.equal(food_count, food_references?.length);
+    assert.deepEqual(product_cards, fullProductCards);
+    assert.deepEqual(
+      (product_cards ?? []).map(({ id, name }) => ({ id, name })),
+      (food_references ?? [])
+        .filter((food) => food.catalog_card)
+        .map(({ id, name }) => ({ id, name })),
+    );
     for (const key of [
       "status",
       "basis",

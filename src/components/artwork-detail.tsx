@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { Copy, Link2 } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Badge } from "@/components/ui/badge";
@@ -9,21 +10,31 @@ import { FoodReferencesPanel } from "@/components/food-references-panel";
 import { categories, imageURL } from "@/lib/catalog";
 import { copyAddress, copyText } from "@/lib/clipboard";
 import { getDishURL } from "@/lib/dish-link";
-import type { Artwork } from "@/lib/catalog";
+import type { Artwork, ProductCard } from "@/lib/catalog";
 import { useCatalogStore } from "@/stores/catalog-store";
 import { recipeDetailsCacheKey } from "@/lib/recipe-details";
 
 export function ArtworkDetail({
   item,
+  product,
   restoreFocus,
 }: {
   item: Artwork;
+  product?: ProductCard;
   restoreFocus: () => void;
 }) {
   const details = useCatalogStore(
     (state) => state.recipeDetails[recipeDetailsCacheKey(item)],
   );
   const query = useCatalogStore((state) => state.query);
+  const load = useCatalogStore((state) => state.loadRecipeDetails);
+  useEffect(() => {
+    if (product) void load(item);
+  }, [item, load, product]);
+  const foods =
+    details?.status === "ready"
+      ? details.food_references
+      : item.food_references;
   const nutritionItem =
     details?.status === "ready"
       ? {
@@ -35,16 +46,27 @@ export function ArtworkDetail({
       : item;
   return (
     <ArtworkDialog
-      title={item.name}
-      description="独立生成的菜品示意插画，提供透明 WebP 下载与逐篇来源。"
-      preview={<ArtworkImage key={item.key} item={item} size="512" eager />}
+      title={product?.name ?? item.name}
+      description={
+        product
+          ? "品牌产品规格、营养参考与插画下载。"
+          : "独立生成的菜品示意插画，提供透明 WebP 下载与逐篇来源。"
+      }
+      preview={
+        <ArtworkImage
+          key={item.key}
+          item={product ? { ...item, name: product.name } : item}
+          size="512"
+          eager
+        />
+      }
       restoreFocus={restoreFocus}
       summary={
         <>
           <Badge variant="secondary">
             {categories[item.category] ?? item.category}
           </Badge>
-          {item.aliases.length > 0 && (
+          {!product && item.aliases.length > 0 && (
             <p className="detail-aliases">也叫：{item.aliases.join("、")}</p>
           )}
           <dl className="detail-specs">
@@ -53,7 +75,7 @@ export function ArtworkDetail({
               <dd>256 / 512 px · 透明 WebP</dd>
             </div>
           </dl>
-          <NutritionPanel key={item.key} item={nutritionItem} />
+          {!product && <NutritionPanel key={item.key} item={nutritionItem} />}
           <ArtworkDownloads
             name={item.key}
             variants={item.variants}
@@ -64,7 +86,7 @@ export function ArtworkDetail({
               variant="outline"
               onClick={() =>
                 void copyText(
-                  getDishURL(item.key),
+                  getDishURL(product?.id ?? item.key),
                   "菜品链接已复制",
                   "请复制这个菜品链接",
                 )
@@ -86,14 +108,27 @@ export function ArtworkDetail({
     >
       <FoodReferencesPanel
         key={`${item.key}:${details?.status}`}
-        foods={
-          details?.status === "ready"
-            ? details.food_references
-            : item.food_references
-        }
+        foods={foods}
         query={query}
+        foodId={product?.id}
       />
-      <DeferredRecipeDetails item={item} />
+      {product ? (
+        !foods &&
+        (details?.status === "error" ? (
+          <div className="recipe-details space-y-2" role="alert">
+            <p>品牌产品营养暂时无法加载。</p>
+            <Button variant="outline" onClick={() => void load(item)}>
+              重试
+            </Button>
+          </div>
+        ) : (
+          <p className="recipe-details" role="status">
+            正在加载品牌产品营养…
+          </p>
+        ))
+      ) : (
+        <DeferredRecipeDetails item={item} />
+      )}
     </ArtworkDialog>
   );
 }

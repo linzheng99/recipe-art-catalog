@@ -1,5 +1,6 @@
 import type { FoodReference, NutrientValues } from "./nutrition-client.mjs";
 import { safeExternalURL } from "./catalog";
+import { validAdditionalNutrition } from "./nutrition-portion";
 
 const isRecord = (v: unknown): v is Record<string, unknown> =>
   typeof v === "object" && v !== null;
@@ -40,6 +41,8 @@ export function parseFoodReferences(
       throw new Error("Invalid food reference");
     ids.add(food.id);
     const n = food.nutrition;
+    if (!validAdditionalNutrition(n.additional_nutrients))
+      throw new Error("Invalid additional nutrients");
     if (
       !["reference", "unknown"].includes(String(n.status)) ||
       typeof n.scope !== "string" ||
@@ -90,6 +93,7 @@ export function parseFoodReferences(
       const f = food.fallback;
       if (
         !isRecord(f) ||
+        (food.kind === "generic_food" && n.status !== "unknown") ||
         f.requires_explicit_acceptance !== true ||
         f.estimation_level !== "food_group_proxy" ||
         f.target_food_id !== food.id ||
@@ -99,6 +103,20 @@ export function parseFoodReferences(
         !validSource(f.source)
       )
         throw new Error("Invalid food fallback");
+      if (f.basis === "per_100g_as_sold" || f.per_package !== undefined) {
+        const portion = f.per_package;
+        if (
+          food.kind !== "branded_food" ||
+          f.basis !== "per_100g_as_sold" ||
+          !isRecord(portion) ||
+          typeof portion.grams !== "number" ||
+          !Number.isFinite(portion.grams) ||
+          portion.grams <= 0 ||
+          !validValues(portion.nutrients)
+        )
+          throw new Error("Invalid dry package reference");
+      } else if (typeof f.reference_food_id !== "string")
+        throw new Error("Invalid fallback food ID");
     }
   }
   if (

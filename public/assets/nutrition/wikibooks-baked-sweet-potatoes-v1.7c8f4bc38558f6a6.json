@@ -1,0 +1,206 @@
+{
+  "schema_version": 1,
+  "id": "wikibooks-baked-sweet-potatoes-v1",
+  "recipe_id": "catalog-wikibooks-baked-sweet-potatoes",
+  "recipe_blob_sha": "10cee3f52f47568d3241e0b6312a14c0d7bebafd",
+  "version": "1",
+  "data_version": "fda183c785092cd8",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "usda_direct",
+  "recipe_basis": "source_recipe",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "每 100 克去皮熟薯肉。带皮烤熟，称不含皮的薯肉；无额外油、盐或糖。",
+  "match": {
+    "food_identity": "带皮原味烤制的红薯",
+    "state": "cooked",
+    "cooking_method": "baked_in_skin",
+    "edible_part": "去皮熟薯肉",
+    "oil_added": false,
+    "sugar_added": false,
+    "sauce_added": false,
+    "brand": null,
+    "excludes": [
+      "红薯皮",
+      "水煮或蒸制红薯",
+      "加盐糖油的烤红薯"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 90,
+    "protein_g": 2.01,
+    "carbohydrate_g": 20.71,
+    "fat_g": 0.15
+  },
+  "additional_nutrients": {
+    "rules_version": "additional-nutrients-1.0.0",
+    "per_100g": {
+      "total_sugars_g": 6.48,
+      "added_sugars_g": null,
+      "fiber_g": 3.3,
+      "sodium_mg": 36,
+      "saturated_fat_g": 0.052
+    },
+    "recipe_total": null,
+    "retention_correction": "source_food"
+  },
+  "source": {
+    "name": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/168483/nutrients",
+    "version": "fda183c785092cd8",
+    "fdc_ids": [
+      168483
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": false,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://en.wikibooks.org/w/index.php?title=Cookbook:Baked_Sweet_Potatoes&oldid=4527285",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "10cee3f52f47568d3241e0b6312a14c0d7bebafd"
+  },
+  "profile": {
+    "id": "wikibooks-baked-sweet-potatoes-v1",
+    "version": "1",
+    "recipe_id": "catalog-wikibooks-baked-sweet-potatoes",
+    "recipe_blob_sha": "10cee3f52f47568d3241e0b6312a14c0d7bebafd",
+    "recipe_basis": "source_recipe",
+    "default_for_artwork": true,
+    "method": "usda_direct",
+    "food": {
+      "fdc_id": 168483,
+      "description": "Sweet potato, cooked, baked in skin, flesh, without salt",
+      "data_type": "SR Legacy",
+      "snapshot_sha256": "2c559730033905c570ab3b5cfa653568dd07ce8f6fedaabfc90faedbb8759038"
+    },
+    "scope": "每 100 克去皮熟薯肉。带皮烤熟，称不含皮的薯肉；无额外油、盐或糖。",
+    "match": {
+      "food_identity": "带皮原味烤制的红薯",
+      "state": "cooked",
+      "cooking_method": "baked_in_skin",
+      "edible_part": "去皮熟薯肉",
+      "oil_added": false,
+      "sugar_added": false,
+      "sauce_added": false,
+      "brand": null,
+      "excludes": [
+        "红薯皮",
+        "水煮或蒸制红薯",
+        "加盐糖油的烤红薯"
+      ]
+    },
+    "assumptions": [
+      "带皮烤熟，称不含皮的薯肉；无额外油、盐或糖。"
+    ],
+    "uncertainty": [
+      "品种、含水量及实际烹调条件会改变成品营养。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-26",
+      "checks": {
+        "food_identity": "带皮原味烤制的红薯",
+        "state_and_cooking": "baked_in_skin",
+        "edible_part": "去皮熟薯肉",
+        "additions": "带皮烤熟，称不含皮的薯肉；无额外油、盐或糖。",
+        "brand": "通用来源，无指定品牌。",
+        "recipe_version": "10cee3f52f47568d3241e0b6312a14c0d7bebafd"
+      },
+      "evidence": [
+        {
+          "url": "https://en.wikibooks.org/w/index.php?title=Cookbook:Baked_Sweet_Potatoes&oldid=4527285",
+          "note": "Wikibooks 固定版本及本项目中文改编口径。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/168483/nutrients",
+          "note": "核对食品描述、成分状态和原始快照摘要。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 90,
+        "protein_g": 2.01,
+        "carbohydrate_g": 20.71,
+        "fat_g": 0.15
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 6.48,
+          "added_sugars_g": null,
+          "fiber_g": 3.3,
+          "sodium_mg": 36,
+          "saturated_fat_g": 0.052
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 6.48
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 3.3
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 36
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.052
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 90
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 2.01
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 20.71
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.15
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 168483,
+        "description": "Sweet potato, cooked, baked in skin, flesh, without salt",
+        "data_type": "SR Legacy",
+        "publication_date": "4/1/2019",
+        "retrieved_at": "2026-11-26T08:19:42.652Z",
+        "url": "https://fdc.nal.usda.gov/food-details/168483/nutrients",
+        "version": "SR Legacy / 4/1/2019 / 2c559730033905c5",
+        "raw_sha256": "2c559730033905c570ab3b5cfa653568dd07ce8f6fedaabfc90faedbb8759038",
+        "transport": "api"
+      }
+    }
+  ],
+  "calculation": null,
+  "quality_checks": {
+    "energy_from_macros_kcal": 92.22999999999999,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

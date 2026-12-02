@@ -71,7 +71,7 @@ test("滚动餐食搭配时查询栏吸顶，仍可切换用餐场景", async ({
   await expect(page.getByRole("banner")).not.toBeInViewport();
   const queryBar = page.locator(".query-bar");
   const count = queryBar.getByRole("status");
-  await expect(count).toHaveText("21 套餐食");
+  await expect(count).toHaveText("23 套餐食");
   await expect
     .poll(() => queryBar.evaluate((bar) => bar.getBoundingClientRect().top))
     .toBeCloseTo(0);
@@ -81,7 +81,7 @@ test("滚动餐食搭配时查询栏吸顶，仍可切换用餐场景", async ({
     .getByRole("option", { name: "工作日早餐", exact: true })
     .press("Enter");
   await expect(scene).toHaveText("工作日早餐");
-  await expect(count).toHaveText("5 套餐食");
+  await expect(count).toHaveText("6 套餐食");
   await expect(
     page.getByRole("heading", { name: "燕麦酸奶草莓" }),
   ).toBeVisible();
@@ -109,6 +109,21 @@ test("中式和西式早餐分别显示整餐插画", async ({ page }) => {
   expect(await images[0].getAttribute("src")).not.toBe(
     await images[1].getAttribute("src"),
   );
+});
+
+test("小米早餐显示树坚果，去掉核桃后重新计算整份", async ({ page }) => {
+  await page.goto("./meals/");
+  const meal = page.getByRole("listitem").filter({
+    has: page.getByRole("heading", { name: "小米核桃酸奶碗" }),
+  });
+  await meal.getByRole("button", { name: "查看餐食详情" }).click();
+  const dialog = page.getByRole("dialog", { name: "小米核桃酸奶碗" });
+  await expect(dialog.getByText("整份估算 · 360 g")).toBeVisible();
+  await expect(dialog.getByText(/配方已识别的过敏原.*树坚果/)).toBeVisible();
+  await dialog.getByRole("button", { name: "去掉配菜" }).click();
+  await expect(dialog.getByText("整份估算 · 350 g")).toBeVisible();
+  await expect(dialog.getByText(/配方已识别的过敏原.*树坚果/)).toHaveCount(0);
+  await expect(dialog.getByText(/交叉接触未知/)).toBeVisible();
 });
 
 test("餐食可按场景选择，换主食、调份量及去酱后重新计算", async ({ page }) => {

@@ -11,6 +11,7 @@ import {
 import { Label } from "@/components/ui/label";
 import { Button } from "@/components/ui/button";
 import { nutritionForGrams } from "@/lib/nutrition-portion";
+import { AdditionalNutrients } from "@/components/additional-nutrients";
 
 function hasReference(nutrition: NutritionReference) {
   return (
@@ -49,6 +50,7 @@ function ReferenceValues({
           : "营养参考";
   const sourceURL = safeExternalURL(nutrition.source?.url);
   const standardServing = nutrition.per_serving;
+  const showServingScope = estimated && qualified && !!standardServing;
   const isStandardServing = standardServing?.grams === grams;
   const portion = isStandardServing
     ? standardServing.nutrients
@@ -71,6 +73,9 @@ function ReferenceValues({
       <p className="nutrition-basis">
         每100g可食部分{qualified && recipeName ? ` · ${recipeName}` : ""}
       </p>
+      {showServingScope && nutrition.scope && (
+        <p className="detail-scope">{nutrition.scope}</p>
+      )}
       <dl className="nutrition-values">
         {fields.map(([key, label, unit]) => {
           const value = nutrition.per_100g[key];
@@ -134,13 +139,17 @@ function ReferenceValues({
       ) : (
         nutrition.scope && <p className="detail-scope">{nutrition.scope}</p>
       )}
+      <AdditionalNutrients
+        data={nutrition.additional_nutrients}
+        grams={grams}
+      />
       <Collapsible className="nutrition-explanation">
         <CollapsibleTrigger>
           数据与估算依据
           <ChevronDown aria-hidden="true" />
         </CollapsibleTrigger>
         <CollapsibleContent forceMount className="data-[state=closed]:hidden">
-          {estimated && nutrition.scope && (
+          {estimated && !showServingScope && nutrition.scope && (
             <p className="detail-scope">{nutrition.scope}</p>
           )}
           {nutrition.source && (
@@ -252,6 +261,20 @@ export function NutritionPanel({ item }: { item: Artwork }) {
                 {drink ? "一杯" : "一人份"} · {servingGrams}g
               </Button>
             )}
+            {[...new Set(profiles.map((profile) => profile.per_serving?.grams))]
+              .filter((size) => size !== undefined && size !== servingGrams)
+              .map((size) => (
+                <Button
+                  key={size}
+                  type="button"
+                  size="sm"
+                  variant={grams === size ? "secondary" : "ghost"}
+                  aria-pressed={grams === size}
+                  onClick={() => setAmount(String(size))}
+                >
+                  限定做法一份 · {size}g
+                </Button>
+              ))}
           </div>
           <p
             id={`${inputId}-help`}

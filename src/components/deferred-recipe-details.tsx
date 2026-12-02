@@ -31,7 +31,12 @@ class RecipeCodeBoundary extends Component<
           刷新页面
         </Button>
         {this.props.recipes.map((recipe) => {
-          const url = safeExternalURL(recipe.url, "github.com");
+          const url = safeExternalURL(
+            recipe.url,
+            recipe.license === "CC-BY-SA-4.0"
+              ? "en.wikibooks.org"
+              : "github.com",
+          );
           return url ? (
             <p key={recipe.id}>
               <a href={url} target="_blank" rel="noopener noreferrer">

@@ -40,11 +40,11 @@ test("每套整餐均关联两种规格的独立插画，摘要和预算一致",
 test("五个场景均有可重算餐食，来源和品牌规格与营养索引一致", () => {
   assert.equal(catalog.schema_version, 1);
   assert.equal(catalog.nutrition_version, index.version);
-  assert.equal(meals.length, 21);
+  assert.equal(meals.length, 23);
   for (const scene of Object.keys(catalog.scenes))
     assert.equal(
       meals.filter((meal) => meal.scene === scene).length,
-      { "weekday-breakfast": 5, "quick-dinner": 7 }[scene] ?? 3,
+      { "weekday-breakfast": 6, "quick-dinner": 8 }[scene] ?? 3,
     );
   for (const plan of meals)
     assert.deepEqual(calculateMeal(plan, items), plan.default_portion);
@@ -66,6 +66,45 @@ test("五个场景均有可重算餐食，来源和品牌规格与营养索引�
   assert.throws(
     () => calculateMeal(combo, items, { staple: { amount: 0.5 } }),
     /份数/,
+  );
+});
+
+test("熟小米按熟重换算，省略核桃时不再计入坚果营养和过敏原", () => {
+  const breakfast = meals.find(
+    (plan) => plan.id === "meal-millet-walnut-yogurt",
+  );
+  assert.equal(items["cooked-millet"].reference.fdc_id, 168871);
+  assert.equal(items["cooked-millet"].nutrients.energy_kcal, 119);
+  assert.equal(items["plain-walnuts"].reference.fdc_id, 170187);
+  const defaultPortion = breakfast.default_portion;
+  assert.deepEqual(defaultPortion.allergens.contains, ["milk", "tree_nut"]);
+  const withoutWalnuts = calculateMeal(breakfast, items, {
+    nuts: { amount: 0 },
+  });
+  assert.equal(withoutWalnuts.grams, defaultPortion.grams - 10);
+  assert.equal(
+    withoutWalnuts.nutrients.energy_kcal,
+    Number(
+      (
+        defaultPortion.nutrients.energy_kcal -
+        items["plain-walnuts"].nutrients.energy_kcal / 10
+      ).toFixed(6),
+    ),
+  );
+  assert.deepEqual(withoutWalnuts.allergens.contains, ["milk"]);
+  assert.equal(withoutWalnuts.allergens.cross_contact, "unknown");
+
+  const dinner = meals.find(
+    (plan) => plan.id === "meal-sweet-potato-chicken-spinach",
+  );
+  assert.equal(dinner.default_portion.grams, 430);
+  const withMillet = calculateMeal(dinner, items, {
+    staple: { item_id: "cooked-millet" },
+  });
+  assert.equal(withMillet.grams, 420);
+  assert.notEqual(
+    withMillet.nutrients.energy_kcal,
+    dinner.default_portion.nutrients.energy_kcal,
   );
 });
 

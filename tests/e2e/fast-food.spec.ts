@@ -1,5 +1,51 @@
 import { test, expect } from "@playwright/test";
 
+test("康师傅五款桶面独立展示，详情只显示该规格并支持分享", async ({ page }) => {
+  await page.goto("./catalog/");
+  const search = page.getByRole("searchbox");
+  await search.fill("康师傅");
+  const products = page.getByRole("button", { name: /^查看康师傅.+插画详情$/ });
+  await expect(products).toHaveCount(5);
+  await expect(
+    page.getByRole("button", { name: "查看桶装泡面插画详情", exact: true }),
+  ).toHaveCount(0);
+
+  await search.fill("康师傅 香菇炖鸡");
+  await expect(products).toHaveCount(1);
+  await products.first().click();
+  const dialog = page.getByRole("dialog");
+  await expect(dialog.getByRole("heading", { level: 2 })).toContainText(
+    "香菇炖鸡面（桶装 102 克）",
+  );
+  await expect(page).toHaveURL(
+    /dish=food-master-kong-cn-mushroom-chicken-102g/,
+  );
+  const brands = dialog.getByRole("region", { name: "品牌产品营养" });
+  await expect(
+    dialog.getByText("100 kcal / 100 g", { exact: true }),
+  ).toHaveCount(0);
+  await expect(brands.getByRole("combobox")).toHaveCount(0);
+  await brands.getByText("需要通用估算时", { exact: true }).click();
+  await expect(brands.getByText("447.8 kcal", { exact: true })).toHaveCount(0);
+  await brands.getByRole("button", { name: "接受通用粗估" }).click();
+  await expect(brands.getByText("447.8 kcal", { exact: true })).toBeVisible();
+
+  await page.reload();
+  await expect(dialog.getByRole("heading", { level: 2 })).toContainText(
+    "香菇炖鸡面",
+  );
+  await page.keyboard.press("Escape");
+  await expect(dialog).toHaveCount(0);
+  await search.fill("康师傅");
+  await products.filter({ hasText: "老坛酸菜牛肉面" }).click();
+  await expect(dialog.getByRole("heading", { level: 2 })).toContainText(
+    "159 克",
+  );
+  await brands.getByText("需要通用估算时", { exact: true }).click();
+  await brands.getByRole("button", { name: "接受通用粗估" }).click();
+  await expect(brands.getByText("698.5 kcal", { exact: true })).toBeVisible();
+});
+
 test("雪碧搜索命中品牌标签，按毫升计算并区分原味和无糖", async ({ page }) => {
   await page.goto("./catalog/");
   await page.getByRole("searchbox").fill("雪碧");

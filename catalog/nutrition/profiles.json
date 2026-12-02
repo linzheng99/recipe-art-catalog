@@ -126455,6 +126455,2892 @@
           }
         ]
       }
+    },
+    {
+      "id": "braised-beef-instant-noodles-v1",
+      "version": "1",
+      "recipe_id": "catalog-braised-beef-instant-noodles",
+      "recipe_blob_sha": "54a03764697e9bed2845caea78b8bfc7c4c788df",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "default_for_artwork": true,
+      "serving_g": 442.5,
+      "method": "recipe_estimate",
+      "ingredients": [
+        {
+          "name": "无调料的油炸干方便面饼",
+          "source_state": "raw",
+          "quantity": {
+            "value": 150,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "01144",
+            "description": "こむぎ　［即席めん類］　即席中華めん　油揚げ　乾　（添付調味料等を含まないもの）",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "c5d70cc79774f062c19a92d219453f5b6785af03c8756972b379848a0c286748"
+          }
+        },
+        {
+          "name": "熟牛腱瘦肉（切小块）",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 110,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 169442,
+            "description": "Beef, shank crosscuts, separable lean only, trimmed to 1/4\" fat, choice, cooked, simmered",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "19ab59b3dac00632f3fd78e3f1306507bbd1037e1c0e8a714c4dad48b2755a21"
+          }
+        },
+        {
+          "name": "饮用水",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 610,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173647,
+            "description": "Beverages, water, tap, drinking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+          }
+        },
+        {
+          "name": "生抽",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 16,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 174277,
+            "description": "Soy sauce made from soy and wheat (shoyu)",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+          }
+        },
+        {
+          "name": "大豆食用油",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 12,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 171411,
+            "description": "Oil, soybean, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+          }
+        },
+        {
+          "name": "葱花",
+          "source_state": "raw",
+          "quantity": {
+            "value": 10,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 170005,
+            "description": "Onions, spring or scallions (includes tops and bulb), raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec"
+          }
+        },
+        {
+          "name": "白砂糖",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 6,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 169655,
+            "description": "Sugars, granulated",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf"
+          }
+        },
+        {
+          "name": "食盐",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 2,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173468,
+            "description": "Salt, table",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+          }
+        },
+        {
+          "name": "鲜姜末",
+          "source_state": "raw",
+          "quantity": {
+            "value": 8,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 169231,
+            "description": "Ginger root, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "f8c5161cfeef99a8d4c84d13680d5758a3a6bddebbe993dbc39b45364c5ae677"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 885,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 2
+        },
+        "evidence": "整批约 885 克，分两份时每份约 442.5 克。按家庭两碗用量估算。面饼吸收的水仍计入整锅，按少量蒸发扣重，含全部剩汤，未实称。"
+      },
+      "process": {
+        "method": "simmer",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "仅适用于本项目家庭版红烧牛肉味泡面，以成品可食部分为准。整批约 885 克，分两份时每份约 442.5 克。本配方使用两份合计 150 克干面饼和自调汤，面饼原有油脂已计入，另外加入的 12 克油也计入。汤面数值按喝完汤估算。未加入随包粉料、油包或脱水菜包。",
+      "match": {
+        "food_identity": "家庭版红烧牛肉味泡面",
+        "state": "cooked",
+        "cooking_method": "simmer",
+        "edible_part": "煮熟的方便面、熟牛肉、葱花与整碗汤",
+        "oil_added": true,
+        "sugar_added": true,
+        "sauce_added": true,
+        "brand": null,
+        "excludes": [
+          "不同品牌面饼、预包装调料或饮汤量不同的版本",
+          "原料不可食部分"
+        ]
+      },
+      "assumptions": [
+        "整批约 885 克，分两份时每份约 442.5 克。按家庭两碗用量估算。面饼吸收的水仍计入整锅，按少量蒸发扣重，含全部剩汤，未实称。",
+        "本配方使用两份合计 150 克干面饼和自调汤，面饼原有油脂已计入，另外加入的 12 克油也计入。汤面数值按喝完汤估算。未加入随包粉料、油包或脱水菜包。"
+      ],
+      "uncertainty": [
+        "家庭配方及净重量按默认值估算，原料组成和实际份量会变动。未做烹饪损失校正。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-17",
+        "checks": {
+          "food_identity": "逐项核对食品、品种或部位与配方。",
+          "state_and_cooking": "输入分别按原料净重、直接食用净重或熟制沥水净重建模。",
+          "edible_part": "煮熟的方便面、熟牛肉、葱花与整碗汤",
+          "additions": "本配方使用两份合计 150 克干面饼和自调汤，面饼原有油脂已计入，另外加入的 12 克油也计入。汤面数值按喝完汤估算。未加入随包粉料、油包或脱水菜包。",
+          "brand": "无指定品牌，仅对应公开家庭配方。",
+          "recipe_version": "54a03764697e9bed2845caea78b8bfc7c4c788df"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/braised-beef-instant-noodles.md",
+            "note": "项目家庭配方、食材重量和烹饪做法。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01144_7",
+            "note": "无调料的油炸干方便面饼 · 01144 · こむぎ　［即席めん類］　即席中華めん　油揚げ　乾　（添付調味料等を含まないもの）"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169442/nutrients",
+            "note": "熟牛腱瘦肉（切小块） · 169442 · Beef, shank crosscuts, separable lean only, trimmed to 1/4\" fat, choice, cooked, simmered"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "饮用水 · 173647 · Beverages, water, tap, drinking"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+            "note": "生抽 · 174277 · Soy sauce made from soy and wheat (shoyu)"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "大豆食用油 · 171411 · Oil, soybean, salad or cooking"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+            "note": "葱花 · 170005 · Onions, spring or scallions (includes tops and bulb), raw"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+            "note": "白砂糖 · 169655 · Sugars, granulated"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+            "note": "食盐 · 173468 · Salt, table"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169231/nutrients",
+            "note": "鲜姜末 · 169231 · Ginger root, raw"
+          }
+        ]
+      }
+    },
+    {
+      "id": "mushroom-chicken-instant-noodles-v1",
+      "version": "1",
+      "recipe_id": "catalog-mushroom-chicken-instant-noodles",
+      "recipe_blob_sha": "3bcda4c17fd4a76ab70aa56be756bd800fb10503",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "default_for_artwork": true,
+      "serving_g": 505,
+      "method": "recipe_estimate",
+      "ingredients": [
+        {
+          "name": "无调料的油炸干方便面饼",
+          "source_state": "raw",
+          "quantity": {
+            "value": 150,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "01144",
+            "description": "こむぎ　［即席めん類］　即席中華めん　油揚げ　乾　（添付調味料等を含まないもの）",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "c5d70cc79774f062c19a92d219453f5b6785af03c8756972b379848a0c286748"
+          }
+        },
+        {
+          "name": "生去皮去骨鸡腿肉",
+          "source_state": "raw",
+          "quantity": {
+            "value": 150,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173627,
+            "description": "Chicken, broilers or fryers, dark meat, thigh, meat only, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "bf6b88eb8435b5c310db1bbb16fd65a75907df9af14b75d8fe95a4bd400e411b"
+          }
+        },
+        {
+          "name": "鲜香菇（去硬蒂）",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 169242,
+            "description": "Mushrooms, shiitake, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "c2accfdea48e68173ab7c41722c8f3a0fe3223d962f1a874da59f9ab3dabb69e"
+          }
+        },
+        {
+          "name": "饮用水",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 640,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173647,
+            "description": "Beverages, water, tap, drinking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+          }
+        },
+        {
+          "name": "大豆食用油",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 8,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 171411,
+            "description": "Oil, soybean, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+          }
+        },
+        {
+          "name": "鲜姜末",
+          "source_state": "raw",
+          "quantity": {
+            "value": 7,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 169231,
+            "description": "Ginger root, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "f8c5161cfeef99a8d4c84d13680d5758a3a6bddebbe993dbc39b45364c5ae677"
+          }
+        },
+        {
+          "name": "食盐",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 3,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173468,
+            "description": "Salt, table",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 1010,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 2
+        },
+        "evidence": "整批约 1010 克，分两份时每份约 505 克。按家庭两碗用量估算。面饼吸收的水仍计入整锅，按少量蒸发扣重，含全部剩汤，未实称。"
+      },
+      "process": {
+        "method": "simmer",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "仅适用于本项目家庭版香菇鸡汤泡面，以成品可食部分为准。整批约 1010 克，分两份时每份约 505 克。鸡肉、香菇和现煮汤汁一并计入，食用油为整锅 8 克。使用未调味油炸面饼，未加入原包装料包、额外高汤浓缩块或脱水菜包。",
+      "match": {
+        "food_identity": "家庭版香菇鸡汤泡面",
+        "state": "cooked",
+        "cooking_method": "simmer",
+        "edible_part": "煮熟的方便面、鸡肉、香菇与整碗汤",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "不同品牌面饼、预包装调料或饮汤量不同的版本",
+          "原料不可食部分"
+        ]
+      },
+      "assumptions": [
+        "整批约 1010 克，分两份时每份约 505 克。按家庭两碗用量估算。面饼吸收的水仍计入整锅，按少量蒸发扣重，含全部剩汤，未实称。",
+        "鸡肉、香菇和现煮汤汁一并计入，食用油为整锅 8 克。使用未调味油炸面饼，未加入原包装料包、额外高汤浓缩块或脱水菜包。"
+      ],
+      "uncertainty": [
+        "家庭配方及净重量按默认值估算，原料组成和实际份量会变动。未做烹饪损失校正。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-17",
+        "checks": {
+          "food_identity": "逐项核对食品、品种或部位与配方。",
+          "state_and_cooking": "输入分别按原料净重、直接食用净重或熟制沥水净重建模。",
+          "edible_part": "煮熟的方便面、鸡肉、香菇与整碗汤",
+          "additions": "鸡肉、香菇和现煮汤汁一并计入，食用油为整锅 8 克。使用未调味油炸面饼，未加入原包装料包、额外高汤浓缩块或脱水菜包。",
+          "brand": "无指定品牌，仅对应公开家庭配方。",
+          "recipe_version": "3bcda4c17fd4a76ab70aa56be756bd800fb10503"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/mushroom-chicken-instant-noodles.md",
+            "note": "项目家庭配方、食材重量和烹饪做法。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01144_7",
+            "note": "无调料的油炸干方便面饼 · 01144 · こむぎ　［即席めん類］　即席中華めん　油揚げ　乾　（添付調味料等を含まないもの）"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173627/nutrients",
+            "note": "生去皮去骨鸡腿肉 · 173627 · Chicken, broilers or fryers, dark meat, thigh, meat only, raw"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169242/nutrients",
+            "note": "鲜香菇（去硬蒂） · 169242 · Mushrooms, shiitake, raw"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "饮用水 · 173647 · Beverages, water, tap, drinking"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "大豆食用油 · 171411 · Oil, soybean, salad or cooking"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169231/nutrients",
+            "note": "鲜姜末 · 169231 · Ginger root, raw"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+            "note": "食盐 · 173468 · Salt, table"
+          }
+        ]
+      }
+    },
+    {
+      "id": "shrimp-seafood-instant-noodles-v1",
+      "version": "1",
+      "recipe_id": "catalog-shrimp-seafood-instant-noodles",
+      "recipe_blob_sha": "f8e1f3b8e620cecba85990de4b526b44f4f028da",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "default_for_artwork": true,
+      "serving_g": 450,
+      "method": "recipe_estimate",
+      "ingredients": [
+        {
+          "name": "无调料的油炸干方便面饼",
+          "source_state": "raw",
+          "quantity": {
+            "value": 150,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "01144",
+            "description": "こむぎ　［即席めん類］　即席中華めん　油揚げ　乾　（添付調味料等を含まないもの）",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "c5d70cc79774f062c19a92d219453f5b6785af03c8756972b379848a0c286748"
+          }
+        },
+        {
+          "name": "熟虾仁（去壳）",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 140,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 175180,
+            "description": "Crustaceans, shrimp, cooked",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "8faf8adbf81ab21e84f2eb1011330bcc236ae6a9ae47c3ae66bb46a51bafabf2"
+          }
+        },
+        {
+          "name": "饮用水",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 610,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173647,
+            "description": "Beverages, water, tap, drinking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+          }
+        },
+        {
+          "name": "生抽",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 12,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 174277,
+            "description": "Soy sauce made from soy and wheat (shoyu)",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+          }
+        },
+        {
+          "name": "葱花",
+          "source_state": "raw",
+          "quantity": {
+            "value": 10,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 170005,
+            "description": "Onions, spring or scallions (includes tops and bulb), raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec"
+          }
+        },
+        {
+          "name": "鲜姜末",
+          "source_state": "raw",
+          "quantity": {
+            "value": 7,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 169231,
+            "description": "Ginger root, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "f8c5161cfeef99a8d4c84d13680d5758a3a6bddebbe993dbc39b45364c5ae677"
+          }
+        },
+        {
+          "name": "食盐",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 2,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173468,
+            "description": "Salt, table",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+          }
+        },
+        {
+          "name": "芝麻油",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 5,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 171016,
+            "description": "Oil, sesame, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "eebfa5910701139f4363d7a926b3878b576c68d476b65fc1a7dff21e5d7f3591"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 900,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 2
+        },
+        "evidence": "整批约 900 克，分两份时每份约 450 克。按家庭两碗用量估算。面饼吸收的水仍计入整锅，按少量蒸发扣重，含全部剩汤，未实称。"
+      },
+      "process": {
+        "method": "simmer",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "scope": "仅适用于本项目家庭版鲜虾海鲜泡面，以成品可食部分为准。整批约 900 克，分两份时每份约 450 克。仅计去壳虾仁、未调味面饼及自调汤。芝麻油和生抽计入；未额外加入复合海鲜调味粉、随包油料或其他海鲜。",
+      "match": {
+        "food_identity": "家庭版鲜虾海鲜泡面",
+        "state": "cooked",
+        "cooking_method": "simmer",
+        "edible_part": "煮熟的方便面、熟虾仁、葱花与整碗汤",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": true,
+        "brand": null,
+        "excludes": [
+          "不同品牌面饼、预包装调料或饮汤量不同的版本",
+          "原料不可食部分"
+        ]
+      },
+      "assumptions": [
+        "整批约 900 克，分两份时每份约 450 克。按家庭两碗用量估算。面饼吸收的水仍计入整锅，按少量蒸发扣重，含全部剩汤，未实称。",
+        "仅计去壳虾仁、未调味面饼及自调汤。芝麻油和生抽计入；未额外加入复合海鲜调味粉、随包油料或其他海鲜。"
+      ],
+      "uncertainty": [
+        "家庭配方及净重量按默认值估算，原料组成和实际份量会变动。未做烹饪损失校正。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-17",
+        "checks": {
+          "food_identity": "逐项核对食品、品种或部位与配方。",
+          "state_and_cooking": "输入分别按原料净重、直接食用净重或熟制沥水净重建模。",
+          "edible_part": "煮熟的方便面、熟虾仁、葱花与整碗汤",
+          "additions": "仅计去壳虾仁、未调味面饼及自调汤。芝麻油和生抽计入；未额外加入复合海鲜调味粉、随包油料或其他海鲜。",
+          "brand": "无指定品牌，仅对应公开家庭配方。",
+          "recipe_version": "f8e1f3b8e620cecba85990de4b526b44f4f028da"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/shrimp-seafood-instant-noodles.md",
+            "note": "项目家庭配方、食材重量和烹饪做法。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01144_7",
+            "note": "无调料的油炸干方便面饼 · 01144 · こむぎ　［即席めん類］　即席中華めん　油揚げ　乾　（添付調味料等を含まないもの）"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/175180/nutrients",
+            "note": "熟虾仁（去壳） · 175180 · Crustaceans, shrimp, cooked"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "饮用水 · 173647 · Beverages, water, tap, drinking"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+            "note": "生抽 · 174277 · Soy sauce made from soy and wheat (shoyu)"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+            "note": "葱花 · 170005 · Onions, spring or scallions (includes tops and bulb), raw"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169231/nutrients",
+            "note": "鲜姜末 · 169231 · Ginger root, raw"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+            "note": "食盐 · 173468 · Salt, table"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171016/nutrients",
+            "note": "芝麻油 · 171016 · Oil, sesame, salad or cooking"
+          }
+        ]
+      }
+    },
+    {
+      "id": "korean-spicy-dry-instant-noodles-v1",
+      "version": "1",
+      "recipe_id": "catalog-korean-spicy-dry-instant-noodles",
+      "recipe_blob_sha": "e66e59c8a747de7adfe110572eea9e8e22d530ff",
+      "recipe_basis": "source_recipe",
+      "estimate_confidence": "low",
+      "default_for_artwork": true,
+      "serving_g": 226.5,
+      "method": "recipe_estimate",
+      "ingredients": [
+        {
+          "name": "煮熟沥水的油炸方便面（无料包）",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 360,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "01189",
+            "description": "こむぎ　［即席めん類］　即席中華めん　油揚げ　ゆで　（添付調味料等を含まないもの）",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "d0ac50fab27d6e3d472af7924666ecfb67f738c73da4b581166f10b65cbd31e4"
+          }
+        },
+        {
+          "name": "韩式辣椒酱",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 42,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "provider": "krda",
+            "food_id": "R0050010009a",
+            "description": "고추장, 개량",
+            "data_type": "KRDA Standard Food Composition DB",
+            "snapshot_sha256": "ac61b02ab463a41584f132a15c7874486986e64ed0119b41b475060d0ab248a1"
+          }
+        },
+        {
+          "name": "生抽",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 14,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 174277,
+            "description": "Soy sauce made from soy and wheat (shoyu)",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+          }
+        },
+        {
+          "name": "芝麻油",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 8,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 171016,
+            "description": "Oil, sesame, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "eebfa5910701139f4363d7a926b3878b576c68d476b65fc1a7dff21e5d7f3591"
+          }
+        },
+        {
+          "name": "白芝麻",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 5,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 170150,
+            "description": "Seeds, sesame seeds, whole, dried",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "87220391998d507e6b77c29f15b42dc305d6201be0c7b133d9f1755869032320"
+          }
+        },
+        {
+          "name": "白砂糖",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 6,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 169655,
+            "description": "Sugars, granulated",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf"
+          }
+        },
+        {
+          "name": "饮用水",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 18,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本参考配方的默认可食克数。"
+          },
+          "food": {
+            "fdc_id": 173647,
+            "description": "Beverages, water, tap, drinking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 453,
+        "method": "prepared_mix_mass_balance",
+        "evidence": "面条煮熟沥水后称重，调味料另行称重，混合后全部食用，无继续加热。"
+      },
+      "process": {
+        "method": "boil_and_drain_then_mix",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "scope": "仅适用于本项目家庭版韩式辣拌泡面，以成品可食部分为准。整批约 453 克，分两份时每份约 226.5 克。按沥水熟面和拌入的全部调味料计算，未加入商品辣油包或另配汤。酱料随面全吃时适用。",
+      "match": {
+        "food_identity": "家庭版韩式辣拌泡面",
+        "state": "cooked",
+        "cooking_method": "boil_and_drain_then_mix",
+        "edible_part": "沥水后的熟方便面、全部拌酱和芝麻",
+        "oil_added": true,
+        "sugar_added": true,
+        "sauce_added": true,
+        "brand": null,
+        "excludes": [
+          "不同品牌面饼、预包装调料或饮汤量不同的版本",
+          "原料不可食部分"
+        ]
+      },
+      "assumptions": [
+        "整批约 453 克，分两份时每份约 226.5 克。面条煮熟沥水后称重，调味料另行称重，混合后全部食用，无继续加热。",
+        "按沥水熟面和拌入的全部调味料计算，未加入商品辣油包或另配汤。酱料随面全吃时适用。"
+      ],
+      "uncertainty": [
+        "家庭配方及净重量按默认值估算，原料组成和实际份量会变动。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-17",
+        "checks": {
+          "food_identity": "逐项核对食品、品种或部位与配方。",
+          "state_and_cooking": "输入分别按原料净重、直接食用净重或熟制沥水净重建模。",
+          "edible_part": "沥水后的熟方便面、全部拌酱和芝麻",
+          "additions": "按沥水熟面和拌入的全部调味料计算，未加入商品辣油包或另配汤。酱料随面全吃时适用。",
+          "brand": "无指定品牌，仅对应公开家庭配方。",
+          "recipe_version": "e66e59c8a747de7adfe110572eea9e8e22d530ff"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/korean-spicy-dry-instant-noodles.md",
+            "note": "项目家庭配方、食材重量和烹饪做法。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01189_7",
+            "note": "煮熟沥水的油炸方便面（无料包） · 01189 · こむぎ　［即席めん類］　即席中華めん　油揚げ　ゆで　（添付調味料等を含まないもの）"
+          },
+          {
+            "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+            "note": "韩式辣椒酱 · R0050010009a · 고추장, 개량"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+            "note": "生抽 · 174277 · Soy sauce made from soy and wheat (shoyu)"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171016/nutrients",
+            "note": "芝麻油 · 171016 · Oil, sesame, salad or cooking"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170150/nutrients",
+            "note": "白芝麻 · 170150 · Seeds, sesame seeds, whole, dried"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+            "note": "白砂糖 · 169655 · Sugars, granulated"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "饮用水 · 173647 · Beverages, water, tap, drinking"
+          }
+        ]
+      }
+    },
+    {
+      "id": "regular-instant-noodle-cup-v1",
+      "version": "1",
+      "recipe_id": "catalog-regular-instant-noodle-cup",
+      "recipe_blob_sha": "c2b1e915bfc2ca60ca1c768ce47d975a3e713855",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "ingredients": [
+        {
+          "key": "regular-instant-noodle-cup",
+          "name": "普通油炸型桶装汤面，含随附调味料，冲泡后连面和汤作为整体计重。",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "官方成分表冲泡后整体、含随附调味料，每100克可食部。"
+          },
+          "food": {
+            "provider": "mext",
+            "food_id": "01198",
+            "description": "こむぎ　［即席めん類］　即席中華めん　油揚げ　調理後全体　（添付調味料等を含むもの）",
+            "data_type": "MEXT Standard Tables",
+            "snapshot_sha256": "4e86a74e9349ad3fc3e27fb2b5dacd6374fee52177845b265231394ad44a9b28"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 100,
+        "method": "prepared_mix_mass_balance",
+        "evidence": "同一成品依官方数据按每100克归一。"
+      },
+      "process": {
+        "method": "edible_weight_normalization",
+        "retention_correction": "not_applied",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "scope": "普通油炸型桶装汤面，含随附调味料，冲泡后连面和汤作为整体计重。",
+      "match": {
+        "food_identity": "通用油炸式桶装方便汤面",
+        "state": "cooked",
+        "cooking_method": "hot_water_rehydrated",
+        "edible_part": "冲泡后方便面、调味料及全部面汤",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": true,
+        "brand": null,
+        "excludes": [
+          "干面饼或沥汤拌面",
+          "另加蛋、肉或调料",
+          "指定品牌、规格及不同用水量"
+        ]
+      },
+      "assumptions": [
+        "按冲泡后的面与汤实际称重，去掉包装和桶盖。随附料包已含在成分表参考内，冲泡时不额外添加鸡蛋、肉或油。"
+      ],
+      "uncertainty": [
+        "MEXT 01198 为按干品条目推计的冲泡成品参考。品牌、规格、加水量和喝汤比例会影响实际值；具体商品使用对应包装标签。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-17",
+        "checks": {
+          "food_identity": "来源表的油炸型方便面及随附调味料。",
+          "state_and_cooking": "冲泡后整体。",
+          "edible_part": "连面和汤计重，排除容器。",
+          "additions": "按冲泡后的面与汤实际称重，去掉包装和桶盖。随附料包已含在成分表参考内，冲泡时不额外添加鸡蛋、肉或油。",
+          "brand": "通用食品，无指定品牌。",
+          "recipe_version": "c2b1e915bfc2ca60ca1c768ce47d975a3e713855"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/regular-instant-noodle-cup.md",
+            "note": "项目通用食品范围和冲泡方式。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01198_7",
+            "note": "MEXT 01198 油炸方便面冲泡后整体，含随附调味料；沿用来源推计值。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cooked-millet-v1",
+      "version": "1",
+      "recipe_id": "catalog-cooked-millet",
+      "recipe_blob_sha": "19f396980810df083e4174502864682570274144",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 168871,
+        "description": "Millet, cooked",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "2dfb5c2a5e7b8ff535a3bf274b5b83c34ec3282176569fb899c28fd32c5e4617"
+      },
+      "scope": "每 100 克清水煮熟的粒状小米。",
+      "match": {
+        "food_identity": "清水煮熟的粒状小米",
+        "state": "cooked",
+        "cooking_method": "cooked_in_water",
+        "edible_part": "清水煮熟的粒状小米",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "干小米、小米稀粥及加入白米的杂粮饭",
+          "额外油、糖、盐和酱料"
+        ]
+      },
+      "assumptions": [
+        "只用水煮熟，按可食熟重记录；不计额外配料。"
+      ],
+      "uncertainty": [
+        "品种和成品含水量会改变每 100 克的实际成分。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-26",
+        "checks": {
+          "food_identity": "Millet, cooked",
+          "state_and_cooking": "cooked_in_water",
+          "edible_part": "清水煮熟的粒状小米",
+          "additions": "只用水煮熟，按可食熟重记录；不计额外配料。",
+          "brand": "通用来源，具体品牌需另行核对。",
+          "recipe_version": "19f396980810df083e4174502864682570274144"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cooked-millet.md",
+            "note": "项目条目的食品范围与称重口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168871/nutrients",
+            "note": "已核对官方成分表的食品描述、可食状态、版本及原始快照摘要。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "plain-walnuts-v1",
+      "version": "1",
+      "recipe_id": "catalog-plain-walnuts",
+      "recipe_blob_sha": "bbd352e998eee63a5e682ea0b129d89e0e09d541",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 170187,
+        "description": "Nuts, walnuts, english",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "a12db107763ce9d3a410f4b561971e4c9354b51c502e76def7a3ab5afcfb32b1"
+      },
+      "scope": "每 100 克去壳未调味的普通核桃仁。",
+      "match": {
+        "food_identity": "去壳未调味的普通核桃仁",
+        "state": "raw",
+        "cooking_method": "uncooked",
+        "edible_part": "去壳未调味的普通核桃仁",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "硬壳和不可食部分",
+          "加盐、裹糖、油炸和混合坚果"
+        ]
+      },
+      "assumptions": [
+        "按去壳后可食净重记录；不计额外配料。"
+      ],
+      "uncertainty": [
+        "品种和加工方式会影响实际成分；包装食品以标签为准。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-26",
+        "checks": {
+          "food_identity": "Nuts, walnuts, english",
+          "state_and_cooking": "uncooked",
+          "edible_part": "去壳未调味的普通核桃仁",
+          "additions": "按去壳后可食净重记录；不计额外配料。",
+          "brand": "通用来源，具体品牌需另行核对。",
+          "recipe_version": "bbd352e998eee63a5e682ea0b129d89e0e09d541"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/plain-walnuts.md",
+            "note": "项目条目的食品范围与称重口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170187/nutrients",
+            "note": "已核对官方成分表的食品描述、可食状态、版本及原始快照摘要。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wikibooks-cooked-quinoa-v1",
+      "version": "1",
+      "recipe_id": "catalog-wikibooks-cooked-quinoa",
+      "recipe_blob_sha": "404ff7b3c37b2b0acb4b68d5397d95e921f0af23",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 168917,
+        "description": "Quinoa, cooked",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "78fd2b66a3fce623da5a74ae3b4892ffdd6a1c3b8840476182816dfb04a86064"
+      },
+      "scope": "每 100 克可食熟藜麦。按清水煮后熟重；不含额外盐、油、糖或其他谷物。",
+      "match": {
+        "food_identity": "清水煮熟的藜麦",
+        "state": "cooked",
+        "cooking_method": "cooked_in_water",
+        "edible_part": "可食熟藜麦",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "干藜麦",
+          "混合谷物及加油盐调味的成品"
+        ]
+      },
+      "assumptions": [
+        "按清水煮后熟重；不含额外盐、油、糖或其他谷物。"
+      ],
+      "uncertainty": [
+        "品种、含水量及实际烹调条件会改变成品营养。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-26",
+        "checks": {
+          "food_identity": "清水煮熟的藜麦",
+          "state_and_cooking": "cooked_in_water",
+          "edible_part": "可食熟藜麦",
+          "additions": "按清水煮后熟重；不含额外盐、油、糖或其他谷物。",
+          "brand": "通用来源，无指定品牌。",
+          "recipe_version": "404ff7b3c37b2b0acb4b68d5397d95e921f0af23"
+        },
+        "evidence": [
+          {
+            "url": "https://en.wikibooks.org/w/index.php?title=Cookbook:Quinoa_(Cooked)&oldid=4513251",
+            "note": "Wikibooks 固定版本及本项目中文改编口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168917/nutrients",
+            "note": "核对食品描述、成分状态和原始快照摘要。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wikibooks-baked-sweet-potatoes-v1",
+      "version": "1",
+      "recipe_id": "catalog-wikibooks-baked-sweet-potatoes",
+      "recipe_blob_sha": "10cee3f52f47568d3241e0b6312a14c0d7bebafd",
+      "recipe_basis": "source_recipe",
+      "default_for_artwork": true,
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 168483,
+        "description": "Sweet potato, cooked, baked in skin, flesh, without salt",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "2c559730033905c570ab3b5cfa653568dd07ce8f6fedaabfc90faedbb8759038"
+      },
+      "scope": "每 100 克去皮熟薯肉。带皮烤熟，称不含皮的薯肉；无额外油、盐或糖。",
+      "match": {
+        "food_identity": "带皮原味烤制的红薯",
+        "state": "cooked",
+        "cooking_method": "baked_in_skin",
+        "edible_part": "去皮熟薯肉",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "红薯皮",
+          "水煮或蒸制红薯",
+          "加盐糖油的烤红薯"
+        ]
+      },
+      "assumptions": [
+        "带皮烤熟，称不含皮的薯肉；无额外油、盐或糖。"
+      ],
+      "uncertainty": [
+        "品种、含水量及实际烹调条件会改变成品营养。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-26",
+        "checks": {
+          "food_identity": "带皮原味烤制的红薯",
+          "state_and_cooking": "baked_in_skin",
+          "edible_part": "去皮熟薯肉",
+          "additions": "带皮烤熟，称不含皮的薯肉；无额外油、盐或糖。",
+          "brand": "通用来源，无指定品牌。",
+          "recipe_version": "10cee3f52f47568d3241e0b6312a14c0d7bebafd"
+        },
+        "evidence": [
+          {
+            "url": "https://en.wikibooks.org/w/index.php?title=Cookbook:Baked_Sweet_Potatoes&oldid=4527285",
+            "note": "Wikibooks 固定版本及本项目中文改编口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168483/nutrients",
+            "note": "核对食品描述、成分状态和原始快照摘要。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wikibooks-lentil-barley-tomato-soup-v1",
+      "version": "1",
+      "recipe_id": "catalog-wikibooks-lentil-barley-tomato-soup",
+      "recipe_blob_sha": "0ad881c7c4aeca6a2fdcbdce909b7d3fe4a497d7",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "default_for_artwork": true,
+      "method": "usda_recipe_estimate",
+      "scope": "每 100 克小扁豆大麦番茄浓汤。家庭配方假设成品 1150 克，非实测；不计另加盐或胡椒。",
+      "match": {
+        "food_identity": "小扁豆大麦番茄浓汤",
+        "state": "cooked",
+        "cooking_method": "simmer_and_puree",
+        "edible_part": "保留汤汁并打泥后的浓汤",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "另加盐、胡椒、鲜奶油及装饰",
+          "弃汁或配比改变的版本"
+        ]
+      },
+      "ingredients": [
+        {
+          "key": "lentils",
+          "name": "干小扁豆",
+          "source_state": "raw",
+          "quantity": {
+            "value": 190,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本项目家庭配方示例可食克数，状态与成分来源一致。"
+          },
+          "food": {
+            "fdc_id": 172420,
+            "description": "Lentils, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "bf226233480eaf25c1f3b830c330bbeaea6a959caba0bedf604c75790294b13a"
+          }
+        },
+        {
+          "key": "barley",
+          "name": "干珍珠大麦",
+          "source_state": "raw",
+          "quantity": {
+            "value": 25,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本项目家庭配方示例可食克数，状态与成分来源一致。"
+          },
+          "food": {
+            "fdc_id": 170284,
+            "description": "Barley, pearled, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "b0023858071c109aa20bfae86a82133af4067392ee5368e120382abfb340925f"
+          }
+        },
+        {
+          "key": "butter",
+          "name": "无盐黄油",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 14,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本项目家庭配方示例可食克数，状态与成分来源一致。"
+          },
+          "food": {
+            "fdc_id": 173430,
+            "description": "Butter, without salt",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "93ff39490ae9730e69955bf83013e9390975548a8bb2b72763a98c575e2cddff"
+          }
+        },
+        {
+          "key": "onion",
+          "name": "生洋葱净重",
+          "source_state": "raw",
+          "quantity": {
+            "value": 110,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本项目家庭配方示例可食克数，状态与成分来源一致。"
+          },
+          "food": {
+            "fdc_id": 170000,
+            "description": "Onions, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "fe11efa3ee637efd359b276359909d4c0a03ac9258b645d5f12a37bb4e6998f9"
+          }
+        },
+        {
+          "key": "tomato",
+          "name": "生番茄去皮去籽净重",
+          "source_state": "raw",
+          "quantity": {
+            "value": 220,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本项目家庭配方示例可食克数，状态与成分来源一致。"
+          },
+          "food": {
+            "fdc_id": 170457,
+            "description": "Tomatoes, red, ripe, raw, year round average",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "7a6f6fda4ed26d644a4028cec1e4deb52bcd7fb31f563559468b93b55a02cf71"
+          }
+        },
+        {
+          "key": "water",
+          "name": "饮用水",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 720,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "估算使用称重的 720 克水，对应家用示例的约 720 毫升。"
+          },
+          "food": {
+            "fdc_id": 173647,
+            "description": "Beverages, water, tap, drinking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 1150,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "is_measured": false,
+        "evidence": "家庭份模拟出锅可食重 1150 克，计收汁及锅壁损失，为估算参数而非实测。"
+      },
+      "process": {
+        "method": "simmer",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "assumptions": [
+        "2–3 人家庭示例，按列明配方、全保留黄油和汤汁估算，未做烹饪损失校正；不计另加盐或胡椒。",
+        "番茄净重使用通用生番茄果肉成分参考，去皮去籽对实际成分有影响。"
+      ],
+      "uncertainty": [
+        "黄油保留量、番茄品种、煮制蒸发量与搅拌损耗会改变成品数值。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-26",
+        "checks": {
+          "food_identity": "小扁豆大麦番茄浓汤",
+          "state_and_cooking": "simmer_and_puree",
+          "edible_part": "保留汤汁并打泥后的浓汤",
+          "additions": "2–3 人家庭示例，按列明配方、全保留黄油和汤汁估算，未做烹饪损失校正；不计另加盐或胡椒。",
+          "brand": "通用来源，无指定品牌。",
+          "recipe_version": "0ad881c7c4aeca6a2fdcbdce909b7d3fe4a497d7"
+        },
+        "evidence": [
+          {
+            "url": "https://en.wikibooks.org/w/index.php?title=Cookbook:Lentil,_Barley,_and_Tomato_Soup&oldid=4518430",
+            "note": "Wikibooks 固定版本及本项目中文改编口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/172420/nutrients",
+            "note": "核对食品描述、成分状态和原始快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170284/nutrients",
+            "note": "核对食品描述、成分状态和原始快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173430/nutrients",
+            "note": "核对食品描述、成分状态和原始快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170000/nutrients",
+            "note": "核对食品描述、成分状态和原始快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170457/nutrients",
+            "note": "核对食品描述、成分状态和原始快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "核对食品描述、成分状态和原始快照摘要。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wikibooks-boiled-chickpeas-v1",
+      "version": "1",
+      "recipe_id": "catalog-wikibooks-boiled-chickpeas",
+      "recipe_blob_sha": "8deeb858cf84db91fb9f58e100c230ee11689c47",
+      "default_for_artwork": true,
+      "recipe_basis": "source_recipe",
+      "method": "usda_direct",
+      "food": {
+        "fdc_id": 173757,
+        "description": "Chickpeas (garbanzo beans, bengal gram), mature seeds, cooked, boiled, without salt",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "5f51a0667c18a23034017c3cf641fa1afef0d1e99ca872f0c08fb81f0d345c5d"
+      },
+      "scope": "每 100 克清煮鹰嘴豆。按煮熟后沥干的可食净重记录；不含油、盐、醋及芹菜。",
+      "match": {
+        "food_identity": "不加盐水煮鹰嘴豆",
+        "state": "cooked",
+        "cooking_method": "boiled",
+        "edible_part": "煮熟沥水的鹰嘴豆",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "干鹰嘴豆",
+          "盐水罐头、煮豆水及额外油盐醋",
+          "原方与芹菜同煮的做法"
+        ]
+      },
+      "assumptions": [
+        "按煮熟后沥干的可食净重记录；不含油、盐、醋及芹菜。"
+      ],
+      "uncertainty": [
+        "品种和煮后吸水量可能影响每 100 克营养。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-27",
+        "checks": {
+          "food_identity": "不加盐水煮鹰嘴豆",
+          "state_and_cooking": "boiled",
+          "edible_part": "煮熟沥水的鹰嘴豆",
+          "additions": "按煮熟后沥干的可食净重记录；不含油、盐、醋及芹菜。",
+          "brand": "通用来源，无指定品牌。",
+          "recipe_version": "8deeb858cf84db91fb9f58e100c230ee11689c47"
+        },
+        "evidence": [
+          {
+            "url": "https://en.wikibooks.org/w/index.php?title=Cookbook:Simple_Boiled_Chickpeas&oldid=4515564",
+            "note": "Wikibooks 固定修订及本项目中文改编口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173757/nutrients",
+            "note": "核对食品身份、加工状态和原始快照摘要。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "wikibooks-mjeddrah-v1",
+      "version": "1",
+      "recipe_id": "catalog-wikibooks-mjeddrah",
+      "recipe_blob_sha": "b0f5843d5720fe8d4b0c4412da6cb554cd2ab4ef",
+      "default_for_artwork": true,
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "method": "usda_recipe_estimate",
+      "scope": "每 100 克家庭版扁豆糙米炖饭，假设出锅成品 800 克，非实测。包含橄榄油和孜然，不含另加盐、胡椒或乳品。",
+      "match": {
+        "food_identity": "黎巴嫩家庭版小扁豆糙米炖饭",
+        "state": "cooked",
+        "cooking_method": "simmer",
+        "edible_part": "出锅后含保留汤汁的整道软饭",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "另加盐或胡椒",
+          "原方的可选蔬菜、其他香料、酸奶和奶酪"
+        ]
+      },
+      "ingredients": [
+        {
+          "key": "lentils",
+          "name": "干棕色小扁豆",
+          "source_state": "raw",
+          "quantity": {
+            "value": 90,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "家庭配方示例的可食净重；豆和米用泡发前干重。"
+          },
+          "food": {
+            "fdc_id": 172420,
+            "description": "Lentils, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "bf226233480eaf25c1f3b830c330bbeaea6a959caba0bedf604c75790294b13a"
+          }
+        },
+        {
+          "key": "brown-rice",
+          "name": "干长粒糙米",
+          "source_state": "raw",
+          "quantity": {
+            "value": 90,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "家庭配方示例的可食净重；豆和米用泡发前干重。"
+          },
+          "food": {
+            "fdc_id": 169703,
+            "description": "Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "a4627f33313892ed221770e7bfb1dc748ada773121845a681709381867dec90a"
+          }
+        },
+        {
+          "key": "onion",
+          "name": "生洋葱净重",
+          "source_state": "raw",
+          "quantity": {
+            "value": 70,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "家庭配方示例的可食净重；豆和米用泡发前干重。"
+          },
+          "food": {
+            "fdc_id": 170000,
+            "description": "Onions, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "fe11efa3ee637efd359b276359909d4c0a03ac9258b645d5f12a37bb4e6998f9"
+          }
+        },
+        {
+          "key": "olive-oil",
+          "name": "橄榄油",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 18,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "家庭配方示例的可食净重；豆和米用泡发前干重。"
+          },
+          "food": {
+            "fdc_id": 171413,
+            "description": "Oil, olive, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "3a5b79a994021cbb78c58bcad16df30d6e6c78bac9e34cc8f666bbcbe73ecf38"
+          }
+        },
+        {
+          "key": "cumin",
+          "name": "孜然",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 1,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "家庭配方示例的可食净重；豆和米用泡发前干重。"
+          },
+          "food": {
+            "fdc_id": 170923,
+            "description": "Spices, cumin seed",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "6547255bf1215d1fcd23761e65196917deba938e9146f06b3d720ce06a33b5ac"
+          }
+        },
+        {
+          "key": "water",
+          "name": "饮用水",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 650,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "家庭配方示例的可食净重；豆和米用泡发前干重。"
+          },
+          "food": {
+            "fdc_id": 173647,
+            "description": "Beverages, water, tap, drinking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 800,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "is_measured": false,
+        "evidence": "考虑有盖炖制的水分损失，按 800 克可食成品模拟；非称重实测或文献出成率。"
+      },
+      "process": {
+        "method": "simmer",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "assumptions": [
+        "2–3 人家庭示例；假设出锅 800 克，保留入锅橄榄油和炖煮汤汁；不加盐或胡椒，未做烹饪损失校正。",
+        "通用干小扁豆成分适用于此家庭示例；忽略淘洗、泡发弃水中的少量营养损失。"
+      ],
+      "uncertainty": [
+        "泡发、蒸发、额外补水及锅中留油都会改变每 100 克营养。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-27",
+        "checks": {
+          "food_identity": "黎巴嫩家庭版小扁豆糙米炖饭",
+          "state_and_cooking": "simmer",
+          "edible_part": "出锅后含保留汤汁的整道软饭",
+          "additions": "2–3 人家庭示例；假设出锅 800 克，保留入锅橄榄油和炖煮汤汁；不加盐或胡椒，未做烹饪损失校正。",
+          "brand": "通用来源，无指定品牌。",
+          "recipe_version": "b0f5843d5720fe8d4b0c4412da6cb554cd2ab4ef"
+        },
+        "evidence": [
+          {
+            "url": "https://en.wikibooks.org/w/index.php?title=Cookbook:Lentils_and_Rice_(Mjeddrah)&oldid=4518799",
+            "note": "Wikibooks 固定修订及本项目中文改编口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/172420/nutrients",
+            "note": "核对食品身份、加工状态和原始快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169703/nutrients",
+            "note": "核对食品身份、加工状态和原始快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170000/nutrients",
+            "note": "核对食品身份、加工状态和原始快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171413/nutrients",
+            "note": "核对食品身份、加工状态和原始快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170923/nutrients",
+            "note": "核对食品身份、加工状态和原始快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "核对食品身份、加工状态和原始快照摘要。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "homemade-black-rice-steamed-cake-v1",
+      "version": "1",
+      "recipe_id": "catalog-homemade-black-rice-steamed-cake",
+      "recipe_blob_sha": "10c3d099e19983417ac5c724319f96a4326f2e3a",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每 100 克家常黑米蒸糕。限本家庭配方，整盘熟糕假设 285 克，非实测；不加油。",
+      "match": {
+        "food_identity": "打发鸡蛋支撑的无油黑米蒸糕",
+        "state": "cooked",
+        "cooking_method": "covered_steaming",
+        "edible_part": "脱模后的可食熟糕",
+        "oil_added": false,
+        "sugar_added": true,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "韩式黑米条形年糕、黑糯米年糕",
+          "油、馅料及额外糖"
+        ]
+      },
+      "ingredients": [
+        {
+          "key": "black-rice",
+          "name": "干非糯黑米细粉",
+          "source_state": "raw",
+          "quantity": {
+            "value": 110,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本项目家庭示例实际用入配方的可食净重。"
+          },
+          "food": {
+            "description": "멥쌀, 현미, 흑미, 생것",
+            "snapshot_sha256": "ccff7650009ee18fae985d9f49a1a0d8ffedb5129e759134c8d1af5f6be68457",
+            "data_type": "KRDA Standard Food Composition DB",
+            "provider": "krda",
+            "food_id": "A0080000020a"
+          }
+        },
+        {
+          "key": "rice-flour",
+          "name": "非糯米粉",
+          "source_state": "raw",
+          "quantity": {
+            "value": 35,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本项目家庭示例实际用入配方的可食净重。"
+          },
+          "food": {
+            "description": "こめ　［うるち米製品］　米粉",
+            "snapshot_sha256": "bb63c9fd89acb95ad86d71832c936510278e413b5e4f1beb7aa3fe1bd5f2666d",
+            "data_type": "MEXT Standard Tables",
+            "provider": "mext",
+            "food_id": "01158"
+          }
+        },
+        {
+          "key": "egg",
+          "name": "全生鸡蛋（去壳）",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本项目家庭示例实际用入配方的可食净重。"
+          },
+          "food": {
+            "description": "Egg, whole, raw, fresh",
+            "snapshot_sha256": "f778a47f0b7d8141722f13a081115104573512342cd09521168eed671c2db251",
+            "data_type": "SR Legacy",
+            "fdc_id": 171287
+          }
+        },
+        {
+          "key": "sugar",
+          "name": "白砂糖",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 25,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本项目家庭示例实际用入配方的可食净重。"
+          },
+          "food": {
+            "description": "Sugars, granulated",
+            "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf",
+            "data_type": "SR Legacy",
+            "fdc_id": 169655
+          }
+        },
+        {
+          "key": "water",
+          "name": "饮用水",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 25,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本项目家庭示例实际用入配方的可食净重。"
+          },
+          "food": {
+            "description": "Beverages, water, tap, drinking",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+            "data_type": "SR Legacy",
+            "fdc_id": 173647
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 285,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "is_measured": false,
+        "evidence": "按 2–3 人家庭蒸制示例估算，熟糕净重假设 285 克，非实测或官方出成率。"
+      },
+      "process": {
+        "method": "covered_steaming",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "assumptions": [
+        "黑米以磨筛后实际入糕的干粉净重记录；蛋白和蛋黄均保留。",
+        "按熟糕模拟重量归一；蒸锅用水不计，未做烹饪损失校正。"
+      ],
+      "uncertainty": [
+        "黑米品种、磨粉筛损及蒸制含水量会影响实际营养。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-27",
+        "checks": {
+          "food_identity": "打发鸡蛋支撑的无油黑米蒸糕",
+          "state_and_cooking": "米粉与其他原料按各自生熟状态计入，成品为带盖蒸制。",
+          "edible_part": "以脱模熟糕可食净重作为分母，非实测。",
+          "additions": "黑米以磨筛后实际入糕的干粉净重记录；蛋白和蛋黄均保留。",
+          "brand": "家庭做法，无指定品牌；不用于品牌标签。",
+          "recipe_version": "10c3d099e19983417ac5c724319f96a4326f2e3a"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/homemade-black-rice-steamed-cake.md",
+            "note": "本项目原始家庭配方和成品重量假设。"
+          },
+          {
+            "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+            "note": "已核对成分表食品编号 A0080000020a、可食状态及快照摘要。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01158_7",
+            "note": "已核对成分表食品编号 01158、可食状态及快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171287/nutrients",
+            "note": "已核对成分表食品编号 171287、可食状态及快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+            "note": "已核对成分表食品编号 169655、可食状态及快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "已核对成分表食品编号 173647、可食状态及快照摘要。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "red-bean-songgao-v1",
+      "version": "1",
+      "recipe_id": "catalog-red-bean-songgao",
+      "recipe_blob_sha": "940d7b19ae97dd85a82397cf4287dd6e55a75a3d",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "scope": "每 100 克豆沙松糕。限本家庭配方，整盘熟糕假设 335 克，非实测；不加油。",
+      "match": {
+        "food_identity": "夹自制无油赤豆沙的江南风味松糕",
+        "state": "cooked",
+        "cooking_method": "covered_steaming",
+        "edible_part": "脱模后的可食熟糕",
+        "oil_added": false,
+        "sugar_added": true,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "市售豆沙、油脂、坚果及其他馅料",
+          "发糕、紧实年糕和韩式松片"
+        ]
+      },
+      "ingredients": [
+        {
+          "key": "rice-flour",
+          "name": "非糯米粉",
+          "source_state": "raw",
+          "quantity": {
+            "value": 100,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本项目家庭示例实际用入配方的可食净重。"
+          },
+          "food": {
+            "description": "こめ　［うるち米製品］　米粉",
+            "snapshot_sha256": "bb63c9fd89acb95ad86d71832c936510278e413b5e4f1beb7aa3fe1bd5f2666d",
+            "data_type": "MEXT Standard Tables",
+            "provider": "mext",
+            "food_id": "01158"
+          }
+        },
+        {
+          "key": "glutinous-rice-flour",
+          "name": "白糯米粉",
+          "source_state": "raw",
+          "quantity": {
+            "value": 45,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本项目家庭示例实际用入配方的可食净重。"
+          },
+          "food": {
+            "description": "찹쌀, 백미, 가루",
+            "snapshot_sha256": "8c612902ad255255e3edd4a1557d3e4e617d6e8a88d061013e03f11fa2d646fb",
+            "data_type": "KRDA Standard Food Composition DB",
+            "provider": "krda",
+            "food_id": "A0380000005a"
+          }
+        },
+        {
+          "key": "sugar",
+          "name": "白砂糖",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 30,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本项目家庭示例实际用入配方的可食净重。"
+          },
+          "food": {
+            "description": "Sugars, granulated",
+            "snapshot_sha256": "2be356829c925592a894d5ba45bd573eb5d8739be5ce9ad67ec5887e71e201cf",
+            "data_type": "SR Legacy",
+            "fdc_id": 169655
+          }
+        },
+        {
+          "key": "water",
+          "name": "饮用水",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 75,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本项目家庭示例实际用入配方的可食净重。"
+          },
+          "food": {
+            "description": "Beverages, water, tap, drinking",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+            "data_type": "SR Legacy",
+            "fdc_id": 173647
+          }
+        },
+        {
+          "key": "adzuki",
+          "name": "熟无盐赤小豆（沥水）",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 95,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本项目家庭示例实际用入配方的可食净重。"
+          },
+          "food": {
+            "description": "Beans, adzuki, mature seeds, cooked, boiled, without salt",
+            "snapshot_sha256": "3e9cb0d8282e85c938c8cbda7a73a846e041c0a07f13cc3a4583d84888a2601d",
+            "data_type": "SR Legacy",
+            "fdc_id": 173728
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 335,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "is_measured": false,
+        "evidence": "按 2–3 人家庭蒸制示例估算，熟糕净重假设 335 克，非实测或官方出成率。"
+      },
+      "process": {
+        "method": "covered_steaming",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "assumptions": [
+        "计入糕粉用糖18克和豆沙用糖12克，赤小豆按煮熟沥水后的克数。",
+        "按熟糕模拟重量归一；蒸锅用水不计，未做烹饪损失校正。"
+      ],
+      "uncertainty": [
+        "豆沙收水程度、米粉吸水和蒸制水分变化会影响实际营养。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-27",
+        "checks": {
+          "food_identity": "夹自制无油赤豆沙的江南风味松糕",
+          "state_and_cooking": "米粉与其他原料按各自生熟状态计入，成品为带盖蒸制。",
+          "edible_part": "以脱模熟糕可食净重作为分母，非实测。",
+          "additions": "计入糕粉用糖18克和豆沙用糖12克，赤小豆按煮熟沥水后的克数。",
+          "brand": "家庭做法，无指定品牌；不用于品牌标签。",
+          "recipe_version": "940d7b19ae97dd85a82397cf4287dd6e55a75a3d"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/red-bean-songgao.md",
+            "note": "本项目原始家庭配方和成品重量假设。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01158_7",
+            "note": "已核对成分表食品编号 01158、可食状态及快照摘要。"
+          },
+          {
+            "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+            "note": "已核对成分表食品编号 A0380000005a、可食状态及快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169655/nutrients",
+            "note": "已核对成分表食品编号 169655、可食状态及快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "已核对成分表食品编号 173647、可食状态及快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173728/nutrients",
+            "note": "已核对成分表食品编号 173728、可食状态及快照摘要。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lean-pork-meatball-soup-with-broth-v1",
+      "version": "1",
+      "recipe_id": "catalog-lean-pork-meatball-soup",
+      "recipe_blob_sha": "33f4ede9465601b3fb87c351c8cfbae0c0c04369",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "serving_g": 435,
+      "scope": "一人份连葱盐清汤吃，假设成品约 435 克；不含辣油、高汤或额外调味。 家庭假设，非实测。",
+      "match": {
+        "food_identity": "红薯淀粉和瘦里脊制丸，配葱盐清汤",
+        "state": "cooked",
+        "cooking_method": "steam_and_serve_in_clear_broth",
+        "edible_part": "熟肉丸、蒸汁与葱盐清汤",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "辣椒油、调味粉或高汤",
+          "只吃丸子的吃法"
+        ]
+      },
+      "ingredients": [
+        {
+          "key": "pork",
+          "name": "去筋膜生猪里脊",
+          "source_state": "raw",
+          "quantity": {
+            "value": 130,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+          },
+          "food": {
+            "description": "Pork, fresh, loin, tenderloin, separable lean only, raw",
+            "snapshot_sha256": "b04c119ef19e062456cc68c825a6c375ad4862756630d29e55cce535c18175e7",
+            "data_type": "SR Legacy",
+            "fdc_id": 168249
+          }
+        },
+        {
+          "key": "sweet-potato-starch",
+          "name": "红薯淀粉",
+          "source_state": "raw",
+          "quantity": {
+            "value": 24,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+          },
+          "food": {
+            "description": "＜でん粉・でん粉製品＞　（でん粉類）　さつまいもでん粉",
+            "snapshot_sha256": "94572fc8b5297c2c8df9efd816ea3316d0d9ad4cd5c1a1ffb9cb1a061200466b",
+            "data_type": "MEXT Standard Tables",
+            "provider": "mext",
+            "food_id": "02033"
+          }
+        },
+        {
+          "key": "meat-water",
+          "name": "调肉糜用水",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 20,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+          },
+          "food": {
+            "description": "Beverages, water, tap, drinking",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+            "data_type": "SR Legacy",
+            "fdc_id": 173647
+          }
+        },
+        {
+          "key": "broth-water",
+          "name": "清汤用水",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 275,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+          },
+          "food": {
+            "description": "Beverages, water, tap, drinking",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+            "data_type": "SR Legacy",
+            "fdc_id": 173647
+          }
+        },
+        {
+          "key": "salt",
+          "name": "食盐",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 1,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+          },
+          "food": {
+            "description": "Salt, table",
+            "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc",
+            "data_type": "SR Legacy",
+            "fdc_id": 173468
+          }
+        },
+        {
+          "key": "scallion",
+          "name": "生葱花",
+          "source_state": "raw",
+          "quantity": {
+            "value": 4,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+          },
+          "food": {
+            "description": "Onions, spring or scallions (includes tops and bulb), raw",
+            "snapshot_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec",
+            "data_type": "SR Legacy",
+            "fdc_id": 170005
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 435,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "servings": {
+          "min": 1,
+          "max": 1
+        },
+        "is_measured": false,
+        "evidence": "按正文所列操作和食材克重模拟约 435 克可食成品，非实测或官方出成率。"
+      },
+      "process": {
+        "method": "covered_steaming",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "assumptions": [
+        "肉丸先蒸，蒸汁与葱盐清汤均计入。",
+        "未做烹饪损失校正。"
+      ],
+      "uncertainty": [
+        "清汤余量和蒸制失水量改变实际食用的克重与钠。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-27",
+        "checks": {
+          "food_identity": "红薯淀粉和瘦里脊制丸，配葱盐清汤",
+          "state_and_cooking": "steam_and_serve_in_clear_broth",
+          "edible_part": "熟肉丸、蒸汁与葱盐清汤",
+          "additions": "肉丸先蒸，蒸汁与葱盐清汤均计入。",
+          "brand": "家庭做法，无指定品牌。",
+          "recipe_version": "33f4ede9465601b3fb87c351c8cfbae0c0c04369"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/lean-pork-meatball-soup.md",
+            "note": "本项目家庭配方、配料分支和重量假设。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168249/nutrients",
+            "note": "已核对成分表食品 168249 的身份、可食状态及快照摘要。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02033_7",
+            "note": "已核对成分表食品 02033 的身份、可食状态及快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "已核对成分表食品 173647 的身份、可食状态及快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+            "note": "已核对成分表食品 173468 的身份、可食状态及快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+            "note": "已核对成分表食品 170005 的身份、可食状态及快照摘要。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "lean-pork-meatball-soup-meatballs-only-v1",
+      "version": "1",
+      "recipe_id": "catalog-lean-pork-meatball-soup",
+      "recipe_blob_sha": "33f4ede9465601b3fb87c351c8cfbae0c0c04369",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "default_for_artwork": false,
+      "method": "recipe_estimate",
+      "serving_g": 165,
+      "scope": "只吃肉丸并保留少量盘中蒸汁，不加葱盐汤；一人份假设约 165 克。 家庭假设，非实测。",
+      "match": {
+        "food_identity": "红薯淀粉与瘦里脊蒸熟成丸，不加葱盐汤",
+        "state": "cooked",
+        "cooking_method": "covered_steaming",
+        "edible_part": "熟肉丸及少量蒸汁",
+        "oil_added": false,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "葱盐汤、辣椒油与蘸料",
+          "在汤里煮熟且只捞丸子的其他配方"
+        ]
+      },
+      "ingredients": [
+        {
+          "key": "pork",
+          "name": "去筋膜生猪里脊",
+          "source_state": "raw",
+          "quantity": {
+            "value": 130,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+          },
+          "food": {
+            "description": "Pork, fresh, loin, tenderloin, separable lean only, raw",
+            "snapshot_sha256": "b04c119ef19e062456cc68c825a6c375ad4862756630d29e55cce535c18175e7",
+            "data_type": "SR Legacy",
+            "fdc_id": 168249
+          }
+        },
+        {
+          "key": "sweet-potato-starch",
+          "name": "红薯淀粉",
+          "source_state": "raw",
+          "quantity": {
+            "value": 24,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+          },
+          "food": {
+            "description": "＜でん粉・でん粉製品＞　（でん粉類）　さつまいもでん粉",
+            "snapshot_sha256": "94572fc8b5297c2c8df9efd816ea3316d0d9ad4cd5c1a1ffb9cb1a061200466b",
+            "data_type": "MEXT Standard Tables",
+            "provider": "mext",
+            "food_id": "02033"
+          }
+        },
+        {
+          "key": "meat-water",
+          "name": "调肉糜用水",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 20,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+          },
+          "food": {
+            "description": "Beverages, water, tap, drinking",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+            "data_type": "SR Legacy",
+            "fdc_id": 173647
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 165,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "servings": {
+          "min": 1,
+          "max": 1
+        },
+        "is_measured": false,
+        "evidence": "按正文所列操作和食材克重模拟约 165 克可食成品，非实测或官方出成率。"
+      },
+      "process": {
+        "method": "covered_steaming",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "assumptions": [
+        "肉丸用无盐肉糜单独蒸制，按保留盘中蒸汁估算；不把盐汤的营养与重量全部算给丸子。",
+        "未做烹饪损失校正。"
+      ],
+      "uncertainty": [
+        "蒸汁留存量和丸子失水量会改变实际值。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-27",
+        "checks": {
+          "food_identity": "红薯淀粉与瘦里脊蒸熟成丸，不加葱盐汤",
+          "state_and_cooking": "covered_steaming",
+          "edible_part": "熟肉丸及少量蒸汁",
+          "additions": "肉丸用无盐肉糜单独蒸制，按保留盘中蒸汁估算；不把盐汤的营养与重量全部算给丸子。",
+          "brand": "家庭做法，无指定品牌。",
+          "recipe_version": "33f4ede9465601b3fb87c351c8cfbae0c0c04369"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/lean-pork-meatball-soup.md",
+            "note": "本项目家庭配方、配料分支和重量假设。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168249/nutrients",
+            "note": "已核对成分表食品 168249 的身份、可食状态及快照摘要。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=2_02033_7",
+            "note": "已核对成分表食品 02033 的身份、可食状态及快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "已核对成分表食品 173647 的身份、可食状态及快照摘要。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "chicken-vegetable-wrap-v1",
+      "version": "1",
+      "recipe_id": "catalog-chicken-vegetable-wrap",
+      "recipe_blob_sha": "62fc5ed103dc1135512027629781bf663fe74fb3",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "serving_g": 233,
+      "scope": "一卷约 233 克，含假设熟重 78 克的自制全麦饼皮、熟鸡胸 95 克和生蔬菜 60 克；不含另配酱。 家庭假设，非实测。",
+      "match": {
+        "food_identity": "自制全麦薄饼卷熟去皮鸡胸、生菜及黄瓜",
+        "state": "cooked",
+        "cooking_method": "griddle_flatbread_then_assemble",
+        "edible_part": "卷饼皮和全部可食夹料",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "市售饼皮、手抓饼皮",
+          "额外油、沙拉酱或其他酱汁"
+        ]
+      },
+      "ingredients": [
+        {
+          "key": "whole-wheat",
+          "name": "强力全麦面粉",
+          "source_state": "raw",
+          "quantity": {
+            "value": 55,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+          },
+          "food": {
+            "description": "こむぎ　［小麦粉］　強力粉　全粒粉",
+            "snapshot_sha256": "ffd18047526026837b1fabd9e2225a73b42629cde2bdac9d6e12ff0589ea24db",
+            "data_type": "MEXT Standard Tables",
+            "provider": "mext",
+            "food_id": "01023"
+          }
+        },
+        {
+          "key": "dough-water",
+          "name": "和面用水",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 36,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+          },
+          "food": {
+            "description": "Beverages, water, tap, drinking",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+            "data_type": "SR Legacy",
+            "fdc_id": 173647
+          }
+        },
+        {
+          "key": "oil",
+          "name": "大豆食用油",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 3,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+          },
+          "food": {
+            "description": "Oil, soybean, salad or cooking",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a",
+            "data_type": "SR Legacy",
+            "fdc_id": 171411
+          }
+        },
+        {
+          "key": "chicken",
+          "name": "清水煮去皮鸡胸肉",
+          "source_state": "cooked",
+          "quantity": {
+            "value": 95,
+            "unit": "g",
+            "state": "cooked",
+            "edible": true,
+            "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+          },
+          "food": {
+            "description": "Chicken, broilers or fryers, breast, meat only, cooked, stewed",
+            "snapshot_sha256": "b4b97d48d8b41aca60d51bcdc2cdab20a7ee6c3ea335791716854c3db1b6c01e",
+            "data_type": "SR Legacy",
+            "fdc_id": 171478
+          }
+        },
+        {
+          "key": "lettuce",
+          "name": "生菜净重",
+          "source_state": "raw",
+          "quantity": {
+            "value": 25,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+          },
+          "food": {
+            "description": "Lettuce, green leaf, raw",
+            "snapshot_sha256": "f43b29f47af06d2143a4f97c320cdeb20e42abfdaeed6536e8582c0897c00484",
+            "data_type": "SR Legacy",
+            "fdc_id": 169249
+          }
+        },
+        {
+          "key": "cucumber",
+          "name": "带皮黄瓜净重",
+          "source_state": "raw",
+          "quantity": {
+            "value": 35,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+          },
+          "food": {
+            "description": "Cucumber, with peel, raw",
+            "snapshot_sha256": "5b2f14993c985d167d196fe527257c5d64d0560545de642606ced194a6303f1b",
+            "data_type": "SR Legacy",
+            "fdc_id": 168409
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 233,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "servings": {
+          "min": 1,
+          "max": 1
+        },
+        "is_measured": false,
+        "evidence": "按正文所列操作和食材克重模拟约 233 克可食成品，非实测或官方出成率。"
+      },
+      "process": {
+        "method": "pan_fry",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "assumptions": [
+        "仅饼皮需烙熟，熟皮假设 78 克，饼皮中的 3 克油计入；鸡胸和蔬菜按组装时的可食克数。",
+        "未做烹饪损失校正。"
+      ],
+      "uncertainty": [
+        "饼皮的受热蒸发量、熟鸡胸和蔬菜含水量改变每百克营养。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-27",
+        "checks": {
+          "food_identity": "自制全麦薄饼卷熟去皮鸡胸、生菜及黄瓜",
+          "state_and_cooking": "griddle_flatbread_then_assemble",
+          "edible_part": "卷饼皮和全部可食夹料",
+          "additions": "仅饼皮需烙熟，熟皮假设 78 克，饼皮中的 3 克油计入；鸡胸和蔬菜按组装时的可食克数。",
+          "brand": "家庭做法，无指定品牌。",
+          "recipe_version": "62fc5ed103dc1135512027629781bf663fe74fb3"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/chicken-vegetable-wrap.md",
+            "note": "本项目家庭配方、配料分支和重量假设。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01023_7",
+            "note": "已核对成分表食品 01023 的身份、可食状态及快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "已核对成分表食品 173647 的身份、可食状态及快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "已核对成分表食品 171411 的身份、可食状态及快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171478/nutrients",
+            "note": "已核对成分表食品 171478 的身份、可食状态及快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169249/nutrients",
+            "note": "已核对成分表食品 169249 的身份、可食状态及快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168409/nutrients",
+            "note": "已核对成分表食品 168409 的身份、可食状态及快照摘要。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "multigrain-egg-jianbing-v1",
+      "version": "1",
+      "recipe_id": "catalog-multigrain-egg-jianbing",
+      "recipe_blob_sha": "72376cb6c30689fbc564e4d31f09bc3874f5b9e5",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "default_for_artwork": true,
+      "method": "recipe_estimate",
+      "serving_g": 170,
+      "scope": "一张约 170 克，小米粉、玉米面、小麦粉和鸡蛋；不夹薄脆或油条，不刷酱。 家庭假设，非实测。",
+      "match": {
+        "food_identity": "小米玉米与小麦粉摊成的杂粮鸡蛋薄煎饼",
+        "state": "cooked",
+        "cooking_method": "pan_fry",
+        "edible_part": "摊熟后的带蛋折饼",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "煎饼果子、含薄脆或油条的同类饼",
+          "另加火腿、酱料和油"
+        ]
+      },
+      "ingredients": [
+        {
+          "key": "millet",
+          "name": "干小米磨粉",
+          "source_state": "raw",
+          "quantity": {
+            "value": 25,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+          },
+          "food": {
+            "description": "Millet, raw",
+            "snapshot_sha256": "570b6f199768befdc11cd2366504040c62ff80a38bdaa9f0ebca9ca194f0f8aa",
+            "data_type": "SR Legacy",
+            "fdc_id": 169702
+          }
+        },
+        {
+          "key": "cornmeal",
+          "name": "黄色细玉米面",
+          "source_state": "raw",
+          "quantity": {
+            "value": 20,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+          },
+          "food": {
+            "description": "とうもろこし　コーンミール　黄色種",
+            "snapshot_sha256": "efa55e2e3d99e0f5f233fbe2308b20f093d9ea77bfea15ace28636ff0602490c",
+            "data_type": "MEXT Standard Tables",
+            "provider": "mext",
+            "food_id": "01132"
+          }
+        },
+        {
+          "key": "wheat",
+          "name": "中筋小麦面粉",
+          "source_state": "raw",
+          "quantity": {
+            "value": 25,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+          },
+          "food": {
+            "description": "Wheat flour, white, all-purpose, unenriched",
+            "snapshot_sha256": "9529ab04b7250be51b5c0c07f0d2d05640567e599995014ea39182b5ea0641d7",
+            "data_type": "SR Legacy",
+            "fdc_id": 169761
+          }
+        },
+        {
+          "key": "water",
+          "name": "调面糊用水",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 90,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+          },
+          "food": {
+            "description": "Beverages, water, tap, drinking",
+            "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+            "data_type": "SR Legacy",
+            "fdc_id": 173647
+          }
+        },
+        {
+          "key": "salt",
+          "name": "食盐",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 1,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+          },
+          "food": {
+            "description": "Salt, table",
+            "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc",
+            "data_type": "SR Legacy",
+            "fdc_id": 173468
+          }
+        },
+        {
+          "key": "egg",
+          "name": "全鸡蛋净液",
+          "source_state": "raw",
+          "quantity": {
+            "value": 50,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+          },
+          "food": {
+            "description": "Egg, whole, raw, fresh",
+            "snapshot_sha256": "f778a47f0b7d8141722f13a081115104573512342cd09521168eed671c2db251",
+            "data_type": "SR Legacy",
+            "fdc_id": 171287
+          }
+        },
+        {
+          "key": "scallion",
+          "name": "生葱花",
+          "source_state": "raw",
+          "quantity": {
+            "value": 5,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+          },
+          "food": {
+            "description": "Onions, spring or scallions (includes tops and bulb), raw",
+            "snapshot_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec",
+            "data_type": "SR Legacy",
+            "fdc_id": 170005
+          }
+        },
+        {
+          "key": "oil",
+          "name": "大豆食用油",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 4,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "本家庭一人份配方的可食净重，按列明的生熟状态计。"
+          },
+          "food": {
+            "description": "Oil, soybean, salad or cooking",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a",
+            "data_type": "SR Legacy",
+            "fdc_id": 171411
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 170,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "servings": {
+          "min": 1,
+          "max": 1
+        },
+        "is_measured": false,
+        "evidence": "按正文所列操作和食材克重模拟约 170 克可食成品，非实测或官方出成率。"
+      },
+      "process": {
+        "method": "pan_fry",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "assumptions": [
+        "干小米按实际磨入的干粉净重；假设摊饼刷油 4 克均计入。",
+        "未做烹饪损失校正。"
+      ],
+      "uncertainty": [
+        "面糊含水、摊饼火力和锅中留油改变最终重量。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-11-27",
+        "checks": {
+          "food_identity": "小米玉米与小麦粉摊成的杂粮鸡蛋薄煎饼",
+          "state_and_cooking": "pan_fry",
+          "edible_part": "摊熟后的带蛋折饼",
+          "additions": "干小米按实际磨入的干粉净重；假设摊饼刷油 4 克均计入。",
+          "brand": "家庭做法，无指定品牌。",
+          "recipe_version": "72376cb6c30689fbc564e4d31f09bc3874f5b9e5"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/multigrain-egg-jianbing.md",
+            "note": "本项目家庭配方、配料分支和重量假设。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169702/nutrients",
+            "note": "已核对成分表食品 169702 的身份、可食状态及快照摘要。"
+          },
+          {
+            "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01132_7",
+            "note": "已核对成分表食品 01132 的身份、可食状态及快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169761/nutrients",
+            "note": "已核对成分表食品 169761 的身份、可食状态及快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+            "note": "已核对成分表食品 173647 的身份、可食状态及快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+            "note": "已核对成分表食品 173468 的身份、可食状态及快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171287/nutrients",
+            "note": "已核对成分表食品 171287 的身份、可食状态及快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+            "note": "已核对成分表食品 170005 的身份、可食状态及快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "已核对成分表食品 171411 的身份、可食状态及快照摘要。"
+          }
+        ]
+      }
     }
   ]
 }

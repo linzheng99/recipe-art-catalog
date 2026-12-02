@@ -6,6 +6,7 @@ import {
 } from "../src/lib/meal-planner.mjs";
 import { readJSON, sha256 } from "./nutrition-usda.mjs";
 import { ensure, readFoodSnapshot } from "./nutrition-model.mjs";
+import { readAdditional } from "./nutrition-additional.mjs";
 import { calculateFoodServings } from "../src/lib/nutrition-client.mjs";
 
 const validKey = (key) =>
@@ -62,58 +63,6 @@ export async function buildMealCatalog(
       );
     return snapshots.get(id);
   }
-  async function extraNutrients(id) {
-    if (!id) return {};
-    const { response } = await loadUSDA(id);
-    return Object.fromEntries(
-      [
-        ["sodium_mg", 1093, "mg"],
-        ["fiber_g", 1079, "g"],
-      ].map(([key, nutrientID, unit]) => {
-        const rows = response.foodNutrients
-          .filter((row) => (row.nutrient?.id ?? row.nutrientId) === nutrientID)
-          .map((row) => ({
-            amount: row.amount ?? row.value,
-            unit: row.nutrient?.unitName ?? row.unitName,
-          }))
-          .filter((row) => row.amount != null);
-        ensure(
-          rows.every(
-            (row) =>
-              validNumber(row.amount) &&
-              row.unit.toLowerCase() === unit &&
-              row.amount === rows[0].amount,
-          ),
-          `额外营养素单位、数值或重复记录错误 ${id} ${key}`,
-        );
-        return [key, rows[0]?.amount ?? null];
-      }),
-    );
-  }
-  async function mextNutrients(id) {
-    const { response: row } = await readJSON(
-      path.join(root, "sources/nutrition/mext", `${id}.json`),
-    );
-    ensure(
-      row.header_cells.S === "FIB-" &&
-        row.header_cells.X === "NA" &&
-        row.header_units.M.includes(" g ") &&
-        row.header_units.X.includes(" mg "),
-      `日本成分表额外营养素列或单位错误 ${id}`,
-    );
-    return Object.fromEntries(
-      [
-        ["sodium_mg", "X"],
-        ["fiber_g", "S"],
-      ].map(([key, column]) => {
-        const text = String(row.cells[column] ?? "").trim();
-        if (["", "-", "Tr", "(Tr)"].includes(text)) return [key, null];
-        const value = Number(text.replace(/^\((.+)\)$/, "$1"));
-        ensure(validNumber(value), `日本成分表额外营养素数值错误 ${id}`);
-        return [key, value];
-      }),
-    );
-  }
   const items = {};
   for (const [id, row] of Object.entries(source.items)) {
     ensure(
@@ -163,37 +112,40 @@ export async function buildMealCatalog(
         match: n.match,
       };
       ({ name, artwork_key: artworkKey } = recipe);
-      if (n.method === "usda_direct" && n.source.fdc_ids.length === 1)
-        extra = await extraNutrients(n.source.fdc_ids[0]);
-      const [external] = n.source.food_ids ?? [];
-      if (
-        n.reference_kind === "single_food_composition" &&
-        n.source.food_ids?.length === 1 &&
-        external?.provider === "mext"
-      )
-        extra = await mextNutrients(external.id);
+      extra = n.additional_nutrients?.per_100g;
     } else if (food_id) {
       const food = nutritionIndex.foods?.find((entry) => entry.id === food_id);
-      const official = calculateFoodServings(food, 1, {
-        confirmedFoodId: food_id,
-        brand: food?.brand,
-        market: food?.market,
-      });
-      ensure(
-        official.status === "available",
-        `餐食需要核对品牌、市场及官方规格 ${id}`,
-      );
-      const n = food.nutrition;
-      ({ name, artwork_key: artworkKey } = food);
-      ({ scope, basis, source: evidence } = n);
-      values = n.per_serving.nutrients;
-      ({ grams: servingGrams, label: servingLabel } = n.per_serving);
-      provenance = {
-        kind: "brand_official",
-        food_id,
-        brand: food.brand,
-        market: food.market,
-      };
+      if (
+        food?.kind === "generic_food" &&
+        food.nutrition.status === "reference"
+      ) {
+        const n = food.nutrition;
+        ({ name, artwork_key: artworkKey } = food);
+        ({ scope, basis, source: evidence, per_100g: values } = n);
+        extra = n.additional_nutrients?.per_100g;
+        provenance = { kind: "generic_food", food_id };
+      } else {
+        const official = calculateFoodServings(food, 1, {
+          confirmedFoodId: food_id,
+          brand: food?.brand,
+          market: food?.market,
+        });
+        ensure(
+          official.status === "available",
+          `餐食需要核对品牌、市场及官方规格 ${id}`,
+        );
+        const n = food.nutrition;
+        ({ name, artwork_key: artworkKey } = food);
+        ({ scope, basis, source: evidence } = n);
+        values = n.per_serving.nutrients;
+        ({ grams: servingGrams, label: servingLabel } = n.per_serving);
+        provenance = {
+          kind: "brand_official",
+          food_id,
+          brand: food.brand,
+          market: food.market,
+        };
+      }
     } else {
       ensure(
         Number.isSafeInteger(fdc_id) &&
@@ -213,7 +165,7 @@ export async function buildMealCatalog(
       ({ name, scope } = row);
       evidence = food.source;
       values = food.per_100g;
-      extra = await extraNutrients(fdc_id);
+      extra = readAdditional(snapshot).per_100g;
       basis = "per_100g";
       provenance = { kind: row.kind, fdc_id };
     }
@@ -288,8 +240,23 @@ export async function buildMealCatalog(
       `缺少主食或蛋白质食物 ${plan.id}`,
     );
     const artwork = artworkIndex.artworks[plan.id];
+    const variations = (plan.variations ?? []).map((variation) => {
+      ensure(
+        validKey(variation.id) && nonempty(variation.name),
+        "餐食变体标识缺失",
+      );
+      return {
+        ...variation,
+        default_portion: calculateMeal(plan, items, variation.changes),
+      };
+    });
+    ensure(
+      new Set(variations.map((v) => v.id)).size === variations.length,
+      "重复餐食变体",
+    );
     return {
       ...plan,
+      ...(variations.length ? { variations } : {}),
       ...(artwork ? { artwork: { variants: artwork.variants } } : {}),
       default_portion: calculateMeal(plan, items),
     };
@@ -298,6 +265,7 @@ export async function buildMealCatalog(
     schema_version: 1,
     nutrition_version: nutritionIndex.version,
     scenes: source.scenes,
+    guidance: nutritionIndex.guidance,
     items,
     meals,
   };

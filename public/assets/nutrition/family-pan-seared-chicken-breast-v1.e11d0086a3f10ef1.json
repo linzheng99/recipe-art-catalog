@@ -1,0 +1,420 @@
+{
+  "schema_version": 1,
+  "id": "family-pan-seared-chicken-breast-v1",
+  "recipe_id": "catalog-pan-seared-chicken-breast",
+  "recipe_blob_sha": "7e10d81b44b66252f7539d820fe2eb22a9aadf12",
+  "version": "1",
+  "data_version": "b679c1573911d8d3",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "usda_recipe_estimate",
+  "recipe_basis": "standardized_assumptions",
+  "estimate_confidence": "low",
+  "final_weight": {
+    "grams": 230,
+    "method": "household_recipe_assumption",
+    "basis": "standard_recipe_assumption",
+    "is_measured": false,
+    "servings": {
+      "min": 2,
+      "max": 2
+    },
+    "evidence": "项目家庭份的成品可食重量假设，未实测。"
+  },
+  "retention_correction": "not_applied",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "家庭配方，去皮去骨生鸡胸肉300克、实际吃到的油6克。假设成品可食重230克。",
+  "match": {
+    "food_identity": "少油煎鸡胸肉家庭做法",
+    "state": "cooked",
+    "cooking_method": "pan_fry",
+    "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+    "oil_added": true,
+    "sugar_added": false,
+    "sauce_added": false,
+    "brand": null,
+    "excludes": [
+      "未食用的油、汤底和不可食部分",
+      "改配、加料及未注明份量"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 179.582609,
+    "protein_g": 29.347826,
+    "carbohydrate_g": 0,
+    "fat_g": 6.026087
+  },
+  "additional_nutrients": {
+    "rules_version": "additional-nutrients-1.0.0",
+    "per_100g": {
+      "total_sugars_g": 0,
+      "added_sugars_g": null,
+      "fiber_g": 0,
+      "sodium_mg": 58.695652,
+      "saturated_fat_g": 1.141304
+    },
+    "recipe_total": {
+      "total_sugars_g": 0,
+      "added_sugars_g": null,
+      "fiber_g": 0,
+      "sodium_mg": 135,
+      "saturated_fat_g": 2.625
+    },
+    "retention_correction": "not_applied"
+  },
+  "source": {
+    "name": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/171077/nutrients",
+    "version": "b679c1573911d8d3",
+    "fdc_ids": [
+      171077,
+      171411
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": true,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/pan-seared-chicken-breast.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "7e10d81b44b66252f7539d820fe2eb22a9aadf12"
+  },
+  "profile": {
+    "id": "family-pan-seared-chicken-breast-v1",
+    "version": "1",
+    "recipe_id": "catalog-pan-seared-chicken-breast",
+    "recipe_blob_sha": "7e10d81b44b66252f7539d820fe2eb22a9aadf12",
+    "recipe_basis": "standardized_assumptions",
+    "default_for_artwork": true,
+    "method": "usda_recipe_estimate",
+    "estimate_confidence": "low",
+    "ingredients": [
+      {
+        "key": "chicken_breast",
+        "name": "去皮去骨生鸡胸肉",
+        "food": {
+          "fdc_id": 171077,
+          "description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "98ecd7042137b9f64797233cdf363cfaeba735ac9342fc43cc7245a65bff0394"
+        },
+        "source_state": "raw",
+        "quantity": {
+          "value": 300,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "实际吃到的油",
+        "food": {
+          "fdc_id": 171411,
+          "description": "Oil, soybean, salad or cooking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 6,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "以本份成品实际食用油量作为家庭估算输入。"
+        }
+      }
+    ],
+    "final_weight": {
+      "grams": 230,
+      "method": "household_recipe_assumption",
+      "basis": "standard_recipe_assumption",
+      "is_measured": false,
+      "servings": {
+        "min": 2,
+        "max": 2
+      },
+      "evidence": "项目家庭份的成品可食重量假设，未实测。"
+    },
+    "process": {
+      "method": "pan_fry",
+      "retention_correction": "not_applied",
+      "macronutrient_retention": "assumed_full",
+      "no_nutrient_bearing_liquid_discarded": true,
+      "all_added_fat_retained": true
+    },
+    "scope": "家庭配方，去皮去骨生鸡胸肉300克、实际吃到的油6克。假设成品可食重230克。",
+    "match": {
+      "food_identity": "少油煎鸡胸肉家庭做法",
+      "state": "cooked",
+      "cooking_method": "pan_fry",
+      "edible_part": "注明配方的熟可食部分，去掉骨、皮壳等不可食部",
+      "oil_added": true,
+      "sugar_added": false,
+      "sauce_added": false,
+      "brand": null,
+      "excludes": [
+        "未食用的油、汤底和不可食部分",
+        "改配、加料及未注明份量"
+      ]
+    },
+    "assumptions": [
+      "成品可食重量为两人份的家庭估算，未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。"
+    ],
+    "uncertainty": [
+      "成品净重与实际保留的油汁会改变每 100 克结果。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-11",
+      "checks": {
+        "food_identity": "少油煎鸡胸肉",
+        "state_and_cooking": "pan_fry",
+        "edible_part": "已核对生熟及可食克数",
+        "additions": "成品可食重量为两人份的家庭估算，未做烹饪损失校正。 只计上表的食用油，锅中余油另行排除。",
+        "brand": "通用来源，具体品牌另行核对",
+        "recipe_version": "7e10d81b44b66252f7539d820fe2eb22a9aadf12"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/pan-seared-chicken-breast.md",
+          "note": "对应项目食品范围或家庭配方。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/171077/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+          "note": "已核对官方成分表食物描述、部位、生熟、版本与营养基准。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 120,
+        "protein_g": 22.5,
+        "carbohydrate_g": 0,
+        "fat_g": 2.62
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 45,
+          "saturated_fat_g": 0.563
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 45
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.563
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 120
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 22.5
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 2.62
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 171077,
+        "description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:05:49.048Z",
+        "url": "https://fdc.nal.usda.gov/food-details/171077/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 98ecd7042137b9f6",
+        "raw_sha256": "98ecd7042137b9f64797233cdf363cfaeba735ac9342fc43cc7245a65bff0394",
+        "transport": "api_search_snapshot",
+        "query_sha256": "83be84c295aba75df30f65729ad59730dc08d221a14b83d442ffb1537fb9ed09"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 884,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 100
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 0,
+          "saturated_fat_g": 15.6
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 0
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 15.6
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 884
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 100
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 171411,
+        "description": "Oil, soybean, salad or cooking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T02:58:38.318Z",
+        "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 423fa32257e06f85",
+        "raw_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a",
+        "transport": "api_search_snapshot",
+        "query_sha256": "96c9e56e7b079c64bac9405209c4b4264e9d118e15026454759231ddc475aeba"
+      }
+    }
+  ],
+  "calculation": {
+    "ingredients": [
+      {
+        "key": "chicken_breast",
+        "name": "去皮去骨生鸡胸肉",
+        "food": {
+          "fdc_id": 171077,
+          "description": "Chicken, broiler or fryers, breast, skinless, boneless, meat only, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "98ecd7042137b9f64797233cdf363cfaeba735ac9342fc43cc7245a65bff0394"
+        },
+        "source_state": "raw",
+        "quantity": {
+          "value": 300,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本配方称取的可食克数，生熟状态与来源一致。"
+        },
+        "per_100g": {
+          "energy_kcal": 120,
+          "protein_g": 22.5,
+          "carbohydrate_g": 0,
+          "fat_g": 2.62
+        },
+        "edible_g": 300
+      },
+      {
+        "key": "oil",
+        "name": "实际吃到的油",
+        "food": {
+          "fdc_id": 171411,
+          "description": "Oil, soybean, salad or cooking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+        },
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 6,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "以本份成品实际食用油量作为家庭估算输入。"
+        },
+        "per_100g": {
+          "energy_kcal": 884,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 100
+        },
+        "edible_g": 6
+      }
+    ],
+    "total": {
+      "energy_kcal": 413.04,
+      "protein_g": 67.5,
+      "carbohydrate_g": 0,
+      "fat_g": 13.86
+    },
+    "final_edible_g": 230,
+    "per_100g": {
+      "energy_kcal": 179.582609,
+      "protein_g": 29.347826,
+      "carbohydrate_g": 0,
+      "fat_g": 6.026087
+    }
+  },
+  "quality_checks": {
+    "energy_from_macros_kcal": 171.626087,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

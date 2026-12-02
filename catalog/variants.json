@@ -13342,7 +13342,7 @@
       "name": "无糖可乐",
       "aliases": [
         "零糖可乐",
-        "健怡可乐",
+        "低热量可乐",
         "Diet Cola"
       ],
       "recipe_ids": [
@@ -13423,6 +13423,578 @@
         }
       },
       "original_sha256": "4612e161f3bae0ac6b24b4c25b7ea5983312f4ce394cd901914928beb1f0a7af"
+    },
+    {
+      "key": "braised-beef-instant-noodles",
+      "name": "红烧牛肉味泡面",
+      "aliases": [
+        "牛肉味方便面",
+        "红烧牛肉方便面"
+      ],
+      "recipe_ids": [
+        "catalog-braised-beef-instant-noodles"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/braised-beef-instant-noodles.efa56d3b70be0bed.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 19634,
+          "sha256": "efa56d3b70be0bed4183e6e33e524b5f776a9bd1fe9b136feae5aef134aec207"
+        },
+        "512": {
+          "path": "assets/food-artwork/braised-beef-instant-noodles.04d91158cead35cb.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 53298,
+          "sha256": "04d91158cead35cb5ad28ce2e56bbca100197d6cca64811353c792d470f5d5fd"
+        }
+      },
+      "original_sha256": "3379a73e50c7772d6dc9886f26cf0ef04e76c9167878fda0542dab431412b239"
+    },
+    {
+      "key": "mushroom-chicken-instant-noodles",
+      "name": "香菇鸡汤泡面",
+      "aliases": [
+        "香菇鸡汤方便面",
+        "香菇炖鸡味泡面"
+      ],
+      "recipe_ids": [
+        "catalog-mushroom-chicken-instant-noodles"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/mushroom-chicken-instant-noodles.54dd4076b8f34c00.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 18458,
+          "sha256": "54dd4076b8f34c00e7219a34434f57f50e22a1433cc0c305978cd6f354a2f250"
+        },
+        "512": {
+          "path": "assets/food-artwork/mushroom-chicken-instant-noodles.e6423a39537dfe84.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 49030,
+          "sha256": "e6423a39537dfe84bcd73444fdebe10be43daaade7c6d8b22a96c5b00c371841"
+        }
+      },
+      "original_sha256": "d138b4c1ae59f09d5c006237957770113786f2d0d7d7e87e40796a9816aa4f1b"
+    },
+    {
+      "key": "shrimp-seafood-instant-noodles",
+      "name": "鲜虾海鲜泡面",
+      "aliases": [
+        "鲜虾泡面",
+        "海鲜方便面"
+      ],
+      "recipe_ids": [
+        "catalog-shrimp-seafood-instant-noodles"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/shrimp-seafood-instant-noodles.9a65b14886ab5196.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 20092,
+          "sha256": "9a65b14886ab51963207b87257b839003be317c311019af72b22d36c0c4223a8"
+        },
+        "512": {
+          "path": "assets/food-artwork/shrimp-seafood-instant-noodles.2a751e8becead9a2.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 53286,
+          "sha256": "2a751e8becead9a2925d1e6f147d4b2b93fdb819af6292bf2c4c46337fed9446"
+        }
+      },
+      "original_sha256": "b7c06079661849d76824b4a78d69543cceb031fcc2d3b592db8855f506b224fa"
+    },
+    {
+      "key": "korean-spicy-dry-instant-noodles",
+      "name": "韩式辣拌泡面",
+      "aliases": [
+        "韩式辣拌方便面",
+        "辣拌泡面"
+      ],
+      "recipe_ids": [
+        "catalog-korean-spicy-dry-instant-noodles"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/korean-spicy-dry-instant-noodles.e5172ea133e561f5.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 22024,
+          "sha256": "e5172ea133e561f5ab0572d28b5fd737b3d504ac75237e208818f5e83b10a6b7"
+        },
+        "512": {
+          "path": "assets/food-artwork/korean-spicy-dry-instant-noodles.596bf245b510390a.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 58988,
+          "sha256": "596bf245b510390a0f9105fc1d8a7a0b5ae6aba74f21a86aa36f3b788ab3f2cb"
+        }
+      },
+      "original_sha256": "39e0ad0e06ccefadf3142f2f5594b3f437fcdc88e1393c8011e19062c2384a74"
+    },
+    {
+      "key": "regular-instant-noodle-cup",
+      "name": "桶装泡面",
+      "aliases": [
+        "桶装方便面",
+        "杯面",
+        "杯装方便面",
+        "原味桶装泡面"
+      ],
+      "recipe_ids": [
+        "catalog-regular-instant-noodle-cup"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/regular-instant-noodle-cup.6431a0de57640691.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 12812,
+          "sha256": "6431a0de5764069155935e5c2cfaf140eb80aef560bf4f12b6694f8a17d3f12c"
+        },
+        "512": {
+          "path": "assets/food-artwork/regular-instant-noodle-cup.6ebd6fe3da68ca21.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 30790,
+          "sha256": "6ebd6fe3da68ca210fb9b200eba709dffaee85973407c8790319c51b75ce40dd"
+        }
+      },
+      "original_sha256": "09d77f627a3a1ff8314357e528bb990f9ee3e51a18e5ad577dd488b9ba32e2a9"
+    },
+    {
+      "key": "cooked-millet",
+      "name": "熟小米饭",
+      "aliases": [
+        "小米饭",
+        "熟小米",
+        "清水煮熟小米"
+      ],
+      "recipe_ids": [
+        "catalog-cooked-millet"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/cooked-millet.97a654ad8da8d699.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 9142,
+          "sha256": "97a654ad8da8d699a304433d8d84e2443c7f73630b72a5065a7a5d380afb125d"
+        },
+        "512": {
+          "path": "assets/food-artwork/cooked-millet.237afe2c21c7840b.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 22462,
+          "sha256": "237afe2c21c7840bfc9db2525bcc48583ae61f08201e3c70f28d4f4a8b79f67c"
+        }
+      },
+      "original_sha256": "cf206b1dcbb53cdaea66182fb0a316a2466b494630cd247001a82437860d54c9"
+    },
+    {
+      "key": "plain-walnuts",
+      "name": "原味核桃仁",
+      "aliases": [
+        "核桃",
+        "核桃仁",
+        "生核桃仁"
+      ],
+      "recipe_ids": [
+        "catalog-plain-walnuts"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/plain-walnuts.e7d953e3c2ec8557.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14968,
+          "sha256": "e7d953e3c2ec855763acb967c4192791f6f7174eca33c95f8c8a4772094f1dea"
+        },
+        "512": {
+          "path": "assets/food-artwork/plain-walnuts.e76f84f658f5fd1e.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 36930,
+          "sha256": "e76f84f658f5fd1e0d30e61f42cf131211cced88106d8d229ed35c1d5355773a"
+        }
+      },
+      "original_sha256": "f6a7720e5e677a497d9ff040792bd0e3203cb6cb7cd29a1de6b1bc540c7cb3ed"
+    },
+    {
+      "key": "wikibooks-cooked-quinoa",
+      "name": "清水煮藜麦",
+      "aliases": [
+        "原味藜麦",
+        "熟藜麦",
+        "藜麦饭"
+      ],
+      "recipe_ids": [
+        "catalog-wikibooks-cooked-quinoa"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/wikibooks-cooked-quinoa.2d410b994674f18c.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 11896,
+          "sha256": "2d410b994674f18c79d55b9659c9a51260ee3e05675d088856f245c1a4659541"
+        },
+        "512": {
+          "path": "assets/food-artwork/wikibooks-cooked-quinoa.dfcfe9a61470b10c.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 28864,
+          "sha256": "dfcfe9a61470b10cba2ab306a32124aada0ab628f24b98c3fa1ee7e6d6d08d21"
+        }
+      },
+      "original_sha256": "8c155713ec94de7b01f3a05fc1dddb8c9da9efb6dddd6301984de2fa894aaf99"
+    },
+    {
+      "key": "wikibooks-baked-sweet-potatoes",
+      "name": "原味烤红薯",
+      "aliases": [
+        "烤红薯",
+        "烤地瓜",
+        "烤番薯"
+      ],
+      "recipe_ids": [
+        "catalog-wikibooks-baked-sweet-potatoes"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/wikibooks-baked-sweet-potatoes.f329edde2399e8c3.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14408,
+          "sha256": "f329edde2399e8c3a3affd752a1fc8f25ea5d58b96578e4f7c8610ac9a11499d"
+        },
+        "512": {
+          "path": "assets/food-artwork/wikibooks-baked-sweet-potatoes.93e2c847e6f433fe.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 36086,
+          "sha256": "93e2c847e6f433fe80128840a5a2329783a939d5b0914bb4a1cf562a3a4eddd2"
+        }
+      },
+      "original_sha256": "e7731fe0b72018bf7d74d0f78cff085ac6f6867ffbd9f30f42d02643d97d921d"
+    },
+    {
+      "key": "wikibooks-lentil-barley-tomato-soup",
+      "name": "扁豆大麦番茄汤",
+      "aliases": [
+        "小扁豆大麦浓汤",
+        "Alexandra soup"
+      ],
+      "recipe_ids": [
+        "catalog-wikibooks-lentil-barley-tomato-soup"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/wikibooks-lentil-barley-tomato-soup.6eb0b0404e1e49c3.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 10348,
+          "sha256": "6eb0b0404e1e49c339afa797dd8bc450d5beee9d143bd5770445e0c6943ac4f9"
+        },
+        "512": {
+          "path": "assets/food-artwork/wikibooks-lentil-barley-tomato-soup.a68eb1199bf6551b.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 25298,
+          "sha256": "a68eb1199bf6551bbd1e30662135400f94649fc69b724f982fcbcaa5dd985ea9"
+        }
+      },
+      "original_sha256": "e52c4a94305956a492d704a480130829fbbbc1dfd4c4dbe50606376187288e27"
+    },
+    {
+      "key": "wikibooks-quinoa-shiitake-adzuki",
+      "name": "香菇赤小豆藜麦饭",
+      "aliases": [
+        "香菇红豆藜麦饭"
+      ],
+      "recipe_ids": [
+        "catalog-wikibooks-quinoa-shiitake-adzuki"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/wikibooks-quinoa-shiitake-adzuki.eecb3cd7e2b1ec49.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 13744,
+          "sha256": "eecb3cd7e2b1ec49e2c68358ca43c9c6f0d7898d18ea26e6ea8dc52662fd9c5a"
+        },
+        "512": {
+          "path": "assets/food-artwork/wikibooks-quinoa-shiitake-adzuki.ee13445151c8c3a3.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 36736,
+          "sha256": "ee13445151c8c3a3c6532d3b6b7edd1ca8a6ba1a9d4100facde850d90030f362"
+        }
+      },
+      "original_sha256": "77e4a73c76aefff9d238df0d57992ae68fc862836d5a945019e52280d9b14388"
+    },
+    {
+      "key": "wikibooks-khichdi",
+      "name": "印度绿豆姜黄饭",
+      "aliases": [
+        "Khichdi",
+        "印度绿豆软饭"
+      ],
+      "recipe_ids": [
+        "catalog-wikibooks-khichdi"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/wikibooks-khichdi.c9d31024408053a3.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 10590,
+          "sha256": "c9d31024408053a367fb7a3cee3a1d3b0d9d3cf5a24998d5052fb85f7da8ee28"
+        },
+        "512": {
+          "path": "assets/food-artwork/wikibooks-khichdi.723124d62a74edae.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 26622,
+          "sha256": "723124d62a74edaea727e6c189499063b8bb2555ad8582896d75eb44b6d74216"
+        }
+      },
+      "original_sha256": "ff4fb420dbcf28260a85a47f4c37d6737b83e268f94b3b70508a7d2b162e8357"
+    },
+    {
+      "key": "wikibooks-boiled-chickpeas",
+      "name": "清煮鹰嘴豆",
+      "aliases": [
+        "煮鹰嘴豆",
+        "水煮鹰嘴豆",
+        "原味鹰嘴豆"
+      ],
+      "recipe_ids": [
+        "catalog-wikibooks-boiled-chickpeas"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/wikibooks-boiled-chickpeas.2829e031ef92b997.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14110,
+          "sha256": "2829e031ef92b997dad23ddc81e8999c5b044ecce0c2113c654806939f8a8f61"
+        },
+        "512": {
+          "path": "assets/food-artwork/wikibooks-boiled-chickpeas.f662f34bf36f4911.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 34600,
+          "sha256": "f662f34bf36f4911ccff756b7e4a14874d6d45cd8cd60e899341ea738b496da5"
+        }
+      },
+      "original_sha256": "db9eb64c1154eca4b233e52e46f43f02fde30714d021552f7a2fefafda60eb9b"
+    },
+    {
+      "key": "wikibooks-mjeddrah",
+      "name": "黎巴嫩扁豆糙米炖饭",
+      "aliases": [
+        "扁豆糙米炖饭",
+        "Mjeddrah"
+      ],
+      "recipe_ids": [
+        "catalog-wikibooks-mjeddrah"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/wikibooks-mjeddrah.f0deafd71b003dbc.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 15198,
+          "sha256": "f0deafd71b003dbca0848132965f3c45eaa76a9fa07a23f1253fa9a7526430bc"
+        },
+        "512": {
+          "path": "assets/food-artwork/wikibooks-mjeddrah.fcee52153c3e54f5.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 40414,
+          "sha256": "fcee52153c3e54f538585dc5932d31dbe6c206d13d1de7a687c12aee9f7bb150"
+        }
+      },
+      "original_sha256": "2031c92983123f3d3c95c660d1b48923a2e7edbca97f61468f8e8fa4fb3a2315"
+    },
+    {
+      "key": "wikibooks-ragi-dosa",
+      "name": "南印度指粟米薄饼",
+      "aliases": [
+        "指粟米薄饼",
+        "指粟多萨",
+        "Ragi Dosa"
+      ],
+      "recipe_ids": [
+        "catalog-wikibooks-ragi-dosa"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/wikibooks-ragi-dosa.d9ea42d544cb33a6.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 19068,
+          "sha256": "d9ea42d544cb33a640391b15c75db02ef675aec67d4cba9d26a62092ed95c478"
+        },
+        "512": {
+          "path": "assets/food-artwork/wikibooks-ragi-dosa.800a58266ded7fe7.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 61578,
+          "sha256": "800a58266ded7fe72a1e8be967c2bc9b6da90a7bbe64252e9595fac38cb9c0e2"
+        }
+      },
+      "original_sha256": "812e4b970dcb0e6d32aaa224bbf791b4d268c5251081ae145bc2e7841e86403b"
+    },
+    {
+      "key": "homemade-black-rice-steamed-cake",
+      "name": "家常黑米蒸糕",
+      "aliases": [
+        "黑米糕",
+        "黑米蒸糕",
+        "黑米粉蒸糕"
+      ],
+      "recipe_ids": [
+        "catalog-homemade-black-rice-steamed-cake"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/homemade-black-rice-steamed-cake.d959b24513d9e22c.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 13992,
+          "sha256": "d959b24513d9e22c787e6cd399c7a06c56d08a88d12a82771dc46d6547cc183c"
+        },
+        "512": {
+          "path": "assets/food-artwork/homemade-black-rice-steamed-cake.58a257f8c94b71c9.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 40564,
+          "sha256": "58a257f8c94b71c9e90243c1172128f03639b810d57c5873ce9ce4e048ac7c53"
+        }
+      },
+      "original_sha256": "7084da1c0b9c5b3ec96da81b82018285ae0f59fb77caf3cad0d8a6a3dd3be4f2"
+    },
+    {
+      "key": "red-bean-songgao",
+      "name": "豆沙松糕",
+      "aliases": [
+        "红豆沙松糕",
+        "江南豆沙松糕",
+        "豆沙米粉松糕"
+      ],
+      "recipe_ids": [
+        "catalog-red-bean-songgao"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/red-bean-songgao.4cd88d243d47e951.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14120,
+          "sha256": "4cd88d243d47e951b3b7e476d582ecba49f8147556e83a980b7066d8a9ae6788"
+        },
+        "512": {
+          "path": "assets/food-artwork/red-bean-songgao.7e52ad0c52adce5b.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 36936,
+          "sha256": "7e52ad0c52adce5b746dde0b1cddc8ee1f9dede8cf96f44191b206ea430eb65e"
+        }
+      },
+      "original_sha256": "4994f2ed2638dda733828cf94be4656ca5495b419eff3fb11bbbb3b2fbf062d3"
+    },
+    {
+      "key": "lean-pork-meatball-soup",
+      "name": "瘦肉丸汤",
+      "aliases": [
+        "瘦肉丸",
+        "清汤瘦肉丸"
+      ],
+      "recipe_ids": [
+        "catalog-lean-pork-meatball-soup"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/lean-pork-meatball-soup.a2608f78de5bb352.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 13006,
+          "sha256": "a2608f78de5bb3526f03589741e6f501b5717d69eedd35020e427d1378173ae4"
+        },
+        "512": {
+          "path": "assets/food-artwork/lean-pork-meatball-soup.598795e3c223ab99.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 32614,
+          "sha256": "598795e3c223ab9955d0db50143c1a8efac2911fe75fa89c75a150006f80363a"
+        }
+      },
+      "original_sha256": "6c374683a70b7c55de8c48bd372d2dde8025730228792bb15614b482c0f1291f"
+    },
+    {
+      "key": "chicken-vegetable-wrap",
+      "name": "鸡胸蔬菜卷饼",
+      "aliases": [
+        "鸡胸卷饼",
+        "鸡肉蔬菜卷饼",
+        "生菜鸡肉卷",
+        "全麦鸡胸卷饼"
+      ],
+      "recipe_ids": [
+        "catalog-chicken-vegetable-wrap"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/chicken-vegetable-wrap.6dd2966b1811f4dd.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17404,
+          "sha256": "6dd2966b1811f4ddd00ee8146c129972221bd0d503365bbbb39798a4cf99fb42"
+        },
+        "512": {
+          "path": "assets/food-artwork/chicken-vegetable-wrap.3abf5e387b43c141.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 47556,
+          "sha256": "3abf5e387b43c141e72f2ea6516cad1f85f2e7c3f75830b0af8a96e4b9c0c9ad"
+        }
+      },
+      "original_sha256": "90ed0a2a6d392003b4b757929b2b99f822423b28716e4e5c8bd6e7bb4456f520"
+    },
+    {
+      "key": "multigrain-egg-jianbing",
+      "name": "杂粮鸡蛋煎饼",
+      "aliases": [
+        "杂粮煎饼",
+        "鸡蛋杂粮煎饼",
+        "玉米小米鸡蛋煎饼"
+      ],
+      "recipe_ids": [
+        "catalog-multigrain-egg-jianbing"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/multigrain-egg-jianbing.a655fc7957a1ebfa.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14952,
+          "sha256": "a655fc7957a1ebfa79ca6c8187a0eb3109467f2e98d2ff78f8cdf9cd2b70404a"
+        },
+        "512": {
+          "path": "assets/food-artwork/multigrain-egg-jianbing.89e8a6e0be36117a.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 40688,
+          "sha256": "89e8a6e0be36117a4575f38871a5e1e91d874781e2bcc9c18466a8c429d3b84c"
+        }
+      },
+      "original_sha256": "7da760998134211b89012ec97326c784d8d6d538967ef1bf8a552fa1507afb66"
     }
   ]
 }

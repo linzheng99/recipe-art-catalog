@@ -19,6 +19,7 @@ import {
 import { normalize, safeExternalURL } from "@/lib/catalog";
 import { calculateFoodServings } from "@/lib/nutrition-client.mjs";
 import type { FoodReference, NutrientValues } from "@/lib/nutrition-client.mjs";
+import { AdditionalNutrients } from "@/components/additional-nutrients";
 
 function Values({ values }: { values: NutrientValues }) {
   return (
@@ -44,12 +45,104 @@ function Values({ values }: { values: NutrientValues }) {
   );
 }
 
-function BrandValue({ food }: { food: FoodReference }) {
+function ProxyValue({ food }: { food: FoodReference }) {
+  const [acceptProxy, setAcceptProxy] = useState(false);
+  const fallback = food.fallback;
+  if (!fallback) return null;
+  return (
+    <Collapsible className="nutrition-explanation">
+      <CollapsibleTrigger>
+        需要通用估算时
+        <ChevronDown aria-hidden="true" />
+      </CollapsibleTrigger>
+      <CollapsibleContent className="space-y-2">
+        <p className="detail-scope">{fallback.notice}</p>
+        <Button
+          size="sm"
+          variant="outline"
+          aria-pressed={acceptProxy}
+          onClick={() => setAcceptProxy(!acceptProxy)}
+        >
+          {acceptProxy ? "收起通用粗估" : "接受通用粗估"}
+        </Button>
+        {acceptProxy && (
+          <div className="space-y-2" aria-live="polite">
+            <p className="nutrition-basis">
+              {fallback.per_package
+                ? `整桶参考估算 · 干态 ${fallback.per_package.grams} 克`
+                : food.kind === "branded_food"
+                  ? "同类食物粗估 · 每100g · 非该品牌官方数据"
+                  : "同类食物粗估 · 每100g · 非该食品实测"}
+            </p>
+            <Values
+              values={fallback.per_package?.nutrients ?? fallback.per_100g}
+            />
+            {fallback.per_package && (
+              <>
+                <p className="nutrition-basis">每 100 克干品参考</p>
+                <Values values={fallback.per_100g} />
+              </>
+            )}
+            {safeExternalURL(fallback.source.url) && (
+              <a
+                className="nutrition-source"
+                href={fallback.source.url}
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                通用参考来源
+                <ExternalLink aria-hidden="true" />
+              </a>
+            )}
+          </div>
+        )}
+      </CollapsibleContent>
+    </Collapsible>
+  );
+}
+
+function GenericValue({ food }: { food: FoodReference }) {
+  const n = food.nutrition;
+  const source = safeExternalURL(n.source?.url);
+  return (
+    <div className="space-y-3" aria-label={food.name}>
+      {n.status === "reference" ? (
+        <>
+          <p className="nutrition-basis">USDA 通用参考 · 每100g</p>
+          <Values values={n.per_100g} />
+          <AdditionalNutrients data={n.additional_nutrients} />
+        </>
+      ) : (
+        <p className="nutrition-heading">直接营养参考待补充</p>
+      )}
+      <p className="detail-scope">{n.scope}</p>
+      {source && (
+        <a
+          className="nutrition-source"
+          href={source}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          USDA 营养来源
+          <ExternalLink aria-hidden="true" />
+        </a>
+      )}
+      <ProxyValue food={food} />
+    </div>
+  );
+}
+
+function BrandValue({
+  food,
+  showName = true,
+}: {
+  food: FoodReference;
+  showName?: boolean;
+}) {
   const amountId = useId();
   const n = food.nutrition;
   const baseMl = n.per_serving?.milliliters;
   const [amount, setAmount] = useState(String(baseMl ?? 1));
-  const [acceptProxy, setAcceptProxy] = useState(false);
   const quantity = amount.trim() ? Number(amount) : NaN;
   const count = quantity / (baseMl ?? 1);
   const valid = Number.isFinite(count) && count > 0;
@@ -66,7 +159,7 @@ function BrandValue({ food }: { food: FoodReference }) {
       <p className="text-sm text-muted-foreground">
         {food.market === "HK" ? "中国香港" : "中国大陆"} · 插画为通用外观示意
       </p>
-      <h4 className="font-semibold">{food.name}</h4>
+      {showName && <h4 className="font-semibold">{food.name}</h4>}
       {n.method === "official_label" && n.per_serving ? (
         <>
           <p className="nutrition-basis">
@@ -132,79 +225,48 @@ function BrandValue({ food }: { food: FoodReference }) {
           <p className="detail-scope">{n.scope}</p>
         </>
       )}
-      {food.fallback && (
-        <Collapsible className="nutrition-explanation">
-          <CollapsibleTrigger>
-            需要通用估算时
-            <ChevronDown aria-hidden="true" />
-          </CollapsibleTrigger>
-          <CollapsibleContent className="space-y-2">
-            <p className="detail-scope">{food.fallback.notice}</p>
-            <Button
-              size="sm"
-              variant="outline"
-              aria-pressed={acceptProxy}
-              onClick={() => setAcceptProxy(!acceptProxy)}
-            >
-              {acceptProxy ? "收起通用粗估" : "接受通用粗估"}
-            </Button>
-            {acceptProxy && (
-              <div className="space-y-2" aria-live="polite">
-                <p className="nutrition-basis">
-                  同类食物粗估 · 每100g · 非该品牌官方数据
-                </p>
-                <Values values={food.fallback.per_100g} />
-                {safeExternalURL(food.fallback.source.url) && (
-                  <a
-                    className="nutrition-source"
-                    href={food.fallback.source.url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                  >
-                    通用参考来源
-                    <ExternalLink aria-hidden="true" />
-                  </a>
-                )}
-              </div>
-            )}
-          </CollapsibleContent>
-        </Collapsible>
-      )}
+      <ProxyValue food={food} />
     </div>
   );
 }
 
-export function FoodReferencesPanel({
+function ReferenceGroup({
   foods,
   query,
+  branded,
 }: {
-  foods?: FoodReference[];
+  foods: FoodReference[];
   query: string;
+  branded: boolean;
 }) {
   const selectId = useId();
-  const brands = (foods ?? []).filter((food) => food.kind === "branded_food");
   const [selected, setSelected] = useState(
     () =>
-      brands.find((food) => normalize(food.name).includes(normalize(query)))
-        ?.id ?? brands[0]?.id,
+      foods.find((food) => normalize(food.name).includes(normalize(query)))
+        ?.id ?? foods[0]?.id,
   );
-  const current = brands.find((food) => food.id === selected) ?? brands[0];
+  const current = foods.find((food) => food.id === selected) ?? foods[0];
   if (!current) return null;
+  const title = branded ? "品牌产品营养" : "同类食品营养参考";
   return (
-    <section className="recipe-details space-y-4" aria-label="品牌产品营养">
-      <h3 className="text-xl font-semibold">品牌产品营养</h3>
+    <section className="recipe-details space-y-4" aria-label={title}>
+      <h3 className="text-xl font-semibold">{title}</h3>
       <p className="text-sm text-muted-foreground">
-        按品牌、地区和规格核对，以下数值独立于上方通用食品或家庭配方。
+        {branded
+          ? "按品牌、地区和规格核对，以下数值独立于上方通用食品或家庭配方。"
+          : "这些食品共用同一张示意图。请按实际食品类型和配料选择营养参考。"}
       </p>
       <div className="space-y-2">
-        <Label htmlFor={selectId}>选择品牌产品</Label>
+        <Label htmlFor={selectId}>
+          {branded ? "选择品牌产品" : "选择食品类型"}
+        </Label>
         <Select value={current.id} onValueChange={setSelected}>
           <SelectTrigger id={selectId} className="h-10 w-full min-w-0">
             <SelectValue />
           </SelectTrigger>
           <SelectContent position="popper">
             <SelectGroup>
-              {brands.map((food) => (
+              {foods.map((food) => (
                 <SelectItem key={food.id} value={food.id}>
                   {food.name}
                 </SelectItem>
@@ -213,7 +275,44 @@ export function FoodReferencesPanel({
           </SelectContent>
         </Select>
       </div>
-      <BrandValue key={current.id} food={current} />
+      {branded ? (
+        <BrandValue key={current.id} food={current} />
+      ) : (
+        <GenericValue key={current.id} food={current} />
+      )}
     </section>
+  );
+}
+
+export function FoodReferencesPanel({
+  foods = [],
+  query,
+  foodId,
+}: {
+  foods?: FoodReference[];
+  query: string;
+  foodId?: string;
+}) {
+  const brands = foods.filter((food) => food.kind === "branded_food");
+  if (foodId) {
+    const food = brands.find((entry) => entry.id === foodId);
+    if (!food) return null;
+    return (
+      <section className="recipe-details space-y-4" aria-label="品牌产品营养">
+        <h3 className="text-xl font-semibold">品牌产品营养</h3>
+        <BrandValue key={food.id} food={food} showName={false} />
+      </section>
+    );
+  }
+  const generics = foods.filter((food) => food.kind === "generic_food");
+  return (
+    <>
+      {(generics.length > 1 || generics.some((food) => food.fallback)) && (
+        <ReferenceGroup foods={generics} query={query} branded={false} />
+      )}
+      {brands.length > 0 && (
+        <ReferenceGroup foods={brands} query={query} branded />
+      )}
+    </>
   );
 }

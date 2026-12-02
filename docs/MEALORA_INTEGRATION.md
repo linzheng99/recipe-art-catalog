@@ -192,3 +192,6 @@ const label = profile.estimation_level === 'food_group_proxy' ? '同类食物估
 ## 场景搭配与可调整整餐
 
 会员按场景选餐或教练筛选整餐时，使用独立的 `meals/index.json`。它提供默认用量、可替换项、加热要求、准备时间、配料与过敏原状态。使用 `meals/client.js` 按逐项改配重算。接入细节见 [日常餐食搭配](MEAL_PLANS.md)。
+
+
+对于普通酸奶和希腊酸奶，按 `foods[].id`、脂肪类型和风味核对后，读取 `nutrition.per_100g`，用实际食用克数乘以数值再除以 100。比如 `food-yogurt-plain-whole` 的通用参考为 61 kcal、3.47 g 蛋白质、4.66 g 碳水和 3.25 g 脂肪（每 100 克）。原味干噎酸奶（`food-yogurt-strained-dry-plain`）的 `nutrition.status` 为 `unknown`，只有用户明确接受后才可使用 `fallback.per_100g`；须保留代理来源和提示，不把图片或名称相似作为营养匹配依据。已知品牌时优先用该规格营养标签。

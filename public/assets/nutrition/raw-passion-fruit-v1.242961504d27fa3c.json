@@ -1,0 +1,205 @@
+{
+  "schema_version": 1,
+  "id": "raw-passion-fruit-v1",
+  "recipe_id": "catalog-raw-passion-fruit",
+  "recipe_blob_sha": "2ad07aebe0fc3fe8fe4efa02dceeed62f0da26c4",
+  "version": "1",
+  "data_version": "8b8cf8817a8e8b2f",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "usda_direct",
+  "recipe_basis": "source_recipe",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "每100克紫皮百香果的鲜果瓤及种子。",
+  "match": {
+    "food_identity": "紫皮百香果的鲜果瓤及种子",
+    "state": "raw",
+    "cooking_method": "uncooked",
+    "edible_part": "紫皮百香果的鲜果瓤及种子",
+    "oil_added": false,
+    "sugar_added": false,
+    "sauce_added": false,
+    "brand": null,
+    "excludes": [
+      "额外油、糖和酱料",
+      "不同加工或称重状态"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 97,
+    "protein_g": 2.2,
+    "carbohydrate_g": 23.4,
+    "fat_g": 0.7
+  },
+  "additional_nutrients": {
+    "rules_version": "additional-nutrients-1.0.0",
+    "per_100g": {
+      "total_sugars_g": 11.2,
+      "added_sugars_g": null,
+      "fiber_g": 10.4,
+      "sodium_mg": 28,
+      "saturated_fat_g": 0.059
+    },
+    "recipe_total": null,
+    "retention_correction": "source_food"
+  },
+  "source": {
+    "name": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/169108/nutrients",
+    "version": "8b8cf8817a8e8b2f",
+    "fdc_ids": [
+      169108
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": false,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-passion-fruit.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "2ad07aebe0fc3fe8fe4efa02dceeed62f0da26c4"
+  },
+  "profile": {
+    "id": "raw-passion-fruit-v1",
+    "version": "1",
+    "recipe_id": "catalog-raw-passion-fruit",
+    "recipe_blob_sha": "2ad07aebe0fc3fe8fe4efa02dceeed62f0da26c4",
+    "recipe_basis": "source_recipe",
+    "default_for_artwork": true,
+    "method": "usda_direct",
+    "scope": "每100克紫皮百香果的鲜果瓤及种子。",
+    "match": {
+      "food_identity": "紫皮百香果的鲜果瓤及种子",
+      "state": "raw",
+      "cooking_method": "uncooked",
+      "edible_part": "紫皮百香果的鲜果瓤及种子",
+      "oil_added": false,
+      "sugar_added": false,
+      "sauce_added": false,
+      "brand": null,
+      "excludes": [
+        "额外油、糖和酱料",
+        "不同加工或称重状态"
+      ]
+    },
+    "assumptions": [
+      "剔除不可食部分后称重，糖水罐头、果汁和果干单独记录。"
+    ],
+    "uncertainty": [
+      "产地、品种和含水量会影响实际成分。"
+    ],
+    "food": {
+      "fdc_id": 169108,
+      "description": "Passion-fruit, (granadilla), purple, raw",
+      "data_type": "SR Legacy",
+      "snapshot_sha256": "f47a6d4421aece4354c7496b38cf59262d391d4c01b341ed48025d17dd8acf51"
+    },
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-14",
+      "checks": {
+        "food_identity": "Passion-fruit, (granadilla), purple, raw",
+        "state_and_cooking": "uncooked",
+        "edible_part": "紫皮百香果的鲜果瓤及种子",
+        "additions": "原味清水或鲜果，额外调料另计。",
+        "brand": "通用来源",
+        "recipe_version": "2ad07aebe0fc3fe8fe4efa02dceeed62f0da26c4"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-passion-fruit.md",
+          "note": "项目条目称重基准。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169108/nutrients",
+          "note": "已核对原始快照食品编号、生熟状态及可食部分。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 97,
+        "protein_g": 2.2,
+        "carbohydrate_g": 23.4,
+        "fat_g": 0.7
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 11.2,
+          "added_sugars_g": null,
+          "fiber_g": 10.4,
+          "sodium_mg": 28,
+          "saturated_fat_g": 0.059
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 11.2
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 10.4
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 28
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.059
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 97
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 2.2
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 23.4
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.7
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169108,
+        "description": "Passion-fruit, (granadilla), purple, raw",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:07:25.656Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169108/nutrients",
+        "version": "SR Legacy / 2019-04-01 / f47a6d4421aece43",
+        "raw_sha256": "f47a6d4421aece4354c7496b38cf59262d391d4c01b341ed48025d17dd8acf51",
+        "transport": "api_search_snapshot",
+        "query_sha256": "f98c54dca6e1bc67e38c687f6fd93d178bc4fef1b726599e63a31a391f93e4a0"
+      }
+    }
+  ],
+  "calculation": null,
+  "quality_checks": {
+    "energy_from_macros_kcal": 108.69999999999999,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

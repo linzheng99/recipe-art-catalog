@@ -2,7 +2,7 @@
 
 一个 Q 版菜谱插画图鉴，提供透明插画下载、菜谱查阅和有来源的营养参考，也可作为其他应用的图片与数据源。
 
-目前收录 **526 张菜谱与食品插画，覆盖 527 条参考**，包括 HowToCook 菜谱及项目补充的基础蔬菜、水果、肉类、主食与家庭菜谱。另有 **21 张独立整餐插画**及通用与品牌食品营养目录。
+目前收录 **546 张菜谱与食品插画，覆盖 547 条参考**，包括 HowToCook 菜谱、Wikibooks Cookbook 中文改编及项目整理的食品与家常菜。另有 **23 张独立整餐插画**及通用与品牌食品营养目录。
 
 [在线浏览](https://linzheng99.github.io/recipe-art-catalog/)
 
@@ -11,7 +11,7 @@
 - **查找菜谱**：支持菜名、别称、拼音和首字母搜索，可组合分类与烹饪难度筛选。「水果」汇总鲜果，「简做蔬菜」可快速查看白灼、清水煮和清蒸的配菜。一人餐支持按每份热量或蛋白质排序。
 - **查看做法**：展示菜品介绍、食材用量、制作步骤及原菜谱链接。
 - **下载插画**：提供 256 / 512 px 透明 WebP，支持分享具体菜品、复制公共生成 Prompt。
-- **查看营养**：展示每 100g 热量、蛋白质、碳水和脂肪，可按食用克数换算，并查看估算依据与来源。
+- **查看营养**：展示每 100g 热量、蛋白质、碳水和脂肪，可按食用克数换算，并查看估算依据与来源。详情另列来源已提供的总糖、添加糖、纤维、钠和饱和脂肪。
 - **搭配整餐**：浏览独立整餐插画，按早餐、食堂、外卖、便利店和快手晚饭选餐。换食材、调克数或去掉另配酱汁后即时重算。
 - **跨设备使用**：适配手机浏览，支持键盘操作和深色模式。
 
@@ -55,9 +55,9 @@ npm run preview
 
 ## 营养参考
 
-527 条菜谱与通用食品中，52 条有 USDA 直接参考，464 条经计算路径发布，其中 49 条为单项食品成分表换算、24 条使用同类食物代理。另有 11 条暂缺适用的营养参考，详见覆盖报告。韩式麻辣烫详情另有韩国门店整份抽样参考。菜谱营养以 **每 100g 成品可食部分** 为基准，估算用量与成品重量假设可追溯，不代表实际摄入的精确营养。
+547 条菜谱与通用食品中，57 条有 USDA 直接参考，476 条经计算路径发布，其中 50 条为单项食品成分表换算、24 条使用同类食物代理。另有 14 条暂缺适用的营养参考，详见覆盖报告。韩式麻辣烫详情另有韩国门店整份抽样参考。菜谱营养以 **每 100g 成品可食部分** 为基准，估算用量与成品重量假设可追溯，不代表实际摄入的精确营养。
 
-营养 JSON 的独立 `foods` 数组包含4个通用食品、7个麦当劳中国大陆产品及规格的官方每份参考、2个中国香港雪碧的官方每100毫升参考，另有2个肯德基条目保留官方待补充状态，并提供需主动接受的通用粗估。品牌只公布或核实到每份数据时，读取 `nutrition.per_serving`；份重未确认时 `grams` 和每100g数值保持 `null`，不按图片估重。详见 [通用与品牌食品接入](docs/FAST_FOOD.md)。
+营养 JSON 的独立 `foods` 数组包含11个 USDA 通用食品参考（含7种酸奶）、7个麦当劳中国大陆产品及规格的官方每份参考、2个中国香港雪碧的官方每100毫升参考，另有2个肯德基条目保留官方待补充状态，并提供需主动接受的通用粗估。5个康师傅桶面规格可单独查找，详情提供需确认使用的干态整桶估算。原味干噎酸奶暂缺适用的直接参考，本目录提供需确认使用的希腊酸奶粗估。品牌只公布或核实到每份数据时，读取 `nutrition.per_serving`；份重未确认时 `grams` 和每100g数值保持 `null`，不按图片估重。详见 [通用与品牌食品接入](docs/FAST_FOOD.md)。
 
 Mealora 服务端配置 `FOOD_ARTWORK_MANIFEST_URL` 和 `FOOD_NUTRITION_MANIFEST_URL` 指向 `manifest-lite.json`，再从清单的 `nutrition_catalog` 读取营养索引。其他应用也可以直接读取 `nutrition/index-lite.json`，按 `recipe_id` 查找 `recipes[].nutrition.per_100g`，无需拼接原始食材数据。营养匹配须独立核对做法和适用条件；默认方案为 `unknown` 时，可从 `nutrition_profiles` 选择适用方案，无法匹配时回退到其他来源。缺失营养素保留 `null`。生食材与熟菜使用各自的 `recipe_id`，可通过 `nutrition.match.state` 和 `nutrition.match.cooking_method` 核对。兼容字段 `reference_kind=single_food_composition` 表示以单项食品成分表为基准。一人餐同时提供 `nutrition.per_serving`，包含示例配方的整份克数和营养总量。
 
@@ -66,6 +66,8 @@ Mealora 服务端配置 `FOOD_ARTWORK_MANIFEST_URL` 和 `FOOD_NUTRITION_MANIFEST
 - [数据生成、审核与发布流程](docs/NUTRITION.md)
 - [USDA Key 配置与调用工具](docs/USDA_CLIENT.md)
 - [营养覆盖报告](catalog/NUTRITION_COVERAGE.md)
+
+其他营养素兼容追加在 `nutrition.additional_nutrients.per_100g`，包含 `total_sugars_g`、`added_sugars_g`、`fiber_g`、`sodium_mg`、`saturated_fat_g`。未知值逐项保留 `null`。详情按当前食用克数换算，轻量图片目录通过详情文件按需加载这些字段。总糖包含天然糖与添加糖，添加糖属于总糖的一部分。来源入口与定义说明见 [营养字段与搭配依据](docs/NUTRITION_GUIDANCE.md)。
 
 ### 计算公式
 
@@ -100,6 +102,8 @@ Mealora 服务端配置 `FOOD_ARTWORK_MANIFEST_URL` 和 `FOOD_NUTRITION_MANIFEST
 ## 来源
 
 菜谱资料主要来自 [Anduin2017/HowToCook](https://github.com/Anduin2017/HowToCook)，遵循上游 Unlicense；项目补充菜谱单独标明来源。新增流程见 [项目菜谱维护](docs/PROJECT_RECIPES.md)。插画由 AI 独立生成。
+
+[Wikibooks Cookbook 菜谱](docs/WIKIBOOKS_COOKBOOK.md)按固定修订分批改编，正文适用 CC BY-SA 4.0，独立插画不沿用来源图片。
 
 营养参考主要采用 USDA FoodData Central 公共领域（CC0）数据，部分食材补充日本文部科学省及韩国 RDA 官方食物成分表。本项目独立整理与估算，不是来源机构的官方产品。
 

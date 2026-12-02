@@ -1,5 +1,6 @@
 import { test, expect } from "@playwright/test";
 import { COMMON_PROMPT } from "../../src/lib/prompt-template";
+import type { Artwork } from "../../src/lib/catalog";
 import { readFileSync } from "node:fs";
 
 const fixture = JSON.parse(
@@ -137,9 +138,13 @@ test("搜索、分类、键盘详情、下载和主题在仓库子路径可用",
   const errors: string[] = [];
   page.on("pageerror", (error) => errors.push(error.message));
   await page.goto("./catalog/");
+  const gallerySize = (fixture.artworks as Artwork[]).reduce(
+    (count, item) => count + (item.product_cards?.length ?? 1),
+    0,
+  );
   await expect(
     page.getByRole("status").filter({
-      hasText: `${fixture.artworks.length} 道菜品`,
+      hasText: `${gallerySize} 道菜品`,
     }),
   ).toBeVisible();
   const cards = page.getByRole("button", { name: /^查看.+插画详情$/ });

@@ -1,0 +1,1102 @@
+{
+  "schema_version": 1,
+  "id": "wenzhou-pork-offal-rice-noodles-v1",
+  "recipe_id": "catalog-wenzhou-pork-offal-rice-noodles",
+  "recipe_blob_sha": "1b80b22b1e3479b2ea82537304f1c1d2ffee07f0",
+  "version": "1",
+  "serving_g": 545,
+  "data_version": "121caf3acac55e60",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "recipe_estimate",
+  "estimation_level": "food_group_proxy",
+  "recipe_basis": "standardized_assumptions",
+  "estimate_confidence": "low",
+  "final_weight": {
+    "grams": 1090,
+    "method": "household_recipe_assumption",
+    "basis": "standard_recipe_assumption",
+    "is_measured": false,
+    "servings": {
+      "min": 2,
+      "max": 3
+    },
+    "evidence": "整批约 1090 克，分两份时每份约 545 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。"
+  },
+  "retention_correction": "not_applied",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "仅适用于本项目家庭版温州猪脏粉，以成品可食部分为准。整批约 1090 克，分两份时每份约 545 克。480 克饮用水是入锅的汤水，轻煮后按汤与固形物一起盛出。白胡椒可另加，本方案省略。猪血块暂以 KRDA 鲜牛血同类代理，物种和熟制含水量都有差异；清水调味汤不适用于加猪骨高汤、辣油、鸭血或额外内脏的版本。",
+  "match": {
+    "food_identity": "家庭版温州猪脏粉",
+    "state": "cooked",
+    "cooking_method": "simmer",
+    "edible_part": "细米粉、熟大肠、猪血块及喝下的汤",
+    "oil_added": false,
+    "sugar_added": false,
+    "sauce_added": true,
+    "brand": null,
+    "excludes": [
+      "不同门店、不同汤或油酱配方",
+      "未吃的汤汁和不可食部分",
+      "不同物种血制品及不同含水量和规格的猪血块不能套用本估算"
+    ],
+    "identity_precision": "food_group_proxy",
+    "food_proxies": [
+      {
+        "target": "熟制原味猪血块",
+        "reference_name": "鲜牛血（KRDA 生鲜动物血）",
+        "reason": "缓存中没有同物种、熟制及含水量均可核验的猪血块；暂以相同净重量的鲜牛血作同类估算，原料差异和血块含水量会影响结果。",
+        "food": {
+          "provider": "krda",
+          "food_id": "I028000D440a",
+          "description": "소 부산물, 선지(피), 생것",
+          "data_type": "KRDA Standard Food Composition DB",
+          "snapshot_sha256": "68251d02a0e59db6496cc9183f892f5c5ddd25cc0bdfce6fb2f610fa9454e154"
+        }
+      }
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 64.069725,
+    "protein_g": 3.234294,
+    "carbohydrate_g": 8.250055,
+    "fat_g": 1.973156
+  },
+  "additional_nutrients": {
+    "rules_version": "additional-nutrients-1.0.0",
+    "per_100g": {
+      "total_sugars_g": null,
+      "added_sugars_g": null,
+      "fiber_g": null,
+      "sodium_mg": null,
+      "saturated_fat_g": null
+    },
+    "recipe_total": {
+      "total_sugars_g": null,
+      "added_sugars_g": null,
+      "fiber_g": null,
+      "sodium_mg": null,
+      "saturated_fat_g": null
+    },
+    "retention_correction": "not_applied"
+  },
+  "source": {
+    "name": "USDA FoodData Central + MEXT 日本食品標準成分表 + 韩国 RDA 国家标准食物成分 DB",
+    "url": "https://fdc.nal.usda.gov/food-details/168914/nutrients",
+    "version": "121caf3acac55e60",
+    "fdc_ids": [
+      168914,
+      173647,
+      174277,
+      170005,
+      173468
+    ],
+    "providers": [
+      "usda",
+      "mext",
+      "krda"
+    ],
+    "food_ids": [
+      {
+        "provider": "mext",
+        "id": "11170"
+      },
+      {
+        "provider": "krda",
+        "id": "I028000D440a"
+      }
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": true,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/wenzhou-pork-offal-rice-noodles.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "1b80b22b1e3479b2ea82537304f1c1d2ffee07f0"
+  },
+  "profile": {
+    "id": "wenzhou-pork-offal-rice-noodles-v1",
+    "version": "1",
+    "recipe_id": "catalog-wenzhou-pork-offal-rice-noodles",
+    "recipe_blob_sha": "1b80b22b1e3479b2ea82537304f1c1d2ffee07f0",
+    "recipe_basis": "standardized_assumptions",
+    "estimate_confidence": "low",
+    "estimation_level": "food_group_proxy",
+    "default_for_artwork": false,
+    "serving_g": 545,
+    "method": "recipe_estimate",
+    "ingredients": [
+      {
+        "name": "煮熟并沥水的细米粉",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 360,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 168914,
+          "description": "Rice noodles, cooked",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "e494ef3a29c6b5bc905cf3b3633e0c393d52449471aa1fabcbef60e86d0483b8"
+        }
+      },
+      {
+        "name": "清水煮熟的猪大肠",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 150,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "provider": "mext",
+          "food_id": "11170",
+          "description": "＜畜肉類＞　ぶた　［副生物］　大腸　ゆで",
+          "data_type": "MEXT Standard Tables",
+          "snapshot_sha256": "9d369fb5caf564643581af98fe6c6826c344541cfc55b74331c5bcdcdb63568d"
+        }
+      },
+      {
+        "name": "猪血块",
+        "source_state": "raw",
+        "quantity": {
+          "value": 100,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "按购买的猪血块净重 100 克建模；营养计算暂以 100 克鲜牛血近似，未按凝固后的含水量校正。"
+        },
+        "food": {
+          "provider": "krda",
+          "food_id": "I028000D440a",
+          "description": "소 부산물, 선지(피), 생것",
+          "data_type": "KRDA Standard Food Composition DB",
+          "snapshot_sha256": "68251d02a0e59db6496cc9183f892f5c5ddd25cc0bdfce6fb2f610fa9454e154"
+        }
+      },
+      {
+        "name": "饮用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 480,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 173647,
+          "description": "Beverages, water, tap, drinking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+        }
+      },
+      {
+        "name": "生抽",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 12,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 174277,
+          "description": "Soy sauce made from soy and wheat (shoyu)",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+        }
+      },
+      {
+        "name": "葱花",
+        "source_state": "raw",
+        "quantity": {
+          "value": 10,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 170005,
+          "description": "Onions, spring or scallions (includes tops and bulb), raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec"
+        }
+      },
+      {
+        "name": "食盐",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 2,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 173468,
+          "description": "Salt, table",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+        }
+      }
+    ],
+    "final_weight": {
+      "grams": 1090,
+      "method": "household_recipe_assumption",
+      "basis": "standard_recipe_assumption",
+      "is_measured": false,
+      "servings": {
+        "min": 2,
+        "max": 3
+      },
+      "evidence": "整批约 1090 克，分两份时每份约 545 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。"
+    },
+    "process": {
+      "method": "simmer",
+      "retention_correction": "not_applied",
+      "macronutrient_retention": "assumed_full",
+      "no_nutrient_bearing_liquid_discarded": true,
+      "all_added_fat_retained": true
+    },
+    "scope": "仅适用于本项目家庭版温州猪脏粉，以成品可食部分为准。整批约 1090 克，分两份时每份约 545 克。480 克饮用水是入锅的汤水，轻煮后按汤与固形物一起盛出。白胡椒可另加，本方案省略。猪血块暂以 KRDA 鲜牛血同类代理，物种和熟制含水量都有差异；清水调味汤不适用于加猪骨高汤、辣油、鸭血或额外内脏的版本。",
+    "match": {
+      "food_identity": "家庭版温州猪脏粉",
+      "state": "cooked",
+      "cooking_method": "simmer",
+      "edible_part": "细米粉、熟大肠、猪血块及喝下的汤",
+      "oil_added": false,
+      "sugar_added": false,
+      "sauce_added": true,
+      "brand": null,
+      "excludes": [
+        "不同门店、不同汤或油酱配方",
+        "未吃的汤汁和不可食部分",
+        "不同物种血制品及不同含水量和规格的猪血块不能套用本估算"
+      ],
+      "identity_precision": "food_group_proxy",
+      "food_proxies": [
+        {
+          "target": "熟制原味猪血块",
+          "reference_name": "鲜牛血（KRDA 生鲜动物血）",
+          "reason": "缓存中没有同物种、熟制及含水量均可核验的猪血块；暂以相同净重量的鲜牛血作同类估算，原料差异和血块含水量会影响结果。",
+          "food": {
+            "provider": "krda",
+            "food_id": "I028000D440a",
+            "description": "소 부산물, 선지(피), 생것",
+            "data_type": "KRDA Standard Food Composition DB",
+            "snapshot_sha256": "68251d02a0e59db6496cc9183f892f5c5ddd25cc0bdfce6fb2f610fa9454e154"
+          }
+        }
+      ]
+    },
+    "assumptions": [
+      "整批约 1090 克，分两份时每份约 545 克。按 2–3 人家庭用量选定的成品可食重量，已考虑烹饪的吸水或失水，未实称。",
+      "480 克饮用水是入锅的汤水，轻煮后按汤与固形物一起盛出。白胡椒可另加，本方案省略。猪血块暂以 KRDA 鲜牛血同类代理，物种和熟制含水量都有差异；清水调味汤不适用于加猪骨高汤、辣油、鸭血或额外内脏的版本。"
+    ],
+    "uncertainty": [
+      "猪血块的物种与含水量使用代理，门店的大肠比例、用油与剩汤会影响实吃营养。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-16",
+      "checks": {
+        "food_identity": "大肠和米粉已核对；猪血块使用同类动物血代理。",
+        "state_and_cooking": "输入分别按原料净重、直接食用净重或熟制沥水净重建模。",
+        "edible_part": "细米粉、熟大肠、猪血块及喝下的汤",
+        "additions": "480 克饮用水是入锅的汤水，轻煮后按汤与固形物一起盛出。白胡椒可另加，本方案省略。猪血块暂以 KRDA 鲜牛血同类代理，物种和熟制含水量都有差异；清水调味汤不适用于加猪骨高汤、辣油、鸭血或额外内脏的版本。",
+        "brand": "无指定品牌，仅对应公开家庭配方。",
+        "recipe_version": "1b80b22b1e3479b2ea82537304f1c1d2ffee07f0",
+        "proxy_policy": "鲜牛血代替缺少精确来源的猪血块；记录精化待办，需明确选用代理。"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/wenzhou-pork-offal-rice-noodles.md",
+          "note": "项目家庭配方、食材重量和烹饪做法。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/168914/nutrients",
+          "note": "煮熟并沥水的细米粉 · 168914 · Rice noodles, cooked"
+        },
+        {
+          "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=11_11170_7",
+          "note": "清水煮熟的猪大肠 · 11170 · ＜畜肉類＞　ぶた　［副生物］　大腸　ゆで"
+        },
+        {
+          "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+          "note": "猪血块 · I028000D440a · 소 부산물, 선지(피), 생것"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+          "note": "饮用水 · 173647 · Beverages, water, tap, drinking"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+          "note": "生抽 · 174277 · Soy sauce made from soy and wheat (shoyu)"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+          "note": "葱花 · 170005 · Onions, spring or scallions (includes tops and bulb), raw"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+          "note": "食盐 · 173468 · Salt, table"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 108,
+        "protein_g": 1.79,
+        "carbohydrate_g": 24,
+        "fat_g": 0.2
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0.03,
+          "added_sugars_g": null,
+          "fiber_g": 1,
+          "sodium_mg": 19,
+          "saturated_fat_g": 0.023
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0.03
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 1
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 19
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.023
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 108
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 1.79
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 24
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.2
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 168914,
+        "description": "Rice noodles, cooked",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T05:57:04.338Z",
+        "url": "https://fdc.nal.usda.gov/food-details/168914/nutrients",
+        "version": "SR Legacy / 2019-04-01 / e494ef3a29c6b5bc",
+        "raw_sha256": "e494ef3a29c6b5bc905cf3b3633e0c393d52449471aa1fabcbef60e86d0483b8",
+        "transport": "api_search_snapshot",
+        "query_sha256": "13d5ff9a17c662abf2785ddcbd4c514b5112ad3ce7ab999284ff32783ea4461c"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 166,
+        "protein_g": 11.7,
+        "carbohydrate_g": 0,
+        "fat_g": 13.8
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": null,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 21,
+          "saturated_fat_g": null
+        },
+        "evidence": {
+          "fiber_g": {
+            "column": "S",
+            "unit": "g",
+            "raw_value": "(0)",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "column": "X",
+            "unit": "mg",
+            "raw_value": "21",
+            "amount_per_100g": 21
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "identifier": "ENERC_KCAL",
+          "column": "G",
+          "cell": "G1877",
+          "unit": "kcal",
+          "raw_value": "166",
+          "amount_per_100g": 166,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "protein_g": {
+          "identifier": "PROT-",
+          "column": "J",
+          "cell": "J1877",
+          "unit": "g",
+          "raw_value": "11.7",
+          "amount_per_100g": 11.7,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "carbohydrate_g": {
+          "identifier": "CHOCDF-",
+          "column": "U",
+          "cell": "U1877",
+          "unit": "g",
+          "raw_value": "0",
+          "amount_per_100g": 0,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        },
+        "fat_g": {
+          "identifier": "FAT-",
+          "column": "M",
+          "cell": "M1877",
+          "unit": "g",
+          "raw_value": "13.8",
+          "amount_per_100g": 13.8,
+          "estimated_in_source": false,
+          "trace_in_source": false
+        }
+      },
+      "source": {
+        "provider": "mext",
+        "name": "MEXT 日本食品標準成分表",
+        "food_id": "11170",
+        "description": "＜畜肉類＞　ぶた　［副生物］　大腸　ゆで",
+        "data_type": "MEXT Standard Tables",
+        "publication_date": "2026-03-27",
+        "retrieved_at": "2026-11-16T00:34:48.963Z",
+        "url": "https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=11_11170_7",
+        "version": "日本食品標準成分表（八訂）増補2023年 / 正誤表2026-03-27 / 9d369fb5caf56464",
+        "raw_sha256": "9d369fb5caf564643581af98fe6c6826c344541cfc55b74331c5bcdcdb63568d",
+        "transport": "official_bulk_xlsx",
+        "dataset_url": "https://www.mext.go.jp/content/20260327-mxt_kagsei-mext-000029402_02.xlsx",
+        "dataset_sha256": "0d5a77077dd6cd91cbc2e6e317b8b218a38728c409eed452f1c10635a0d3099c",
+        "sheet_name": "表全体",
+        "row_number": 1877,
+        "license": {
+          "name": "MEXT food composition data reuse with attribution",
+          "url": "https://www.mext.go.jp/a_menu/syokuhinseibun/",
+          "attribution": "出典：日本食品標準成分表（八訂）増補2023年（文部科学省）。本项目加工计算。"
+        },
+        "nutrient_definition": {
+          "carbohydrate_g": "CHOCDF-: 差减法总碳水，保留来源口径，不替换为可利用碳水",
+          "energy_kcal": "保留日本成分表能量值，未按4/4/9改写"
+        }
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 51,
+        "protein_g": 10.1,
+        "carbohydrate_g": 2.2,
+        "fat_g": 0
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "column": "F",
+          "identifier": "에너지",
+          "cell": "F2087",
+          "unit": "kcal",
+          "raw_value": "51",
+          "amount_per_100g": 51
+        },
+        "protein_g": {
+          "column": "H",
+          "identifier": "단백질",
+          "cell": "H2087",
+          "unit": "g",
+          "raw_value": "10.1",
+          "amount_per_100g": 10.1
+        },
+        "carbohydrate_g": {
+          "column": "K",
+          "identifier": "탄수화물",
+          "cell": "K2087",
+          "unit": "g",
+          "raw_value": "2.2000000000000002",
+          "amount_per_100g": 2.2
+        },
+        "fat_g": {
+          "column": "I",
+          "identifier": "지방",
+          "cell": "I2087",
+          "unit": "g",
+          "raw_value": "0",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "provider": "krda",
+        "name": "韩国 RDA 国家标准食物成分 DB",
+        "food_id": "I028000D440a",
+        "description": "소 부산물, 선지(피), 생것",
+        "english_name": "Beef edible offal, Blood, Raw",
+        "scientific_name": null,
+        "data_type": "KRDA Standard Food Composition DB",
+        "retrieved_at": "2026-10-28T15:22:52.969Z",
+        "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+        "version": "국가표준식품성분 Database 10.4 / 68251d02a0e59db6",
+        "raw_sha256": "68251d02a0e59db6496cc9183f892f5c5ddd25cc0bdfce6fb2f610fa9454e154",
+        "transport": "official_bulk_xlsx",
+        "dataset_url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/downloadImg.do",
+        "dataset_sha256": "271cc431f2991b3c0c049ec6e05fb59a040319e984ab71468184530de61dec50",
+        "sheet_name": "국가표준식품성분 Database 10.4",
+        "row_number": 2087,
+        "original_source": "농진청('04)",
+        "identity_evidence": {
+          "sheet_name": "부록2)식품코드,국문명,영문명,학명 정보 ",
+          "row_number": 2085,
+          "cells": {
+            "A": "1986",
+            "B": "I028000D440a",
+            "C": "소 부산물, 선지(피), 생것",
+            "D": "Beef edible offal, Blood, Raw"
+          }
+        },
+        "license": {
+          "name": "KOGL Type 1 (attribution)",
+          "url": "https://www.nics.go.kr/food/kfi/fct/fctIntro/list",
+          "attribution": "출처: 농촌진흥청 국가표준식품성분 DB 10.4. 本项目提取并计算，非韩国官方产品。"
+        },
+        "nutrient_definition": {
+          "carbohydrate_g": "保留韩国成分表总碳水口径",
+          "energy_kcal": "保留韩国成分表热量；不按4/4/9改写"
+        }
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 0,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 0
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 4,
+          "saturated_fat_g": 0
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 4
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 0
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 173647,
+        "description": "Beverages, water, tap, drinking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:44:44.623Z",
+        "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 9b571683e1495690",
+        "raw_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+        "transport": "api_search_snapshot",
+        "query_sha256": "d0226ae1cba70a38d6c16dd9c6d4a74a3da4008eb3971e9d0ae8ce010d0666f1"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 53,
+        "protein_g": 8.14,
+        "carbohydrate_g": 4.93,
+        "fat_g": 0.57
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0.4,
+          "added_sugars_g": null,
+          "fiber_g": 0.8,
+          "sodium_mg": 5490,
+          "saturated_fat_g": 0.073
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0.4
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0.8
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 5490
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.073
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 53
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 8.14
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 4.93
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.57
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 174277,
+        "description": "Soy sauce made from soy and wheat (shoyu)",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:05:13.868Z",
+        "url": "https://fdc.nal.usda.gov/food-details/174277/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 2f447d1325755a78",
+        "raw_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330",
+        "transport": "api_search_snapshot",
+        "query_sha256": "c3c53d6c22e3b94c55453de004da9da67f117c3128f034754e3135f8d2f4520a"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 32,
+        "protein_g": 1.83,
+        "carbohydrate_g": 7.34,
+        "fat_g": 0.19
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 2.33,
+          "added_sugars_g": null,
+          "fiber_g": 2.6,
+          "sodium_mg": 16,
+          "saturated_fat_g": 0.032
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 2.33
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 2.6
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 16
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.032
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 32
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 1.83
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 7.34
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.19
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 170005,
+        "description": "Onions, spring or scallions (includes tops and bulb), raw",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:01:01.945Z",
+        "url": "https://fdc.nal.usda.gov/food-details/170005/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 03035a02e7636a80",
+        "raw_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec",
+        "transport": "api_search_snapshot",
+        "query_sha256": "416b8b0bce821dae5c07e19da1ce978c892bc5a9ebdd2b571af1842bcb1490ac"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 0,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 0
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 38800,
+          "saturated_fat_g": 0
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 38800
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 0
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 173468,
+        "description": "Salt, table",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:06:29.343Z",
+        "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+        "version": "SR Legacy / 2019-04-01 / ac568d3b3b1111f4",
+        "raw_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc",
+        "transport": "api_search_snapshot",
+        "query_sha256": "8ec891215cf4085bf50721964945ea9f539f0d34945fa9a51920288f4bce172d"
+      }
+    }
+  ],
+  "calculation": {
+    "ingredients": [
+      {
+        "name": "煮熟并沥水的细米粉",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 360,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 168914,
+          "description": "Rice noodles, cooked",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "e494ef3a29c6b5bc905cf3b3633e0c393d52449471aa1fabcbef60e86d0483b8"
+        },
+        "per_100g": {
+          "energy_kcal": 108,
+          "protein_g": 1.79,
+          "carbohydrate_g": 24,
+          "fat_g": 0.2
+        },
+        "edible_g": 360
+      },
+      {
+        "name": "清水煮熟的猪大肠",
+        "source_state": "cooked",
+        "quantity": {
+          "value": 150,
+          "unit": "g",
+          "state": "cooked",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "provider": "mext",
+          "food_id": "11170",
+          "description": "＜畜肉類＞　ぶた　［副生物］　大腸　ゆで",
+          "data_type": "MEXT Standard Tables",
+          "snapshot_sha256": "9d369fb5caf564643581af98fe6c6826c344541cfc55b74331c5bcdcdb63568d"
+        },
+        "per_100g": {
+          "energy_kcal": 166,
+          "protein_g": 11.7,
+          "carbohydrate_g": 0,
+          "fat_g": 13.8
+        },
+        "edible_g": 150
+      },
+      {
+        "name": "猪血块",
+        "source_state": "raw",
+        "quantity": {
+          "value": 100,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "按购买的猪血块净重 100 克建模；营养计算暂以 100 克鲜牛血近似，未按凝固后的含水量校正。"
+        },
+        "food": {
+          "provider": "krda",
+          "food_id": "I028000D440a",
+          "description": "소 부산물, 선지(피), 생것",
+          "data_type": "KRDA Standard Food Composition DB",
+          "snapshot_sha256": "68251d02a0e59db6496cc9183f892f5c5ddd25cc0bdfce6fb2f610fa9454e154"
+        },
+        "per_100g": {
+          "energy_kcal": 51,
+          "protein_g": 10.1,
+          "carbohydrate_g": 2.2,
+          "fat_g": 0
+        },
+        "edible_g": 100
+      },
+      {
+        "name": "饮用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 480,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 173647,
+          "description": "Beverages, water, tap, drinking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+        },
+        "per_100g": {
+          "energy_kcal": 0,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 0
+        },
+        "edible_g": 480
+      },
+      {
+        "name": "生抽",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 12,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 174277,
+          "description": "Soy sauce made from soy and wheat (shoyu)",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "2f447d1325755a7883dd9a808c5132acf0ac9af30eae0c9a9ff38ca179a10330"
+        },
+        "per_100g": {
+          "energy_kcal": 53,
+          "protein_g": 8.14,
+          "carbohydrate_g": 4.93,
+          "fat_g": 0.57
+        },
+        "edible_g": 12
+      },
+      {
+        "name": "葱花",
+        "source_state": "raw",
+        "quantity": {
+          "value": 10,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 170005,
+          "description": "Onions, spring or scallions (includes tops and bulb), raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "03035a02e7636a80da619657602670994ed5477e94280ab8e19c2c733ebc6dec"
+        },
+        "per_100g": {
+          "energy_kcal": 32,
+          "protein_g": 1.83,
+          "carbohydrate_g": 7.34,
+          "fat_g": 0.19
+        },
+        "edible_g": 10
+      },
+      {
+        "name": "食盐",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 2,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "本参考配方的默认可食克数。"
+        },
+        "food": {
+          "fdc_id": 173468,
+          "description": "Salt, table",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+        },
+        "per_100g": {
+          "energy_kcal": 0,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 0
+        },
+        "edible_g": 2
+      }
+    ],
+    "total": {
+      "energy_kcal": 698.36,
+      "protein_g": 35.2538,
+      "carbohydrate_g": 89.9256,
+      "fat_g": 21.5074
+    },
+    "final_edible_g": 1090,
+    "per_100g": {
+      "energy_kcal": 64.069725,
+      "protein_g": 3.234294,
+      "carbohydrate_g": 8.250055,
+      "fat_g": 1.973156
+    }
+  },
+  "quality_checks": {
+    "energy_from_macros_kcal": 63.6958,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

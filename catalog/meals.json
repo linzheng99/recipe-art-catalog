@@ -483,6 +483,82 @@
       ],
       "contains": [],
       "ingredient_status": "listed"
+    },
+    "cooked-millet": {
+      "source": {
+        "fdc_id": 168871
+      },
+      "name": "清水煮熟小米",
+      "scope": "适用于只用水煮熟、没有多余汤水的小米，按可食熟重记录；不适用于干小米或稀粥。",
+      "kind": "ingredient",
+      "ingredients": [
+        "小米",
+        "水"
+      ],
+      "contains": [],
+      "ingredient_status": "listed",
+      "fdc_evidence": {
+        "description": "Millet, cooked",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "2dfb5c2a5e7b8ff535a3bf274b5b83c34ec3282176569fb899c28fd32c5e4617"
+      }
+    },
+    "plain-walnuts": {
+      "source": {
+        "fdc_id": 170187
+      },
+      "name": "原味核桃仁",
+      "scope": "通用普通核桃仁参考，按去壳可食净重记录；不适用于加盐、裹糖、油炸或混合坚果。预包装食品需另核对配料标签。",
+      "kind": "ingredient",
+      "ingredients": [
+        "核桃仁"
+      ],
+      "contains": [
+        "tree_nut"
+      ],
+      "ingredient_status": "listed",
+      "fdc_evidence": {
+        "description": "Nuts, walnuts, english",
+        "data_type": "SR Legacy",
+        "snapshot_sha256": "a12db107763ce9d3a410f4b561971e4c9354b51c502e76def7a3ab5afcfb32b1"
+      }
+    },
+    "blanched-spinach": {
+      "source": {
+        "recipe_id": "catalog-blanched-spinach"
+      },
+      "ingredients": [
+        "菠菜",
+        "水"
+      ],
+      "contains": [],
+      "ingredient_status": "listed"
+    },
+    "yogurt-whole": {
+      "source": {
+        "food_id": "food-yogurt-plain-whole"
+      },
+      "ingredients": [
+        "牛乳",
+        "发酵菌种"
+      ],
+      "contains": [
+        "milk"
+      ],
+      "ingredient_status": "unknown"
+    },
+    "yogurt-lowfat": {
+      "source": {
+        "food_id": "food-yogurt-greek-plain-lowfat"
+      },
+      "ingredients": [
+        "牛乳",
+        "发酵菌种"
+      ],
+      "contains": [
+        "milk"
+      ],
+      "ingredient_status": "unknown"
     }
   },
   "meals": [
@@ -517,6 +593,14 @@
             {
               "item_id": "soy-milk",
               "amount": 220
+            },
+            {
+              "item_id": "yogurt-whole",
+              "amount": 150
+            },
+            {
+              "item_id": "yogurt-lowfat",
+              "amount": 150
             }
           ],
           "optional": false,
@@ -530,10 +614,40 @@
             {
               "item_id": "banana",
               "amount": 90
+            },
+            {
+              "item_id": "raw-blueberry",
+              "amount": 100
             }
           ],
           "optional": false,
           "id": "produce"
+        }
+      ],
+      "variations": [
+        {
+          "id": "oats-whole-yogurt-blueberry",
+          "name": "燕麦全脂酸奶蓝莓",
+          "changes": {
+            "protein": {
+              "item_id": "yogurt-whole",
+              "amount": 150
+            },
+            "produce": {
+              "item_id": "raw-blueberry",
+              "amount": 100
+            }
+          }
+        },
+        {
+          "id": "oats-lowfat-yogurt-strawberries",
+          "name": "燕麦低脂希腊酸奶草莓",
+          "changes": {
+            "protein": {
+              "item_id": "yogurt-lowfat",
+              "amount": 150
+            }
+          }
         }
       ]
     },
@@ -1220,6 +1334,10 @@
             {
               "item_id": "cucumber",
               "amount": 100
+            },
+            {
+              "item_id": "boiled-peas",
+              "amount": 100
             }
           ],
           "optional": false,
@@ -1232,6 +1350,22 @@
           "alternatives": [],
           "optional": true,
           "id": "sauce"
+        }
+      ],
+      "variations": [
+        {
+          "id": "brown-rice-tofu-peas",
+          "name": "糙米豆腐豌豆碗",
+          "changes": {
+            "staple": {
+              "item_id": "brown-rice",
+              "amount": 150
+            },
+            "side": {
+              "item_id": "boiled-peas",
+              "amount": 100
+            }
+          }
         }
       ]
     },
@@ -1326,7 +1460,12 @@
           "role": "produce",
           "item_id": "broccoli",
           "amount": 120,
-          "alternatives": [],
+          "alternatives": [
+            {
+              "item_id": "boiled-carrot",
+              "amount": 100
+            }
+          ],
           "optional": false,
           "id": "produce"
         },
@@ -1337,6 +1476,22 @@
           "alternatives": [],
           "optional": false,
           "id": "side"
+        }
+      ],
+      "variations": [
+        {
+          "id": "tuna-brown-rice-carrot",
+          "name": "金枪鱼糙米胡萝卜碗",
+          "changes": {
+            "staple": {
+              "item_id": "brown-rice",
+              "amount": 150
+            },
+            "produce": {
+              "item_id": "boiled-carrot",
+              "amount": 100
+            }
+          }
         }
       ]
     },
@@ -1546,6 +1701,120 @@
             {
               "item_id": "edamame",
               "amount": 100
+            }
+          ],
+          "optional": false
+        }
+      ]
+    },
+    {
+      "id": "meal-millet-walnut-yogurt",
+      "name": "小米核桃酸奶碗",
+      "scene": "weekday-breakfast",
+      "method": "home_recipe",
+      "heat": "none",
+      "prep_minutes": 5,
+      "channel": "家中备餐／超市",
+      "member_note": "提前把小米用清水煮熟成粒，冷藏备用，不用稀小米粥代替。取一份熟小米，拌入原味无糖希腊酸奶和去皮猕猴桃，撒上称好的原味核桃仁。默认不加蜂蜜或糖。",
+      "slots": [
+        {
+          "id": "staple",
+          "role": "staple",
+          "item_id": "cooked-millet",
+          "amount": 100,
+          "alternatives": [
+            {
+              "item_id": "oats",
+              "amount": 150
+            }
+          ],
+          "optional": false
+        },
+        {
+          "id": "protein",
+          "role": "protein",
+          "item_id": "yogurt",
+          "amount": 170,
+          "alternatives": [
+            {
+              "item_id": "yogurt-lowfat",
+              "amount": 170
+            }
+          ],
+          "optional": false
+        },
+        {
+          "id": "fruit",
+          "role": "produce",
+          "item_id": "kiwi",
+          "amount": 80,
+          "alternatives": [
+            {
+              "item_id": "strawberries",
+              "amount": 100
+            }
+          ],
+          "optional": false
+        },
+        {
+          "id": "nuts",
+          "role": "side",
+          "item_id": "plain-walnuts",
+          "amount": 10,
+          "alternatives": [],
+          "optional": true
+        }
+      ]
+    },
+    {
+      "id": "meal-sweet-potato-chicken-spinach",
+      "name": "红薯鸡胸菠菜盘",
+      "scene": "quick-dinner",
+      "method": "home_recipe",
+      "heat": "microwave",
+      "prep_minutes": 8,
+      "channel": "家中备餐／超市",
+      "member_note": "提前把红薯蒸软去皮、鸡胸少油煎熟、菠菜白灼后沥水。按可食熟重装盘并复热，红薯作为主食。默认鸡胸已计煎制用油，不另外加油或酱。",
+      "slots": [
+        {
+          "id": "staple",
+          "role": "staple",
+          "item_id": "sweet-potato",
+          "amount": 160,
+          "alternatives": [
+            {
+              "item_id": "cooked-millet",
+              "amount": 150
+            },
+            {
+              "item_id": "brown-rice",
+              "amount": 150
+            }
+          ],
+          "optional": false
+        },
+        {
+          "id": "protein",
+          "role": "protein",
+          "item_id": "seared-chicken",
+          "amount": 120,
+          "alternatives": [
+            {
+              "item_id": "chicken",
+              "amount": 120
+            }
+          ],
+          "optional": false
+        },
+        {
+          "id": "vegetable",
+          "role": "produce",
+          "item_id": "blanched-spinach",
+          "amount": 150,
+          "alternatives": [
+            {
+              "item_id": "broccoli",
+              "amount": 150
             }
           ],
           "optional": false

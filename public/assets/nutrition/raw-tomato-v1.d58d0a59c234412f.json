@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "id": "raw-tomato-v1",
+  "recipe_id": "catalog-raw-tomato",
+  "recipe_blob_sha": "26ec23d0f6d75b5b6fb056d6c51170982bf462c8",
+  "version": "1",
+  "data_version": "cb2082a03116802a",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "usda_direct",
+  "recipe_basis": "source_recipe",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "每 100 克生红熟番茄的可食部分，无油、糖或酱料。",
+  "match": {
+    "food_identity": "生红熟番茄的可食部分",
+    "state": "raw",
+    "cooking_method": "uncooked",
+    "edible_part": "生红熟番茄的可食部分",
+    "oil_added": false,
+    "sugar_added": false,
+    "sauce_added": false,
+    "brand": null,
+    "excludes": [
+      "青番茄、糖拌、炒制及浓缩番茄酱"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 18,
+    "protein_g": 0.88,
+    "carbohydrate_g": 3.89,
+    "fat_g": 0.2
+  },
+  "additional_nutrients": {
+    "rules_version": "additional-nutrients-1.0.0",
+    "per_100g": {
+      "total_sugars_g": 2.63,
+      "added_sugars_g": null,
+      "fiber_g": 1.2,
+      "sodium_mg": 5,
+      "saturated_fat_g": 0.028
+    },
+    "recipe_total": null,
+    "retention_correction": "source_food"
+  },
+  "source": {
+    "name": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/170457/nutrients",
+    "version": "cb2082a03116802a",
+    "fdc_ids": [
+      170457
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": false,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-tomato.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "26ec23d0f6d75b5b6fb056d6c51170982bf462c8"
+  },
+  "profile": {
+    "id": "raw-tomato-v1",
+    "version": "1",
+    "recipe_id": "catalog-raw-tomato",
+    "recipe_blob_sha": "26ec23d0f6d75b5b6fb056d6c51170982bf462c8",
+    "recipe_basis": "source_recipe",
+    "default_for_artwork": true,
+    "method": "usda_direct",
+    "food": {
+      "fdc_id": 170457,
+      "description": "Tomatoes, red, ripe, raw, year round average",
+      "data_type": "SR Legacy",
+      "snapshot_sha256": "7a6f6fda4ed26d644a4028cec1e4deb52bcd7fb31f563559468b93b55a02cf71"
+    },
+    "scope": "每 100 克生红熟番茄的可食部分，无油、糖或酱料。",
+    "match": {
+      "food_identity": "生红熟番茄的可食部分",
+      "state": "raw",
+      "cooking_method": "uncooked",
+      "edible_part": "生红熟番茄的可食部分",
+      "oil_added": false,
+      "sugar_added": false,
+      "sauce_added": false,
+      "brand": null,
+      "excludes": [
+        "青番茄、糖拌、炒制及浓缩番茄酱"
+      ]
+    },
+    "assumptions": [
+      "以实称生可食重量换算，单独计算后续添加的油和调味料。"
+    ],
+    "uncertainty": [
+      "食材的品种、成熟度及含水量会使实际成分有差异。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-11",
+      "checks": {
+        "food_identity": "生红熟番茄的可食部分",
+        "state_and_cooking": "生可食原料",
+        "edible_part": "生红熟番茄的可食部分",
+        "additions": "无油、糖或酱料",
+        "brand": "通用食材",
+        "recipe_version": "26ec23d0f6d75b5b6fb056d6c51170982bf462c8"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-tomato.md",
+          "note": "项目食品范围与可食重量口径。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/170457/nutrients",
+          "note": "已核对原始成分表食物描述、数据版本、部位和生重口径。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 18,
+        "protein_g": 0.88,
+        "carbohydrate_g": 3.89,
+        "fat_g": 0.2
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 2.63,
+          "added_sugars_g": null,
+          "fiber_g": 1.2,
+          "sodium_mg": 5,
+          "saturated_fat_g": 0.028
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 2.63
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 1.2
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 5
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.028
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 18
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0.88
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 3.89
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.2
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 170457,
+        "description": "Tomatoes, red, ripe, raw, year round average",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-27T14:53:58.142Z",
+        "url": "https://fdc.nal.usda.gov/food-details/170457/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 7a6f6fda4ed26d64",
+        "raw_sha256": "7a6f6fda4ed26d644a4028cec1e4deb52bcd7fb31f563559468b93b55a02cf71",
+        "transport": "api_search_snapshot",
+        "query_sha256": "630c1cbe9efc5ed4e5344b8a4cb4cc66a1f2dd7739ca0227140e6cec551a4148"
+      }
+    }
+  ],
+  "calculation": null,
+  "quality_checks": {
+    "energy_from_macros_kcal": 20.880000000000003,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

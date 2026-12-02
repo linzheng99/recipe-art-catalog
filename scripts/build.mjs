@@ -6,6 +6,7 @@ import { writeFrontendNotices } from "./frontend-notices.mjs";
 import { loadGenerationPrompts } from "./generation-prompts.mjs";
 import { loadRecipeContents } from "./recipe-content.mjs";
 import { createRuntimeCatalog } from "./runtime-catalog.mjs";
+import { createSearchTerms } from "./search-index.mjs";
 import { loadNutritionCatalog } from "./nutrition-catalog.mjs";
 import { createNutritionLite } from "./nutrition-lite.mjs";
 import { loadRecipeSources } from "./recipe-sources.mjs";
@@ -98,6 +99,10 @@ export function assemble(
         );
       if (reference.status === "unknown") assert(value === null, "未知不能填0");
     }
+    const foodReferences =
+      foodCatalog?.foods.filter((food) => food.artwork_key === artwork.key) ??
+      [];
+    const productCards = foodReferences.filter((food) => food.catalog_card);
     return {
       key: artwork.key,
       name: artwork.name,
@@ -118,6 +123,7 @@ export function assemble(
           origin,
           version,
           entry_type,
+          license,
         }) => ({
           id,
           name,
@@ -126,15 +132,23 @@ export function assemble(
           blob_sha,
           ...(origin === "project" ? { origin, version } : {}),
           ...(entry_type ? { entry_type } : {}),
+          ...(license ? { license } : {}),
           details: recipeContents.get(id) ?? null,
         }),
       ),
       nutrition: reference,
-      ...(foodCatalog?.foods.some((food) => food.artwork_key === artwork.key)
+      ...(foodReferences.length ? { food_references: foodReferences } : {}),
+      ...(productCards.length
         ? {
-            food_references: foodCatalog.foods.filter(
-              (food) => food.artwork_key === artwork.key,
-            ),
+            product_cards: productCards.map(({ id, name }) => ({
+              id,
+              name,
+              search_terms: createSearchTerms({
+                name,
+                aliases: [artwork.name, ...artwork.aliases],
+                reference_recipes: [],
+              }),
+            })),
           }
         : {}),
       ...(nutritionCatalog?.byArtwork.has(artwork.key)
@@ -248,6 +262,7 @@ export async function build({ check = false } = {}) {
       food_rules_version: FOOD_RULES_VERSION,
       food_coverage: foodCatalog.coverage,
       foods: foodCatalog.foods,
+      guidance: await readJSON("catalog/nutrition/guidance.json"),
     };
     nutritionCatalog.index = {
       ...extended,
@@ -256,16 +271,24 @@ export async function build({ check = false } = {}) {
     nutritionCatalog.report += [
       "## 通用与品牌食品（独立食品条目）",
       "",
-      `另收录${foodCatalog.coverage.total}个食品条目：${foodCatalog.coverage.generic_reference}个通用参考、${foodCatalog.coverage.official_label}个品牌官方每份参考、${foodCatalog.coverage.official_data_unavailable}个官方数据待补充。部分关联上方已有食品，不重复计为新增菜谱。`,
+      `另收录${foodCatalog.coverage.total}个食品条目：${foodCatalog.coverage.generic_reference}个通用参考、${foodCatalog.coverage.generic_proxy_only}个仅提供可选粗估的通用食品、${foodCatalog.coverage.official_label}个品牌官方每份参考、${foodCatalog.coverage.official_data_unavailable}个品牌官方数据待补充。部分关联上方已有食品，不重复计为新增菜谱。`,
       "",
       "| 食品 | 状态 | 基准与限制 |",
       "| --- | --- | --- |",
-      ...foodCatalog.foods.map(
-        (food) =>
-          `| ${food.name} (${food.id}) | ${food.nutrition.status === "unknown" ? "官方待补充；可选通用粗估" : food.nutrition.method === "official_label" ? "官方每份参考" : "USDA通用参考"} | ${food.nutrition.scope.replaceAll("|", " / ")} |`,
-      ),
+      ...foodCatalog.foods.map((food) => {
+        const status =
+          food.nutrition.method === "official_label"
+            ? "官方每份参考"
+            : food.nutrition.status === "reference"
+              ? "USDA通用参考"
+              : food.kind === "branded_food"
+                ? "官方待补充"
+                : "直接参考待补充";
+        const fallback = food.fallback ? "；可选通用粗估" : "";
+        return `| ${food.name} (${food.id}) | ${status}${fallback} | ${food.nutrition.scope.replaceAll("|", " / ")} |`;
+      }),
       "",
-      "详见 nutrition/index-lite.json 的 foods 数组。未知份重不生成每100g；品牌通用代理仅在显式接受后使用，不能因图片相似自动套用。",
+      "详见 nutrition/index-lite.json 的 foods 数组。未知份重不生成每100g；同类食品代理仅在显式接受后使用，不能因图片相似自动套用。",
       "",
     ].join("\n");
   }

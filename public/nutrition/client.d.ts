@@ -4,6 +4,18 @@ export interface NutrientValues {
   carbohydrate_g: number | null;
   fat_g: number | null;
 }
+export interface AdditionalNutrition {
+  rules_version: string;
+  per_100g: {
+    total_sugars_g: number | null;
+    added_sugars_g: number | null;
+    fiber_g: number | null;
+    sodium_mg: number | null;
+    saturated_fat_g: number | null;
+  };
+  recipe_total: AdditionalNutrition["per_100g"] | null;
+  retention_correction: "not_applied" | "source_food";
+}
 export interface FoodReference {
   id: string;
   name: string;
@@ -14,12 +26,14 @@ export interface FoodReference {
   images: Record<"256" | "512", string>;
   illustration_only: true;
   illustration_match: string;
+  catalog_card?: true;
   nutrition: {
     status: "reference" | "unknown";
     review_status: "approved" | "reviewed_without_reference";
     method: "usda_direct" | "official_label" | null;
     basis: "per_100g" | "per_serving" | null;
     per_100g: NutrientValues;
+    additional_nutrients?: AdditionalNutrition;
     per_serving: {
       label: string;
       grams: number | null;
@@ -44,8 +58,17 @@ export interface FoodReference {
     requires_explicit_acceptance: true;
     estimation_level: "food_group_proxy";
     target_food_id: string;
-    reference_food_id: string;
+    reference_food_id?: string;
+    basis?: "per_100g_as_sold";
+    per_package?: { grams: number; nutrients: NutrientValues };
     notice: string;
+    match?: {
+      food_proxies: {
+        target: string;
+        reference_name: string;
+        reason: string;
+      }[];
+    };
     per_100g: NutrientValues;
     source: { url: string; version: string; [key: string]: unknown };
   };
@@ -68,6 +91,7 @@ export function calculateFoodServings(
       source: NonNullable<FoodReference["nutrition"]["source"]>;
     };
 export interface NutritionProfile {
+  additional_nutrients?: AdditionalNutrition;
   id: string;
   supersedes?: string;
   version?: string;

@@ -1,0 +1,906 @@
+{
+  "schema_version": 1,
+  "id": "wikibooks-mjeddrah-v1",
+  "recipe_id": "catalog-wikibooks-mjeddrah",
+  "recipe_blob_sha": "b0f5843d5720fe8d4b0c4412da6cb554cd2ab4ef",
+  "version": "1",
+  "data_version": "2d0558cc12e733d1",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "usda_recipe_estimate",
+  "recipe_basis": "standardized_assumptions",
+  "estimate_confidence": "low",
+  "final_weight": {
+    "grams": 800,
+    "method": "household_recipe_assumption",
+    "basis": "standard_recipe_assumption",
+    "servings": {
+      "min": 2,
+      "max": 3
+    },
+    "is_measured": false,
+    "evidence": "考虑有盖炖制的水分损失，按 800 克可食成品模拟；非称重实测或文献出成率。"
+  },
+  "retention_correction": "not_applied",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "每 100 克家庭版扁豆糙米炖饭，假设出锅成品 800 克，非实测。包含橄榄油和孜然，不含另加盐、胡椒或乳品。",
+  "match": {
+    "food_identity": "黎巴嫩家庭版小扁豆糙米炖饭",
+    "state": "cooked",
+    "cooking_method": "simmer",
+    "edible_part": "出锅后含保留汤汁的整道软饭",
+    "oil_added": true,
+    "sugar_added": false,
+    "sauce_added": false,
+    "brand": null,
+    "excludes": [
+      "另加盐或胡椒",
+      "原方的可选蔬菜、其他香料、酸奶和奶酪"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 104.74625,
+    "protein_g": 3.737625,
+    "carbohydrate_g": 16.5775,
+    "fat_g": 2.765875
+  },
+  "additional_nutrients": {
+    "rules_version": "additional-nutrients-1.0.0",
+    "per_100g": {
+      "total_sugars_g": 0.676438,
+      "added_sugars_g": null,
+      "fiber_g": 1.770625,
+      "sodium_mg": 5.0925,
+      "saturated_fat_g": 0.400092
+    },
+    "recipe_total": {
+      "total_sugars_g": 5.4115,
+      "added_sugars_g": null,
+      "fiber_g": 14.165,
+      "sodium_mg": 40.74,
+      "saturated_fat_g": 3.20074
+    },
+    "retention_correction": "not_applied"
+  },
+  "source": {
+    "name": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/172420/nutrients",
+    "version": "2d0558cc12e733d1",
+    "fdc_ids": [
+      172420,
+      169703,
+      170000,
+      171413,
+      170923,
+      173647
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": true,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://en.wikibooks.org/w/index.php?title=Cookbook:Lentils_and_Rice_(Mjeddrah)&oldid=4518799",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "b0f5843d5720fe8d4b0c4412da6cb554cd2ab4ef"
+  },
+  "profile": {
+    "id": "wikibooks-mjeddrah-v1",
+    "version": "1",
+    "recipe_id": "catalog-wikibooks-mjeddrah",
+    "recipe_blob_sha": "b0f5843d5720fe8d4b0c4412da6cb554cd2ab4ef",
+    "default_for_artwork": true,
+    "recipe_basis": "standardized_assumptions",
+    "estimate_confidence": "low",
+    "method": "usda_recipe_estimate",
+    "scope": "每 100 克家庭版扁豆糙米炖饭，假设出锅成品 800 克，非实测。包含橄榄油和孜然，不含另加盐、胡椒或乳品。",
+    "match": {
+      "food_identity": "黎巴嫩家庭版小扁豆糙米炖饭",
+      "state": "cooked",
+      "cooking_method": "simmer",
+      "edible_part": "出锅后含保留汤汁的整道软饭",
+      "oil_added": true,
+      "sugar_added": false,
+      "sauce_added": false,
+      "brand": null,
+      "excludes": [
+        "另加盐或胡椒",
+        "原方的可选蔬菜、其他香料、酸奶和奶酪"
+      ]
+    },
+    "ingredients": [
+      {
+        "key": "lentils",
+        "name": "干棕色小扁豆",
+        "source_state": "raw",
+        "quantity": {
+          "value": 90,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "家庭配方示例的可食净重；豆和米用泡发前干重。"
+        },
+        "food": {
+          "fdc_id": 172420,
+          "description": "Lentils, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "bf226233480eaf25c1f3b830c330bbeaea6a959caba0bedf604c75790294b13a"
+        }
+      },
+      {
+        "key": "brown-rice",
+        "name": "干长粒糙米",
+        "source_state": "raw",
+        "quantity": {
+          "value": 90,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "家庭配方示例的可食净重；豆和米用泡发前干重。"
+        },
+        "food": {
+          "fdc_id": 169703,
+          "description": "Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "a4627f33313892ed221770e7bfb1dc748ada773121845a681709381867dec90a"
+        }
+      },
+      {
+        "key": "onion",
+        "name": "生洋葱净重",
+        "source_state": "raw",
+        "quantity": {
+          "value": 70,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "家庭配方示例的可食净重；豆和米用泡发前干重。"
+        },
+        "food": {
+          "fdc_id": 170000,
+          "description": "Onions, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "fe11efa3ee637efd359b276359909d4c0a03ac9258b645d5f12a37bb4e6998f9"
+        }
+      },
+      {
+        "key": "olive-oil",
+        "name": "橄榄油",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 18,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "家庭配方示例的可食净重；豆和米用泡发前干重。"
+        },
+        "food": {
+          "fdc_id": 171413,
+          "description": "Oil, olive, salad or cooking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "3a5b79a994021cbb78c58bcad16df30d6e6c78bac9e34cc8f666bbcbe73ecf38"
+        }
+      },
+      {
+        "key": "cumin",
+        "name": "孜然",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 1,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "家庭配方示例的可食净重；豆和米用泡发前干重。"
+        },
+        "food": {
+          "fdc_id": 170923,
+          "description": "Spices, cumin seed",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "6547255bf1215d1fcd23761e65196917deba938e9146f06b3d720ce06a33b5ac"
+        }
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 650,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "家庭配方示例的可食净重；豆和米用泡发前干重。"
+        },
+        "food": {
+          "fdc_id": 173647,
+          "description": "Beverages, water, tap, drinking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+        }
+      }
+    ],
+    "final_weight": {
+      "grams": 800,
+      "method": "household_recipe_assumption",
+      "basis": "standard_recipe_assumption",
+      "servings": {
+        "min": 2,
+        "max": 3
+      },
+      "is_measured": false,
+      "evidence": "考虑有盖炖制的水分损失，按 800 克可食成品模拟；非称重实测或文献出成率。"
+    },
+    "process": {
+      "method": "simmer",
+      "retention_correction": "not_applied",
+      "macronutrient_retention": "assumed_full",
+      "no_nutrient_bearing_liquid_discarded": true,
+      "all_added_fat_retained": true
+    },
+    "assumptions": [
+      "2–3 人家庭示例；假设出锅 800 克，保留入锅橄榄油和炖煮汤汁；不加盐或胡椒，未做烹饪损失校正。",
+      "通用干小扁豆成分适用于此家庭示例；忽略淘洗、泡发弃水中的少量营养损失。"
+    ],
+    "uncertainty": [
+      "泡发、蒸发、额外补水及锅中留油都会改变每 100 克营养。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-27",
+      "checks": {
+        "food_identity": "黎巴嫩家庭版小扁豆糙米炖饭",
+        "state_and_cooking": "simmer",
+        "edible_part": "出锅后含保留汤汁的整道软饭",
+        "additions": "2–3 人家庭示例；假设出锅 800 克，保留入锅橄榄油和炖煮汤汁；不加盐或胡椒，未做烹饪损失校正。",
+        "brand": "通用来源，无指定品牌。",
+        "recipe_version": "b0f5843d5720fe8d4b0c4412da6cb554cd2ab4ef"
+      },
+      "evidence": [
+        {
+          "url": "https://en.wikibooks.org/w/index.php?title=Cookbook:Lentils_and_Rice_(Mjeddrah)&oldid=4518799",
+          "note": "Wikibooks 固定修订及本项目中文改编口径。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/172420/nutrients",
+          "note": "核对食品身份、加工状态和原始快照摘要。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169703/nutrients",
+          "note": "核对食品身份、加工状态和原始快照摘要。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/170000/nutrients",
+          "note": "核对食品身份、加工状态和原始快照摘要。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/171413/nutrients",
+          "note": "核对食品身份、加工状态和原始快照摘要。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/170923/nutrients",
+          "note": "核对食品身份、加工状态和原始快照摘要。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+          "note": "核对食品身份、加工状态和原始快照摘要。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 352,
+        "protein_g": 24.63,
+        "carbohydrate_g": 63.35,
+        "fat_g": 1.06
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 2.03,
+          "added_sugars_g": null,
+          "fiber_g": 10.7,
+          "sodium_mg": 6,
+          "saturated_fat_g": 0.154
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 2.03
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 10.7
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 6
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.154
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 352
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 24.63
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 63.35
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 1.06
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 172420,
+        "description": "Lentils, raw",
+        "data_type": "SR Legacy",
+        "publication_date": "4/1/2019",
+        "retrieved_at": "2026-11-26T08:19:46.564Z",
+        "url": "https://fdc.nal.usda.gov/food-details/172420/nutrients",
+        "version": "SR Legacy / 4/1/2019 / bf226233480eaf25",
+        "raw_sha256": "bf226233480eaf25c1f3b830c330bbeaea6a959caba0bedf604c75790294b13a",
+        "transport": "api"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 367,
+        "protein_g": 7.54,
+        "carbohydrate_g": 76.25,
+        "fat_g": 3.2
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0.66,
+          "added_sugars_g": null,
+          "fiber_g": 3.6,
+          "sodium_mg": 5,
+          "saturated_fat_g": 0.591
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0.66
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 3.6
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 5
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.591
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 367
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 7.54
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 76.25
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 3.2
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169703,
+        "description": "Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)",
+        "data_type": "SR Legacy",
+        "publication_date": "4/1/2019",
+        "retrieved_at": "2026-11-27T00:20:53.456Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169703/nutrients",
+        "version": "SR Legacy / 4/1/2019 / a4627f33313892ed",
+        "raw_sha256": "a4627f33313892ed221770e7bfb1dc748ada773121845a681709381867dec90a",
+        "transport": "api"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 40,
+        "protein_g": 1.1,
+        "carbohydrate_g": 9.34,
+        "fat_g": 0.1
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 4.24,
+          "added_sugars_g": null,
+          "fiber_g": 1.7,
+          "sodium_mg": 4,
+          "saturated_fat_g": 0.042
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 4.24
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 1.7
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 4
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.042
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 40
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 1.1
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 9.34
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.1
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 170000,
+        "description": "Onions, raw",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T02:59:22.135Z",
+        "url": "https://fdc.nal.usda.gov/food-details/170000/nutrients",
+        "version": "SR Legacy / 2019-04-01 / fe11efa3ee637efd",
+        "raw_sha256": "fe11efa3ee637efd359b276359909d4c0a03ac9258b645d5f12a37bb4e6998f9",
+        "transport": "api_search_snapshot",
+        "query_sha256": "9e6bc240d3f56b6d8354fad391941b71f47fb49307a0a36c0aaa1ef78922bf41"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 884,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 100
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 2,
+          "saturated_fat_g": 13.808
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 2
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 13.808
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 884
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 100
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 171413,
+        "description": "Oil, olive, salad or cooking",
+        "data_type": "SR Legacy",
+        "publication_date": "4/1/2019",
+        "retrieved_at": "2026-11-27T00:20:12.055Z",
+        "url": "https://fdc.nal.usda.gov/food-details/171413/nutrients",
+        "version": "SR Legacy / 4/1/2019 / 3a5b79a994021cbb",
+        "raw_sha256": "3a5b79a994021cbb78c58bcad16df30d6e6c78bac9e34cc8f666bbcbe73ecf38",
+        "transport": "api"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 375,
+        "protein_g": 17.8,
+        "carbohydrate_g": 44.2,
+        "fat_g": 22.3
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 2.25,
+          "added_sugars_g": null,
+          "fiber_g": 10.5,
+          "sodium_mg": 168,
+          "saturated_fat_g": 1.54
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 2.25
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 10.5
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 168
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 1.54
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 375
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 17.8
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 44.2
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 22.3
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 170923,
+        "description": "Spices, cumin seed",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T03:07:36.504Z",
+        "url": "https://fdc.nal.usda.gov/food-details/170923/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 6547255bf1215d1f",
+        "raw_sha256": "6547255bf1215d1fcd23761e65196917deba938e9146f06b3d720ce06a33b5ac",
+        "transport": "api_search_snapshot",
+        "query_sha256": "515b4528dc46f2d045285646f8d459e158b70ef7d7a0f3a1bd6ae470755b0d2f"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 0,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 0
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 4,
+          "saturated_fat_g": 0
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 4
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 0
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 173647,
+        "description": "Beverages, water, tap, drinking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:44:44.623Z",
+        "url": "https://fdc.nal.usda.gov/food-details/173647/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 9b571683e1495690",
+        "raw_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607",
+        "transport": "api_search_snapshot",
+        "query_sha256": "d0226ae1cba70a38d6c16dd9c6d4a74a3da4008eb3971e9d0ae8ce010d0666f1"
+      }
+    }
+  ],
+  "calculation": {
+    "ingredients": [
+      {
+        "key": "lentils",
+        "name": "干棕色小扁豆",
+        "source_state": "raw",
+        "quantity": {
+          "value": 90,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "家庭配方示例的可食净重；豆和米用泡发前干重。"
+        },
+        "food": {
+          "fdc_id": 172420,
+          "description": "Lentils, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "bf226233480eaf25c1f3b830c330bbeaea6a959caba0bedf604c75790294b13a"
+        },
+        "per_100g": {
+          "energy_kcal": 352,
+          "protein_g": 24.63,
+          "carbohydrate_g": 63.35,
+          "fat_g": 1.06
+        },
+        "edible_g": 90
+      },
+      {
+        "key": "brown-rice",
+        "name": "干长粒糙米",
+        "source_state": "raw",
+        "quantity": {
+          "value": 90,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "家庭配方示例的可食净重；豆和米用泡发前干重。"
+        },
+        "food": {
+          "fdc_id": 169703,
+          "description": "Rice, brown, long-grain, raw (Includes foods for USDA's Food Distribution Program)",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "a4627f33313892ed221770e7bfb1dc748ada773121845a681709381867dec90a"
+        },
+        "per_100g": {
+          "energy_kcal": 367,
+          "protein_g": 7.54,
+          "carbohydrate_g": 76.25,
+          "fat_g": 3.2
+        },
+        "edible_g": 90
+      },
+      {
+        "key": "onion",
+        "name": "生洋葱净重",
+        "source_state": "raw",
+        "quantity": {
+          "value": 70,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "家庭配方示例的可食净重；豆和米用泡发前干重。"
+        },
+        "food": {
+          "fdc_id": 170000,
+          "description": "Onions, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "fe11efa3ee637efd359b276359909d4c0a03ac9258b645d5f12a37bb4e6998f9"
+        },
+        "per_100g": {
+          "energy_kcal": 40,
+          "protein_g": 1.1,
+          "carbohydrate_g": 9.34,
+          "fat_g": 0.1
+        },
+        "edible_g": 70
+      },
+      {
+        "key": "olive-oil",
+        "name": "橄榄油",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 18,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "家庭配方示例的可食净重；豆和米用泡发前干重。"
+        },
+        "food": {
+          "fdc_id": 171413,
+          "description": "Oil, olive, salad or cooking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "3a5b79a994021cbb78c58bcad16df30d6e6c78bac9e34cc8f666bbcbe73ecf38"
+        },
+        "per_100g": {
+          "energy_kcal": 884,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 100
+        },
+        "edible_g": 18
+      },
+      {
+        "key": "cumin",
+        "name": "孜然",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 1,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "家庭配方示例的可食净重；豆和米用泡发前干重。"
+        },
+        "food": {
+          "fdc_id": 170923,
+          "description": "Spices, cumin seed",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "6547255bf1215d1fcd23761e65196917deba938e9146f06b3d720ce06a33b5ac"
+        },
+        "per_100g": {
+          "energy_kcal": 375,
+          "protein_g": 17.8,
+          "carbohydrate_g": 44.2,
+          "fat_g": 22.3
+        },
+        "edible_g": 1
+      },
+      {
+        "key": "water",
+        "name": "饮用水",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 650,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "家庭配方示例的可食净重；豆和米用泡发前干重。"
+        },
+        "food": {
+          "fdc_id": 173647,
+          "description": "Beverages, water, tap, drinking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "9b571683e1495690bcc931a053a2dc7424f6b8e9b726749447d774513100e607"
+        },
+        "per_100g": {
+          "energy_kcal": 0,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 0
+        },
+        "edible_g": 650
+      }
+    ],
+    "total": {
+      "energy_kcal": 837.97,
+      "protein_g": 29.901,
+      "carbohydrate_g": 132.62,
+      "fat_g": 22.127
+    },
+    "final_edible_g": 800,
+    "per_100g": {
+      "energy_kcal": 104.74625,
+      "protein_g": 3.737625,
+      "carbohydrate_g": 16.5775,
+      "fat_g": 2.765875
+    }
+  },
+  "quality_checks": {
+    "energy_from_macros_kcal": 106.15337500000001,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}

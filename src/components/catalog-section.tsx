@@ -1,4 +1,4 @@
-import { useRef } from "react";
+import { useMemo, useRef } from "react";
 import { motion } from "motion/react";
 import { ArrowDown, RefreshCw, Search, SearchX } from "lucide-react";
 import { Button } from "@/components/ui/button";
@@ -9,7 +9,12 @@ import { Skeleton } from "@/components/ui/skeleton";
 import { Dialog } from "@/components/ui/dialog";
 import { ArtworkImage } from "@/components/artwork-image";
 import { ArtworkDetail } from "@/components/artwork-detail";
-import { categories, filterArtworks, matchesCategory } from "@/lib/catalog";
+import {
+  categories,
+  filterArtworks,
+  galleryCards,
+  matchesCategory,
+} from "@/lib/catalog";
 import type { Artwork } from "@/lib/catalog";
 import { useCatalogStore } from "@/stores/catalog-store";
 import { useDishNavigation } from "@/hooks/use-dish-navigation";
@@ -37,12 +42,8 @@ export function CatalogSection() {
   const load = useCatalogStore((state) => state.load);
   const trigger = useRef<HTMLButtonElement | null>(null);
   const search = useRef<HTMLInputElement | null>(null);
-  const filtered = filterArtworks(
-    catalog?.artworks ?? [],
-    query,
-    category,
-    difficulty,
-  );
+  const cards = useMemo(() => galleryCards(catalog?.artworks ?? []), [catalog]);
+  const filtered = filterArtworks(cards, query, category, difficulty);
   const matches = servingSort ? filtered.filter(hasServingMeal) : filtered;
   if (servingSort === "energy_kcal" || servingSort === "protein_g") {
     const descending = servingSort === "protein_g";
@@ -63,7 +64,11 @@ export function CatalogSection() {
     resetFilters();
     search.current?.focus();
   };
-  const selected = catalog?.artworks.find((item) => item.key === selectedKey);
+  const selected = cards.find((item) => item.key === selectedKey);
+  const selectedArtwork =
+    selected?.product?.artwork ??
+    selected ??
+    catalog?.artworks.find((item) => item.key === selectedKey);
   const filters = [
     ["all", "全部菜品"],
     ...Object.entries(categories).filter(([key]) =>
@@ -216,7 +221,7 @@ export function CatalogSection() {
         </div>
       )}
       <Dialog
-        open={Boolean(selected)}
+        open={Boolean(selectedArtwork)}
         onOpenChange={(open) => {
           if (!open) select(null);
         }}
@@ -262,9 +267,11 @@ export function CatalogSection() {
             })}
           </div>
         )}
-        {selected && (
+        {selectedArtwork && (
           <ArtworkDetail
-            item={selected}
+            key={selectedKey}
+            item={selectedArtwork}
+            product={selected?.product?.card}
             restoreFocus={() =>
               (trigger.current?.isConnected
                 ? trigger.current

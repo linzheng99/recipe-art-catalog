@@ -102,11 +102,14 @@ test("项目来源拒绝重复ID和越界正文路径，缺少项目文件仍兼
     );
     assert.deepEqual(await loadRecipeSources(temporary), upstream);
     const project = await json("catalog/project-recipes.json");
-    for (const failure of ["duplicate", "path"]) {
+    for (const failure of ["duplicate", "path", "live-wikibooks-page"]) {
       const invalid = structuredClone(project);
       if (failure === "duplicate")
         invalid.recipes[1].id = invalid.recipes[0].id;
-      else invalid.recipes[0].path = "../outside.md";
+      else if (failure === "path") invalid.recipes[0].path = "../outside.md";
+      else
+        invalid.recipes.find((recipe) => recipe.license).source_url =
+          "https://en.wikibooks.org/wiki/Cookbook:Quinoa_(Cooked)";
       await writeFile(
         path.join(temporary, "catalog/project-recipes.json"),
         JSON.stringify(invalid),
@@ -118,6 +121,52 @@ test("项目来源拒绝重复ID和越界正文路径，缺少项目文件仍兼
     }
   } finally {
     await rm(temporary, { recursive: true, force: true });
+  }
+});
+
+test("Wikibooks 菜谱的固定修订、署名和授权随轻量目录及正文发布", async () => {
+  const lite = await json("public/manifest-lite.json");
+  const nutrition = await json("public/nutrition/index-lite.json");
+  const batches = await Promise.all(
+    ["001", "002", "003"].map((batch) =>
+      json(`sources/prompts/WIKIBOOKS_COOKBOOK_${batch}.json`),
+    ),
+  );
+  assert.deepEqual(
+    batches.map(({ artworks }) => artworks.length),
+    [3, 2, 3],
+  );
+  const unresolved = new Set([
+    "wikibooks-quinoa-shiitake-adzuki",
+    "wikibooks-khichdi",
+    "wikibooks-ragi-dosa",
+  ]);
+  for (const batch of batches) {
+    for (const entry of batch.artworks) {
+      assert.equal(entry.visual_review.decision, "approved");
+      const artwork = lite.artworks.find(({ key }) => key === entry.key);
+      const [reference] = artwork.reference_recipes;
+      assert.equal(reference.id, entry.recipe_id);
+      assert.equal(reference.license, "CC-BY-SA-4.0");
+      assert.equal(reference.url, entry.source_url);
+      assert.match(reference.url, /&oldid=\d+$/);
+      const details = await json(`public/${artwork.recipe_details.path}`);
+      const attribution = details.reference_recipes[0].details.sections.find(
+        (section) => section.heading === "来源与许可",
+      );
+      assert.ok(attribution.markdown.includes(reference.url));
+      assert.match(
+        attribution.markdown,
+        /Wikibooks 贡献者.*改动.*CC BY-SA 4\.0/,
+      );
+      const row = nutrition.recipes.find(
+        (recipe) => recipe.recipe_id === entry.recipe_id,
+      );
+      assert.equal(
+        row.nutrition.status,
+        unresolved.has(entry.key) ? "unknown" : "reference",
+      );
+    }
   }
 });
 

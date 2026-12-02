@@ -1,0 +1,203 @@
+{
+  "schema_version": 1,
+  "id": "raw-spinach-v1",
+  "recipe_id": "catalog-raw-spinach",
+  "recipe_blob_sha": "3084ea09d9471c2f75144d07a07417907d9ce41e",
+  "version": "1",
+  "data_version": "28d522104e7ccb2f",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "usda_direct",
+  "recipe_basis": "source_recipe",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "每 100 克生菠菜的叶和嫩茎，无油、糖或酱料。",
+  "match": {
+    "food_identity": "生菠菜的叶和嫩茎",
+    "state": "raw",
+    "cooking_method": "uncooked",
+    "edible_part": "生菠菜的叶和嫩茎",
+    "oil_added": false,
+    "sugar_added": false,
+    "sauce_added": false,
+    "brand": null,
+    "excludes": [
+      "焯水、清炒及冷冻菠菜"
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 23,
+    "protein_g": 2.86,
+    "carbohydrate_g": 3.63,
+    "fat_g": 0.39
+  },
+  "additional_nutrients": {
+    "rules_version": "additional-nutrients-1.0.0",
+    "per_100g": {
+      "total_sugars_g": 0.42,
+      "added_sugars_g": null,
+      "fiber_g": 2.2,
+      "sodium_mg": 79,
+      "saturated_fat_g": 0.063
+    },
+    "recipe_total": null,
+    "retention_correction": "source_food"
+  },
+  "source": {
+    "name": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/168462/nutrients",
+    "version": "28d522104e7ccb2f",
+    "fdc_ids": [
+      168462
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": false,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-spinach.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "3084ea09d9471c2f75144d07a07417907d9ce41e"
+  },
+  "profile": {
+    "id": "raw-spinach-v1",
+    "version": "1",
+    "recipe_id": "catalog-raw-spinach",
+    "recipe_blob_sha": "3084ea09d9471c2f75144d07a07417907d9ce41e",
+    "recipe_basis": "source_recipe",
+    "default_for_artwork": true,
+    "method": "usda_direct",
+    "food": {
+      "fdc_id": 168462,
+      "description": "Spinach, raw",
+      "data_type": "SR Legacy",
+      "snapshot_sha256": "2ee228b8ca0414df850277df97149478d56f9885e38003f50bfc9868f9ed6b7b"
+    },
+    "scope": "每 100 克生菠菜的叶和嫩茎，无油、糖或酱料。",
+    "match": {
+      "food_identity": "生菠菜的叶和嫩茎",
+      "state": "raw",
+      "cooking_method": "uncooked",
+      "edible_part": "生菠菜的叶和嫩茎",
+      "oil_added": false,
+      "sugar_added": false,
+      "sauce_added": false,
+      "brand": null,
+      "excludes": [
+        "焯水、清炒及冷冻菠菜"
+      ]
+    },
+    "assumptions": [
+      "以实称生可食重量换算，单独计算后续添加的油和调味料。"
+    ],
+    "uncertainty": [
+      "食材的品种、成熟度及含水量会使实际成分有差异。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-11-11",
+      "checks": {
+        "food_identity": "生菠菜的叶和嫩茎",
+        "state_and_cooking": "生可食原料",
+        "edible_part": "生菠菜的叶和嫩茎",
+        "additions": "无油、糖或酱料",
+        "brand": "通用食材",
+        "recipe_version": "3084ea09d9471c2f75144d07a07417907d9ce41e"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/raw-spinach.md",
+          "note": "项目食品范围与可食重量口径。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/168462/nutrients",
+          "note": "已核对原始成分表食物描述、数据版本、部位和生重口径。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 23,
+        "protein_g": 2.86,
+        "carbohydrate_g": 3.63,
+        "fat_g": 0.39
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0.42,
+          "added_sugars_g": null,
+          "fiber_g": 2.2,
+          "sodium_mg": 79,
+          "saturated_fat_g": 0.063
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0.42
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 2.2
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 79
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.063
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 23
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 2.86
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 3.63
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.39
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 168462,
+        "description": "Spinach, raw",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T02:59:06.094Z",
+        "url": "https://fdc.nal.usda.gov/food-details/168462/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 2ee228b8ca0414df",
+        "raw_sha256": "2ee228b8ca0414df850277df97149478d56f9885e38003f50bfc9868f9ed6b7b",
+        "transport": "api_search_snapshot",
+        "query_sha256": "eb551cad362532ac948976e9be745daa5c3fda0cdafc694f1f20ffd9cace3a1f"
+      }
+    }
+  ],
+  "calculation": null,
+  "quality_checks": {
+    "energy_from_macros_kcal": 29.470000000000002,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}
