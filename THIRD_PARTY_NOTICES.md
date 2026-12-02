@@ -10,13 +10,19 @@
 
 本项目独立维护，与上游 HowToCook 无隶属或官方合作关系。没有下载、复用或热链上游照片。
 
+## Wikibooks Cookbook 菜谱资料
+
+收录的中文改编正文由 [Wikibooks Cookbook](https://en.wikibooks.org/wiki/Cookbook) 对应条目的贡献者署名，按 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) 发布。每篇正文和公开目录保留原页的固定修订链接，正文列明改动及许可。复用或分发改编时保留署名、出处和许可，并按同一许可发布新的改编。批次与明细见仓库 `docs/WIKIBOOKS_COOKBOOK.md`。
+
+该许可适用于这些菜谱正文，不替代独立生成插画、项目代码或其他来源的许可。不复制、热链 Wikibooks 的图片；营养是本项目另行引用成分表或估算的结果，不是 Wikibooks 数据。
+
 ## 独立插画与项目代码
 
 原味燕麦粥、煎蛋、家庭版隆江猪脚饭为 Recipe Art Catalog 项目补充整理的菜谱；牛肉汉堡、酥脆鸡肉汉堡、鸡块和韩式麻辣烫为项目整理的通用食品参考，不提供或声称还原品牌商业配方。基础食材、水果、主食和家常做法也由项目独立整理。这些内容独立于 HowToCook 归档。来源清单保存在 `catalog/project-recipes.json`，正文位于 `sources/recipes/`，公开 JSON 标记 `origin=project` 并保留版本与正文摘要；上游固定提交及归档文字保持不变。
 
 Q 版插画由 AI 独立生成，以菜谱文字和默认整餐搭配作为外观参考；插画不是 HowToCook 原照片，也不是用户实拍。品牌规格搭配使用通用无标识插画。
 
-任何人均可免费使用本项目的独立插画、新增代码、生成提示词和自行维护的目录内容，包括个人或商业用途，允许复制、修改和分发，无需另行申请。完整授权见仓库根目录 LICENSE，网站副本位于 `licenses/PROJECT-REUSE.txt`。此授权由本项目维护者提供；HowToCook 菜谱资料、第三方代码和字体继续遵循各自原有许可，使用时保留其要求的许可与版权声明。
+任何人均可免费使用本项目的独立插画、新增代码、生成提示词和自行维护的目录内容，包括个人或商业用途，允许复制、修改和分发，无需另行申请。完整授权见仓库根目录 LICENSE，网站副本位于 `licenses/PROJECT-REUSE.txt`。此授权由本项目维护者提供；HowToCook 菜谱资料、Wikibooks 改编正文、第三方代码和字体继续遵循各自适用的许可，使用时保留其要求的许可与版权声明。
 
 ## 营养参考
 
@@ -25,6 +31,10 @@ Q 版插画由 AI 独立生成，以菜谱文字和默认整餐搭配作为外�
 营养原始资料来自 [USDA FoodData Central](https://fdc.nal.usda.gov/)。根据[官方 API Guide](https://fdc.nal.usda.gov/api-guide/)，其数据属于公共领域，按 [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) 发布。建议来源署名：U.S. Department of Agriculture, Agricultural Research Service. FoodData Central, 2019. fdc.nal.usda.gov. 具体食物的数据类型、发布版本、FDC ID、获取日期与原始响应摘要另行保存。
 
 本项目是独立整理的参考数据及配方估算工具，不是 USDA 官方产品，不代表 USDA 对匹配、计算或审核结果的认可。`Codex evidence review` 记录表示本项目的模型辅助证据核对，不表示 USDA 审核或已获人工签署。原始响应缓存在 `sources/nutrition/`；方案、评估和批次在 `catalog/nutrition/`。待核验候选不作为可用营养发布。
+
+### 营养表达与餐食搭配参考
+
+[USDA FNIC](https://www.nal.usda.gov/programs/fnic) 用于食品成分和营养资料检索；[美国居民膳食指南2025–2030](https://odphp.health.gov/our-work/nutrition-physical-activity/dietary-guidelines/current-dietary-guidelines) 用于全谷物、蔬果和多样化蛋白来源的搭配原则；[FDA营养标签说明](https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label) 用于每份、总糖与添加糖等字段含义。来源与核对版本维护在 catalog/nutrition/guidance.json。项目自行整理示例配方与份量，营养数字仍追溯各自成分表或标签来源。
 
 ### 日本文部科学省食物成分表
 
@@ -43,6 +53,8 @@ Q 版插画由 AI 独立生成，以菜谱文字和默认整餐搭配作为外�
 品牌食品数据独立于USDA及家庭菜谱。[麦当劳中国官网营养计算器](https://www.mcdonalds.com.cn/nutrition_calculator)按具体产品与规格公开单份营养；本批来源说明标注资料更新于2025年4月，获取日期及数值快照摘要另行记录。本项目只提取公开营养数值、产品与规格标识，并记录官网换算规则，不复用品牌照片、包装或营销文案，不将其标成USDA数据或CC0数据。
 
 雪碧和无糖雪碧取自中国香港的官方每 100 毫升标签，数值、规格、核对日期和摘要保留在本地快照中。通用汽水的 USDA 参考独立发布。[香港可口可乐官网雪碧标签](https://www.coca-cola.com/hk/zh/brands/sprite)
+
+康师傅桶面的可选粗估使用日本文部科学省成分表，159 克老坛酸菜大食桶参考英国零售商发布的同条码营养事实。零售商原网页和商品照片不随项目分发。[日本文部科学省](https://fooddb.mext.go.jp/details/details.pl?ITEM_NO=1_01057_7) · [HiYou 商品页](https://hiyou.co/products/master-kong-big-bowl-noodle-pickled-cabbage-159g)
 
 品牌名称用于识别食品与来源，不表示官方合作或认可。配图是独立生成的通用食品示意，不能作为品牌配方、实际外观、规格或营养匹配的证据。肯德基中国大陆本批未核验到对应完整官方数据，保持未知；另列的通用粗估不冒充官方营养。第三方商标及官方网页原内容不属于本项目对原创内容的授权范围。
 

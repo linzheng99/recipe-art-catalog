@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "version": "2026-11-25",
+  "reviewed_at": "2026-11-25",
+  "references": [
+    {
+      "id": "usda-fnic",
+      "title": "USDA 食品与营养信息中心",
+      "url": "https://www.nal.usda.gov/programs/fnic",
+      "version": "网页核对 2026-11-25",
+      "use": "食物成分数据检索入口，数值引用具体 FoodData Central 食品与快照。"
+    },
+    {
+      "id": "dga-2025-2030",
+      "title": "美国居民膳食指南 2025–2030",
+      "url": "https://cdn.realfood.gov/DGA.pdf",
+      "version": "第10版，2026年1月",
+      "verification_url": "https://odphp.health.gov/our-work/nutrition-physical-activity/dietary-guidelines/current-dietary-guidelines",
+      "use": "借鉴全谷物、完整蔬果和多样化蛋白来源的搭配原则。示例搭配与份量由项目整理。"
+    },
+    {
+      "id": "fda-nutrition-label",
+      "title": "FDA 营养成分标签说明",
+      "url": "https://www.fda.gov/food/nutrition-facts-label/how-understand-and-use-nutrition-facts-label",
+      "version": "网页核对 2026-11-25",
+      "use": "规范每份与整包装的基准，以及总糖、添加糖、纤维、钠和饱和脂肪的含义。"
+    }
+  ]
+}
