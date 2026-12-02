@@ -1,0 +1,108 @@
+{
+  "schema_version": 1,
+  "batch_id": "project-instant-noodles-20261117",
+  "tool": "image_gen",
+  "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和真实透明背景。",
+  "artworks": [
+    {
+      "key": "braised-beef-instant-noodles",
+      "name": "红烧牛肉味泡面",
+      "aliases": [
+        "牛肉味方便面",
+        "红烧牛肉方便面"
+      ],
+      "original": "sources/artwork/originals/braised-beef-instant-noodles.png",
+      "prompt": "Only one standalone food sticker for Recipe Art Catalog. Show springy curly golden instant wheat noodles in reddish brown broth, a few small brown braised beef cubes and chopped scallions, no egg, in a single round white ceramic bowl with a pale sky-blue double rim. Rounded Q-style food, crisp deep navy outlines, controlled warm painted highlights. Elevated three-quarter view, whole bowl fully visible, centered with ample margins, legible at 44px, square composition. Truly transparent RGBA background. No branded packaging, characters, text, utensils, props or exterior shadow.",
+      "recipe_id": "catalog-braised-beef-instant-noodles",
+      "category": "staple",
+      "status": "approved",
+      "review": "sources/artwork/reviews/a32c90b4f837.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-17",
+        "original_sha256": "3379a73e50c7772d6dc9886f26cf0ef04e76c9167878fda0542dab431412b239",
+        "checks": [
+          "已查看原稿审核预览及44px版本",
+          "配料与菜谱相符，汤面和辣拌面可辨",
+          "主体完整、透明背景及统一餐具"
+        ]
+      }
+    },
+    {
+      "key": "mushroom-chicken-instant-noodles",
+      "name": "香菇鸡汤泡面",
+      "aliases": [
+        "香菇鸡汤方便面",
+        "香菇炖鸡味泡面"
+      ],
+      "original": "sources/artwork/originals/mushroom-chicken-instant-noodles.png",
+      "prompt": "Only one standalone food sticker for Recipe Art Catalog. Show distinctly wavy yellow instant wheat noodles in a pale golden broth, a few thin shiitake slices and bite-sized pale boneless chicken pieces, no egg and no garnish, in a single round white ceramic bowl with a pale sky-blue double rim. Rounded Q-style food, crisp deep navy outlines, controlled warm painted highlights. Elevated three-quarter view, whole bowl fully visible, centered with ample margins, legible at 44px, square composition. Truly transparent RGBA background. No branded packaging, characters, text, utensils, props or exterior shadow.",
+      "recipe_id": "catalog-mushroom-chicken-instant-noodles",
+      "category": "staple",
+      "status": "approved",
+      "review": "sources/artwork/reviews/a32c90b4f837.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-17",
+        "original_sha256": "d138b4c1ae59f09d5c006237957770113786f2d0d7d7e87e40796a9816aa4f1b",
+        "checks": [
+          "已查看原稿审核预览及44px版本",
+          "配料与菜谱相符，汤面和辣拌面可辨",
+          "主体完整、透明背景及统一餐具"
+        ]
+      }
+    },
+    {
+      "key": "shrimp-seafood-instant-noodles",
+      "name": "鲜虾海鲜泡面",
+      "aliases": [
+        "鲜虾泡面",
+        "海鲜方便面"
+      ],
+      "original": "sources/artwork/originals/shrimp-seafood-instant-noodles.png",
+      "prompt": "Only one standalone food sticker for Recipe Art Catalog. Show curly pale golden instant wheat noodles in clear light amber broth, three or four small cooked pink shrimp and chopped scallions, no egg, no other seafood, in a single round white ceramic bowl with a pale sky-blue double rim. Rounded Q-style food, crisp deep navy outlines, controlled warm painted highlights. Elevated three-quarter view, whole bowl fully visible, centered with ample margins, legible at 44px, square composition. Truly transparent RGBA background. No branded packaging, characters, text, utensils, props or exterior shadow.",
+      "recipe_id": "catalog-shrimp-seafood-instant-noodles",
+      "category": "staple",
+      "status": "approved",
+      "review": "sources/artwork/reviews/a32c90b4f837.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-17",
+        "original_sha256": "b7c06079661849d76824b4a78d69543cceb031fcc2d3b592db8855f506b224fa",
+        "checks": [
+          "已查看原稿审核预览及44px版本",
+          "配料与菜谱相符，汤面和辣拌面可辨",
+          "主体完整、透明背景及统一餐具"
+        ]
+      }
+    },
+    {
+      "key": "korean-spicy-dry-instant-noodles",
+      "name": "韩式辣拌泡面",
+      "aliases": [
+        "韩式辣拌方便面",
+        "辣拌泡面"
+      ],
+      "original": "sources/artwork/originals/korean-spicy-dry-instant-noodles.png",
+      "prompt": "Only one standalone food sticker for Recipe Art Catalog. Show wavy instant wheat noodles drained and tossed in thick deep red Korean chili sauce, glossy reddish-orange strands with a modest sprinkling of white sesame, no broth or other toppings, in a single round white ceramic bowl with a pale sky-blue double rim. Rounded Q-style food, crisp deep navy outlines, controlled warm painted highlights. Elevated three-quarter view, whole bowl fully visible, centered with ample margins, legible at 44px, square composition. Truly transparent RGBA background. No branded packaging, characters, text, utensils, props or exterior shadow.",
+      "recipe_id": "catalog-korean-spicy-dry-instant-noodles",
+      "category": "staple",
+      "status": "approved",
+      "review": "sources/artwork/reviews/a32c90b4f837.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-17",
+        "original_sha256": "39e0ad0e06ccefadf3142f2f5594b3f437fcdc88e1393c8011e19062c2384a74",
+        "checks": [
+          "已查看原稿审核预览及44px版本",
+          "配料与菜谱相符，汤面和辣拌面可辨",
+          "主体完整、透明背景及统一餐具"
+        ]
+      }
+    }
+  ]
+}

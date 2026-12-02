@@ -1,0 +1,83 @@
+{
+  "schema_version": 1,
+  "batch_id": "project-street-snacks-20261127",
+  "tool": "image_gen",
+  "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具、真实透明背景。",
+  "artworks": [
+    {
+      "key": "lean-pork-meatball-soup",
+      "name": "瘦肉丸汤",
+      "category": "soup",
+      "recipe_id": "catalog-lean-pork-meatball-soup",
+      "aliases": [
+        "瘦肉丸",
+        "清汤瘦肉丸"
+      ],
+      "original": "sources/artwork/originals/lean-pork-meatball-soup.png",
+      "prompt": "One shallow porcelain bowl of clear pale light golden broth containing seven soft irregular oblong hand-dropped lean pork and starch dumplings. The dumplings are slightly craggy, pale pink-beige and somewhat translucent at the edges, with organic spooned shapes, not round Swedish meatballs and not wontons. Tiny fresh scallion rings scattered on broth only, no noodles, mushrooms, leafy vegetables or red chili. One standalone food sticker for Recipe Art Catalog. Crisp deep navy outlines, rounded Q-style forms, warm painted highlights, simple ivory ceramic dish with pale sky-blue rim, elevated three-quarter view. Entire dish centered with generous clear margins and legible at 44 pixels. True transparent RGBA background; no floor, exterior shadow, text, logo, utensils or other props.",
+      "status": "approved",
+      "review": "sources/artwork/reviews/2048a6606fae.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-27",
+        "original_sha256": "6c374683a70b7c55de8c48bd372d2dde8025730228792bb15614b482c0f1291f",
+        "checks": [
+          "已查看原稿和 44px 预览，主体完整且背景透明",
+          "不规则瘦肉丸和葱花清汤可辨，没有面皮"
+        ]
+      }
+    },
+    {
+      "key": "chicken-vegetable-wrap",
+      "name": "鸡胸蔬菜卷饼",
+      "category": "staple",
+      "recipe_id": "catalog-chicken-vegetable-wrap",
+      "aliases": [
+        "鸡胸卷饼",
+        "鸡肉蔬菜卷饼",
+        "生菜鸡肉卷",
+        "全麦鸡胸卷饼"
+      ],
+      "original": "sources/artwork/originals/chicken-vegetable-wrap.png",
+      "prompt": "One whole-wheat flatbread wrap sliced cleanly on a diagonal into two compact halves, resting on one plate, cross section forward. Thin warm tan tortilla with faint whole-wheat speckles, visibly filled with off-white strips of plain cooked chicken breast, crisp ruffled green lettuce and pale green cucumber sticks. No tomato, red vegetables, cheese, chips, sauce or paper wrapper. One standalone food sticker for Recipe Art Catalog. Crisp deep navy outlines, rounded Q-style forms, warm painted highlights, simple ivory ceramic dish with pale sky-blue rim, elevated three-quarter view. Entire dish centered with generous clear margins and legible at 44 pixels. True transparent RGBA background; no floor, exterior shadow, text, logo, utensils or other props.",
+      "status": "approved",
+      "review": "sources/artwork/reviews/2048a6606fae.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-27",
+        "original_sha256": "90ed0a2a6d392003b4b757929b2b99f822423b28716e4e5c8bd6e7bb4456f520",
+        "checks": [
+          "已查看原稿和 44px 预览，主体完整且背景透明",
+          "可见全麦饼皮及鸡胸、生菜、黄瓜，不加酱"
+        ]
+      }
+    },
+    {
+      "key": "multigrain-egg-jianbing",
+      "name": "杂粮鸡蛋煎饼",
+      "category": "breakfast",
+      "recipe_id": "catalog-multigrain-egg-jianbing",
+      "aliases": [
+        "杂粮煎饼",
+        "鸡蛋杂粮煎饼",
+        "玉米小米鸡蛋煎饼"
+      ],
+      "original": "sources/artwork/originals/multigrain-egg-jianbing.png",
+      "prompt": "One Chinese street-style thin multigrain egg jianbing made from yellow millet and corn mixed flour, folded into a soft square envelope and cut once, two overlapping flat halves. Thin speckled golden maize-colored crepe and visible shallow ribbons of cooked egg and green scallion inside, a few lightly browned cooking spots. No fried dough, wonton crisps, lettuce, meat, chili or sauce. Distinct thin folded griddle pancake, not a thick flapjack. One standalone food sticker for Recipe Art Catalog. Crisp deep navy outlines, rounded Q-style forms, warm painted highlights, simple ivory ceramic dish with pale sky-blue rim, elevated three-quarter view. Entire dish centered with generous clear margins and legible at 44 pixels. True transparent RGBA background; no floor, exterior shadow, text, logo, utensils or other props.",
+      "status": "approved",
+      "review": "sources/artwork/reviews/2048a6606fae.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-27",
+        "original_sha256": "7da760998134211b89012ec97326c784d8d6d538967ef1bf8a552fa1507afb66",
+        "checks": [
+          "已查看原稿和 44px 预览，主体完整且背景透明",
+          "薄折饼和鸡蛋葱花可辨，不画薄脆或油条"
+        ]
+      }
+    }
+  ]
+}

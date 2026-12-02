@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "batch_id": "project-instant-noodle-cup-20261117",
+  "tool": "image_gen",
+  "style_reference": "圆润 Q 版、深蓝轮廓和真实透明背景，采用无品牌纸桶。",
+  "artworks": [
+    {
+      "key": "regular-instant-noodle-cup",
+      "name": "桶装泡面",
+      "aliases": [
+        "桶装方便面",
+        "杯面",
+        "杯装方便面",
+        "原味桶装泡面"
+      ],
+      "original": "sources/artwork/originals/regular-instant-noodle-cup.png",
+      "prompt": "One standalone Q-style food sticker for Recipe Art Catalog, depicting an ordinary instant noodle CUP. Show one tall, slightly tapered disposable paper tub with simple generic red-orange and pale cream printed color bands only, open top, silver foil lid peeled halfway back and attached. Looking down from an elevated three-quarter view, show springy curly yellow instant noodles and light amber broth in the tub, with just a few tiny rehydrated green flakes. The tub is visibly taller than a bowl. No fresh meat, egg or large vegetables, no utensil, no text, no logo, no brand typography, no saucer. Crisply outlined in deep navy and warmly painted like a rounded Q-style food catalog sticker, product intact and centered with generous margins, legible at 44 pixels, truly transparent RGBA background, no floor, no surrounding props, no exterior shadow.",
+      "recipe_id": "catalog-regular-instant-noodle-cup",
+      "category": "staple",
+      "status": "approved",
+      "review": "sources/artwork/reviews/62b38404ed67.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-17",
+        "original_sha256": "09d77f627a3a1ff8314357e528bb990f9ee3e51a18e5ad577dd488b9ba32e2a9",
+        "checks": [
+          "原稿预览与44px缩略图清晰",
+          "纸桶、揭开的铝膜和面汤可辨",
+          "无品牌标识、透明背景"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "batch_id": "wikibooks-cookbook-003",
+  "tool": "image_gen",
+  "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具、真实透明背景。根据文字独立生成，不使用 Wikibooks 图片。",
+  "artworks": [
+    {
+      "key": "wikibooks-boiled-chickpeas",
+      "name": "清煮鹰嘴豆",
+      "category": "vegetable_dish",
+      "recipe_id": "catalog-wikibooks-boiled-chickpeas",
+      "aliases": [
+        "煮鹰嘴豆",
+        "水煮鹰嘴豆",
+        "原味鹰嘴豆"
+      ],
+      "source_url": "https://en.wikibooks.org/w/index.php?title=Cookbook:Simple_Boiled_Chickpeas&oldid=4515564",
+      "original": "sources/artwork/originals/wikibooks-boiled-chickpeas.png",
+      "prompt": "A shallow bowl holding only pale golden beige whole cooked chickpeas, each bean rounded with distinctive little pointed beak and curved crease, drained and tender, not hummus or roasted, no other food, no visible broth, no garnish. One standalone food sticker for Recipe Art Catalog. Crisp deep navy outlines, rounded Q-style food shapes, warm painted shading, a plain ivory ceramic dish with thin pale sky-blue rim, elevated three-quarter view. Intact dish fully visible and centered, broad margins, legible at 44px. Genuinely transparent RGBA, no table, floor, exterior shadow, text, utensils or props.",
+      "status": "approved",
+      "review": "sources/artwork/reviews/85acbda1f3fd.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-27",
+        "original_sha256": "db9eb64c1154eca4b233e52e46f43f02fde30714d021552f7a2fefafda60eb9b",
+        "checks": [
+          "原稿与 44px 预览均已查看，主体完整且背景透明",
+          "鹰嘴豆保留整粒尖嘴形，无调味和汤汁"
+        ]
+      }
+    },
+    {
+      "key": "wikibooks-mjeddrah",
+      "name": "黎巴嫩扁豆糙米炖饭",
+      "category": "staple",
+      "recipe_id": "catalog-wikibooks-mjeddrah",
+      "aliases": [
+        "扁豆糙米炖饭",
+        "Mjeddrah"
+      ],
+      "source_url": "https://en.wikibooks.org/w/index.php?title=Cookbook:Lentils_and_Rice_(Mjeddrah)&oldid=4518799",
+      "original": "sources/artwork/originals/wikibooks-mjeddrah.png",
+      "prompt": "A bowl of Lebanese Mjeddrah, a thick rustic one-pot stew of brown lentils and long-grain brown rice. Clearly distinguish round brown lentils, moist tan rice grains and soft translucent pale golden onion strips. Thick spoonable texture with just a little brown liquid between grains. No crispy fried onion topping, no citrus, no parsley or yogurt. One standalone food sticker for Recipe Art Catalog. Crisp deep navy outlines, rounded Q-style food shapes, warm painted shading, a plain ivory ceramic dish with thin pale sky-blue rim, elevated three-quarter view. Intact dish fully visible and centered, broad margins, legible at 44px. Genuinely transparent RGBA, no table, floor, exterior shadow, text, utensils or props.",
+      "status": "approved",
+      "review": "sources/artwork/reviews/85acbda1f3fd.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-27",
+        "original_sha256": "2031c92983123f3d3c95c660d1b48923a2e7edbca97f61468f8e8fa4fb3a2315",
+        "checks": [
+          "原稿与 44px 预览均已查看，主体完整且背景透明",
+          "可见棕小扁豆、长粒糙米及软洋葱；非脆炸洋葱盖饭"
+        ]
+      }
+    },
+    {
+      "key": "wikibooks-ragi-dosa",
+      "name": "南印度指粟米薄饼",
+      "category": "breakfast",
+      "recipe_id": "catalog-wikibooks-ragi-dosa",
+      "aliases": [
+        "指粟米薄饼",
+        "指粟多萨",
+        "Ragi Dosa"
+      ],
+      "source_url": "https://en.wikibooks.org/w/index.php?title=Cookbook:Ragi_Dosa_(South_Indian_Millet_and_Rice_Pancake)&oldid=4526639",
+      "original": "sources/artwork/originals/wikibooks-ragi-dosa.png",
+      "prompt": "A pale blue rimmed plate holding a pair of South Indian finger millet dosa: broad very thin reddish-gray-brown crepes with tiny lacy pores and toasted edges, one folded loosely into a semicircle and one loosely rolled. Not thick pancakes, not yellow, no filling or chutney. One standalone food sticker for Recipe Art Catalog. Crisp deep navy outlines, rounded Q-style food shapes, warm painted shading, a plain ivory ceramic dish with thin pale sky-blue rim, elevated three-quarter view. Intact dish fully visible and centered, broad margins, legible at 44px. Genuinely transparent RGBA, no table, floor, exterior shadow, text, utensils or props.",
+      "status": "approved",
+      "review": "sources/artwork/reviews/85acbda1f3fd.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-27",
+        "original_sha256": "812e4b970dcb0e6d32aaa224bbf791b4d268c5251081ae145bc2e7841e86403b",
+        "checks": [
+          "原稿与 44px 预览均已查看，主体完整且背景透明",
+          "薄饼为红棕色有细孔，无馅料及配酱"
+        ]
+      }
+    }
+  ]
+}

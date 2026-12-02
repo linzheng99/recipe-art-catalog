@@ -1,0 +1,58 @@
+{
+  "schema_version": 1,
+  "batch_id": "project-steamed-rice-pastries-20261127",
+  "tool": "image_gen",
+  "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具、真实透明背景。",
+  "artworks": [
+    {
+      "key": "homemade-black-rice-steamed-cake",
+      "name": "家常黑米蒸糕",
+      "category": "dessert",
+      "recipe_id": "catalog-homemade-black-rice-steamed-cake",
+      "aliases": [
+        "黑米糕",
+        "黑米蒸糕",
+        "黑米粉蒸糕"
+      ],
+      "original": "sources/artwork/originals/homemade-black-rice-steamed-cake.png",
+      "prompt": "Three squat neatly cut square pieces of Chinese homemade steamed black rice flour cake. Deep dark charcoal-purple throughout, matte delicate damp crumb with tiny irregular pores and fine purple grain specks, soft compact texture, not a shiny sticky mochi, not chocolate cake. One cake piece is slightly leaned so the purple cut face is easy to see. No filling, crust, whole grains loose on the plate, or toppings. One standalone Q-style food sticker for Recipe Art Catalog. Deep navy crisp outlines and rounded contours, warmly painted but legible at 44px. A white ceramic plate with a pale sky-blue rim, elevated three-quarter view, whole plate centered with clear margins. True transparent RGBA background; no floor, exterior shadow, props, utensils, lettering, logo, fruit, or garnish.",
+      "status": "approved",
+      "review": "sources/artwork/reviews/a946b9199389.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-27",
+        "original_sha256": "7084da1c0b9c5b3ec96da81b82018285ae0f59fb77caf3cad0d8a6a3dd3be4f2",
+        "checks": [
+          "已查看原稿和 44px 预览，主体完整且背景透明",
+          "深紫色糕体有小孔，无夹馅或装饰"
+        ]
+      }
+    },
+    {
+      "key": "red-bean-songgao",
+      "name": "豆沙松糕",
+      "category": "dessert",
+      "recipe_id": "catalog-red-bean-songgao",
+      "aliases": [
+        "红豆沙松糕",
+        "江南豆沙松糕",
+        "豆沙米粉松糕"
+      ],
+      "original": "sources/artwork/originals/red-bean-songgao.png",
+      "prompt": "Three chunky square pieces of Jiangnan Chinese steamed rice flour cake with a smooth thin reddish-brown red bean paste layer centered between two thick snow-white soft rice-flour layers, distinct horizontal cross section with white on top and bottom. The off-white layers are softly crumbly with fine rice grains, no bread crust, no icing, no topping. One piece offset so all three layers are immediately recognizable. One standalone Q-style food sticker for Recipe Art Catalog. Deep navy crisp outlines and rounded contours, warmly painted but legible at 44px. A white ceramic plate with a pale sky-blue rim, elevated three-quarter view, whole plate centered with clear margins. True transparent RGBA background; no floor, exterior shadow, props, utensils, lettering, logo, fruit, or garnish.",
+      "status": "approved",
+      "review": "sources/artwork/reviews/a946b9199389.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-27",
+        "original_sha256": "4994f2ed2638dda733828cf94be4656ca5495b419eff3fb11bbbb3b2fbf062d3",
+        "checks": [
+          "已查看原稿和 44px 预览，主体完整且背景透明",
+          "白色松糕与赤豆沙夹层清楚，无饰物"
+        ]
+      }
+    }
+  ]
+}

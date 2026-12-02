@@ -1,0 +1,46 @@
+{
+  "schema_version": 1,
+  "batch_id": "project-meal-artwork-grains-20261126",
+  "tool": "image_gen",
+  "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具、真实透明背景。",
+  "artworks": [
+    {
+      "key": "meal-millet-walnut-yogurt",
+      "meal_id": "meal-millet-walnut-yogurt",
+      "name": "小米核桃酸奶碗",
+      "status": "approved",
+      "original": "sources/artwork/originals/meals/meal-millet-walnut-yogurt.png",
+      "prompt": "One standalone Q-style food sticker illustration for Recipe Art Catalog, depicting a Chinese home breakfast: cooked millet whole grains, plain thick white yogurt, diced ripe yellow-green kiwi flesh with tiny black seeds, a few plain English walnut halves on top. Ingredients visibly distinct, cooked millet is loosely arranged small round golden grains in a generous group and not porridge; yogurt as a clear white creamy cluster, green kiwi pieces and three walnut halves clearly recognizable at 44px. One round porcelain bowl, pale sky blue rim, elevated three-quarter view, warm muted coloring, chunky rounded shapes, crisp deep navy outlines, no utensils or other objects, no typography. Isolated single subject with generous transparent margins on genuinely transparent RGBA background, no ground, no surrounding shadow. Natural appetizing portion arrangement, catalog product icon, entire bowl in frame.",
+      "review": "sources/artwork/reviews/46204b886832.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-26",
+        "original_sha256": "b49ffb7b6651680cf81b60c67c2d8a432deecbb45d106f813a6358dc974aea6d",
+        "checks": [
+          "默认搭配食材可辨认，已查看原稿和 44px 预览",
+          "真实透明背景，主体完整，品牌搭配无标识"
+        ]
+      }
+    },
+    {
+      "key": "meal-sweet-potato-chicken-spinach",
+      "meal_id": "meal-sweet-potato-chicken-spinach",
+      "name": "红薯鸡胸菠菜盘",
+      "status": "approved",
+      "original": "sources/artwork/originals/meals/meal-sweet-potato-chicken-spinach.png",
+      "prompt": "One standalone Q-style food sticker illustration for Recipe Art Catalog, depicting a homemade plate of steamed orange sweet potato, lightly pan-seared chicken breast and blanched spinach. One round off-white porcelain dinner plate with a simple light blue rim; elevated three-quarter view. Divide plate into three clearly defined groups: four peeled thick orange sweet potato wedges with matte steamed surfaces; sliced boneless pale chicken breast with a golden seared edge, no extra garnish or sauce; a generous pile of rich green wilted spinach with recognizable stems and leaves. The three foods must be easy to distinguish at a 44-pixel thumbnail. Crisp deep navy outlines, softly textured warm shading, softly rounded shapes matching a Chinese home cooking sticker catalog. Entire plate intact, centered with broad clear margin. Truly transparent RGBA background, no surface, no outer shadow, no border around the canvas, no words, no other props.",
+      "review": "sources/artwork/reviews/46204b886832.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-26",
+        "original_sha256": "43f2ffc0bb0bbc2bd66e7d6c85f0bdfbc338543c126c1a8832d90f7fd557b38f",
+        "checks": [
+          "默认搭配食材可辨认，已查看原稿和 44px 预览",
+          "真实透明背景，主体完整，品牌搭配无标识"
+        ]
+      }
+    }
+  ]
+}

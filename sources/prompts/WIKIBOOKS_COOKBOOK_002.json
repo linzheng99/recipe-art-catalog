@@ -1,0 +1,57 @@
+{
+  "schema_version": 1,
+  "batch_id": "wikibooks-cookbook-002",
+  "tool": "image_gen",
+  "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具、真实透明背景。根据文字独立生成，不使用 Wikibooks 图片。",
+  "artworks": [
+    {
+      "key": "wikibooks-quinoa-shiitake-adzuki",
+      "name": "香菇赤小豆藜麦饭",
+      "category": "staple",
+      "recipe_id": "catalog-wikibooks-quinoa-shiitake-adzuki",
+      "aliases": [
+        "香菇红豆藜麦饭"
+      ],
+      "source_url": "https://en.wikibooks.org/w/index.php?title=Cookbook:Quinoa,_Shiitake_Mushrooms_and_Adzuki_Beans&oldid=4610400",
+      "original": "sources/artwork/originals/wikibooks-quinoa-shiitake-adzuki.png",
+      "prompt": "One bowl of cooked quinoa pilaf mixed with distinct whole small dark reddish adzuki beans, light brown sliced shiitake caps, thin orange carrot half-moons and some scallion slices. Moist but no standing broth; quinoa is pale fluffy tiny separate grains with curly germs, not white rice. Independent Q-style food sticker, crisp deep navy outlines, simple off-white porcelain with pale sky-blue rim, soft warm shading, rounded shapes, elevated three-quarter view. Centered, complete dish and generous clear margins, legible at 44px, transparent RGBA background, no floor, exterior shadow, utensils, text, logo, garnish or side dish.",
+      "status": "approved",
+      "review": "sources/artwork/reviews/aa6ceb3159c8.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-26",
+        "original_sha256": "77e4a73c76aefff9d238df0d57992ae68fc862836d5a945019e52280d9b14388",
+        "checks": [
+          "已查看独立原稿与 44px 预览，主体完整，真实透明背景",
+          "菜品形态符合中文改编做法，未复用原站图片"
+        ]
+      }
+    },
+    {
+      "key": "wikibooks-khichdi",
+      "name": "印度绿豆姜黄饭",
+      "category": "staple",
+      "recipe_id": "catalog-wikibooks-khichdi",
+      "aliases": [
+        "Khichdi",
+        "印度绿豆软饭"
+      ],
+      "source_url": "https://en.wikibooks.org/w/index.php?title=Cookbook:Khichdi_(South_Asian_Rice_and_Lentils)&oldid=4515103",
+      "original": "sources/artwork/originals/wikibooks-khichdi.png",
+      "prompt": "One bowl of Khichdi, a soft moist Indian rice and yellow split mung dal one-pot dish lightly colored turmeric gold. Clearly visible short slender rice grains and tiny soft yellow split mung bean pieces, soft spoonable thick consistency, no visible pool of liquid, no meat, herbs, dairy dollop or toppings. Independent Q-style food sticker, crisp deep navy outlines, simple off-white porcelain with pale sky-blue rim, soft warm shading, rounded shapes, elevated three-quarter view. Centered, complete dish and generous clear margins, legible at 44px, transparent RGBA background, no floor, exterior shadow, utensils, text, logo, garnish or side dish.",
+      "status": "approved",
+      "review": "sources/artwork/reviews/aa6ceb3159c8.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-26",
+        "original_sha256": "ff4fb420dbcf28260a85a47f4c37d6737b83e268f94b3b70508a7d2b162e8357",
+        "checks": [
+          "已查看独立原稿与 44px 预览，主体完整，真实透明背景",
+          "菜品形态符合中文改编做法，未复用原站图片"
+        ]
+      }
+    }
+  ]
+}

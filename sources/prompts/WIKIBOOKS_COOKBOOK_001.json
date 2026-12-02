@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "batch_id": "wikibooks-cookbook-001",
+  "tool": "image_gen",
+  "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具、真实透明背景。根据文字独立生成，不使用 Wikibooks 图片。",
+  "artworks": [
+    {
+      "key": "wikibooks-cooked-quinoa",
+      "name": "清水煮藜麦",
+      "category": "staple",
+      "recipe_id": "catalog-wikibooks-cooked-quinoa",
+      "aliases": [
+        "原味藜麦",
+        "熟藜麦",
+        "藜麦饭"
+      ],
+      "source_url": "https://en.wikibooks.org/w/index.php?title=Cookbook:Quinoa_(Cooked)&oldid=4513251",
+      "original": "sources/artwork/originals/wikibooks-cooked-quinoa.png",
+      "prompt": "A single bowl of plain cooked ivory quinoa: very small cream-colored delicate fluffy separated beads with tiny visible curled off-white germ rings, never golden millet, no other food, no seasoning garnish. Standalone Q-style sticker for Recipe Art Catalog, deep navy clean outlines, soft warm shading, chunky rounded shapes, white porcelain with a pale sky-blue rim, elevated three-quarter view, whole dish intact, centered with generous margins, distinct at 44px. Real transparent RGBA background, no floor, no exterior shadow, no utensils, no letters, no logos.",
+      "status": "approved",
+      "review": "sources/artwork/reviews/87e54a5c9717.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-26",
+        "original_sha256": "8c155713ec94de7b01f3a05fc1dddb8c9da9efb6dddd6301984de2fa894aaf99",
+        "checks": [
+          "已查看独立原稿与 44px 预览，主体完整，真实透明背景",
+          "菜品形态符合中文改编做法，未复用原站图片"
+        ]
+      }
+    },
+    {
+      "key": "wikibooks-baked-sweet-potatoes",
+      "name": "原味烤红薯",
+      "category": "staple",
+      "recipe_id": "catalog-wikibooks-baked-sweet-potatoes",
+      "aliases": [
+        "烤红薯",
+        "烤地瓜",
+        "烤番薯"
+      ],
+      "source_url": "https://en.wikibooks.org/w/index.php?title=Cookbook:Baked_Sweet_Potatoes&oldid=4527285",
+      "original": "sources/artwork/originals/wikibooks-baked-sweet-potatoes.png",
+      "prompt": "A single plate of plain whole oven-baked orange-fleshed sweet potatoes: two intact elongated tapered purple-brown thin wrinkled skins and one split lengthwise to reveal deep warm orange matte soft flesh. No oil, butter, salt crystals or garnish, not diced or peeled steamed sweet potatoes. Standalone Q-style sticker for Recipe Art Catalog, deep navy clean outlines, soft warm shading, chunky rounded shapes, white porcelain with a pale sky-blue rim, elevated three-quarter view, whole dish intact, centered with generous margins, distinct at 44px. Real transparent RGBA background, no floor, no exterior shadow, no utensils, no letters, no logos.",
+      "status": "approved",
+      "review": "sources/artwork/reviews/87e54a5c9717.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-26",
+        "original_sha256": "e7731fe0b72018bf7d74d0f78cff085ac6f6867ffbd9f30f42d02643d97d921d",
+        "checks": [
+          "已查看独立原稿与 44px 预览，主体完整，真实透明背景",
+          "菜品形态符合中文改编做法，未复用原站图片"
+        ]
+      }
+    },
+    {
+      "key": "wikibooks-lentil-barley-tomato-soup",
+      "name": "扁豆大麦番茄汤",
+      "category": "soup",
+      "recipe_id": "catalog-wikibooks-lentil-barley-tomato-soup",
+      "aliases": [
+        "小扁豆大麦浓汤",
+        "Alexandra soup"
+      ],
+      "source_url": "https://en.wikibooks.org/w/index.php?title=Cookbook:Lentil,_Barley,_and_Tomato_Soup&oldid=4518430",
+      "original": "sources/artwork/originals/wikibooks-lentil-barley-tomato-soup.png",
+      "prompt": "A single shallow bowl of thick, blended, rust-orange lentil, barley and tomato soup (Alexandra soup). The soup surface is smooth purée with subtle swirls and very fine flecks, clearly not a chunky stew. No loose garnish, no visible whole grains or floating large tomato pieces, no cream. Standalone Q-style sticker for Recipe Art Catalog, deep navy clean outlines, soft warm shading, chunky rounded shapes, white porcelain with a pale sky-blue rim, elevated three-quarter view, whole dish intact, centered with generous margins, distinct at 44px. Real transparent RGBA background, no floor, no exterior shadow, no utensils, no letters, no logos.",
+      "status": "approved",
+      "review": "sources/artwork/reviews/87e54a5c9717.json",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-11-26",
+        "original_sha256": "e52c4a94305956a492d704a480130829fbbbc1dfd4c4dbe50606376187288e27",
+        "checks": [
+          "已查看独立原稿与 44px 预览，主体完整，真实透明背景",
+          "菜品形态符合中文改编做法，未复用原站图片"
+        ]
+      }
+    }
+  ]
+}
