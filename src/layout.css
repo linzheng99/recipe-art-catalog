@@ -937,6 +937,19 @@
       margin-top: 20px;
     }
   }
+  @media (max-width: 400px) {
+    .site-header {
+      grid-template-columns: minmax(0, 1fr);
+      min-height: calc(var(--site-header-height) + 1.75rem);
+    }
+    .site-header nav,
+    .header-tools {
+      justify-self: center;
+    }
+    .header-tools {
+      grid-row: 3;
+    }
+  }
   @media (max-width: 640px) {
     .wrap {
       width: calc(100% - 40px);

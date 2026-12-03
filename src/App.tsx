@@ -7,6 +7,7 @@ import { PromptDialog } from "@/components/prompt-dialog";
 import { CatalogSection } from "@/components/catalog-section";
 import { MealPlans } from "@/components/meal-plans";
 import { DataDialog } from "@/components/site-info";
+import { EnergyFormulaDialog } from "@/components/energy-formula-dialog";
 import { SiteFooter } from "@/components/site-footer";
 import { useCatalogStore } from "@/stores/catalog-store";
 import { useTheme } from "@/hooks/use-theme";
@@ -68,6 +69,7 @@ export function App() {
             </Button>
             <PromptDialog />
             <DataDialog />
+            <EnergyFormulaDialog />
           </div>
         </div>
       </header>

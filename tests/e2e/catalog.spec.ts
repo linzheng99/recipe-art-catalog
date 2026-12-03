@@ -359,6 +359,39 @@ test("页眉弹窗可复制公共 Prompt，详情中不再重复", async ({
   ).toBeEnabled();
 });
 
+test("页眉在数据接入旁展示热量公式，并可用键盘关闭", async ({ page }) => {
+  const viewport = page.viewportSize();
+  if (viewport && viewport.width < 500)
+    await page.setViewportSize({ width: 320, height: viewport.height });
+  await page.emulateMedia({ colorScheme: "dark", reducedMotion: "reduce" });
+  await page.goto("./");
+  const header = page.getByRole("banner");
+  const data = header.getByRole("button", { name: "数据接入" });
+  const trigger = header.getByRole("button", { name: "热量公式" });
+  await data.focus();
+  await page.keyboard.press("Tab");
+  await expect(trigger).toBeFocused();
+  expect(
+    await header.evaluate((element) => element.scrollWidth <= innerWidth),
+  ).toBe(true);
+  await page.keyboard.press("Enter");
+  const dialog = page.getByRole("dialog", { name: "热量公式" });
+  await expect(dialog).toBeVisible();
+  await expect(dialog.getByText("成品每 100 g", { exact: true })).toBeVisible();
+  await expect(dialog.getByText(/358\.37 kcal/)).toBeVisible();
+  await expect(
+    dialog.getByRole("heading", { name: "4/4/9 热量校验" }),
+  ).toBeVisible();
+  expect(
+    await dialog.evaluate(
+      (element) => element.scrollWidth <= element.clientWidth,
+    ),
+  ).toBe(true);
+  await page.keyboard.press("Escape");
+  await expect(dialog).toHaveCount(0);
+  await expect(trigger).toBeFocused();
+});
+
 test("首页入口打开独立页面，分类和主题在刷新及跨页面时保持", async ({
   page,
 }, testInfo) => {
