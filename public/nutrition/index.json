@@ -3,9 +3,9 @@
   "rules_version": "nutrition-1.6.0",
   "source_commit": "0e106eea348c734fe1586f781202994439cf98a5",
   "coverage": {
-    "total": 547,
+    "total": 550,
     "direct_reference": 57,
-    "recipe_estimate": 476,
+    "recipe_estimate": 479,
     "candidate_pending": 0,
     "missing_evidence": 14,
     "no_match": 0,
@@ -13,7 +13,7 @@
     "not_assessed": 0
   },
   "reference_quality": {
-    "food_group_proxy": 24,
+    "food_group_proxy": 27,
     "other_available": 509
   },
   "profiles": [
@@ -58413,14 +58413,308 @@
         "bytes": 36631,
         "sha256": "878ba2c184753e3b9a6c495a79957236ca73597d0b3b48718609d5a01e1cbd16"
       }
+    },
+    {
+      "id": "celery-stir-fried-dougan-v1",
+      "recipe_id": "catalog-celery-stir-fried-dougan",
+      "recipe_blob_sha": "e7b34c29bebb6c4c8962733fdd9c7a677be64a14",
+      "version": "1",
+      "data_version": "f9de338ad0381876",
+      "status": "reference",
+      "review_status": "approved",
+      "method": "usda_recipe_estimate",
+      "estimation_level": "food_group_proxy",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "final_weight": {
+        "grams": 350,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "正文的家庭配方装盘重量假设，非实测或官方出成率。"
+      },
+      "retention_correction": "not_applied",
+      "basis": "per_100g",
+      "completeness": "complete",
+      "scope": "以烟熏五香硬豆腐代理豆干；素炒，整盘假设 350 克，非实测。",
+      "match": {
+        "food_identity": "芹菜炒豆干",
+        "state": "cooked",
+        "cooking_method": "stir_fry",
+        "edible_part": "整盘可食配料和所列调味",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "猪肉、蚝油、额外糖和其他酱汁"
+        ],
+        "identity_precision": "food_group_proxy",
+        "food_proxies": [
+          {
+            "target": "配方的五香豆干",
+            "reference_name": "Phoenix Bean 烟熏五香硬豆腐",
+            "food": {
+              "fdc_id": 2273238,
+              "description": "SMOKED FIVE SPICE TOFU",
+              "data_type": "Branded",
+              "snapshot_sha256": "25bdf1c932b12a6494fda55f1da53178a294a433178afd5d8df03292e03760b8",
+              "brand_owner": "Phoenix Bean, LLC ",
+              "brand_name": "",
+              "gtin_upc": "851378008064"
+            },
+            "reason": "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+          }
+        ]
+      },
+      "per_100g": {
+        "energy_kcal": 123.274286,
+        "protein_g": 9.714171,
+        "carbohydrate_g": 4.984286,
+        "fat_g": 6.986857
+      },
+      "additional_nutrients": {
+        "rules_version": "additional-nutrients-1.0.0",
+        "per_100g": {
+          "total_sugars_g": 1.369429,
+          "added_sugars_g": null,
+          "fiber_g": 3.098857,
+          "sodium_mg": 212.434286,
+          "saturated_fat_g": 1.15164
+        },
+        "recipe_total": {
+          "total_sugars_g": 4.793,
+          "added_sugars_g": null,
+          "fiber_g": 10.846,
+          "sodium_mg": 743.52,
+          "saturated_fat_g": 4.03074
+        },
+        "retention_correction": "not_applied"
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/2273238/nutrients",
+        "version": "f9de338ad0381876",
+        "fdc_ids": [
+          2273238,
+          169988,
+          169230,
+          171411,
+          173468
+        ]
+      },
+      "rules_version": "nutrition-1.6.0",
+      "is_estimate": true,
+      "requires_independent_match": true,
+      "details": {
+        "path": "assets/nutrition/celery-stir-fried-dougan-v1.5be1545acbc690b3.json",
+        "bytes": 26562,
+        "sha256": "5be1545acbc690b33281f7586bd8077c41ce623655ecbf51124b63f005f392b8"
+      }
+    },
+    {
+      "id": "green-pepper-stir-fried-dougan-v1",
+      "recipe_id": "catalog-green-pepper-stir-fried-dougan",
+      "recipe_blob_sha": "1bd7566ff3464b0b24d10a5e2c891bd059a2ad1e",
+      "version": "1",
+      "data_version": "350d911097b328ba",
+      "status": "reference",
+      "review_status": "approved",
+      "method": "usda_recipe_estimate",
+      "estimation_level": "food_group_proxy",
+      "recipe_basis": "standardized_assumptions",
+      "estimate_confidence": "low",
+      "final_weight": {
+        "grams": 335,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "正文的家庭配方装盘重量假设，非实测或官方出成率。"
+      },
+      "retention_correction": "not_applied",
+      "basis": "per_100g",
+      "completeness": "complete",
+      "scope": "以烟熏五香硬豆腐代理豆干；青甜椒版，整盘假设 335 克，非实测。",
+      "match": {
+        "food_identity": "青椒炒豆干",
+        "state": "cooked",
+        "cooking_method": "stir_fry",
+        "edible_part": "整盘可食配料和所列调味",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "猪肉、蚝油、额外糖和其他酱汁"
+        ],
+        "identity_precision": "food_group_proxy",
+        "food_proxies": [
+          {
+            "target": "配方的五香豆干",
+            "reference_name": "Phoenix Bean 烟熏五香硬豆腐",
+            "food": {
+              "fdc_id": 2273238,
+              "description": "SMOKED FIVE SPICE TOFU",
+              "data_type": "Branded",
+              "snapshot_sha256": "25bdf1c932b12a6494fda55f1da53178a294a433178afd5d8df03292e03760b8",
+              "brand_owner": "Phoenix Bean, LLC ",
+              "brand_name": "",
+              "gtin_upc": "851378008064"
+            },
+            "reason": "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+          }
+        ]
+      },
+      "per_100g": {
+        "energy_kcal": 131.540299,
+        "protein_g": 10.209433,
+        "carbohydrate_g": 6.027164,
+        "fat_g": 7.289552
+      },
+      "additional_nutrients": {
+        "rules_version": "additional-nutrients-1.0.0",
+        "per_100g": {
+          "total_sugars_g": 1.983582,
+          "added_sugars_g": null,
+          "fiber_g": 3.201791,
+          "sodium_mg": 171.2,
+          "saturated_fat_g": 1.210251
+        },
+        "recipe_total": {
+          "total_sugars_g": 6.645,
+          "added_sugars_g": null,
+          "fiber_g": 10.726,
+          "sodium_mg": 573.52,
+          "saturated_fat_g": 4.05434
+        },
+        "retention_correction": "not_applied"
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/2273238/nutrients",
+        "version": "350d911097b328ba",
+        "fdc_ids": [
+          2273238,
+          170427,
+          169230,
+          171411,
+          173468
+        ]
+      },
+      "rules_version": "nutrition-1.6.0",
+      "is_estimate": true,
+      "requires_independent_match": true,
+      "details": {
+        "path": "assets/nutrition/green-pepper-stir-fried-dougan-v1.ab9b86419a61d6fd.json",
+        "bytes": 26672,
+        "sha256": "ab9b86419a61d6fd6bfe69e0e4d67439b5d7264601e64f9ab6fe7b977cffec10"
+      }
+    },
+    {
+      "id": "cucumber-dougan-salad-v1",
+      "recipe_id": "catalog-cucumber-dougan-salad",
+      "recipe_blob_sha": "076420eda1a1b48e40384ebae64d6d162d82e3b1",
+      "version": "1",
+      "data_version": "42338d35f70e8048",
+      "status": "reference",
+      "review_status": "approved",
+      "method": "usda_recipe_estimate",
+      "estimation_level": "food_group_proxy",
+      "recipe_basis": "standardized_assumptions",
+      "basis": "per_100g",
+      "completeness": "complete",
+      "scope": "以烟熏五香硬豆腐代理即食豆干；冷拌成品约 359 克，不额外加盐糖。",
+      "match": {
+        "food_identity": "黄瓜拌豆干",
+        "state": "ready_to_eat",
+        "cooking_method": "cold_mix",
+        "edible_part": "整盘可食配料和所列调味",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": true,
+        "brand": null,
+        "excludes": [
+          "需加热后才可食用的豆干版本",
+          "额外盐、糖或酱油"
+        ],
+        "identity_precision": "food_group_proxy",
+        "food_proxies": [
+          {
+            "target": "配方的五香豆干",
+            "reference_name": "Phoenix Bean 烟熏五香硬豆腐",
+            "food": {
+              "fdc_id": 2273238,
+              "description": "SMOKED FIVE SPICE TOFU",
+              "data_type": "Branded",
+              "snapshot_sha256": "25bdf1c932b12a6494fda55f1da53178a294a433178afd5d8df03292e03760b8",
+              "brand_owner": "Phoenix Bean, LLC ",
+              "brand_name": "",
+              "gtin_upc": "851378008064"
+            },
+            "reason": "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+          }
+        ]
+      },
+      "per_100g": {
+        "energy_kcal": 93.150418,
+        "protein_g": 7.640111,
+        "carbohydrate_g": 4.675487,
+        "fat_g": 4.765181
+      },
+      "additional_nutrients": {
+        "rules_version": "additional-nutrients-1.0.0",
+        "per_100g": {
+          "total_sugars_g": 1.436212,
+          "added_sugars_g": null,
+          "fiber_g": 1.940111,
+          "sodium_mg": 41.295265,
+          "saturated_fat_g": 0.78046
+        },
+        "recipe_total": {
+          "total_sugars_g": 5.156,
+          "added_sugars_g": null,
+          "fiber_g": 6.965,
+          "sodium_mg": 148.25,
+          "saturated_fat_g": 2.80185
+        },
+        "retention_correction": "not_applied"
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "url": "https://fdc.nal.usda.gov/food-details/2273238/nutrients",
+        "version": "42338d35f70e8048",
+        "fdc_ids": [
+          2273238,
+          168409,
+          169230,
+          172237,
+          171016
+        ]
+      },
+      "rules_version": "nutrition-1.6.0",
+      "is_estimate": true,
+      "requires_independent_match": true,
+      "details": {
+        "path": "assets/nutrition/cucumber-dougan-salad-v1.9a43de4317e248a4.json",
+        "bytes": 26108,
+        "sha256": "9a43de4317e248a47855d7e93973259e4bad7ab3846b917ac9c87e3f3be977c1"
+      }
     }
   ],
   "additional_nutrient_coverage": {
-    "total_sugars_g": 290,
+    "total_sugars_g": 293,
     "added_sugars_g": 0,
-    "fiber_g": 425,
-    "sodium_mg": 500,
-    "saturated_fat_g": 394
+    "fiber_g": 428,
+    "sodium_mg": 503,
+    "saturated_fat_g": 397
   },
   "recipes": [
     {
@@ -130778,6 +131072,357 @@
         "原料成分可追溯；一份成品重量是假设，非实测。"
       ],
       "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-celery-stir-fried-dougan",
+      "artwork_key": "celery-stir-fried-dougan",
+      "name": "芹菜炒豆干",
+      "batch_id": null,
+      "status": "recipe_estimate",
+      "review_status": "reference_available",
+      "blocker_code": null,
+      "next_action": null,
+      "evaluated_at": "2026-12-04",
+      "profile_ids": [
+        "celery-stir-fried-dougan-v1"
+      ],
+      "nutrition": {
+        "id": "celery-stir-fried-dougan-v1",
+        "recipe_id": "catalog-celery-stir-fried-dougan",
+        "recipe_blob_sha": "e7b34c29bebb6c4c8962733fdd9c7a677be64a14",
+        "version": "1",
+        "data_version": "f9de338ad0381876",
+        "status": "reference",
+        "review_status": "approved",
+        "method": "usda_recipe_estimate",
+        "estimation_level": "food_group_proxy",
+        "recipe_basis": "standardized_assumptions",
+        "estimate_confidence": "low",
+        "final_weight": {
+          "grams": 350,
+          "method": "household_recipe_assumption",
+          "basis": "standard_recipe_assumption",
+          "is_measured": false,
+          "servings": {
+            "min": 2,
+            "max": 3
+          },
+          "evidence": "正文的家庭配方装盘重量假设，非实测或官方出成率。"
+        },
+        "retention_correction": "not_applied",
+        "basis": "per_100g",
+        "completeness": "complete",
+        "scope": "以烟熏五香硬豆腐代理豆干；素炒，整盘假设 350 克，非实测。",
+        "match": {
+          "food_identity": "芹菜炒豆干",
+          "state": "cooked",
+          "cooking_method": "stir_fry",
+          "edible_part": "整盘可食配料和所列调味",
+          "oil_added": true,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "猪肉、蚝油、额外糖和其他酱汁"
+          ],
+          "identity_precision": "food_group_proxy",
+          "food_proxies": [
+            {
+              "target": "配方的五香豆干",
+              "reference_name": "Phoenix Bean 烟熏五香硬豆腐",
+              "food": {
+                "fdc_id": 2273238,
+                "description": "SMOKED FIVE SPICE TOFU",
+                "data_type": "Branded",
+                "snapshot_sha256": "25bdf1c932b12a6494fda55f1da53178a294a433178afd5d8df03292e03760b8",
+                "brand_owner": "Phoenix Bean, LLC ",
+                "brand_name": "",
+                "gtin_upc": "851378008064"
+              },
+              "reason": "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+            }
+          ]
+        },
+        "per_100g": {
+          "energy_kcal": 123.274286,
+          "protein_g": 9.714171,
+          "carbohydrate_g": 4.984286,
+          "fat_g": 6.986857
+        },
+        "additional_nutrients": {
+          "rules_version": "additional-nutrients-1.0.0",
+          "per_100g": {
+            "total_sugars_g": 1.369429,
+            "added_sugars_g": null,
+            "fiber_g": 3.098857,
+            "sodium_mg": 212.434286,
+            "saturated_fat_g": 1.15164
+          },
+          "recipe_total": {
+            "total_sugars_g": 4.793,
+            "added_sugars_g": null,
+            "fiber_g": 10.846,
+            "sodium_mg": 743.52,
+            "saturated_fat_g": 4.03074
+          },
+          "retention_correction": "not_applied"
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/2273238/nutrients",
+          "version": "f9de338ad0381876",
+          "fdc_ids": [
+            2273238,
+            169988,
+            169230,
+            171411,
+            173468
+          ]
+        },
+        "rules_version": "nutrition-1.6.0",
+        "is_estimate": true,
+        "requires_independent_match": true,
+        "details": {
+          "path": "assets/nutrition/celery-stir-fried-dougan-v1.5be1545acbc690b3.json",
+          "bytes": 26562,
+          "sha256": "5be1545acbc690b33281f7586bd8077c41ce623655ecbf51124b63f005f392b8"
+        },
+        "profile_id": "celery-stir-fried-dougan-v1"
+      },
+      "reasons": [
+        "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+      ],
+      "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-green-pepper-stir-fried-dougan",
+      "artwork_key": "green-pepper-stir-fried-dougan",
+      "name": "青椒炒豆干",
+      "batch_id": null,
+      "status": "recipe_estimate",
+      "review_status": "reference_available",
+      "blocker_code": null,
+      "next_action": null,
+      "evaluated_at": "2026-12-04",
+      "profile_ids": [
+        "green-pepper-stir-fried-dougan-v1"
+      ],
+      "nutrition": {
+        "id": "green-pepper-stir-fried-dougan-v1",
+        "recipe_id": "catalog-green-pepper-stir-fried-dougan",
+        "recipe_blob_sha": "1bd7566ff3464b0b24d10a5e2c891bd059a2ad1e",
+        "version": "1",
+        "data_version": "350d911097b328ba",
+        "status": "reference",
+        "review_status": "approved",
+        "method": "usda_recipe_estimate",
+        "estimation_level": "food_group_proxy",
+        "recipe_basis": "standardized_assumptions",
+        "estimate_confidence": "low",
+        "final_weight": {
+          "grams": 335,
+          "method": "household_recipe_assumption",
+          "basis": "standard_recipe_assumption",
+          "is_measured": false,
+          "servings": {
+            "min": 2,
+            "max": 3
+          },
+          "evidence": "正文的家庭配方装盘重量假设，非实测或官方出成率。"
+        },
+        "retention_correction": "not_applied",
+        "basis": "per_100g",
+        "completeness": "complete",
+        "scope": "以烟熏五香硬豆腐代理豆干；青甜椒版，整盘假设 335 克，非实测。",
+        "match": {
+          "food_identity": "青椒炒豆干",
+          "state": "cooked",
+          "cooking_method": "stir_fry",
+          "edible_part": "整盘可食配料和所列调味",
+          "oil_added": true,
+          "sugar_added": false,
+          "sauce_added": false,
+          "brand": null,
+          "excludes": [
+            "猪肉、蚝油、额外糖和其他酱汁"
+          ],
+          "identity_precision": "food_group_proxy",
+          "food_proxies": [
+            {
+              "target": "配方的五香豆干",
+              "reference_name": "Phoenix Bean 烟熏五香硬豆腐",
+              "food": {
+                "fdc_id": 2273238,
+                "description": "SMOKED FIVE SPICE TOFU",
+                "data_type": "Branded",
+                "snapshot_sha256": "25bdf1c932b12a6494fda55f1da53178a294a433178afd5d8df03292e03760b8",
+                "brand_owner": "Phoenix Bean, LLC ",
+                "brand_name": "",
+                "gtin_upc": "851378008064"
+              },
+              "reason": "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+            }
+          ]
+        },
+        "per_100g": {
+          "energy_kcal": 131.540299,
+          "protein_g": 10.209433,
+          "carbohydrate_g": 6.027164,
+          "fat_g": 7.289552
+        },
+        "additional_nutrients": {
+          "rules_version": "additional-nutrients-1.0.0",
+          "per_100g": {
+            "total_sugars_g": 1.983582,
+            "added_sugars_g": null,
+            "fiber_g": 3.201791,
+            "sodium_mg": 171.2,
+            "saturated_fat_g": 1.210251
+          },
+          "recipe_total": {
+            "total_sugars_g": 6.645,
+            "added_sugars_g": null,
+            "fiber_g": 10.726,
+            "sodium_mg": 573.52,
+            "saturated_fat_g": 4.05434
+          },
+          "retention_correction": "not_applied"
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/2273238/nutrients",
+          "version": "350d911097b328ba",
+          "fdc_ids": [
+            2273238,
+            170427,
+            169230,
+            171411,
+            173468
+          ]
+        },
+        "rules_version": "nutrition-1.6.0",
+        "is_estimate": true,
+        "requires_independent_match": true,
+        "details": {
+          "path": "assets/nutrition/green-pepper-stir-fried-dougan-v1.ab9b86419a61d6fd.json",
+          "bytes": 26672,
+          "sha256": "ab9b86419a61d6fd6bfe69e0e4d67439b5d7264601e64f9ab6fe7b977cffec10"
+        },
+        "profile_id": "green-pepper-stir-fried-dougan-v1"
+      },
+      "reasons": [
+        "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+      ],
+      "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-cucumber-dougan-salad",
+      "artwork_key": "cucumber-dougan-salad",
+      "name": "黄瓜拌豆干",
+      "batch_id": null,
+      "status": "recipe_estimate",
+      "review_status": "reference_available",
+      "blocker_code": null,
+      "next_action": null,
+      "evaluated_at": "2026-12-04",
+      "profile_ids": [
+        "cucumber-dougan-salad-v1"
+      ],
+      "nutrition": {
+        "id": "cucumber-dougan-salad-v1",
+        "recipe_id": "catalog-cucumber-dougan-salad",
+        "recipe_blob_sha": "076420eda1a1b48e40384ebae64d6d162d82e3b1",
+        "version": "1",
+        "data_version": "42338d35f70e8048",
+        "status": "reference",
+        "review_status": "approved",
+        "method": "usda_recipe_estimate",
+        "estimation_level": "food_group_proxy",
+        "recipe_basis": "standardized_assumptions",
+        "basis": "per_100g",
+        "completeness": "complete",
+        "scope": "以烟熏五香硬豆腐代理即食豆干；冷拌成品约 359 克，不额外加盐糖。",
+        "match": {
+          "food_identity": "黄瓜拌豆干",
+          "state": "ready_to_eat",
+          "cooking_method": "cold_mix",
+          "edible_part": "整盘可食配料和所列调味",
+          "oil_added": true,
+          "sugar_added": false,
+          "sauce_added": true,
+          "brand": null,
+          "excludes": [
+            "需加热后才可食用的豆干版本",
+            "额外盐、糖或酱油"
+          ],
+          "identity_precision": "food_group_proxy",
+          "food_proxies": [
+            {
+              "target": "配方的五香豆干",
+              "reference_name": "Phoenix Bean 烟熏五香硬豆腐",
+              "food": {
+                "fdc_id": 2273238,
+                "description": "SMOKED FIVE SPICE TOFU",
+                "data_type": "Branded",
+                "snapshot_sha256": "25bdf1c932b12a6494fda55f1da53178a294a433178afd5d8df03292e03760b8",
+                "brand_owner": "Phoenix Bean, LLC ",
+                "brand_name": "",
+                "gtin_upc": "851378008064"
+              },
+              "reason": "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+            }
+          ]
+        },
+        "per_100g": {
+          "energy_kcal": 93.150418,
+          "protein_g": 7.640111,
+          "carbohydrate_g": 4.675487,
+          "fat_g": 4.765181
+        },
+        "additional_nutrients": {
+          "rules_version": "additional-nutrients-1.0.0",
+          "per_100g": {
+            "total_sugars_g": 1.436212,
+            "added_sugars_g": null,
+            "fiber_g": 1.940111,
+            "sodium_mg": 41.295265,
+            "saturated_fat_g": 0.78046
+          },
+          "recipe_total": {
+            "total_sugars_g": 5.156,
+            "added_sugars_g": null,
+            "fiber_g": 6.965,
+            "sodium_mg": 148.25,
+            "saturated_fat_g": 2.80185
+          },
+          "retention_correction": "not_applied"
+        },
+        "source": {
+          "name": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-details/2273238/nutrients",
+          "version": "42338d35f70e8048",
+          "fdc_ids": [
+            2273238,
+            168409,
+            169230,
+            172237,
+            171016
+          ]
+        },
+        "rules_version": "nutrition-1.6.0",
+        "is_estimate": true,
+        "requires_independent_match": true,
+        "details": {
+          "path": "assets/nutrition/cucumber-dougan-salad-v1.9a43de4317e248a4.json",
+          "bytes": 26108,
+          "sha256": "9a43de4317e248a47855d7e93973259e4bad7ab3846b917ac9c87e3f3be977c1"
+        },
+        "profile_id": "cucumber-dougan-salad-v1"
+      },
+      "reasons": [
+        "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+      ],
+      "candidate_fdc_ids": []
     }
   ],
   "usage": "按recipe_id、配方版本和match条件独立核对；food_group_proxy是同类食物粗估，不代表原食材实测；候选与未知不可用于计算，不匹配时查询其他来源。",
@@ -133133,5 +133778,5 @@
       }
     ]
   },
-  "version": "9b58efc64d5fc766"
+  "version": "b7cc6a6eb2744a94"
 }

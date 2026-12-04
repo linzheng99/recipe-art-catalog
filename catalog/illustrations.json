@@ -5259,6 +5259,47 @@
         "catalog-multigrain-egg-jianbing"
       ],
       "source_file": "sources/artwork/originals/multigrain-egg-jianbing.png"
+    },
+    {
+      "key": "celery-stir-fried-dougan",
+      "name": "芹菜炒豆干",
+      "aliases": [
+        "豆干炒芹菜",
+        "芹菜炒香干",
+        "香干炒芹菜",
+        "西芹炒豆干"
+      ],
+      "recipe_ids": [
+        "catalog-celery-stir-fried-dougan"
+      ],
+      "source_file": "sources/artwork/originals/celery-stir-fried-dougan.png"
+    },
+    {
+      "key": "green-pepper-stir-fried-dougan",
+      "name": "青椒炒豆干",
+      "aliases": [
+        "豆干炒青椒",
+        "青椒炒香干",
+        "香干炒青椒"
+      ],
+      "recipe_ids": [
+        "catalog-green-pepper-stir-fried-dougan"
+      ],
+      "source_file": "sources/artwork/originals/green-pepper-stir-fried-dougan.png"
+    },
+    {
+      "key": "cucumber-dougan-salad",
+      "name": "黄瓜拌豆干",
+      "aliases": [
+        "凉拌黄瓜豆干",
+        "黄瓜拌香干",
+        "豆干拌黄瓜",
+        "凉拌豆干黄瓜"
+      ],
+      "recipe_ids": [
+        "catalog-cucumber-dougan-salad"
+      ],
+      "source_file": "sources/artwork/originals/cucumber-dougan-salad.png"
     }
   ],
   "batches": [
@@ -5289,6 +5330,7 @@
     "wikibooks-cookbook-002",
     "wikibooks-cookbook-003",
     "project-steamed-rice-pastries-20261127",
-    "project-street-snacks-20261127"
+    "project-street-snacks-20261127",
+    "project-dougan-20261204"
   ]
 }

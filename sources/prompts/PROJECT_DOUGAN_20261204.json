@@ -1,0 +1,85 @@
+{
+  "schema_version": 1,
+  "batch_id": "project-dougan-20261204",
+  "tool": "image_gen",
+  "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具、真实透明背景。",
+  "artworks": [
+    {
+      "key": "celery-stir-fried-dougan",
+      "name": "芹菜炒豆干",
+      "category": "vegetable_dish",
+      "recipe_id": "catalog-celery-stir-fried-dougan",
+      "aliases": [
+        "豆干炒芹菜",
+        "芹菜炒香干",
+        "香干炒芹菜",
+        "西芹炒豆干"
+      ],
+      "original": "sources/artwork/originals/celery-stir-fried-dougan.png",
+      "prompt": "Chinese stir-fried celery and pressed tofu (dougan), no meat. A small pile of bright pale-jade ribbed diagonal celery stalk segments mixed with narrow short firm pressed tofu batons; clearly show warm brown thin skin edges around solid pale ochre tofu interiors. Tiny ivory garlic flecks. Clean simple glossy stir fry, NO chili, NO sauce puddles, NO leafy greens or meat. One standalone Chinese food sticker for Recipe Art Catalog. Crisp deep navy outline, rounded Q-style shapes, simple colors with small soft highlights, a single ivory shallow ceramic plate with pale sky-blue rim, elevated three-quarter view, centered full plate, generous margins, distinct silhouettes readable at 44px. Truly transparent RGBA background; no floor or cast shadow, no text, people, utensils, logo, or other props.",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-04",
+        "original_sha256": "0d7accc27c923e1a5c09f090fc73dae5c40e6473c84df4784a7bc9da906b2950",
+        "checks": [
+          "已查看完整原稿及 44px 预览，餐盘完整，背景有真实透明通道。",
+          "西芹斜段、豆干条与蒜粒清晰，没有肉。"
+        ]
+      },
+      "review": "sources/artwork/reviews/cfde307de182.json"
+    },
+    {
+      "key": "green-pepper-stir-fried-dougan",
+      "name": "青椒炒豆干",
+      "category": "vegetable_dish",
+      "recipe_id": "catalog-green-pepper-stir-fried-dougan",
+      "aliases": [
+        "豆干炒青椒",
+        "青椒炒香干",
+        "香干炒青椒"
+      ],
+      "original": "sources/artwork/originals/green-pepper-stir-fried-dougan.png",
+      "prompt": "Chinese stir-fried green bell pepper and pressed tofu (dougan), no meat. Distinct glossy curved emerald green bell pepper ribbons with hollow curved ends, mixed with short firm warm-brown pressed tofu matchsticks with pale golden interiors, a few tiny ivory garlic bits. No celery, red peppers, meat, soup, or garnish. One standalone Chinese food sticker for Recipe Art Catalog. Crisp deep navy outline, rounded Q-style shapes, simple colors with small soft highlights, a single ivory shallow ceramic plate with pale sky-blue rim, elevated three-quarter view, centered full plate, generous margins, distinct silhouettes readable at 44px. Truly transparent RGBA background; no floor or cast shadow, no text, people, utensils, logo, or other props.",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-04",
+        "original_sha256": "9e8fb8c6338b2a83097e6d9bd7405b8e07deb2aec1a11483cbdfc861267c30b1",
+        "checks": [
+          "已查看完整原稿及 44px 预览，餐盘完整，背景有真实透明通道。",
+          "青甜椒弧形宽丝和豆干条清晰，没有肉。"
+        ]
+      },
+      "review": "sources/artwork/reviews/cfde307de182.json"
+    },
+    {
+      "key": "cucumber-dougan-salad",
+      "name": "黄瓜拌豆干",
+      "category": "vegetable_dish",
+      "recipe_id": "catalog-cucumber-dougan-salad",
+      "aliases": [
+        "凉拌黄瓜豆干",
+        "黄瓜拌香干",
+        "豆干拌黄瓜",
+        "凉拌豆干黄瓜"
+      ],
+      "original": "sources/artwork/originals/cucumber-dougan-salad.png",
+      "prompt": "Chinese chilled cucumber and pressed tofu (dougan) salad, no meat. Show chunky irregular fresh cucumber pieces with dark emerald peel and pale fresh green seeded centers, tossed with small square diced firm tofu with caramel brown shell and pale beige cut faces, tiny minced garlic. No lettuce, chilies, meat, soup, or dressing pool. One standalone Chinese food sticker for Recipe Art Catalog. Crisp deep navy outline, rounded Q-style shapes, simple colors with small soft highlights, a single ivory shallow ceramic plate with pale sky-blue rim, elevated three-quarter view, centered full plate, generous margins, distinct silhouettes readable at 44px. Truly transparent RGBA background; no floor or cast shadow, no text, people, utensils, logo, or other props.",
+      "status": "approved",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-04",
+        "original_sha256": "834521751aafd426227476b286bc525084f42a539f996b6cfa4408d45efb5213",
+        "checks": [
+          "已查看完整原稿及 44px 预览，餐盘完整，背景有真实透明通道。",
+          "带皮拍黄瓜块与豆干丁清晰，没有肉。"
+        ]
+      },
+      "review": "sources/artwork/reviews/cfde307de182.json"
+    }
+  ]
+}

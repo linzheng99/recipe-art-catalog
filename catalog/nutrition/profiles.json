@@ -129341,6 +129341,612 @@
           }
         ]
       }
+    },
+    {
+      "id": "celery-stir-fried-dougan-v1",
+      "version": "1",
+      "recipe_id": "catalog-celery-stir-fried-dougan",
+      "recipe_blob_sha": "e7b34c29bebb6c4c8962733fdd9c7a677be64a14",
+      "recipe_basis": "standardized_assumptions",
+      "estimation_level": "food_group_proxy",
+      "estimate_confidence": "low",
+      "default_for_artwork": false,
+      "method": "usda_recipe_estimate",
+      "scope": "以烟熏五香硬豆腐代理豆干；素炒，整盘假设 350 克，非实测。",
+      "match": {
+        "food_identity": "芹菜炒豆干",
+        "state": "cooked",
+        "cooking_method": "stir_fry",
+        "edible_part": "整盘可食配料和所列调味",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "猪肉、蚝油、额外糖和其他酱汁"
+        ],
+        "identity_precision": "food_group_proxy",
+        "food_proxies": [
+          {
+            "target": "配方的五香豆干",
+            "reference_name": "Phoenix Bean 烟熏五香硬豆腐",
+            "food": {
+              "fdc_id": 2273238,
+              "description": "SMOKED FIVE SPICE TOFU",
+              "data_type": "Branded",
+              "snapshot_sha256": "25bdf1c932b12a6494fda55f1da53178a294a433178afd5d8df03292e03760b8",
+              "brand_owner": "Phoenix Bean, LLC ",
+              "brand_name": "",
+              "gtin_upc": "851378008064"
+            },
+            "reason": "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "key": "dougan",
+          "name": "Phoenix Bean 烟熏五香硬豆腐",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 150,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "正文家庭配方净可食量；按注明的生熟状态计。"
+          },
+          "food": {
+            "fdc_id": 2273238,
+            "description": "SMOKED FIVE SPICE TOFU",
+            "data_type": "Branded",
+            "snapshot_sha256": "25bdf1c932b12a6494fda55f1da53178a294a433178afd5d8df03292e03760b8",
+            "brand_owner": "Phoenix Bean, LLC ",
+            "brand_name": "",
+            "gtin_upc": "851378008064"
+          },
+          "mapping_note": "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+        },
+        {
+          "key": "celery",
+          "name": "生西芹茎（净重）",
+          "source_state": "raw",
+          "quantity": {
+            "value": 220,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "正文家庭配方净可食量；按注明的生熟状态计。"
+          },
+          "food": {
+            "fdc_id": 169988,
+            "description": "Celery, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "5fa37012c31018128ce521ec890a86b128f8e01d1077baa82ee1032d50f5b5ef"
+          }
+        },
+        {
+          "key": "garlic",
+          "name": "去皮大蒜",
+          "source_state": "raw",
+          "quantity": {
+            "value": 6,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "正文家庭配方净可食量；按注明的生熟状态计。"
+          },
+          "food": {
+            "fdc_id": 169230,
+            "description": "Garlic, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "7ad29963a8d95feb5fd761577cabf9eab47fad6040084b28d0865865918c4eb2"
+          }
+        },
+        {
+          "key": "oil",
+          "name": "大豆食用油",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 8,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "正文家庭配方净可食量；按注明的生熟状态计。"
+          },
+          "food": {
+            "fdc_id": 171411,
+            "description": "Oil, soybean, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+          }
+        },
+        {
+          "key": "salt",
+          "name": "食盐",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 1,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "正文家庭配方净可食量；按注明的生熟状态计。"
+          },
+          "food": {
+            "fdc_id": 173468,
+            "description": "Salt, table",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 350,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "正文的家庭配方装盘重量假设，非实测或官方出成率。"
+      },
+      "process": {
+        "method": "stir_fry",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "assumptions": [
+        "成品重量为家庭份假设，非实测；所列食用油和盐全计入，不加肉、糖或其他酱汁。",
+        "未做烹饪损失校正。"
+      ],
+      "uncertainty": [
+        "不同豆干的含水量、钠含量和营养标示不同。",
+        "炒制失水和锅壁油汁残留会改变每 100 克估算。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-12-04",
+        "checks": {
+          "food_identity": "芹菜炒豆干",
+          "state_and_cooking": "stir_fry；输入依各食材的生熟状态。",
+          "edible_part": "去除蔬菜粗筋、蒂籽等不可食部分，以净量计。",
+          "additions": "成品重量为家庭份假设，非实测；所列食用油和盐全计入，不加肉、糖或其他酱汁。",
+          "brand": "家庭菜谱无指定品牌；仅用 Phoenix Bean 烟熏五香硬豆腐（GTIN 851378008064）作代理。",
+          "recipe_version": "e7b34c29bebb6c4c8962733fdd9c7a677be64a14",
+          "proxy_policy": "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/celery-stir-fried-dougan.md",
+            "note": "家庭菜谱作法、净料克数和可食成品口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/2273238/nutrients",
+            "note": "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169988/nutrients",
+            "note": "核对成分表食物身份、可食状态和快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+            "note": "核对成分表食物身份、可食状态和快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "核对成分表食物身份、可食状态和快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+            "note": "核对成分表食物身份、可食状态和快照摘要。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "green-pepper-stir-fried-dougan-v1",
+      "version": "1",
+      "recipe_id": "catalog-green-pepper-stir-fried-dougan",
+      "recipe_blob_sha": "1bd7566ff3464b0b24d10a5e2c891bd059a2ad1e",
+      "recipe_basis": "standardized_assumptions",
+      "estimation_level": "food_group_proxy",
+      "estimate_confidence": "low",
+      "default_for_artwork": false,
+      "method": "usda_recipe_estimate",
+      "scope": "以烟熏五香硬豆腐代理豆干；青甜椒版，整盘假设 335 克，非实测。",
+      "match": {
+        "food_identity": "青椒炒豆干",
+        "state": "cooked",
+        "cooking_method": "stir_fry",
+        "edible_part": "整盘可食配料和所列调味",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": false,
+        "brand": null,
+        "excludes": [
+          "猪肉、蚝油、额外糖和其他酱汁"
+        ],
+        "identity_precision": "food_group_proxy",
+        "food_proxies": [
+          {
+            "target": "配方的五香豆干",
+            "reference_name": "Phoenix Bean 烟熏五香硬豆腐",
+            "food": {
+              "fdc_id": 2273238,
+              "description": "SMOKED FIVE SPICE TOFU",
+              "data_type": "Branded",
+              "snapshot_sha256": "25bdf1c932b12a6494fda55f1da53178a294a433178afd5d8df03292e03760b8",
+              "brand_owner": "Phoenix Bean, LLC ",
+              "brand_name": "",
+              "gtin_upc": "851378008064"
+            },
+            "reason": "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "key": "dougan",
+          "name": "Phoenix Bean 烟熏五香硬豆腐",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 150,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "正文家庭配方净可食量；按注明的生熟状态计。"
+          },
+          "food": {
+            "fdc_id": 2273238,
+            "description": "SMOKED FIVE SPICE TOFU",
+            "data_type": "Branded",
+            "snapshot_sha256": "25bdf1c932b12a6494fda55f1da53178a294a433178afd5d8df03292e03760b8",
+            "brand_owner": "Phoenix Bean, LLC ",
+            "brand_name": "",
+            "gtin_upc": "851378008064"
+          },
+          "mapping_note": "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+        },
+        {
+          "key": "green-pepper",
+          "name": "生青甜椒（去蒂去籽）",
+          "source_state": "raw",
+          "quantity": {
+            "value": 200,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "正文家庭配方净可食量；按注明的生熟状态计。"
+          },
+          "food": {
+            "fdc_id": 170427,
+            "description": "Peppers, sweet, green, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "581eded9601b96451ac4ad0451f3b1699713c3fa2b91ab530a7537b7bf22c298"
+          }
+        },
+        {
+          "key": "garlic",
+          "name": "去皮大蒜",
+          "source_state": "raw",
+          "quantity": {
+            "value": 6,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "正文家庭配方净可食量；按注明的生熟状态计。"
+          },
+          "food": {
+            "fdc_id": 169230,
+            "description": "Garlic, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "7ad29963a8d95feb5fd761577cabf9eab47fad6040084b28d0865865918c4eb2"
+          }
+        },
+        {
+          "key": "oil",
+          "name": "大豆食用油",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 8,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "正文家庭配方净可食量；按注明的生熟状态计。"
+          },
+          "food": {
+            "fdc_id": 171411,
+            "description": "Oil, soybean, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+          }
+        },
+        {
+          "key": "salt",
+          "name": "食盐",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 1,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "正文家庭配方净可食量；按注明的生熟状态计。"
+          },
+          "food": {
+            "fdc_id": 173468,
+            "description": "Salt, table",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 335,
+        "method": "household_recipe_assumption",
+        "basis": "standard_recipe_assumption",
+        "is_measured": false,
+        "servings": {
+          "min": 2,
+          "max": 3
+        },
+        "evidence": "正文的家庭配方装盘重量假设，非实测或官方出成率。"
+      },
+      "process": {
+        "method": "stir_fry",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_nutrient_bearing_liquid_discarded": true,
+        "all_added_fat_retained": true
+      },
+      "assumptions": [
+        "成品重量为家庭份假设，非实测；所列食用油和盐全计入，不加肉、糖或其他酱汁。",
+        "未做烹饪损失校正。"
+      ],
+      "uncertainty": [
+        "不同豆干的含水量、钠含量和营养标示不同。",
+        "炒制失水和锅壁油汁残留会改变每 100 克估算。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-12-04",
+        "checks": {
+          "food_identity": "青椒炒豆干",
+          "state_and_cooking": "stir_fry；输入依各食材的生熟状态。",
+          "edible_part": "去除蔬菜粗筋、蒂籽等不可食部分，以净量计。",
+          "additions": "成品重量为家庭份假设，非实测；所列食用油和盐全计入，不加肉、糖或其他酱汁。",
+          "brand": "家庭菜谱无指定品牌；仅用 Phoenix Bean 烟熏五香硬豆腐（GTIN 851378008064）作代理。",
+          "recipe_version": "1bd7566ff3464b0b24d10a5e2c891bd059a2ad1e",
+          "proxy_policy": "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/green-pepper-stir-fried-dougan.md",
+            "note": "家庭菜谱作法、净料克数和可食成品口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/2273238/nutrients",
+            "note": "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/170427/nutrients",
+            "note": "核对成分表食物身份、可食状态和快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+            "note": "核对成分表食物身份、可食状态和快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+            "note": "核对成分表食物身份、可食状态和快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+            "note": "核对成分表食物身份、可食状态和快照摘要。"
+          }
+        ]
+      }
+    },
+    {
+      "id": "cucumber-dougan-salad-v1",
+      "version": "1",
+      "recipe_id": "catalog-cucumber-dougan-salad",
+      "recipe_blob_sha": "076420eda1a1b48e40384ebae64d6d162d82e3b1",
+      "recipe_basis": "standardized_assumptions",
+      "estimation_level": "food_group_proxy",
+      "estimate_confidence": "low",
+      "default_for_artwork": false,
+      "method": "usda_recipe_estimate",
+      "scope": "以烟熏五香硬豆腐代理即食豆干；冷拌成品约 359 克，不额外加盐糖。",
+      "match": {
+        "food_identity": "黄瓜拌豆干",
+        "state": "ready_to_eat",
+        "cooking_method": "cold_mix",
+        "edible_part": "整盘可食配料和所列调味",
+        "oil_added": true,
+        "sugar_added": false,
+        "sauce_added": true,
+        "brand": null,
+        "excludes": [
+          "需加热后才可食用的豆干版本",
+          "额外盐、糖或酱油"
+        ],
+        "identity_precision": "food_group_proxy",
+        "food_proxies": [
+          {
+            "target": "配方的五香豆干",
+            "reference_name": "Phoenix Bean 烟熏五香硬豆腐",
+            "food": {
+              "fdc_id": 2273238,
+              "description": "SMOKED FIVE SPICE TOFU",
+              "data_type": "Branded",
+              "snapshot_sha256": "25bdf1c932b12a6494fda55f1da53178a294a433178afd5d8df03292e03760b8",
+              "brand_owner": "Phoenix Bean, LLC ",
+              "brand_name": "",
+              "gtin_upc": "851378008064"
+            },
+            "reason": "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+          }
+        ]
+      },
+      "ingredients": [
+        {
+          "key": "dougan",
+          "name": "Phoenix Bean 烟熏五香硬豆腐",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 120,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "正文家庭配方净可食量；按注明的生熟状态计。"
+          },
+          "food": {
+            "fdc_id": 2273238,
+            "description": "SMOKED FIVE SPICE TOFU",
+            "data_type": "Branded",
+            "snapshot_sha256": "25bdf1c932b12a6494fda55f1da53178a294a433178afd5d8df03292e03760b8",
+            "brand_owner": "Phoenix Bean, LLC ",
+            "brand_name": "",
+            "gtin_upc": "851378008064"
+          },
+          "mapping_note": "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+        },
+        {
+          "key": "cucumber",
+          "name": "带皮生黄瓜",
+          "source_state": "raw",
+          "quantity": {
+            "value": 220,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "正文家庭配方净可食量；按注明的生熟状态计。"
+          },
+          "food": {
+            "fdc_id": 168409,
+            "description": "Cucumber, with peel, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "5b2f14993c985d167d196fe527257c5d64d0560545de642606ced194a6303f1b"
+          }
+        },
+        {
+          "key": "garlic",
+          "name": "去皮大蒜",
+          "source_state": "raw",
+          "quantity": {
+            "value": 5,
+            "unit": "g",
+            "state": "raw",
+            "edible": true,
+            "evidence": "正文家庭配方净可食量；按注明的生熟状态计。"
+          },
+          "food": {
+            "fdc_id": 169230,
+            "description": "Garlic, raw",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "7ad29963a8d95feb5fd761577cabf9eab47fad6040084b28d0865865918c4eb2"
+          }
+        },
+        {
+          "key": "vinegar",
+          "name": "蒸馏白醋",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 10,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "正文家庭配方净可食量；按注明的生熟状态计。"
+          },
+          "food": {
+            "fdc_id": 172237,
+            "description": "Vinegar, distilled",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "0af051d2e90836282f6b2b53e24830595706ebd304570d9690124fddeb679b4d"
+          }
+        },
+        {
+          "key": "oil",
+          "name": "芝麻香油",
+          "source_state": "ready_to_eat",
+          "quantity": {
+            "value": 4,
+            "unit": "g",
+            "state": "ready_to_eat",
+            "edible": true,
+            "evidence": "正文家庭配方净可食量；按注明的生熟状态计。"
+          },
+          "food": {
+            "fdc_id": 171016,
+            "description": "Oil, sesame, salad or cooking",
+            "data_type": "SR Legacy",
+            "snapshot_sha256": "eebfa5910701139f4363d7a926b3878b576c68d476b65fc1a7dff21e5d7f3591"
+          }
+        }
+      ],
+      "final_weight": {
+        "grams": 359,
+        "method": "cold_mix_mass_balance",
+        "basis": "standard_recipe_assumption",
+        "evidence": "即食豆干与已清理的黄瓜、蒜和调味料称净重，冷拌后全部保留。"
+      },
+      "process": {
+        "method": "cold_mix",
+        "retention_correction": "not_applied",
+        "macronutrient_retention": "assumed_full",
+        "no_heating_after_weighing": true,
+        "all_edible_material_retained": true
+      },
+      "assumptions": [
+        "豆干按即食款称重，冷拌不弃汁；白醋与香油全部计入，不额外加盐、糖或酱油。"
+      ],
+      "uncertainty": [
+        "不同豆干的含水量、钠含量和营养标示不同。"
+      ],
+      "review": {
+        "status": "approved",
+        "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+        "reviewed_at": "2026-12-04",
+        "checks": {
+          "food_identity": "黄瓜拌豆干",
+          "state_and_cooking": "cold_mix；输入依各食材的生熟状态。",
+          "edible_part": "去除蔬菜粗筋、蒂籽等不可食部分，以净量计。",
+          "additions": "豆干按即食款称重，冷拌不弃汁；白醋与香油全部计入，不额外加盐、糖或酱油。",
+          "brand": "家庭菜谱无指定品牌；仅用 Phoenix Bean 烟熏五香硬豆腐（GTIN 851378008064）作代理。",
+          "recipe_version": "076420eda1a1b48e40384ebae64d6d162d82e3b1",
+          "proxy_policy": "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+        },
+        "evidence": [
+          {
+            "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cucumber-dougan-salad.md",
+            "note": "家庭菜谱作法、净料克数和可食成品口径。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/2273238/nutrients",
+            "note": "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/168409/nutrients",
+            "note": "核对成分表食物身份、可食状态和快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+            "note": "核对成分表食物身份、可食状态和快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/172237/nutrients",
+            "note": "核对成分表食物身份、可食状态和快照摘要。"
+          },
+          {
+            "url": "https://fdc.nal.usda.gov/food-details/171016/nutrients",
+            "note": "核对成分表食物身份、可食状态和快照摘要。"
+          }
+        ]
+      }
     }
   ]
 }

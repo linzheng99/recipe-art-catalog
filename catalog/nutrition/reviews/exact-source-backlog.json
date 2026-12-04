@@ -298,6 +298,33 @@
       "original_gap": "缓存中没有同物种、熟制及含水量均可核验的猪血块；暂以相同净重量的鲜牛血作同类估算，原料差异和血块含水量会影响结果。",
       "improvement": "找到允许复用的同种原味熟猪血块成分或可核对的原料和凝固后净重后，建立新版本方案。",
       "last_reviewed_at": "2026-11-16"
+    },
+    {
+      "recipe_id": "catalog-celery-stir-fried-dougan",
+      "name": "芹菜炒豆干",
+      "status": "proxy_available_exact_source_not_verified",
+      "profile_id": "celery-stir-fried-dougan-v1",
+      "original_gap": "尚未核验可直接用于此配方的五香豆干成分记录；现用 FDC 2273238 烟熏五香硬豆腐，不视为原豆干。",
+      "improvement": "优先核对台湾食药署开放资料的五香豆干样品、版本与可食口径，或使用实际包装的每 100 克标签，再按新来源发布独立营养版本。",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "recipe_id": "catalog-green-pepper-stir-fried-dougan",
+      "name": "青椒炒豆干",
+      "status": "proxy_available_exact_source_not_verified",
+      "profile_id": "green-pepper-stir-fried-dougan-v1",
+      "original_gap": "尚未核验可直接用于此配方的五香豆干成分记录；现用 FDC 2273238 烟熏五香硬豆腐，不视为原豆干。",
+      "improvement": "优先核对台湾食药署开放资料的五香豆干样品、版本与可食口径，或使用实际包装的每 100 克标签，再按新来源发布独立营养版本。",
+      "last_reviewed_at": "2026-12-04"
+    },
+    {
+      "recipe_id": "catalog-cucumber-dougan-salad",
+      "name": "黄瓜拌豆干",
+      "status": "proxy_available_exact_source_not_verified",
+      "profile_id": "cucumber-dougan-salad-v1",
+      "original_gap": "尚未核验可直接用于此配方的五香豆干成分记录；现用 FDC 2273238 烟熏五香硬豆腐，不视为原豆干。",
+      "improvement": "优先核对台湾食药署开放资料的五香豆干样品、版本与可食口径，或使用实际包装的每 100 克标签，再按新来源发布独立营养版本。",
+      "last_reviewed_at": "2026-12-04"
     }
   ]
 }

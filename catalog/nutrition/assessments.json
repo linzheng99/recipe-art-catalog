@@ -14646,6 +14646,63 @@
         "https://fdc.nal.usda.gov/food-details/170005/nutrients",
         "https://fdc.nal.usda.gov/food-details/171411/nutrients"
       ]
+    },
+    {
+      "recipe_id": "catalog-celery-stir-fried-dougan",
+      "recipe_blob_sha": "e7b34c29bebb6c4c8962733fdd9c7a677be64a14",
+      "status": "evaluated",
+      "evaluated_at": "2026-12-04",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/celery-stir-fried-dougan.md",
+        "https://fdc.nal.usda.gov/food-details/2273238/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169988/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173468/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-green-pepper-stir-fried-dougan",
+      "recipe_blob_sha": "1bd7566ff3464b0b24d10a5e2c891bd059a2ad1e",
+      "status": "evaluated",
+      "evaluated_at": "2026-12-04",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/green-pepper-stir-fried-dougan.md",
+        "https://fdc.nal.usda.gov/food-details/2273238/nutrients",
+        "https://fdc.nal.usda.gov/food-details/170427/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "https://fdc.nal.usda.gov/food-details/173468/nutrients"
+      ]
+    },
+    {
+      "recipe_id": "catalog-cucumber-dougan-salad",
+      "recipe_blob_sha": "076420eda1a1b48e40384ebae64d6d162d82e3b1",
+      "status": "evaluated",
+      "evaluated_at": "2026-12-04",
+      "review_status": "reference_available",
+      "candidate_fdc_ids": [],
+      "reasons": [
+        "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cucumber-dougan-salad.md",
+        "https://fdc.nal.usda.gov/food-details/2273238/nutrients",
+        "https://fdc.nal.usda.gov/food-details/168409/nutrients",
+        "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+        "https://fdc.nal.usda.gov/food-details/172237/nutrients",
+        "https://fdc.nal.usda.gov/food-details/171016/nutrients"
+      ]
     }
   ]
 }

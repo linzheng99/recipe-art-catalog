@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "6bdf5ef71e016785",
+  "version": "66037c14e97f8f6e",
   "source": {
     "name": "Anduin2017/HowToCook",
     "commit": "0e106eea348c734fe1586f781202994439cf98a5",
@@ -23,11 +23,11 @@
   "nutrition_catalog": {
     "schema_version": 1,
     "path": "nutrition/index.json",
-    "version": "9b58efc64d5fc766",
+    "version": "b7cc6a6eb2744a94",
     "coverage": {
-      "total": 547,
+      "total": 550,
       "direct_reference": 57,
-      "recipe_estimate": 476,
+      "recipe_estimate": 479,
       "candidate_pending": 0,
       "missing_evidence": 14,
       "no_match": 0,
@@ -36,8 +36,8 @@
     },
     "lite": {
       "path": "nutrition/index-lite.json",
-      "bytes": 1573045,
-      "sha256": "02a467e9d027a7a6d696e84519ae1a85c24c27d69120b90606ed30e003e49c1f"
+      "bytes": 1581310,
+      "sha256": "f3d58eb2eb934e84232b7b38d382c35b39e134e3fefff5085ee12c41269dd121"
     }
   },
   "reuse": {
@@ -57,8 +57,8 @@
     "third_party_notices_path": "THIRD_PARTY_NOTICES.md"
   },
   "coverage": {
-    "artworks": 546,
-    "recipes": 547,
+    "artworks": 549,
+    "recipes": 550,
     "pending": 0,
     "excluded_templates": 1
   },
@@ -132669,6 +132669,557 @@
           "sha256": "89e8a6e0be36117a4575f38871a5e1e91d874781e2bcc9c18466a8c429d3b84c"
         }
       }
+    },
+    {
+      "key": "celery-stir-fried-dougan",
+      "name": "芹菜炒豆干",
+      "aliases": [
+        "豆干炒芹菜",
+        "芹菜炒香干",
+        "香干炒芹菜",
+        "西芹炒豆干"
+      ],
+      "category": "vegetable_dish",
+      "recipe_ids": [
+        "catalog-celery-stir-fried-dougan"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-celery-stir-fried-dougan",
+          "name": "芹菜炒豆干",
+          "category": "vegetable_dish",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/celery-stir-fried-dougan.md",
+          "blob_sha": "e7b34c29bebb6c4c8962733fdd9c7a677be64a14",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "项目整理的家庭素炒。用脆西芹和五香豆干，不加猪肉、蚝油或糖。",
+            "difficulty": "★★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 西芹茎 220 克（去叶、去粗筋后的净重）\n- 五香豆干 150 克、大蒜 6 克（去皮）\n- 大豆油 8 克、盐 1 克\n- 炒锅"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 西芹洗净沥干，斜切成小段；豆干切成短条；大蒜切碎。\n2. 炒锅加油，中火炒香蒜末，放豆干翻炒约 1 分钟。\n3. 加西芹转大火翻炒 2–3 分钟，炒到断生仍脆。加盐拌匀出锅；豆干本身较咸时可以不加盐。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "约 2–3 人份配菜；营养粗估按整盘可食成品 350 克、列出的油和盐全部计入，非实测。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [USDA FoodData Central：Phoenix Bean 烟熏五香硬豆腐](https://fdc.nal.usda.gov/food-details/2273238/nutrients)为五香豆干的同类代理，不是通用豆干实测。豆干含水和钠含量以实际包装为准。\n- USDA FoodData Central：[西芹](https://fdc.nal.usda.gov/food-details/169988/nutrients)、[大蒜](https://fdc.nal.usda.gov/food-details/169230/nutrients)、[大豆油](https://fdc.nal.usda.gov/food-details/171411/nutrients)、[食盐](https://fdc.nal.usda.gov/food-details/173468/nutrients)。"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "serving_g": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null
+      },
+      "nutrition_profiles": [
+        {
+          "id": "celery-stir-fried-dougan-v1",
+          "recipe_id": "catalog-celery-stir-fried-dougan",
+          "recipe_blob_sha": "e7b34c29bebb6c4c8962733fdd9c7a677be64a14",
+          "version": "1",
+          "data_version": "f9de338ad0381876",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "usda_recipe_estimate",
+          "estimation_level": "food_group_proxy",
+          "recipe_basis": "standardized_assumptions",
+          "estimate_confidence": "low",
+          "final_weight": {
+            "grams": 350,
+            "method": "household_recipe_assumption",
+            "basis": "standard_recipe_assumption",
+            "is_measured": false,
+            "servings": {
+              "min": 2,
+              "max": 3
+            },
+            "evidence": "正文的家庭配方装盘重量假设，非实测或官方出成率。"
+          },
+          "retention_correction": "not_applied",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "以烟熏五香硬豆腐代理豆干；素炒，整盘假设 350 克，非实测。",
+          "match": {
+            "food_identity": "芹菜炒豆干",
+            "state": "cooked",
+            "cooking_method": "stir_fry",
+            "edible_part": "整盘可食配料和所列调味",
+            "oil_added": true,
+            "sugar_added": false,
+            "sauce_added": false,
+            "brand": null,
+            "excludes": [
+              "猪肉、蚝油、额外糖和其他酱汁"
+            ],
+            "identity_precision": "food_group_proxy",
+            "food_proxies": [
+              {
+                "target": "配方的五香豆干",
+                "reference_name": "Phoenix Bean 烟熏五香硬豆腐",
+                "food": {
+                  "fdc_id": 2273238,
+                  "description": "SMOKED FIVE SPICE TOFU",
+                  "data_type": "Branded",
+                  "snapshot_sha256": "25bdf1c932b12a6494fda55f1da53178a294a433178afd5d8df03292e03760b8",
+                  "brand_owner": "Phoenix Bean, LLC ",
+                  "brand_name": "",
+                  "gtin_upc": "851378008064"
+                },
+                "reason": "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+              }
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 123.274286,
+            "protein_g": 9.714171,
+            "carbohydrate_g": 4.984286,
+            "fat_g": 6.986857
+          },
+          "additional_nutrients": {
+            "rules_version": "additional-nutrients-1.0.0",
+            "per_100g": {
+              "total_sugars_g": 1.369429,
+              "added_sugars_g": null,
+              "fiber_g": 3.098857,
+              "sodium_mg": 212.434286,
+              "saturated_fat_g": 1.15164
+            },
+            "recipe_total": {
+              "total_sugars_g": 4.793,
+              "added_sugars_g": null,
+              "fiber_g": 10.846,
+              "sodium_mg": 743.52,
+              "saturated_fat_g": 4.03074
+            },
+            "retention_correction": "not_applied"
+          },
+          "source": {
+            "name": "USDA FoodData Central",
+            "url": "https://fdc.nal.usda.gov/food-details/2273238/nutrients",
+            "version": "f9de338ad0381876",
+            "fdc_ids": [
+              2273238,
+              169988,
+              169230,
+              171411,
+              173468
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": true,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/celery-stir-fried-dougan-v1.5be1545acbc690b3.json",
+            "bytes": 26562,
+            "sha256": "5be1545acbc690b33281f7586bd8077c41ce623655ecbf51124b63f005f392b8"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "Chinese stir-fried celery and pressed tofu (dougan), no meat. A small pile of bright pale-jade ribbed diagonal celery stalk segments mixed with narrow short firm pressed tofu batons; clearly show warm brown thin skin edges around solid pale ochre tofu interiors. Tiny ivory garlic flecks. Clean simple glossy stir fry, NO chili, NO sauce puddles, NO leafy greens or meat. One standalone Chinese food sticker for Recipe Art Catalog. Crisp deep navy outline, rounded Q-style shapes, simple colors with small soft highlights, a single ivory shallow ceramic plate with pale sky-blue rim, elevated three-quarter view, centered full plate, generous margins, distinct silhouettes readable at 44px. Truly transparent RGBA background; no floor or cast shadow, no text, people, utensils, logo, or other props.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具、真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_DOUGAN_20261204.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/celery-stir-fried-dougan.cb98bb8a54f3bba0.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 15298,
+          "sha256": "cb98bb8a54f3bba00516b6ee9e5b05be27c1803e2467f7ac393da5db81961439"
+        },
+        "512": {
+          "path": "assets/food-artwork/celery-stir-fried-dougan.ae57a27795d9cad2.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 37816,
+          "sha256": "ae57a27795d9cad23a7547ef63e1f4c409227cc837ce5094f1f3822d8da47567"
+        }
+      }
+    },
+    {
+      "key": "green-pepper-stir-fried-dougan",
+      "name": "青椒炒豆干",
+      "aliases": [
+        "豆干炒青椒",
+        "青椒炒香干",
+        "香干炒青椒"
+      ],
+      "category": "vegetable_dish",
+      "recipe_ids": [
+        "catalog-green-pepper-stir-fried-dougan"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-green-pepper-stir-fried-dougan",
+          "name": "青椒炒豆干",
+          "category": "vegetable_dish",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/green-pepper-stir-fried-dougan.md",
+          "blob_sha": "1bd7566ff3464b0b24d10a5e2c891bd059a2ad1e",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "项目整理的家庭素炒。用不辣的青甜椒和五香豆干，先把豆干稍煎，再用大火炒椒丝。",
+            "difficulty": "★★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 青甜椒 200 克（去蒂去籽后的净重）\n- 五香豆干 150 克、大蒜 6 克（去皮）\n- 大豆油 8 克、盐 1 克\n- 炒锅"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 青甜椒洗净沥水，切宽丝；豆干切短条，蒜切碎。\n2. 锅中加油，中火下豆干，两面略微上色后加蒜末翻炒。\n3. 下青甜椒转大火炒 2–3 分钟，至略软但仍脆。拌入盐即可；豆干本身较咸时可以不加盐。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "约 2–3 人份配菜；营养粗估按整盘可食成品 335 克、列出的油和盐全部计入，非实测。不含另配辣椒或酱汁。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [USDA FoodData Central：Phoenix Bean 烟熏五香硬豆腐](https://fdc.nal.usda.gov/food-details/2273238/nutrients)为五香豆干的同类代理，不是通用豆干实测。\n- USDA FoodData Central：[青甜椒](https://fdc.nal.usda.gov/food-details/170427/nutrients)、[大蒜](https://fdc.nal.usda.gov/food-details/169230/nutrients)、[大豆油](https://fdc.nal.usda.gov/food-details/171411/nutrients)、[食盐](https://fdc.nal.usda.gov/food-details/173468/nutrients)。"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "serving_g": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null
+      },
+      "nutrition_profiles": [
+        {
+          "id": "green-pepper-stir-fried-dougan-v1",
+          "recipe_id": "catalog-green-pepper-stir-fried-dougan",
+          "recipe_blob_sha": "1bd7566ff3464b0b24d10a5e2c891bd059a2ad1e",
+          "version": "1",
+          "data_version": "350d911097b328ba",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "usda_recipe_estimate",
+          "estimation_level": "food_group_proxy",
+          "recipe_basis": "standardized_assumptions",
+          "estimate_confidence": "low",
+          "final_weight": {
+            "grams": 335,
+            "method": "household_recipe_assumption",
+            "basis": "standard_recipe_assumption",
+            "is_measured": false,
+            "servings": {
+              "min": 2,
+              "max": 3
+            },
+            "evidence": "正文的家庭配方装盘重量假设，非实测或官方出成率。"
+          },
+          "retention_correction": "not_applied",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "以烟熏五香硬豆腐代理豆干；青甜椒版，整盘假设 335 克，非实测。",
+          "match": {
+            "food_identity": "青椒炒豆干",
+            "state": "cooked",
+            "cooking_method": "stir_fry",
+            "edible_part": "整盘可食配料和所列调味",
+            "oil_added": true,
+            "sugar_added": false,
+            "sauce_added": false,
+            "brand": null,
+            "excludes": [
+              "猪肉、蚝油、额外糖和其他酱汁"
+            ],
+            "identity_precision": "food_group_proxy",
+            "food_proxies": [
+              {
+                "target": "配方的五香豆干",
+                "reference_name": "Phoenix Bean 烟熏五香硬豆腐",
+                "food": {
+                  "fdc_id": 2273238,
+                  "description": "SMOKED FIVE SPICE TOFU",
+                  "data_type": "Branded",
+                  "snapshot_sha256": "25bdf1c932b12a6494fda55f1da53178a294a433178afd5d8df03292e03760b8",
+                  "brand_owner": "Phoenix Bean, LLC ",
+                  "brand_name": "",
+                  "gtin_upc": "851378008064"
+                },
+                "reason": "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+              }
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 131.540299,
+            "protein_g": 10.209433,
+            "carbohydrate_g": 6.027164,
+            "fat_g": 7.289552
+          },
+          "additional_nutrients": {
+            "rules_version": "additional-nutrients-1.0.0",
+            "per_100g": {
+              "total_sugars_g": 1.983582,
+              "added_sugars_g": null,
+              "fiber_g": 3.201791,
+              "sodium_mg": 171.2,
+              "saturated_fat_g": 1.210251
+            },
+            "recipe_total": {
+              "total_sugars_g": 6.645,
+              "added_sugars_g": null,
+              "fiber_g": 10.726,
+              "sodium_mg": 573.52,
+              "saturated_fat_g": 4.05434
+            },
+            "retention_correction": "not_applied"
+          },
+          "source": {
+            "name": "USDA FoodData Central",
+            "url": "https://fdc.nal.usda.gov/food-details/2273238/nutrients",
+            "version": "350d911097b328ba",
+            "fdc_ids": [
+              2273238,
+              170427,
+              169230,
+              171411,
+              173468
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": true,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/green-pepper-stir-fried-dougan-v1.ab9b86419a61d6fd.json",
+            "bytes": 26672,
+            "sha256": "ab9b86419a61d6fd6bfe69e0e4d67439b5d7264601e64f9ab6fe7b977cffec10"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "Chinese stir-fried green bell pepper and pressed tofu (dougan), no meat. Distinct glossy curved emerald green bell pepper ribbons with hollow curved ends, mixed with short firm warm-brown pressed tofu matchsticks with pale golden interiors, a few tiny ivory garlic bits. No celery, red peppers, meat, soup, or garnish. One standalone Chinese food sticker for Recipe Art Catalog. Crisp deep navy outline, rounded Q-style shapes, simple colors with small soft highlights, a single ivory shallow ceramic plate with pale sky-blue rim, elevated three-quarter view, centered full plate, generous margins, distinct silhouettes readable at 44px. Truly transparent RGBA background; no floor or cast shadow, no text, people, utensils, logo, or other props.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具、真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_DOUGAN_20261204.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/green-pepper-stir-fried-dougan.fbdb418442f49aa4.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17732,
+          "sha256": "fbdb418442f49aa47ad2b913ac7c2b776f69641b0a57db15024623abe12f10c4"
+        },
+        "512": {
+          "path": "assets/food-artwork/green-pepper-stir-fried-dougan.14452e0acd23bd77.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 44056,
+          "sha256": "14452e0acd23bd776d6c100be54079a88714d18d7a3336f561b83055e25f5563"
+        }
+      }
+    },
+    {
+      "key": "cucumber-dougan-salad",
+      "name": "黄瓜拌豆干",
+      "aliases": [
+        "凉拌黄瓜豆干",
+        "黄瓜拌香干",
+        "豆干拌黄瓜",
+        "凉拌豆干黄瓜"
+      ],
+      "category": "vegetable_dish",
+      "recipe_ids": [
+        "catalog-cucumber-dougan-salad"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-cucumber-dougan-salad",
+          "name": "黄瓜拌豆干",
+          "category": "vegetable_dish",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cucumber-dougan-salad.md",
+          "blob_sha": "076420eda1a1b48e40384ebae64d6d162d82e3b1",
+          "origin": "project",
+          "version": "1",
+          "details": {
+            "introduction": "项目整理的家庭凉菜。拍黄瓜配可直接食用的五香豆干，拌蒜和白醋，不额外加盐或糖。",
+            "difficulty": "★",
+            "sections": [
+              {
+                "heading": "必备原料和工具",
+                "markdown": "- 带皮黄瓜 220 克（去蒂后的净重）\n- 可直接食用的五香豆干 120 克、大蒜 5 克（去皮）\n- 无糖白醋 10 克、芝麻香油 4 克\n- 砧板、刀、拌菜碗"
+              },
+              {
+                "heading": "操作",
+                "markdown": "1. 黄瓜洗净擦干，用刀背轻拍后切块；即食豆干切小丁。若包装要求加热，按包装做熟、沥水放凉再拌。\n2. 蒜切成末，与白醋和香油混匀。\n3. 黄瓜和豆干拌上调味汁，现拌现吃。不提前盐腌，也不倒掉拌出的汁。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "约 2–3 人份配菜；以即食豆干直接冷拌、调味汁全部食用为模型，净料合计约 359 克。不用于另加糖、盐或酱油的版本。"
+              },
+              {
+                "heading": "营养来源",
+                "markdown": "- [USDA FoodData Central：Phoenix Bean 烟熏五香硬豆腐](https://fdc.nal.usda.gov/food-details/2273238/nutrients)为五香豆干的同类代理，不是通用豆干实测。\n- USDA FoodData Central：[带皮黄瓜](https://fdc.nal.usda.gov/food-details/168409/nutrients)、[大蒜](https://fdc.nal.usda.gov/food-details/169230/nutrients)、[芝麻油](https://fdc.nal.usda.gov/food-details/171016/nutrients)、[蒸馏白醋](https://fdc.nal.usda.gov/food-details/172237/nutrients)。"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "serving_g": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null
+      },
+      "nutrition_profiles": [
+        {
+          "id": "cucumber-dougan-salad-v1",
+          "recipe_id": "catalog-cucumber-dougan-salad",
+          "recipe_blob_sha": "076420eda1a1b48e40384ebae64d6d162d82e3b1",
+          "version": "1",
+          "data_version": "42338d35f70e8048",
+          "status": "reference",
+          "review_status": "approved",
+          "method": "usda_recipe_estimate",
+          "estimation_level": "food_group_proxy",
+          "recipe_basis": "standardized_assumptions",
+          "basis": "per_100g",
+          "completeness": "complete",
+          "scope": "以烟熏五香硬豆腐代理即食豆干；冷拌成品约 359 克，不额外加盐糖。",
+          "match": {
+            "food_identity": "黄瓜拌豆干",
+            "state": "ready_to_eat",
+            "cooking_method": "cold_mix",
+            "edible_part": "整盘可食配料和所列调味",
+            "oil_added": true,
+            "sugar_added": false,
+            "sauce_added": true,
+            "brand": null,
+            "excludes": [
+              "需加热后才可食用的豆干版本",
+              "额外盐、糖或酱油"
+            ],
+            "identity_precision": "food_group_proxy",
+            "food_proxies": [
+              {
+                "target": "配方的五香豆干",
+                "reference_name": "Phoenix Bean 烟熏五香硬豆腐",
+                "food": {
+                  "fdc_id": 2273238,
+                  "description": "SMOKED FIVE SPICE TOFU",
+                  "data_type": "Branded",
+                  "snapshot_sha256": "25bdf1c932b12a6494fda55f1da53178a294a433178afd5d8df03292e03760b8",
+                  "brand_owner": "Phoenix Bean, LLC ",
+                  "brand_name": "",
+                  "gtin_upc": "851378008064"
+                },
+                "reason": "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+              }
+            ]
+          },
+          "per_100g": {
+            "energy_kcal": 93.150418,
+            "protein_g": 7.640111,
+            "carbohydrate_g": 4.675487,
+            "fat_g": 4.765181
+          },
+          "additional_nutrients": {
+            "rules_version": "additional-nutrients-1.0.0",
+            "per_100g": {
+              "total_sugars_g": 1.436212,
+              "added_sugars_g": null,
+              "fiber_g": 1.940111,
+              "sodium_mg": 41.295265,
+              "saturated_fat_g": 0.78046
+            },
+            "recipe_total": {
+              "total_sugars_g": 5.156,
+              "added_sugars_g": null,
+              "fiber_g": 6.965,
+              "sodium_mg": 148.25,
+              "saturated_fat_g": 2.80185
+            },
+            "retention_correction": "not_applied"
+          },
+          "source": {
+            "name": "USDA FoodData Central",
+            "url": "https://fdc.nal.usda.gov/food-details/2273238/nutrients",
+            "version": "42338d35f70e8048",
+            "fdc_ids": [
+              2273238,
+              168409,
+              169230,
+              172237,
+              171016
+            ]
+          },
+          "rules_version": "nutrition-1.6.0",
+          "is_estimate": true,
+          "requires_independent_match": true,
+          "details": {
+            "path": "assets/nutrition/cucumber-dougan-salad-v1.9a43de4317e248a4.json",
+            "bytes": 26108,
+            "sha256": "9a43de4317e248a47855d7e93973259e4bad7ab3846b917ac9c87e3f3be977c1"
+          }
+        }
+      ],
+      "generation": {
+        "prompt": "Chinese chilled cucumber and pressed tofu (dougan) salad, no meat. Show chunky irregular fresh cucumber pieces with dark emerald peel and pale fresh green seeded centers, tossed with small square diced firm tofu with caramel brown shell and pale beige cut faces, tiny minced garlic. No lettuce, chilies, meat, soup, or dressing pool. One standalone Chinese food sticker for Recipe Art Catalog. Crisp deep navy outline, rounded Q-style shapes, simple colors with small soft highlights, a single ivory shallow ceramic plate with pale sky-blue rim, elevated three-quarter view, centered full plate, generous margins, distinct silhouettes readable at 44px. Truly transparent RGBA background; no floor or cast shadow, no text, people, utensils, logo, or other props.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具、真实透明背景。",
+        "source_file": "sources/prompts/PROJECT_DOUGAN_20261204.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/cucumber-dougan-salad.17cdf36228c9fb8f.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17818,
+          "sha256": "17cdf36228c9fb8f9a84a01d93d1486db0fc5eb676e8bd0c6be73f31fa0bfb12"
+        },
+        "512": {
+          "path": "assets/food-artwork/cucumber-dougan-salad.f7156a15c2a45757.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 44472,
+          "sha256": "f7156a15c2a45757e9956ffc70cb2c301492df44b42262465edfa55c3eb87224"
+        }
+      }
     }
   ],
   "recipes": [
@@ -137054,6 +137605,30 @@
       "category": "breakfast",
       "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/multigrain-egg-jianbing.md",
       "artwork_key": "multigrain-egg-jianbing",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-celery-stir-fried-dougan",
+      "name": "芹菜炒豆干",
+      "category": "vegetable_dish",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/celery-stir-fried-dougan.md",
+      "artwork_key": "celery-stir-fried-dougan",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-green-pepper-stir-fried-dougan",
+      "name": "青椒炒豆干",
+      "category": "vegetable_dish",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/green-pepper-stir-fried-dougan.md",
+      "artwork_key": "green-pepper-stir-fried-dougan",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-cucumber-dougan-salad",
+      "name": "黄瓜拌豆干",
+      "category": "vegetable_dish",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cucumber-dougan-salad.md",
+      "artwork_key": "cucumber-dougan-salad",
       "status": "ready"
     }
   ]

@@ -13995,6 +13995,95 @@
         }
       },
       "original_sha256": "7da760998134211b89012ec97326c784d8d6d538967ef1bf8a552fa1507afb66"
+    },
+    {
+      "key": "celery-stir-fried-dougan",
+      "name": "芹菜炒豆干",
+      "aliases": [
+        "豆干炒芹菜",
+        "芹菜炒香干",
+        "香干炒芹菜",
+        "西芹炒豆干"
+      ],
+      "recipe_ids": [
+        "catalog-celery-stir-fried-dougan"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/celery-stir-fried-dougan.cb98bb8a54f3bba0.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 15298,
+          "sha256": "cb98bb8a54f3bba00516b6ee9e5b05be27c1803e2467f7ac393da5db81961439"
+        },
+        "512": {
+          "path": "assets/food-artwork/celery-stir-fried-dougan.ae57a27795d9cad2.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 37816,
+          "sha256": "ae57a27795d9cad23a7547ef63e1f4c409227cc837ce5094f1f3822d8da47567"
+        }
+      },
+      "original_sha256": "0d7accc27c923e1a5c09f090fc73dae5c40e6473c84df4784a7bc9da906b2950"
+    },
+    {
+      "key": "green-pepper-stir-fried-dougan",
+      "name": "青椒炒豆干",
+      "aliases": [
+        "豆干炒青椒",
+        "青椒炒香干",
+        "香干炒青椒"
+      ],
+      "recipe_ids": [
+        "catalog-green-pepper-stir-fried-dougan"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/green-pepper-stir-fried-dougan.fbdb418442f49aa4.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17732,
+          "sha256": "fbdb418442f49aa47ad2b913ac7c2b776f69641b0a57db15024623abe12f10c4"
+        },
+        "512": {
+          "path": "assets/food-artwork/green-pepper-stir-fried-dougan.14452e0acd23bd77.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 44056,
+          "sha256": "14452e0acd23bd776d6c100be54079a88714d18d7a3336f561b83055e25f5563"
+        }
+      },
+      "original_sha256": "9e8fb8c6338b2a83097e6d9bd7405b8e07deb2aec1a11483cbdfc861267c30b1"
+    },
+    {
+      "key": "cucumber-dougan-salad",
+      "name": "黄瓜拌豆干",
+      "aliases": [
+        "凉拌黄瓜豆干",
+        "黄瓜拌香干",
+        "豆干拌黄瓜",
+        "凉拌豆干黄瓜"
+      ],
+      "recipe_ids": [
+        "catalog-cucumber-dougan-salad"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/cucumber-dougan-salad.17cdf36228c9fb8f.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17818,
+          "sha256": "17cdf36228c9fb8f9a84a01d93d1486db0fc5eb676e8bd0c6be73f31fa0bfb12"
+        },
+        "512": {
+          "path": "assets/food-artwork/cucumber-dougan-salad.f7156a15c2a45757.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 44472,
+          "sha256": "f7156a15c2a45757e9956ffc70cb2c301492df44b42262465edfa55c3eb87224"
+        }
+      },
+      "original_sha256": "834521751aafd426227476b286bc525084f42a539f996b6cfa4408d45efb5213"
     }
   ]
 }

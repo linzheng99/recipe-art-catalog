@@ -1,6 +1,6 @@
 # 菜谱插画覆盖进度
 
-插画 546 张，覆盖 547 道菜，待生成 0 道。
+插画 549 张，覆盖 550 道菜，待生成 0 道。
 
 | 菜名 | 分类 | 状态 | 来源 |
 | --- | --- | --- | --- |
@@ -552,3 +552,6 @@
 | 瘦肉丸汤 | soup | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/lean-pork-meatball-soup.md) |
 | 鸡胸蔬菜卷饼 | staple | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/chicken-vegetable-wrap.md) |
 | 杂粮鸡蛋煎饼 | breakfast | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/multigrain-egg-jianbing.md) |
+| 芹菜炒豆干 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/celery-stir-fried-dougan.md) |
+| 青椒炒豆干 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/green-pepper-stir-fried-dougan.md) |
+| 黄瓜拌豆干 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cucumber-dougan-salad.md) |

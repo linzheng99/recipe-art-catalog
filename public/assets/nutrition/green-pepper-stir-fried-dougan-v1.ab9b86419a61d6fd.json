@@ -1,0 +1,835 @@
+{
+  "schema_version": 1,
+  "id": "green-pepper-stir-fried-dougan-v1",
+  "recipe_id": "catalog-green-pepper-stir-fried-dougan",
+  "recipe_blob_sha": "1bd7566ff3464b0b24d10a5e2c891bd059a2ad1e",
+  "version": "1",
+  "data_version": "350d911097b328ba",
+  "status": "reference",
+  "review_status": "approved",
+  "method": "usda_recipe_estimate",
+  "estimation_level": "food_group_proxy",
+  "recipe_basis": "standardized_assumptions",
+  "estimate_confidence": "low",
+  "final_weight": {
+    "grams": 335,
+    "method": "household_recipe_assumption",
+    "basis": "standard_recipe_assumption",
+    "is_measured": false,
+    "servings": {
+      "min": 2,
+      "max": 3
+    },
+    "evidence": "正文的家庭配方装盘重量假设，非实测或官方出成率。"
+  },
+  "retention_correction": "not_applied",
+  "basis": "per_100g",
+  "completeness": "complete",
+  "scope": "以烟熏五香硬豆腐代理豆干；青甜椒版，整盘假设 335 克，非实测。",
+  "match": {
+    "food_identity": "青椒炒豆干",
+    "state": "cooked",
+    "cooking_method": "stir_fry",
+    "edible_part": "整盘可食配料和所列调味",
+    "oil_added": true,
+    "sugar_added": false,
+    "sauce_added": false,
+    "brand": null,
+    "excludes": [
+      "猪肉、蚝油、额外糖和其他酱汁"
+    ],
+    "identity_precision": "food_group_proxy",
+    "food_proxies": [
+      {
+        "target": "配方的五香豆干",
+        "reference_name": "Phoenix Bean 烟熏五香硬豆腐",
+        "food": {
+          "fdc_id": 2273238,
+          "description": "SMOKED FIVE SPICE TOFU",
+          "data_type": "Branded",
+          "snapshot_sha256": "25bdf1c932b12a6494fda55f1da53178a294a433178afd5d8df03292e03760b8",
+          "brand_owner": "Phoenix Bean, LLC ",
+          "brand_name": "",
+          "gtin_upc": "851378008064"
+        },
+        "reason": "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+      }
+    ]
+  },
+  "per_100g": {
+    "energy_kcal": 131.540299,
+    "protein_g": 10.209433,
+    "carbohydrate_g": 6.027164,
+    "fat_g": 7.289552
+  },
+  "additional_nutrients": {
+    "rules_version": "additional-nutrients-1.0.0",
+    "per_100g": {
+      "total_sugars_g": 1.983582,
+      "added_sugars_g": null,
+      "fiber_g": 3.201791,
+      "sodium_mg": 171.2,
+      "saturated_fat_g": 1.210251
+    },
+    "recipe_total": {
+      "total_sugars_g": 6.645,
+      "added_sugars_g": null,
+      "fiber_g": 10.726,
+      "sodium_mg": 573.52,
+      "saturated_fat_g": 4.05434
+    },
+    "retention_correction": "not_applied"
+  },
+  "source": {
+    "name": "USDA FoodData Central",
+    "url": "https://fdc.nal.usda.gov/food-details/2273238/nutrients",
+    "version": "350d911097b328ba",
+    "fdc_ids": [
+      2273238,
+      170427,
+      169230,
+      171411,
+      173468
+    ]
+  },
+  "rules_version": "nutrition-1.6.0",
+  "is_estimate": true,
+  "requires_independent_match": true,
+  "recipe_source": {
+    "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/green-pepper-stir-fried-dougan.md",
+    "origin": "project",
+    "version": "1",
+    "blob_sha": "1bd7566ff3464b0b24d10a5e2c891bd059a2ad1e"
+  },
+  "profile": {
+    "id": "green-pepper-stir-fried-dougan-v1",
+    "version": "1",
+    "recipe_id": "catalog-green-pepper-stir-fried-dougan",
+    "recipe_blob_sha": "1bd7566ff3464b0b24d10a5e2c891bd059a2ad1e",
+    "recipe_basis": "standardized_assumptions",
+    "estimation_level": "food_group_proxy",
+    "estimate_confidence": "low",
+    "default_for_artwork": false,
+    "method": "usda_recipe_estimate",
+    "scope": "以烟熏五香硬豆腐代理豆干；青甜椒版，整盘假设 335 克，非实测。",
+    "match": {
+      "food_identity": "青椒炒豆干",
+      "state": "cooked",
+      "cooking_method": "stir_fry",
+      "edible_part": "整盘可食配料和所列调味",
+      "oil_added": true,
+      "sugar_added": false,
+      "sauce_added": false,
+      "brand": null,
+      "excludes": [
+        "猪肉、蚝油、额外糖和其他酱汁"
+      ],
+      "identity_precision": "food_group_proxy",
+      "food_proxies": [
+        {
+          "target": "配方的五香豆干",
+          "reference_name": "Phoenix Bean 烟熏五香硬豆腐",
+          "food": {
+            "fdc_id": 2273238,
+            "description": "SMOKED FIVE SPICE TOFU",
+            "data_type": "Branded",
+            "snapshot_sha256": "25bdf1c932b12a6494fda55f1da53178a294a433178afd5d8df03292e03760b8",
+            "brand_owner": "Phoenix Bean, LLC ",
+            "brand_name": "",
+            "gtin_upc": "851378008064"
+          },
+          "reason": "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+        }
+      ]
+    },
+    "ingredients": [
+      {
+        "key": "dougan",
+        "name": "Phoenix Bean 烟熏五香硬豆腐",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 150,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "正文家庭配方净可食量；按注明的生熟状态计。"
+        },
+        "food": {
+          "fdc_id": 2273238,
+          "description": "SMOKED FIVE SPICE TOFU",
+          "data_type": "Branded",
+          "snapshot_sha256": "25bdf1c932b12a6494fda55f1da53178a294a433178afd5d8df03292e03760b8",
+          "brand_owner": "Phoenix Bean, LLC ",
+          "brand_name": "",
+          "gtin_upc": "851378008064"
+        },
+        "mapping_note": "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+      },
+      {
+        "key": "green-pepper",
+        "name": "生青甜椒（去蒂去籽）",
+        "source_state": "raw",
+        "quantity": {
+          "value": 200,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "正文家庭配方净可食量；按注明的生熟状态计。"
+        },
+        "food": {
+          "fdc_id": 170427,
+          "description": "Peppers, sweet, green, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "581eded9601b96451ac4ad0451f3b1699713c3fa2b91ab530a7537b7bf22c298"
+        }
+      },
+      {
+        "key": "garlic",
+        "name": "去皮大蒜",
+        "source_state": "raw",
+        "quantity": {
+          "value": 6,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "正文家庭配方净可食量；按注明的生熟状态计。"
+        },
+        "food": {
+          "fdc_id": 169230,
+          "description": "Garlic, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "7ad29963a8d95feb5fd761577cabf9eab47fad6040084b28d0865865918c4eb2"
+        }
+      },
+      {
+        "key": "oil",
+        "name": "大豆食用油",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 8,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "正文家庭配方净可食量；按注明的生熟状态计。"
+        },
+        "food": {
+          "fdc_id": 171411,
+          "description": "Oil, soybean, salad or cooking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+        }
+      },
+      {
+        "key": "salt",
+        "name": "食盐",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 1,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "正文家庭配方净可食量；按注明的生熟状态计。"
+        },
+        "food": {
+          "fdc_id": 173468,
+          "description": "Salt, table",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+        }
+      }
+    ],
+    "final_weight": {
+      "grams": 335,
+      "method": "household_recipe_assumption",
+      "basis": "standard_recipe_assumption",
+      "is_measured": false,
+      "servings": {
+        "min": 2,
+        "max": 3
+      },
+      "evidence": "正文的家庭配方装盘重量假设，非实测或官方出成率。"
+    },
+    "process": {
+      "method": "stir_fry",
+      "retention_correction": "not_applied",
+      "macronutrient_retention": "assumed_full",
+      "no_nutrient_bearing_liquid_discarded": true,
+      "all_added_fat_retained": true
+    },
+    "assumptions": [
+      "成品重量为家庭份假设，非实测；所列食用油和盐全计入，不加肉、糖或其他酱汁。",
+      "未做烹饪损失校正。"
+    ],
+    "uncertainty": [
+      "不同豆干的含水量、钠含量和营养标示不同。",
+      "炒制失水和锅壁油汁残留会改变每 100 克估算。"
+    ],
+    "review": {
+      "status": "approved",
+      "reviewer": "Codex evidence review; no human or source-provider sign-off claimed",
+      "reviewed_at": "2026-12-04",
+      "checks": {
+        "food_identity": "青椒炒豆干",
+        "state_and_cooking": "stir_fry；输入依各食材的生熟状态。",
+        "edible_part": "去除蔬菜粗筋、蒂籽等不可食部分，以净量计。",
+        "additions": "成品重量为家庭份假设，非实测；所列食用油和盐全计入，不加肉、糖或其他酱汁。",
+        "brand": "家庭菜谱无指定品牌；仅用 Phoenix Bean 烟熏五香硬豆腐（GTIN 851378008064）作代理。",
+        "recipe_version": "1bd7566ff3464b0b24d10a5e2c891bd059a2ad1e",
+        "proxy_policy": "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+      },
+      "evidence": [
+        {
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/green-pepper-stir-fried-dougan.md",
+          "note": "家庭菜谱作法、净料克数和可食成品口径。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/2273238/nutrients",
+          "note": "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/170427/nutrients",
+          "note": "核对成分表食物身份、可食状态和快照摘要。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+          "note": "核对成分表食物身份、可食状态和快照摘要。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+          "note": "核对成分表食物身份、可食状态和快照摘要。"
+        },
+        {
+          "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+          "note": "核对成分表食物身份、可食状态和快照摘要。"
+        }
+      ]
+    }
+  },
+  "source_records": [
+    {
+      "per_100g": {
+        "energy_kcal": 214,
+        "protein_g": 21.4,
+        "carbohydrate_g": 5.95,
+        "fat_g": 10.7
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 1.19,
+          "added_sugars_g": null,
+          "fiber_g": 4.8,
+          "sodium_mg": 119,
+          "saturated_fat_g": 1.79
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 1.19
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 4.8
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 119
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 1.79
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 214
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 21.4
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 5.95
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 10.7
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 2273238,
+        "description": "SMOKED FIVE SPICE TOFU",
+        "data_type": "Branded",
+        "brand_owner": "Phoenix Bean, LLC ",
+        "brand_name": "",
+        "gtin_upc": "851378008064",
+        "ingredients": "NON-GMO SOYBEANS, WATER, CALCIUM SULFATE, GLUTEN FREE SOY SAUCE, SALT, PEPPER, CUMIN, CINNAMON, CLOVE, ANISEED AND CORIANDER.",
+        "publication_date": "2022-05-23",
+        "retrieved_at": "2026-10-28T06:01:32.891Z",
+        "url": "https://fdc.nal.usda.gov/food-details/2273238/nutrients",
+        "version": "Branded / 2022-05-23 / 25bdf1c932b12a64",
+        "raw_sha256": "25bdf1c932b12a6494fda55f1da53178a294a433178afd5d8df03292e03760b8",
+        "transport": "api_search_snapshot",
+        "query_sha256": "6e9d6935e7de004f145a205896953367f2794889a1cd2f7125759a29bed99cc2"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 20,
+        "protein_g": 0.86,
+        "carbohydrate_g": 4.64,
+        "fat_g": 0.17
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 2.4,
+          "added_sugars_g": null,
+          "fiber_g": 1.7,
+          "sodium_mg": 3,
+          "saturated_fat_g": 0.058
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 2.4
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 1.7
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 3
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.058
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 20
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0.86
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 4.64
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.17
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 170427,
+        "description": "Peppers, sweet, green, raw",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T02:59:45.542Z",
+        "url": "https://fdc.nal.usda.gov/food-details/170427/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 581eded9601b9645",
+        "raw_sha256": "581eded9601b96451ac4ad0451f3b1699713c3fa2b91ab530a7537b7bf22c298",
+        "transport": "api_search_snapshot",
+        "query_sha256": "3f5636df3c8bca4d51887104eb6f76f38e42e355f376693fe41bfce18023efc4"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 149,
+        "protein_g": 6.36,
+        "carbohydrate_g": 33.1,
+        "fat_g": 0.5
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 1,
+          "added_sugars_g": null,
+          "fiber_g": 2.1,
+          "sodium_mg": 17,
+          "saturated_fat_g": 0.089
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 1
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 2.1
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 17
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0.089
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 149
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 6.36
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 33.1
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0.5
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 169230,
+        "description": "Garlic, raw",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:05:07.095Z",
+        "url": "https://fdc.nal.usda.gov/food-details/169230/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 7ad29963a8d95feb",
+        "raw_sha256": "7ad29963a8d95feb5fd761577cabf9eab47fad6040084b28d0865865918c4eb2",
+        "transport": "api_search_snapshot",
+        "query_sha256": "ebdbd8f51a93d4a85a5a518466fff186e7ff349410e9078b86e5eddfabf4474f"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 884,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 100
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 0,
+          "saturated_fat_g": 15.6
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 0
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 15.6
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 884
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 100
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 171411,
+        "description": "Oil, soybean, salad or cooking",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T02:58:38.318Z",
+        "url": "https://fdc.nal.usda.gov/food-details/171411/nutrients",
+        "version": "SR Legacy / 2019-04-01 / 423fa32257e06f85",
+        "raw_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a",
+        "transport": "api_search_snapshot",
+        "query_sha256": "96c9e56e7b079c64bac9405209c4b4264e9d118e15026454759231ddc475aeba"
+      }
+    },
+    {
+      "per_100g": {
+        "energy_kcal": 0,
+        "protein_g": 0,
+        "carbohydrate_g": 0,
+        "fat_g": 0
+      },
+      "additional_nutrients": {
+        "per_100g": {
+          "total_sugars_g": 0,
+          "added_sugars_g": null,
+          "fiber_g": 0,
+          "sodium_mg": 38800,
+          "saturated_fat_g": 0
+        },
+        "evidence": {
+          "total_sugars_g": {
+            "nutrient_id": 2000,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "fiber_g": {
+            "nutrient_id": 1079,
+            "unit": "g",
+            "amount_per_100g": 0
+          },
+          "sodium_mg": {
+            "nutrient_id": 1093,
+            "unit": "mg",
+            "amount_per_100g": 38800
+          },
+          "saturated_fat_g": {
+            "nutrient_id": 1258,
+            "unit": "g",
+            "amount_per_100g": 0
+          }
+        }
+      },
+      "nutrient_evidence": {
+        "energy_kcal": {
+          "nutrient_id": 1008,
+          "unit": "kcal",
+          "amount_per_100g": 0
+        },
+        "protein_g": {
+          "nutrient_id": 1003,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "carbohydrate_g": {
+          "nutrient_id": 1005,
+          "unit": "g",
+          "amount_per_100g": 0
+        },
+        "fat_g": {
+          "nutrient_id": 1004,
+          "unit": "g",
+          "amount_per_100g": 0
+        }
+      },
+      "source": {
+        "name": "USDA FoodData Central",
+        "fdc_id": 173468,
+        "description": "Salt, table",
+        "data_type": "SR Legacy",
+        "publication_date": "2019-04-01",
+        "retrieved_at": "2026-10-28T01:06:29.343Z",
+        "url": "https://fdc.nal.usda.gov/food-details/173468/nutrients",
+        "version": "SR Legacy / 2019-04-01 / ac568d3b3b1111f4",
+        "raw_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc",
+        "transport": "api_search_snapshot",
+        "query_sha256": "8ec891215cf4085bf50721964945ea9f539f0d34945fa9a51920288f4bce172d"
+      }
+    }
+  ],
+  "calculation": {
+    "ingredients": [
+      {
+        "key": "dougan",
+        "name": "Phoenix Bean 烟熏五香硬豆腐",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 150,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "正文家庭配方净可食量；按注明的生熟状态计。"
+        },
+        "food": {
+          "fdc_id": 2273238,
+          "description": "SMOKED FIVE SPICE TOFU",
+          "data_type": "Branded",
+          "snapshot_sha256": "25bdf1c932b12a6494fda55f1da53178a294a433178afd5d8df03292e03760b8",
+          "brand_owner": "Phoenix Bean, LLC ",
+          "brand_name": "",
+          "gtin_upc": "851378008064"
+        },
+        "mapping_note": "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。",
+        "per_100g": {
+          "energy_kcal": 214,
+          "protein_g": 21.4,
+          "carbohydrate_g": 5.95,
+          "fat_g": 10.7
+        },
+        "edible_g": 150
+      },
+      {
+        "key": "green-pepper",
+        "name": "生青甜椒（去蒂去籽）",
+        "source_state": "raw",
+        "quantity": {
+          "value": 200,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "正文家庭配方净可食量；按注明的生熟状态计。"
+        },
+        "food": {
+          "fdc_id": 170427,
+          "description": "Peppers, sweet, green, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "581eded9601b96451ac4ad0451f3b1699713c3fa2b91ab530a7537b7bf22c298"
+        },
+        "per_100g": {
+          "energy_kcal": 20,
+          "protein_g": 0.86,
+          "carbohydrate_g": 4.64,
+          "fat_g": 0.17
+        },
+        "edible_g": 200
+      },
+      {
+        "key": "garlic",
+        "name": "去皮大蒜",
+        "source_state": "raw",
+        "quantity": {
+          "value": 6,
+          "unit": "g",
+          "state": "raw",
+          "edible": true,
+          "evidence": "正文家庭配方净可食量；按注明的生熟状态计。"
+        },
+        "food": {
+          "fdc_id": 169230,
+          "description": "Garlic, raw",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "7ad29963a8d95feb5fd761577cabf9eab47fad6040084b28d0865865918c4eb2"
+        },
+        "per_100g": {
+          "energy_kcal": 149,
+          "protein_g": 6.36,
+          "carbohydrate_g": 33.1,
+          "fat_g": 0.5
+        },
+        "edible_g": 6
+      },
+      {
+        "key": "oil",
+        "name": "大豆食用油",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 8,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "正文家庭配方净可食量；按注明的生熟状态计。"
+        },
+        "food": {
+          "fdc_id": 171411,
+          "description": "Oil, soybean, salad or cooking",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "423fa32257e06f85f25e93fbd2364398d5af8e483e7a0310c2f16a6def05199a"
+        },
+        "per_100g": {
+          "energy_kcal": 884,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 100
+        },
+        "edible_g": 8
+      },
+      {
+        "key": "salt",
+        "name": "食盐",
+        "source_state": "ready_to_eat",
+        "quantity": {
+          "value": 1,
+          "unit": "g",
+          "state": "ready_to_eat",
+          "edible": true,
+          "evidence": "正文家庭配方净可食量；按注明的生熟状态计。"
+        },
+        "food": {
+          "fdc_id": 173468,
+          "description": "Salt, table",
+          "data_type": "SR Legacy",
+          "snapshot_sha256": "ac568d3b3b1111f4007f91e7e0267643ca7e9275149fbf066cc88e0ad813eadc"
+        },
+        "per_100g": {
+          "energy_kcal": 0,
+          "protein_g": 0,
+          "carbohydrate_g": 0,
+          "fat_g": 0
+        },
+        "edible_g": 1
+      }
+    ],
+    "total": {
+      "energy_kcal": 440.66,
+      "protein_g": 34.2016,
+      "carbohydrate_g": 20.191,
+      "fat_g": 24.42
+    },
+    "final_edible_g": 335,
+    "per_100g": {
+      "energy_kcal": 131.540299,
+      "protein_g": 10.209433,
+      "carbohydrate_g": 6.027164,
+      "fat_g": 7.289552
+    }
+  },
+  "quality_checks": {
+    "energy_from_macros_kcal": 130.55235599999997,
+    "warnings": []
+  },
+  "disclaimer": "仅供营养参考或配方估算，不代表用户实际摄入。图片匹配不能代替营养匹配。"
+}
