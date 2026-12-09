@@ -2,6 +2,7 @@ import { test, expect } from "@playwright/test";
 import { COMMON_PROMPT } from "../../src/lib/prompt-template";
 import type { Artwork } from "../../src/lib/catalog";
 import { readFileSync } from "node:fs";
+import { openCategoryFilters } from "./category-filters";
 
 const fixture = JSON.parse(
   readFileSync(new URL("../../public/manifest.json", import.meta.url), "utf8"),
@@ -157,10 +158,18 @@ test("搜索、分类、键盘详情、下载和主题在仓库子路径可用",
   await page.screenshot({ path: testInfo.outputPath("home.png") });
   await page.getByRole("button", { name: "再看看更多菜品" }).click();
   await expect(cards).toHaveCount(48);
-  await page.getByRole("button", { name: "清爽素菜", exact: true }).click();
+  await (
+    await openCategoryFilters(page)
+  )
+    .getByRole("button", { name: "清爽素菜", exact: true })
+    .click();
   expect(await cards.count()).toBeGreaterThan(0);
   expect(await cards.count()).toBeLessThanOrEqual(24);
-  await page.getByRole("button", { name: "全部菜品", exact: true }).click();
+  await (
+    await openCategoryFilters(page)
+  )
+    .getByRole("button", { name: "全部菜品", exact: true })
+    .click();
   const search = page.getByRole("searchbox");
   await search.fill("番茄炒蛋");
   const card = page.getByRole("button", { name: "查看西红柿炒鸡蛋插画详情" });
@@ -412,6 +421,10 @@ test("首页入口打开独立页面，分类和主题在刷新及跨页面时�
   await expect(
     page.getByRole("img", { name: /Q 版拼盘/ }),
   ).not.toHaveJSProperty("naturalWidth", 0);
+  const hero = page.getByRole("region", { name: /好好吃饭.*尽兴生活/ });
+  const browse = hero.getByRole("link", { name: "按分类浏览", exact: true });
+  await expect(hero.getByRole("link")).toHaveCount(1);
+  await expect(browse).toBeInViewport();
   await page.screenshot({ path: testInfo.outputPath("landing.png") });
   const promptTop = await page
     .locator("#source")
@@ -425,16 +438,21 @@ test("首页入口打开独立页面，分类和主题在刷新及跨页面时�
   ).toBe(false);
 
   await page.getByRole("button", { name: "深色外观" }).click();
-  await page.getByRole("link", { name: "浏览菜谱", exact: true }).click();
+  await expect(page.locator("html")).toHaveClass(/\bdark\b/);
+  await page.screenshot({ path: testInfo.outputPath("landing-dark.png") });
+  await browse.click();
+  await expect(page).toHaveURL(/\/categories\/$/);
+  await page.getByRole("link", { name: "全部菜品", exact: true }).click();
   await expect(page).toHaveURL(/\/catalog\/$/);
   expect(documentRequests).toHaveLength(1);
   await expect(
     page.getByRole("heading", { name: "菜谱图鉴", level: 1 }),
   ).toBeVisible();
-  const filters = page.getByRole("group", { name: "菜品分类" });
+  const filters = await openCategoryFilters(page);
   await filters.getByRole("button", { name: "早餐", exact: true }).click();
   await expect(page).toHaveURL(/\/catalog\/\?category=breakfast$/);
   await page.reload();
+  await openCategoryFilters(page);
   await expect(
     filters.getByRole("button", { name: "早餐", exact: true }),
   ).toHaveAttribute("aria-pressed", "true");
@@ -452,6 +470,7 @@ test("首页入口打开独立页面，分类和主题在刷新及跨页面时�
   );
   await page.goBack();
   await expect(page).toHaveURL(/\/catalog\/\?category=breakfast$/);
+  await openCategoryFilters(page);
   await expect(
     filters.getByRole("button", { name: "早餐", exact: true }),
   ).toHaveAttribute("aria-pressed", "true");

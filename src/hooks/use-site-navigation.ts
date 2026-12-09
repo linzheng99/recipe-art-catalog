@@ -3,11 +3,12 @@ import { getPage, pageForURL } from "@/lib/site-navigation";
 
 const titles = {
   home: "Recipe Art Catalog · 菜谱插画图鉴",
+  categories: "菜谱分类 · Recipe Art Catalog",
   catalog: "菜谱图鉴 · Recipe Art Catalog",
   meals: "日常餐食搭配 · Recipe Art Catalog",
 };
 
-export function useSiteNavigation() {
+export function useSiteNavigation(onBrowseCategory: () => void) {
   const [page, setPage] = useState(getPage);
   const focusMain = useRef(false);
 
@@ -32,8 +33,11 @@ export function useSiteNavigation() {
         return;
       const url = new URL(link.href);
       const next = pageForURL(url);
-      if (!next || url.hash || url.search || next === getPage()) return;
+      const current = getPage();
+      if (!next || url.hash || next === current) return;
+      if (url.search && next !== "catalog") return;
       event.preventDefault();
+      if (current === "categories" && next === "catalog") onBrowseCategory();
       window.history.pushState(null, "", url);
       focusMain.current = true;
       setPage(next);
@@ -45,7 +49,7 @@ export function useSiteNavigation() {
       document.removeEventListener("click", followLink);
       window.removeEventListener("popstate", syncPage);
     };
-  }, []);
+  }, [onBrowseCategory]);
 
   useLayoutEffect(() => {
     document.title = titles[page];

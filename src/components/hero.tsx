@@ -1,4 +1,4 @@
-import { ArrowUpRight } from "lucide-react";
+import { ArrowRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { siteURL } from "@/lib/site-navigation";
 
@@ -19,16 +19,14 @@ export function Hero() {
           <p>
             日常吃得均衡，也给喜欢的美味留个位置。今天可以是三文鱼和时蔬，偶尔也来一口汉堡和薯条。来图鉴找一道想做的菜，或挑一套适合今天的搭配。
           </p>
-          <div className="landing-actions">
-            <Button className="landing-cta" asChild>
-              <a href={siteURL("catalog/").href}>
-                浏览菜谱 <ArrowUpRight aria-hidden="true" />
-              </a>
-            </Button>
-            <Button className="landing-cta" variant="outline" asChild>
-              <a href={siteURL("meals/").href}>查看餐食搭配</a>
-            </Button>
-          </div>
+          <Button className="landing-cta" asChild>
+            <a href={siteURL("categories/").href}>
+              按分类浏览
+              <span className="landing-cta-arrow" aria-hidden="true">
+                <ArrowRight />
+              </span>
+            </a>
+          </Button>
         </div>
         <img
           className="landing-art"

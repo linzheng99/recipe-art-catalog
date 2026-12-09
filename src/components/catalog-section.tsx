@@ -1,27 +1,38 @@
-import { useMemo, useRef } from "react";
+import { useMemo, useRef, useState } from "react";
 import { motion } from "motion/react";
-import { ArrowDown, RefreshCw, Search, SearchX } from "lucide-react";
+import {
+  ArrowDown,
+  ChevronDown,
+  LayoutGrid,
+  RefreshCw,
+  Search,
+  SearchX,
+} from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Label } from "@/components/ui/label";
 import { Badge } from "@/components/ui/badge";
 import { Skeleton } from "@/components/ui/skeleton";
 import { Dialog } from "@/components/ui/dialog";
+import {
+  Collapsible,
+  CollapsibleContent,
+  CollapsibleTrigger,
+} from "@/components/ui/collapsible";
 import { ArtworkImage } from "@/components/artwork-image";
 import { ArtworkDetail } from "@/components/artwork-detail";
 import {
   categories,
   filterArtworks,
   galleryCards,
+  hasServingMeal,
   matchesCategory,
 } from "@/lib/catalog";
-import type { Artwork } from "@/lib/catalog";
+import { siteURL } from "@/lib/site-navigation";
 import { useCatalogStore } from "@/stores/catalog-store";
 import { useDishNavigation } from "@/hooks/use-dish-navigation";
 
 const MotionButton = motion.create(Button);
-const hasServingMeal = (item: Artwork) =>
-  item.category !== "drink" && item.nutrition.per_serving != null;
 
 export function CatalogSection() {
   const catalog = useCatalogStore((state) => state.catalog);
@@ -42,6 +53,8 @@ export function CatalogSection() {
   const load = useCatalogStore((state) => state.load);
   const trigger = useRef<HTMLButtonElement | null>(null);
   const search = useRef<HTMLInputElement | null>(null);
+  const categoryTrigger = useRef<HTMLButtonElement | null>(null);
+  const [categoryPickerOpen, setCategoryPickerOpen] = useState(false);
   const cards = useMemo(() => galleryCards(catalog?.artworks ?? []), [catalog]);
   const filtered = filterArtworks(cards, query, category, difficulty);
   const matches = servingSort ? filtered.filter(hasServingMeal) : filtered;
@@ -76,6 +89,7 @@ export function CatalogSection() {
     ),
   ];
   const loading = status === "idle" || status === "loading";
+  const categoryLabel = categories[category] ?? "全部菜品";
 
   return (
     <section
@@ -83,7 +97,14 @@ export function CatalogSection() {
       id="catalog"
       aria-labelledby="catalog-title"
     >
-      <h1 id="catalog-title">菜谱图鉴</h1>
+      <div className="browse-heading">
+        <h1 id="catalog-title">菜谱图鉴</h1>
+        <Button variant="outline" asChild>
+          <a href={siteURL("categories/").href}>
+            <LayoutGrid aria-hidden="true" /> 返回分类
+          </a>
+        </Button>
+      </div>
       <div className="query-bar catalog-query">
         <div className="catalog-toolbar">
           <div className="search-field">
@@ -115,20 +136,48 @@ export function CatalogSection() {
         <p className="search-help" id="search-help">
           支持全拼和首字母，多个关键词用空格分开。
         </p>
-        <div className="filters" role="group" aria-label="菜品分类">
-          {catalog &&
-            filters.map(([key, label]) => (
-              <Button
-                key={key}
-                size="sm"
-                variant={category === key ? "default" : "ghost"}
-                aria-pressed={category === key}
-                onClick={() => setCategory(key)}
-              >
-                {label}
-              </Button>
-            ))}
-        </div>
+        {catalog && (
+          <Collapsible
+            open={categoryPickerOpen}
+            onOpenChange={setCategoryPickerOpen}
+          >
+            <div className="category-picker">
+              <span>{categoryLabel}</span>
+              <CollapsibleTrigger asChild>
+                <Button ref={categoryTrigger} size="sm" variant="outline">
+                  切换分类 <ChevronDown aria-hidden="true" />
+                </Button>
+              </CollapsibleTrigger>
+            </div>
+            <CollapsibleContent
+              forceMount
+              className="filters category-options"
+              role="group"
+              aria-label="菜品分类"
+            >
+              {filters.map(([key, label]) => (
+                <Button
+                  key={key}
+                  size="sm"
+                  variant={category === key ? "default" : "ghost"}
+                  aria-pressed={category === key}
+                  onClick={() => {
+                    if (category !== key) {
+                      setCategory(key);
+                      window.scrollTo({ top: 0, behavior: "instant" });
+                    }
+                    if (categoryPickerOpen) {
+                      setCategoryPickerOpen(false);
+                      categoryTrigger.current?.focus();
+                    }
+                  }}
+                >
+                  {label}
+                </Button>
+              ))}
+            </CollapsibleContent>
+          </Collapsible>
+        )}
         {status === "ready" && (
           <div className="difficulty-filters">
             <div className="filters" role="group" aria-label="烹饪难度">
@@ -276,7 +325,7 @@ export function CatalogSection() {
               (trigger.current?.isConnected
                 ? trigger.current
                 : search.current
-              )?.focus()
+              )?.focus({ preventScroll: true })
             }
           />
         )}

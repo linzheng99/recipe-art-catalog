@@ -5,7 +5,12 @@ import {
   getManifestURL,
   parseCatalog,
 } from "@/lib/catalog";
-import type { Artwork, Catalog, ReferenceRecipe } from "@/lib/catalog";
+import type {
+  Artwork,
+  Catalog,
+  ReferenceRecipe,
+  ServingSort,
+} from "@/lib/catalog";
 import { fetchRecipeData, recipeDetailsCacheKey } from "@/lib/recipe-details";
 import { getPage } from "@/lib/site-navigation";
 
@@ -23,7 +28,7 @@ interface CatalogState {
   query: string;
   category: string;
   difficulty: string;
-  servingSort: "catalog" | "energy_kcal" | "protein_g" | null;
+  servingSort: ServingSort | null;
   shown: number;
   selectedKey: string | null;
   theme: "system" | "light" | "dark";
@@ -33,7 +38,7 @@ interface CatalogState {
   load: () => Promise<void>;
   setQuery: (query: string) => void;
   setCategory: (category: string) => void;
-  syncCategory: () => void;
+  syncLocation: () => void;
   setDifficulty: (difficulty: string) => void;
   setServingSort: (sort: CatalogState["servingSort"]) => void;
   resetFilters: () => void;
@@ -43,17 +48,35 @@ interface CatalogState {
   notify: (notice: string | null) => void;
 }
 
-const initialCategory = () => {
-  const category = new URLSearchParams(window.location.search).get("category");
-  return category && Object.hasOwn(categories, category) ? category : "all";
-};
+function catalogFiltersFromLocation(): Pick<
+  CatalogState,
+  "category" | "servingSort"
+> {
+  if (typeof window === "undefined" || getPage() !== "catalog") {
+    return { category: "all", servingSort: null };
+  }
+  const params = new URLSearchParams(window.location.search);
+  const category = params.get("category");
+  const sort = params.get("serving");
+  return {
+    category:
+      category && Object.hasOwn(categories, category) ? category : "all",
+    servingSort:
+      sort === "catalog" || sort === "energy_kcal" || sort === "protein_g"
+        ? sort
+        : null,
+  };
+}
 
-function saveCategory(category: string) {
+function saveCatalogFilters(category: string, servingSort: ServingSort | null) {
   if (getPage() !== "catalog") return;
   const url = new URL(window.location.href);
   if (category === "all") url.searchParams.delete("category");
   else url.searchParams.set("category", category);
-  window.history.replaceState(window.history.state, "", url);
+  if (servingSort === null) url.searchParams.delete("serving");
+  else url.searchParams.set("serving", servingSort);
+  if (url.href !== window.location.href)
+    window.history.pushState(null, "", url);
 }
 
 const themeStorageKey = "recipe-art-catalog:theme";
@@ -71,9 +94,8 @@ export const useCatalogStore = create<CatalogState>((set, get) => ({
   catalog: null,
   status: "idle",
   query: "",
-  category: typeof window === "undefined" ? "all" : initialCategory(),
+  ...catalogFiltersFromLocation(),
   difficulty: "all",
-  servingSort: null,
   shown: 24,
   selectedKey: null,
   theme: initialTheme(),
@@ -119,17 +141,25 @@ export const useCatalogStore = create<CatalogState>((set, get) => ({
   },
   setQuery: (query) => set({ query, shown: 24 }),
   setCategory: (category) => {
-    saveCategory(category);
+    if (get().category === category) return;
+    saveCatalogFilters(category, get().servingSort);
     set({ category, shown: 24 });
   },
-  syncCategory: () => {
-    const category = initialCategory();
-    if (category !== get().category) set({ category, shown: 24 });
+  syncLocation: () => {
+    if (getPage() !== "catalog") return;
+    const { category, servingSort } = catalogFiltersFromLocation();
+    if (category !== get().category || servingSort !== get().servingSort) {
+      set({ category, servingSort, shown: 24 });
+    }
   },
   setDifficulty: (difficulty) => set({ difficulty, shown: 24 }),
-  setServingSort: (servingSort) => set({ servingSort, shown: 24 }),
+  setServingSort: (servingSort) => {
+    if (get().servingSort === servingSort) return;
+    saveCatalogFilters(get().category, servingSort);
+    set({ servingSort, shown: 24 });
+  },
   resetFilters: () => {
-    saveCategory("all");
+    saveCatalogFilters("all", null);
     set({
       query: "",
       category: "all",

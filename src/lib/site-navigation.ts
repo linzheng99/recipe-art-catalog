@@ -8,11 +8,16 @@ const siteRoot =
   typeof document === "undefined"
     ? undefined
     : new URL(
-        entryPage === "catalog" || entryPage === "meals" ? "../" : "./",
+        entryPage && entryPage !== "home" ? "../" : "./",
         window.location.href,
       );
 
-const paths = { home: "", catalog: "catalog/", meals: "meals/" } as const;
+const paths = {
+  home: "",
+  categories: "categories/",
+  catalog: "catalog/",
+  meals: "meals/",
+} as const;
 
 export type SitePage = keyof typeof paths;
 

@@ -1,0 +1,399 @@
+{
+  "schema_version": 1,
+  "tool": "image_gen",
+  "style_reference": "菜谱图鉴的深蓝轮廓、浅蓝边餐具与透明 Q 版插画",
+  "artworks": [
+    {
+      "key": "meat-dish",
+      "category": "meat_dish",
+      "original": "sources/artwork/category-covers/originals/meat-dish.png",
+      "original_sha256": "4e0b6bf357b61e0181f819ea1ef94690f191ee66b04216d27b63e8b766aa2646",
+      "prompt": "Use case: stylized-concept. Generate a single original square category-cover illustration for an existing Chinese home-cooking illustrated food catalog. Art direction: clean hand-drawn chibi food illustration seen at a consistent three-quarter overhead angle, distinct continuous deep navy blue outlines, warm appetizing soft highlights, rounded and simplified ingredient shapes, and ivory ceramic with thin light sky-blue rims. Maintain clear silhouettes and separate colors that read at 44px. Build a single low, compact arrangement of two or three related elements, anchored by the main dish with smaller supporting dishes. The grouping should feel like one cover, occupying about 85% of the square width and 65% of its height, centered and entirely inside the frame. Use a genuinely transparent background, no tabletop, plinth, badge, lettering, labels, brand markings, border, or watermark. No realistic photography, excessive gloss or reflections.\nSubject for 家常荤菜: a blue-rimmed ivory plate with four glazed red-braised pork belly cubes, a smaller saucer of two golden-brown soy-glazed chicken wings behind it, and a short pair of scallion pieces beside the plates. Strong amber and russet palette with small fresh green accents.",
+      "variants": {
+        "256": {
+          "path": "assets/category-covers/meat-dish.c3c3b19e36353584.256.webp",
+          "bytes": 17586,
+          "sha256": "c3c3b19e363535844751972888730345c95f4b72521d619a2983a5fb12b1ddf9"
+        },
+        "512": {
+          "path": "assets/category-covers/meat-dish.3a4ad5b05ad598a5.512.webp",
+          "bytes": 45624,
+          "sha256": "3a4ad5b05ad598a53c7e621a1af7bc963cb9132e4ecf1355deb163aa3fa260ff"
+        }
+      },
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-08",
+        "checks": [
+          "原稿主体和餐具完整、真实透明背景",
+          "检查过浅色和深色底的 44px 预览"
+        ]
+      }
+    },
+    {
+      "key": "vegetable-dish",
+      "category": "vegetable_dish",
+      "original": "sources/artwork/category-covers/originals/vegetable-dish.png",
+      "original_sha256": "bed70b4384ecd1c87ba4a5e3c906570180b1f43a381d904262269c33897d0e78",
+      "prompt": "Use case: stylized-concept. Generate a single original square category-cover illustration for an existing Chinese home-cooking illustrated food catalog. Art direction: clean hand-drawn chibi food illustration seen at a consistent three-quarter overhead angle, distinct continuous deep navy blue outlines, warm appetizing soft highlights, rounded and simplified ingredient shapes, and ivory ceramic with thin light sky-blue rims. Maintain clear silhouettes and separate colors that read at 44px. Build a single low, compact arrangement of two or three related elements, anchored by the main dish with smaller supporting dishes. The grouping should feel like one cover, occupying about 85% of the square width and 65% of its height, centered and entirely inside the frame. Use a genuinely transparent background, no tabletop, plinth, badge, lettering, labels, brand markings, border, or watermark. No realistic photography, excessive gloss or reflections.\nSubject for 清爽素菜: a blue-rimmed plate of glossy stir-fried emerald leafy greens and pale garlic, with smaller saucers of carrot-orange and tofu cubes and cool cucumber slices behind it. Tofu and cucumber small enough to preserve the readable leafy silhouette.",
+      "variants": {
+        "256": {
+          "path": "assets/category-covers/vegetable-dish.aa6bd1b004033019.256.webp",
+          "bytes": 15230,
+          "sha256": "aa6bd1b004033019c580dd27b256b4657c0a5296091d857dd33cbc575fd843ad"
+        },
+        "512": {
+          "path": "assets/category-covers/vegetable-dish.7e435152cc866493.512.webp",
+          "bytes": 39730,
+          "sha256": "7e435152cc8664936474680f2ba61ade22a2f8b14b90f845779f189e8fcdc1c1"
+        }
+      },
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-08",
+        "checks": [
+          "原稿主体和餐具完整、真实透明背景",
+          "检查过浅色和深色底的 44px 预览"
+        ]
+      }
+    },
+    {
+      "key": "aquatic",
+      "category": "aquatic",
+      "original": "sources/artwork/category-covers/originals/aquatic.png",
+      "original_sha256": "916051da4b355bc5cb30c1384cdce2e3dc8e5e445a5d86243f9211465eb888d1",
+      "prompt": "Use case: stylized-concept. Generate a single original square category-cover illustration for an existing Chinese home-cooking illustrated food catalog. Art direction: clean hand-drawn chibi food illustration seen at a consistent three-quarter overhead angle, distinct continuous deep navy blue outlines, warm appetizing soft highlights, rounded and simplified ingredient shapes, and ivory ceramic with thin light sky-blue rims. Maintain clear silhouettes and separate colors that read at 44px. Build a single low, compact arrangement of two or three related elements, anchored by the main dish with smaller supporting dishes. The grouping should feel like one cover, occupying about 85% of the square width and 65% of its height, centered and entirely inside the frame. Use a genuinely transparent background, no tabletop, plinth, badge, lettering, labels, brand markings, border, or watermark. No realistic photography, excessive gloss or reflections.\nSubject for 水产海鲜: a blue-rimmed oval plate with a whole steamed sea bass and three green scallion strips, backed by a small side plate of two curved coral prawns and one beige open scallop shell. Let the clear silhouette of the fish dominate the group.",
+      "variants": {
+        "256": {
+          "path": "assets/category-covers/aquatic.65076b987b81c6ef.256.webp",
+          "bytes": 15560,
+          "sha256": "65076b987b81c6ef510ab05f3f1bf7b06570dab9e880e54429eeeed63cc5064f"
+        },
+        "512": {
+          "path": "assets/category-covers/aquatic.862fd222633c9d9e.512.webp",
+          "bytes": 40722,
+          "sha256": "862fd222633c9d9ebe80ffc1f03bb8d7d0459cbb663a31e9f73860c2a282be52"
+        }
+      },
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-08",
+        "checks": [
+          "原稿主体和餐具完整、真实透明背景",
+          "检查过浅色和深色底的 44px 预览"
+        ]
+      }
+    },
+    {
+      "key": "staple",
+      "category": "staple",
+      "original": "sources/artwork/category-covers/originals/staple.png",
+      "original_sha256": "99c428601d522bcb423aeaef8ef1d64f9c509a8de84000277abe336a758d1986",
+      "prompt": "Use case: stylized-concept. Generate a single original square category-cover illustration for an existing Chinese home-cooking illustrated food catalog. Art direction: clean hand-drawn chibi food illustration seen at a consistent three-quarter overhead angle, distinct continuous deep navy blue outlines, warm appetizing soft highlights, rounded and simplified ingredient shapes, and ivory ceramic with thin light sky-blue rims. Maintain clear silhouettes and separate colors that read at 44px. Build a single low, compact arrangement of two or three related elements, anchored by the main dish with smaller supporting dishes. The grouping should feel like one cover, occupying about 85% of the square width and 65% of its height, centered and entirely inside the frame. Use a genuinely transparent background, no tabletop, plinth, badge, lettering, labels, brand markings, border, or watermark. No realistic photography, excessive gloss or reflections. Hard transparency requirement: pure zero-alpha empty space right up to the outlines, with no drop shadow, cast shadow, glow, aura, fog, vignette, colored edge lighting or painted backdrop. Render only the food and its own plates, as a crisp sticker cutout. Keep the empty padding transparent, including between dishes.\nSubject for 主食: one small ivory bowl of fluffy white rice with a few black sesame seeds, a compact serving of golden scallion egg noodles, and one or two white steamed mantou on a blue-rimmed side dish. Put the rice bowl in front and keep the entire group low and wide. Use a bolder deep-blue dish outline so the pale foods read on a cream UI.",
+      "variants": {
+        "256": {
+          "path": "assets/category-covers/staple.8d54f47906836b88.256.webp",
+          "bytes": 12320,
+          "sha256": "8d54f47906836b884ab8494d465cd54196f2afbd6b7850997d46e1bfe7f2a307"
+        },
+        "512": {
+          "path": "assets/category-covers/staple.72e47a50807bbe0e.512.webp",
+          "bytes": 31086,
+          "sha256": "72e47a50807bbe0e08d47bc755ba26edb5f7be8bcc3ee3ae6d9f94d3fd6cdd5a"
+        }
+      },
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-08",
+        "checks": [
+          "原稿主体和餐具完整、真实透明背景",
+          "检查过浅色和深色底的 44px 预览"
+        ]
+      }
+    },
+    {
+      "key": "soup",
+      "category": "soup",
+      "original": "sources/artwork/category-covers/originals/soup.png",
+      "original_sha256": "58af87526d0946251f38609c2623dc89ee82af641c3dfe8dcff64d5903934e36",
+      "prompt": "Use case: stylized-concept. Generate a single original square category-cover illustration for an existing Chinese home-cooking illustrated food catalog. Art direction: clean hand-drawn chibi food illustration seen at a consistent three-quarter overhead angle, distinct continuous deep navy blue outlines, warm appetizing soft highlights, rounded and simplified ingredient shapes, and ivory ceramic with thin light sky-blue rims. Maintain clear silhouettes and separate colors that read at 44px. Build a single low, compact arrangement of two or three related elements, anchored by the main dish with smaller supporting dishes. The grouping should feel like one cover, occupying about 85% of the square width and 65% of its height, centered and entirely inside the frame. Use a genuinely transparent background, no tabletop, plinth, badge, lettering, labels, brand markings, border, or watermark. No realistic photography, excessive gloss or reflections. Hard transparency requirement: pure zero-alpha empty space right up to the outlines, with no drop shadow, cast shadow, glow, aura, fog, vignette, colored edge lighting or painted backdrop. Render only the food and its own plates, as a crisp sticker cutout. Keep the empty padding transparent, including between dishes.\nSubject for 汤羹: a broad blue-rimmed bowl of warm golden corn-and-pork-rib soup with a round corn slice, carrot, and ribs visible, next to a small matching bowl of pale green seaweed egg-drop soup set slightly behind it. Simple rounded shapes, only two bowls, with no utensils and no steam outside the silhouette.",
+      "variants": {
+        "256": {
+          "path": "assets/category-covers/soup.1d26fc7e2e104544.256.webp",
+          "bytes": 11422,
+          "sha256": "1d26fc7e2e10454462b938c694225724712db72c91091a6abfbde89689779133"
+        },
+        "512": {
+          "path": "assets/category-covers/soup.2b79e1361904e964.512.webp",
+          "bytes": 27740,
+          "sha256": "2b79e1361904e9644c4af58274412ac5031ecba08a9cd10588896df5c2c74918"
+        }
+      },
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-08",
+        "checks": [
+          "原稿主体和餐具完整、真实透明背景",
+          "检查过浅色和深色底的 44px 预览"
+        ]
+      }
+    },
+    {
+      "key": "fruit",
+      "category": "fruit",
+      "original": "sources/artwork/category-covers/originals/fruit.png",
+      "original_sha256": "ebd3ead853fc76f28203e9d1c29cf1b5040effe0a264af761980ffa8ae018e5b",
+      "prompt": "Use case: stylized-concept. Generate a single original square category-cover illustration for an existing Chinese home-cooking illustrated food catalog. Art direction: clean hand-drawn chibi food illustration seen at a consistent three-quarter overhead angle, distinct continuous deep navy blue outlines, warm appetizing soft highlights, rounded and simplified ingredient shapes, and ivory ceramic with thin light sky-blue rims. Maintain clear silhouettes and separate colors that read at 44px. Build a single low, compact arrangement of two or three related elements, anchored by the main dish with smaller supporting dishes. The grouping should feel like one cover, occupying about 85% of the square width and 65% of its height, centered and entirely inside the frame. Use a genuinely transparent background, no tabletop, plinth, badge, lettering, labels, brand markings, border, or watermark. No realistic photography, excessive gloss or reflections. Hard transparency requirement: pure zero-alpha empty space right up to the outlines, with no drop shadow, cast shadow, glow, aura, fog, vignette, colored edge lighting or painted backdrop. Render only the food and its own plates, as a crisp sticker cutout. Keep the empty padding transparent, including between dishes.\nSubject for 水果: a wide, low cluster of one red apple with green leaf, an orange wedge showing its segments, one strawberry in front and a tiny bunch of purple grapes. The fruits share one very low white-and-blue rimmed dish. Give each fruit distinct crisp shapes at thumbnail scale.",
+      "variants": {
+        "256": {
+          "path": "assets/category-covers/fruit.71021a8e6bdea91b.256.webp",
+          "bytes": 14502,
+          "sha256": "71021a8e6bdea91bea6da5c7c2da798836d3d04c9cc1b356fce0e671395ba33e"
+        },
+        "512": {
+          "path": "assets/category-covers/fruit.e41ce1d1b094237c.512.webp",
+          "bytes": 34846,
+          "sha256": "e41ce1d1b094237c2f92e243bcc12c75ac31ddda665651ff42cc13d72d68bc61"
+        }
+      },
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-08",
+        "checks": [
+          "原稿主体和餐具完整、真实透明背景",
+          "检查过浅色和深色底的 44px 预览"
+        ]
+      }
+    },
+    {
+      "key": "dessert",
+      "category": "dessert",
+      "original": "sources/artwork/category-covers/originals/dessert.png",
+      "original_sha256": "d0a9f93e87d34d5276bb80a58ae1abe607c3edf177d20a59333ad32c4e6b7e25",
+      "prompt": "Use case: stylized-concept. Generate a single original square category-cover illustration for an existing Chinese home-cooking illustrated food catalog. Art direction: clean hand-drawn chibi food illustration seen at a consistent three-quarter overhead angle, distinct continuous deep navy blue outlines, warm appetizing soft highlights, rounded and simplified ingredient shapes, and ivory ceramic with thin light sky-blue rims. Maintain clear silhouettes and separate colors that read at 44px. Build a single low, compact arrangement of two or three related elements, anchored by the main dish with smaller supporting dishes. The grouping should feel like one cover, occupying about 85% of the square width and 65% of its height, centered and entirely inside the frame. Use a genuinely transparent background, no tabletop, plinth, badge, lettering, labels, brand markings, border, or watermark. No realistic photography, excessive gloss or reflections. Hard transparency requirement: pure zero-alpha empty space right up to the outlines, with no drop shadow, cast shadow, glow, aura, fog, vignette, colored edge lighting or painted backdrop. Render only the food and its own plates, as a crisp sticker cutout. Keep the empty padding transparent, including between dishes.\nSubject for 甜点: one large golden Cantonese custard tart with an obvious flaky fluted edge, a small square of strawberry sponge cake, and a small scoop of pale pink ice cream in a compact grouping. Keep the tart and layered cake the visual focus together on one blue-rimmed ivory plate.",
+      "variants": {
+        "256": {
+          "path": "assets/category-covers/dessert.ac0d9d1b46ebcc56.256.webp",
+          "bytes": 17574,
+          "sha256": "ac0d9d1b46ebcc56bfdf8fa09072bd2259bf57c0e2f1399669981d35a6daecdc"
+        },
+        "512": {
+          "path": "assets/category-covers/dessert.6abf3b0b5e431aa5.512.webp",
+          "bytes": 46356,
+          "sha256": "6abf3b0b5e431aa5a4ae637834ab9a6fdf42215454c911212ed21e38096b6204"
+        }
+      },
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-08",
+        "checks": [
+          "原稿主体和餐具完整、真实透明背景",
+          "检查过浅色和深色底的 44px 预览"
+        ]
+      }
+    },
+    {
+      "key": "drink",
+      "category": "drink",
+      "original": "sources/artwork/category-covers/originals/drink.png",
+      "original_sha256": "d65f431f38644739b2eaff492e69a8eeb31aff0651eb1f0297c954d6f7193d3e",
+      "prompt": "Use case: stylized-concept. Generate a single original square category-cover illustration for an existing Chinese home-cooking illustrated food catalog. Art direction: clean hand-drawn chibi food illustration seen at a consistent three-quarter overhead angle, distinct continuous deep navy blue outlines, warm appetizing soft highlights, rounded and simplified ingredient shapes, and ivory ceramic with thin light sky-blue rims. Maintain clear silhouettes and separate colors that read at 44px. Build a single low, compact arrangement of two or three related elements, anchored by the main dish with smaller supporting dishes. The grouping should feel like one cover, occupying about 85% of the square width and 65% of its height, centered and entirely inside the frame. Use a genuinely transparent background, no tabletop, plinth, badge, lettering, labels, brand markings, border, or watermark. No realistic photography, excessive gloss or reflections. Hard transparency requirement: pure zero-alpha empty space right up to the outlines, with no drop shadow, cast shadow, glow, aura, fog, vignette, colored edge lighting or painted backdrop. Render only the food and its own plates, as a crisp sticker cutout. Keep the empty padding transparent, including between dishes.\nSubject for 饮品: a squat ivory coffee cup with blue rim and latte-art heart, a tall clear glass filled with pale amber iced lemon tea, and one fresh lemon slice near the base. Group the two cups close together, with simple clear glass highlights and no fog or reflection under the cups.",
+      "variants": {
+        "256": {
+          "path": "assets/category-covers/drink.acedc881b973d8ac.256.webp",
+          "bytes": 14856,
+          "sha256": "acedc881b973d8ac973901ae543eb46cb9f2414589a051fcdd1aa80422a5179d"
+        },
+        "512": {
+          "path": "assets/category-covers/drink.77e2be9773c4539b.512.webp",
+          "bytes": 37306,
+          "sha256": "77e2be9773c4539b437625d5efa20f4fc50b8f094aea38fb7673a76fc376a9a1"
+        }
+      },
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-08",
+        "checks": [
+          "原稿主体和餐具完整、真实透明背景",
+          "检查过浅色和深色底的 44px 预览"
+        ]
+      }
+    },
+    {
+      "key": "nuts",
+      "category": "nuts",
+      "original": "sources/artwork/category-covers/originals/nuts.png",
+      "original_sha256": "624964f1a35ae550e277cf6b2d70f8f0ea8b179b4be9bcef03516ba333bdc689",
+      "prompt": "Use case: stylized-concept. Generate a single original square category-cover illustration for an existing Chinese home-cooking illustrated food catalog. Art direction: clean hand-drawn chibi food illustration seen at a consistent three-quarter overhead angle, distinct continuous deep navy blue outlines, warm appetizing soft highlights, rounded and simplified ingredient shapes, and ivory ceramic with thin light sky-blue rims. Maintain clear silhouettes and separate colors that read at 44px. Build a single low, compact arrangement of two or three related elements, anchored by the main dish with smaller supporting dishes. The grouping should feel like one cover, occupying about 85% of the square width and 65% of its height, centered and entirely inside the frame. Use a genuinely transparent background, no tabletop, plinth, badge, lettering, labels, brand markings, border, or watermark. No realistic photography, excessive gloss or reflections. Hard transparency requirement: pure zero-alpha empty space right up to the outlines, with no drop shadow, cast shadow, glow, aura, fog, vignette, colored edge lighting or painted backdrop. Render only the food and its own plates, as a crisp sticker cutout. Keep the empty padding transparent, including between dishes.\nSubject for 坚果: a small blue-rimmed shallow ivory saucer holding a compact pile of golden walnut halves with three simple broad ridges, with one whole walnut shell and one cracked whole shell at the edge. Recognizable walnuts only, no other nut varieties. Keep the cluster low and clearly readable.",
+      "variants": {
+        "256": {
+          "path": "assets/category-covers/nuts.eb7c2d93debfec33.256.webp",
+          "bytes": 14688,
+          "sha256": "eb7c2d93debfec33313365d4042716f9a06fed056e6873672c34cf382072334e"
+        },
+        "512": {
+          "path": "assets/category-covers/nuts.3cc9f38d1f0ce78b.512.webp",
+          "bytes": 36738,
+          "sha256": "3cc9f38d1f0ce78bfce3e74c840440c9265e0c98b64e056ef9e3f3097659fe3e"
+        }
+      },
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-08",
+        "checks": [
+          "原稿主体和餐具完整、真实透明背景",
+          "检查过浅色和深色底的 44px 预览"
+        ]
+      }
+    },
+    {
+      "key": "condiment",
+      "category": "condiment",
+      "original": "sources/artwork/category-covers/originals/condiment.png",
+      "original_sha256": "cc49b7ae3fa92d5a51c6171f97c8990b05250b315370c6fae8fb7d9e38ab1014",
+      "prompt": "Use case: stylized-concept. Generate a single original square category-cover illustration for an existing Chinese home-cooking illustrated food catalog. Art direction: clean hand-drawn chibi food illustration seen at a consistent three-quarter overhead angle, distinct continuous deep navy blue outlines, warm appetizing soft highlights, rounded and simplified ingredient shapes, and ivory ceramic with thin light sky-blue rims. Maintain clear silhouettes and separate colors that read at 44px. Build a single low, compact arrangement of two or three related elements, anchored by the main dish with smaller supporting dishes. The grouping should feel like one cover, occupying about 85% of the square width and 65% of its height, centered and entirely inside the frame. Use a genuinely transparent background, no tabletop, plinth, badge, lettering, labels, brand markings, border, or watermark. No realistic photography, excessive gloss or reflections. Hard transparency requirement: pure zero-alpha empty space right up to the outlines, with no drop shadow, cast shadow, glow, aura, fog, vignette, colored edge lighting or painted backdrop. Render only the food and its own plates, as a crisp sticker cutout. Keep the empty padding transparent, including between dishes.\nSubject for 调味: a compact cluster of three tiny round ivory dipping dishes with light-blue rims containing red chili oil and flakes, dark brown soy sauce, and finely chopped scallions. Bold red, brown, green against pale ceramic, low and wide triangular arrangement, no bottle or text.",
+      "variants": {
+        "256": {
+          "path": "assets/category-covers/condiment.1ddb3b3447314ebf.256.webp",
+          "bytes": 11728,
+          "sha256": "1ddb3b3447314ebf351460ad1fe0030ebc99de3c624316a4818c60f1c830a15a"
+        },
+        "512": {
+          "path": "assets/category-covers/condiment.82c44cd3495c846a.512.webp",
+          "bytes": 29176,
+          "sha256": "82c44cd3495c846a8bdfb9b266994b7d99c1b13b3eacde970602c88a066d7821"
+        }
+      },
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-08",
+        "checks": [
+          "原稿主体和餐具完整、真实透明背景",
+          "检查过浅色和深色底的 44px 预览"
+        ]
+      }
+    },
+    {
+      "key": "semi-finished",
+      "category": "semi-finished",
+      "original": "sources/artwork/category-covers/originals/semi-finished.png",
+      "original_sha256": "b72e6bc687a7e922e0c06b51ea1e21298b02497ec08c592fd21fde312bcfd505",
+      "prompt": "Use case: stylized-concept. Generate a single original square category-cover illustration for an existing Chinese home-cooking illustrated food catalog. Art direction: clean hand-drawn chibi food illustration seen at a consistent three-quarter overhead angle, distinct continuous deep navy blue outlines, warm appetizing soft highlights, rounded and simplified ingredient shapes, and ivory ceramic with thin light sky-blue rims. Maintain clear silhouettes and separate colors that read at 44px. Build a single low, compact arrangement of two or three related elements, anchored by the main dish with smaller supporting dishes. The grouping should feel like one cover, occupying about 85% of the square width and 65% of its height, centered and entirely inside the frame. Use a genuinely transparent background, no tabletop, plinth, badge, lettering, labels, brand markings, border, or watermark. No realistic photography, excessive gloss or reflections. Hard transparency requirement: pure zero-alpha empty space right up to the outlines, with no drop shadow, cast shadow, glow, aura, fog, vignette, colored edge lighting or painted backdrop. Render only the food and its own plates, as a crisp sticker cutout. Keep the empty padding transparent, including between dishes.\nSubject for 半成品: compact composition of a small unbranded pale-blue open rectangular freezer tray with uncooked pleated white dumplings, two uncooked white tangyuan beside it, and one small pale-blue snowflake motif integrated onto the side of the tray as a visual cue for frozen food. No extra text and no actual branding. Use food shapes that still read at tiny size.",
+      "variants": {
+        "256": {
+          "path": "assets/category-covers/semi-finished.03a3cd1c0696935a.256.webp",
+          "bytes": 16186,
+          "sha256": "03a3cd1c0696935a01704e92760606b1582377dca4a5529fa715fb59549d3773"
+        },
+        "512": {
+          "path": "assets/category-covers/semi-finished.6ea655b368ba63cf.512.webp",
+          "bytes": 38884,
+          "sha256": "6ea655b368ba63cf6d8ed413465ec15512b92f39b5c79bd697b6ca3825962219"
+        }
+      },
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-08",
+        "checks": [
+          "原稿主体和餐具完整、真实透明背景",
+          "检查过浅色和深色底的 44px 预览"
+        ]
+      }
+    },
+    {
+      "key": "breakfast",
+      "category": "breakfast",
+      "original": "sources/artwork/category-covers/originals/breakfast.png",
+      "original_sha256": "c634908454224b76a39ac4325f1d3a966cea791921bb99459a694a8862b71ed8",
+      "prompt": "Use case: stylized-concept. Generate a single original square category-cover illustration for an existing Chinese home-cooking illustrated food catalog. Art direction: clean hand-drawn chibi food illustration seen at a consistent three-quarter overhead angle, distinct continuous deep navy blue outlines, warm appetizing soft highlights, rounded and simplified ingredient shapes, and ivory ceramic with thin light sky-blue rims. Maintain clear silhouettes and separate colors that read at 44px. Build a single low, compact arrangement of two or three related elements, anchored by the main dish with smaller supporting dishes. The grouping should feel like one cover, occupying about 85% of the square width and 65% of its height, centered and entirely inside the frame. Use a genuinely transparent background, no tabletop, plinth, badge, lettering, labels, brand markings, border, or watermark. No realistic photography, excessive gloss or reflections. Hard transparency requirement: pure zero-alpha empty space right up to the outlines, with no drop shadow, cast shadow, glow, aura, fog, vignette, colored edge lighting or painted backdrop. Render only the food and its own plates, as a crisp sticker cutout. Keep the empty padding transparent, including between dishes.\nSubject for 早餐: a cozy bowl of pale oat porridge, a small upright golden wedge of egg scallion pancake, and a single white boiled egg half with a sunny yolk, balanced in a small, low cluster. Blue-rimmed ivory tableware. No coffee, no scenery, no steam or sun decorations.",
+      "variants": {
+        "256": {
+          "path": "assets/category-covers/breakfast.dbd2a5b996291bd9.256.webp",
+          "bytes": 13244,
+          "sha256": "dbd2a5b996291bd96a18c098d35615a893da97c4fe2f97e920b0f76e9edd58c7"
+        },
+        "512": {
+          "path": "assets/category-covers/breakfast.d11de11910f1d3bf.512.webp",
+          "bytes": 33580,
+          "sha256": "d11de11910f1d3bf7c6272d0710a535bf5424021a9c9a4ccaf8e61f12c16bf77"
+        }
+      },
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-08",
+        "checks": [
+          "原稿主体和餐具完整、真实透明背景",
+          "检查过浅色和深色底的 44px 预览"
+        ]
+      }
+    },
+    {
+      "key": "simple-vegetables",
+      "category": "simple_vegetables",
+      "original": "sources/artwork/category-covers/originals/simple-vegetables.png",
+      "original_sha256": "a73315193df5bcee657532ff4df1f8be45b0e62d02d8f32275ff17a9815fe347",
+      "prompt": "Use case: stylized-concept. Generate a single original square category-cover illustration for an existing Chinese home-cooking illustrated food catalog. Art direction: clean hand-drawn chibi food illustration seen at a consistent three-quarter overhead angle, distinct continuous deep navy blue outlines, warm appetizing soft highlights, rounded and simplified ingredient shapes, and ivory ceramic with thin light sky-blue rims. Maintain clear silhouettes and separate colors that read at 44px. Build a single low, compact arrangement of two or three related elements, anchored by the main dish with smaller supporting dishes. The grouping should feel like one cover, occupying about 85% of the square width and 65% of its height, centered and entirely inside the frame. Use a genuinely transparent background, no tabletop, plinth, badge, lettering, labels, brand markings, border, or watermark. No realistic photography, excessive gloss or reflections. Hard transparency requirement: pure zero-alpha empty space right up to the outlines, with no drop shadow, cast shadow, glow, aura, fog, vignette, colored edge lighting or painted backdrop. Render only the food and its own plates, as a crisp sticker cutout. Keep the empty padding transparent, including between dishes.\nSubject for 简做蔬菜: a small oval blue-rimmed ivory plate with three separate neat clusters of simply blanched bright green baby bok choy, white boiled cauliflower florets, and orange steamed carrot rounds. Show each group as a distinct color block and keep the style clean. No chopped garlic, sauce or browned edges, no side plates.",
+      "variants": {
+        "256": {
+          "path": "assets/category-covers/simple-vegetables.9a6b3bca9122fb12.256.webp",
+          "bytes": 11434,
+          "sha256": "9a6b3bca9122fb122a9eae272c8c2f458c20913763e9b43fcd77d0c3e838385f"
+        },
+        "512": {
+          "path": "assets/category-covers/simple-vegetables.b7c143052aa1c0fe.512.webp",
+          "bytes": 27648,
+          "sha256": "b7c143052aa1c0fef1856126f64f362b9941d62c34009975a81019be6d20e95d"
+        }
+      },
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-08",
+        "checks": [
+          "原稿主体和餐具完整、真实透明背景",
+          "检查过浅色和深色底的 44px 预览"
+        ]
+      }
+    },
+    {
+      "key": "one-serving",
+      "category": "one_serving",
+      "original": "sources/artwork/category-covers/originals/one-serving.png",
+      "original_sha256": "a147a1ccf415cc94145d24c5af7f0608d8e12d3e609a86f341091eb2717ce567",
+      "prompt": "Use case: stylized-concept. Generate a single original square category-cover illustration for an existing Chinese home-cooking illustrated food catalog. Art direction: clean hand-drawn chibi food illustration seen at a consistent three-quarter overhead angle, distinct continuous deep navy blue outlines, warm appetizing soft highlights, rounded and simplified ingredient shapes, and ivory ceramic with thin light sky-blue rims. Maintain clear silhouettes and separate colors that read at 44px. Build a single low, compact arrangement of two or three related elements, anchored by the main dish with smaller supporting dishes. The grouping should feel like one cover, occupying about 85% of the square width and 65% of its height, centered and entirely inside the frame. Use a genuinely transparent background, no tabletop, plinth, badge, lettering, labels, brand markings, border, or watermark. No realistic photography, excessive gloss or reflections. Hard transparency requirement: pure zero-alpha empty space right up to the outlines, with no drop shadow, cast shadow, glow, aura, fog, vignette, colored edge lighting or painted backdrop. Render only the food and its own plates, as a crisp sticker cutout. Keep the empty padding transparent, including between dishes.\nSubject for 一人餐: one compact blue-trimmed oval meal plate containing three clearly separated areas of sliced chicken breast, rich green steamed broccoli, and a small rounded heap of light-brown grains. One plate only, compact proportions, clear visual division and rounded shapes.",
+      "variants": {
+        "256": {
+          "path": "assets/category-covers/one-serving.706136524145adb6.256.webp",
+          "bytes": 14828,
+          "sha256": "706136524145adb64fbe2d9313aa890bab9bd39167cb6403788e45982f77bac4"
+        },
+        "512": {
+          "path": "assets/category-covers/one-serving.6a09f4cd07b28207.512.webp",
+          "bytes": 37272,
+          "sha256": "6a09f4cd07b2820772b1ffb669d39c924eaa46f7d5be9140bc0a8d6a86929e78"
+        }
+      },
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-08",
+        "checks": [
+          "原稿主体和餐具完整、真实透明背景",
+          "检查过浅色和深色底的 44px 预览"
+        ]
+      }
+    }
+  ]
+}

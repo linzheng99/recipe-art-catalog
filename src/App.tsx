@@ -5,6 +5,7 @@ import { Button } from "@/components/ui/button";
 import { Hero } from "@/components/hero";
 import { PromptDialog } from "@/components/prompt-dialog";
 import { CatalogSection } from "@/components/catalog-section";
+import { CategoryOverview } from "@/components/category-overview";
 import { MealPlans } from "@/components/meal-plans";
 import { DataDialog } from "@/components/site-info";
 import { EnergyFormulaDialog } from "@/components/energy-formula-dialog";
@@ -15,8 +16,10 @@ import { useSiteNavigation } from "@/hooks/use-site-navigation";
 import { siteURL } from "@/lib/site-navigation";
 
 export function App() {
-  const page = useSiteNavigation();
+  const resetFilters = useCatalogStore((state) => state.resetFilters);
+  const page = useSiteNavigation(resetFilters);
   const home = siteURL().href;
+  const categories = siteURL("categories/").href;
   const catalog = siteURL("catalog/").href;
   const meals = siteURL("meals/").href;
   const load = useCatalogStore((state) => state.load);
@@ -24,10 +27,16 @@ export function App() {
   const notify = useCatalogStore((state) => state.notify);
   const { dark, toggle } = useTheme();
   useLayoutEffect(() => {
-    if (page !== "catalog") return;
-    useCatalogStore.getState().syncCategory();
+    if (page !== "catalog" && page !== "categories") return;
     if (useCatalogStore.getState().status !== "ready") void load();
   }, [load, page]);
+  useLayoutEffect(() => {
+    if (page !== "catalog") return;
+    const { syncLocation } = useCatalogStore.getState();
+    syncLocation();
+    window.addEventListener("popstate", syncLocation);
+    return () => window.removeEventListener("popstate", syncLocation);
+  }, [page]);
   useEffect(() => {
     if (!notice) return;
     const timer = window.setTimeout(() => notify(null), 3500);
@@ -41,6 +50,12 @@ export function App() {
       <header className="site-masthead">
         <div className="site-header wrap">
           <nav aria-label="主导航">
+            <a
+              href={categories}
+              aria-current={page === "categories" ? "page" : undefined}
+            >
+              菜谱分类
+            </a>
             <a
               href={catalog}
               aria-current={page === "catalog" ? "page" : undefined}
@@ -75,6 +90,7 @@ export function App() {
       </header>
       <main id="main" tabIndex={-1}>
         {page === "home" && <Hero />}
+        {page === "categories" && <CategoryOverview />}
         {page === "catalog" && <CatalogSection />}
         {page === "meals" && <MealPlans />}
       </main>

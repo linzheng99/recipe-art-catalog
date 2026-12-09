@@ -1,4 +1,5 @@
 import { test, expect } from "@playwright/test";
+import { openCategoryFilters } from "./category-filters";
 
 test("滚动菜谱图鉴时查询栏吸顶，仍可修改筛选", async ({ page }) => {
   await page.goto("./catalog/");
@@ -36,8 +37,9 @@ test("全拼、首字母、常用别称与关键词搜索，组合筛选后可�
     await search.fill(query);
     await expect(tomato).toBeVisible();
   }
-  await page
-    .getByRole("group", { name: "菜品分类" })
+  await (
+    await openCategoryFilters(page)
+  )
     .getByRole("button", { name: "清爽素菜" })
     .click();
   const levels = page.getByRole("group", { name: "烹饪难度" });

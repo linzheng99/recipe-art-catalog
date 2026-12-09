@@ -1,4 +1,5 @@
 import { test, expect } from "@playwright/test";
+import { openCategoryFilters } from "./category-filters";
 
 for (const sample of [
   {
@@ -275,7 +276,11 @@ test("瘦肉丸汤可查看不加葱盐汤的每份估算", async ({ page }) => 
 
 test("原味核桃仁是独立坚果条目，可按去壳净重换算和下载", async ({ page }) => {
   await page.goto("./catalog/");
-  await page.getByRole("button", { name: "坚果", exact: true }).click();
+  await (
+    await openCategoryFilters(page)
+  )
+    .getByRole("button", { name: "坚果", exact: true })
+    .click();
   await page.getByRole("searchbox").fill("核桃仁");
   await page.getByRole("button", { name: "查看原味核桃仁插画详情" }).click();
   const dialog = page.getByRole("dialog", { name: "原味核桃仁" });
@@ -388,8 +393,9 @@ test("韩式麻辣烫可用韩文查找，门店抽样与通用营养分开展�
 
 test("水果可独立筛选，苹果显示单项食品成分表参考", async ({ page }) => {
   await page.goto("./catalog/");
-  await page
-    .getByRole("group", { name: "菜品分类" })
+  await (
+    await openCategoryFilters(page)
+  )
     .getByRole("button", { name: "水果", exact: true })
     .click();
   await expect(

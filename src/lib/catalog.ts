@@ -20,7 +20,10 @@ export const categories: Record<string, string> = {
   drink: "饮品",
   condiment: "调味",
   soup: "汤羹",
+  "semi-finished": "半成品",
 };
+
+export type ServingSort = "catalog" | "energy_kcal" | "protein_g";
 
 export interface Variant {
   path: string;
@@ -153,6 +156,10 @@ export function matchesCategory(item: Artwork, category: string) {
     item.category === "vegetable_dish" &&
     (item.preparation !== undefined || /^(清水煮|白灼|清蒸)/.test(item.name))
   );
+}
+
+export function hasServingMeal(item: Artwork) {
+  return item.category !== "drink" && item.nutrition.per_serving != null;
 }
 
 export function filterArtworks<T extends Artwork>(

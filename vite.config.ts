@@ -7,7 +7,12 @@ export default defineConfig({
   plugins: [react(), tailwindcss()],
   // 相对构建路径使同一份 dist 可直接发布到任意 GitHub Pages 仓库子目录。
   base: "./",
-  input: ["index.html", "catalog/index.html", "meals/index.html"],
+  input: [
+    "index.html",
+    "categories/index.html",
+    "catalog/index.html",
+    "meals/index.html",
+  ],
   resolve: { alias: { "@": fileURLToPath(new URL("./src", import.meta.url)) } },
   server: {
     host: "127.0.0.1",
