@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "66037c14e97f8f6e",
+  "version": "86831b00ba81ddaf",
   "source": {
     "name": "Anduin2017/HowToCook",
     "commit": "0e106eea348c734fe1586f781202994439cf98a5",
@@ -23,21 +23,21 @@
   "nutrition_catalog": {
     "schema_version": 1,
     "path": "nutrition/index.json",
-    "version": "b7cc6a6eb2744a94",
+    "version": "f2fbc621b73b06df",
     "coverage": {
-      "total": 550,
+      "total": 563,
       "direct_reference": 57,
       "recipe_estimate": 479,
       "candidate_pending": 0,
-      "missing_evidence": 14,
+      "missing_evidence": 27,
       "no_match": 0,
       "request_failed": 0,
       "not_assessed": 0
     },
     "lite": {
       "path": "nutrition/index-lite.json",
-      "bytes": 1581310,
-      "sha256": "f3d58eb2eb934e84232b7b38d382c35b39e134e3fefff5085ee12c41269dd121"
+      "bytes": 1586883,
+      "sha256": "65017013fe418fb53b3e86b216ec8185f692d37a26ea28e747539edb605e781f"
     }
   },
   "reuse": {
@@ -57,8 +57,8 @@
     "third_party_notices_path": "THIRD_PARTY_NOTICES.md"
   },
   "coverage": {
-    "artworks": 549,
-    "recipes": 550,
+    "artworks": 562,
+    "recipes": 563,
     "pending": 0,
     "excluded_templates": 1
   },
@@ -50982,7 +50982,9 @@
     {
       "key": "dish-41754f839cbf",
       "name": "辣椒炒肉",
-      "aliases": [],
+      "aliases": [
+        "青椒炒肉"
+      ],
       "category": "meat_dish",
       "recipe_ids": [
         "howtocook-41754f839cbf"
@@ -133220,6 +133222,1043 @@
           "sha256": "f7156a15c2a45757e9956ffc70cb2c301492df44b42262465edfa55c3eb87224"
         }
       }
+    },
+    {
+      "key": "roasted-chicken-drumstick",
+      "name": "原味烤鸡小腿",
+      "aliases": [
+        "鸡小腿",
+        "熟鸡小腿",
+        "小鸡腿"
+      ],
+      "category": "meat_dish",
+      "recipe_ids": [
+        "catalog-roasted-chicken-drumstick"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-roasted-chicken-drumstick",
+          "name": "原味烤鸡小腿",
+          "category": "meat_dish",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/roasted-chicken-drumstick.md",
+          "blob_sha": "db85222b6c7e72898d3ccf2cd93754a1e611f187",
+          "origin": "project",
+          "version": "1",
+          "entry_type": "generic_food",
+          "details": {
+            "introduction": "项目整理的通用熟食参考。插画以带皮、无裹粉、原味烤熟的禽肉为例。",
+            "difficulty": null,
+            "sections": [
+              {
+                "heading": "食品范围",
+                "markdown": "鸡腿的下段，带骨带皮，常称鸡小腿。上端肉厚，下端逐渐变细。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "插画中的骨头用于识别部位。称量实际食用份量时，去除骨头及未食用的部分。"
+              },
+              {
+                "heading": "营养资料",
+                "markdown": "目前暂缺经过核对、与这个部位和熟制状态相符的营养参考。"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "serving_g": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null
+      },
+      "generation": {
+        "prompt": "Use case: stylized-concept. Create one isolated square Q-style food spot illustration for a Chinese recipe and food reference catalog. Show exactly the requested plain cooked poultry cut on a small plain ivory ceramic plate with a narrow light sky-blue rim. Three-quarter overhead view. Clean thick continuous dark navy-blue outlines, rounded chibi forms, understated soft dimension, roasted golden or amber skin, a few broad toasted patches, and a strong readable silhouette at 44px. Visually describe the shape of the cut itself. Center the fully visible plate inside the frame with about 8 percent space around it, no crop. The single piece of poultry should dominate the plate. True clean alpha transparency around the plate, including corners, with no floor, table, cast shadow, glow, vignette, texture or backdrop. No lettering, branding, faces, gore, tools, garnish, sauce, crumbs, extra food, or extra poultry pieces. Render a food illustration, not a photograph. Keep the small plate rim visible and scale the anatomy to the food, without cartoonishly enlarging bones.\nExactly one ordinary bone-in, skin-on chicken DRUMSTICK, the lower leg cut ONLY. Draw a clear compact rounded teardrop of warm golden chicken near the top left, narrowing smoothly toward a short small pale ankle-bone nub at lower right. One straight single bone axis, no upper thigh attached, no bend into a second segment. Moderate small shape, soft appetizing honey tones, dry roasted not battered.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "Q 版菜谱图鉴，深蓝轮廓、浅蓝边餐具与真实透明背景",
+        "source_file": "sources/prompts/PROJECT_POULTRY_CUTS_20261210.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/roasted-chicken-drumstick.6a6ea417cab1b774.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 13030,
+          "sha256": "6a6ea417cab1b7749a1d569ba9f02809118f43b03e2576b6f150ec00c9628557"
+        },
+        "512": {
+          "path": "assets/food-artwork/roasted-chicken-drumstick.9ccb8991b8fc4d67.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 32978,
+          "sha256": "9ccb8991b8fc4d67ba07d898462306ed4e91880e9fcf4adb7bbde3bdeea9b2c3"
+        }
+      }
+    },
+    {
+      "key": "roasted-chicken-whole-leg",
+      "name": "原味烤全鸡腿",
+      "aliases": [
+        "全鸡腿",
+        "烤全鸡腿",
+        "熟全鸡腿"
+      ],
+      "category": "meat_dish",
+      "recipe_ids": [
+        "catalog-roasted-chicken-whole-leg"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-roasted-chicken-whole-leg",
+          "name": "原味烤全鸡腿",
+          "category": "meat_dish",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/roasted-chicken-whole-leg.md",
+          "blob_sha": "8b5c81b0b302724822cb3ce5eec76c42296afa13",
+          "origin": "project",
+          "version": "1",
+          "entry_type": "generic_food",
+          "details": {
+            "introduction": "项目整理的通用熟食参考。插画以带皮、无裹粉、原味烤熟的禽肉为例。",
+            "difficulty": null,
+            "sections": [
+              {
+                "heading": "食品范围",
+                "markdown": "鸡大腿和鸡小腿连在一起，带骨带皮。大腿宽扁，小腿在膝关节处与它相连。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "插画中的骨头用于识别部位。称量实际食用份量时，去除骨头及未食用的部分。"
+              },
+              {
+                "heading": "营养资料",
+                "markdown": "目前暂缺经过核对、与这个部位和熟制状态相符的营养参考。"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "serving_g": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null
+      },
+      "generation": {
+        "prompt": "Use case: stylized-concept. Create one isolated square Q-style food spot illustration for a Chinese recipe and food reference catalog. Show exactly the requested plain cooked poultry cut on a small plain ivory ceramic plate with a narrow light sky-blue rim. Three-quarter overhead view. Clean thick continuous dark navy-blue outlines, rounded chibi forms, understated soft dimension, roasted golden or amber skin, a few broad toasted patches, and a strong readable silhouette at 44px. Visually describe the shape of the cut itself. Center the fully visible plate inside the frame with about 8 percent space around it, no crop. The single piece of poultry should dominate the plate. True clean alpha transparency around the plate, including corners, with no floor, table, cast shadow, glow, vignette, texture or backdrop. No lettering, branding, faces, gore, tools, garnish, sauce, crumbs, extra food, or extra poultry pieces. Render a food illustration, not a photograph. Keep the small plate rim visible and scale the anatomy to the food, without cartoonishly enlarging bones.\nExactly one ordinary bone-in, skin-on chicken WHOLE LEG with both a broad flat chicken thigh and its attached plump lower drumstick, forming an obvious rounded obtuse angle at the knee. A broad wide triangular thigh makes the left part; a curved lower drumstick extends down to the right with a short pale ankle tip. They meet in one continuous skin surface. Golden dry roasted pale amber chicken; this is a chicken leg quarter with no back/rib attached.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "Q 版菜谱图鉴，深蓝轮廓、浅蓝边餐具与真实透明背景",
+        "source_file": "sources/prompts/PROJECT_POULTRY_CUTS_20261210.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/roasted-chicken-whole-leg.27ed82a4cf635cef.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 16470,
+          "sha256": "27ed82a4cf635cef60b32778d07f4d686f0e3b6fc97f9f73683fb519e2af6ca7"
+        },
+        "512": {
+          "path": "assets/food-artwork/roasted-chicken-whole-leg.d1215c46f665998c.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 42756,
+          "sha256": "d1215c46f665998c53d3b4d32c57b9d7b365e000df53d410b0516f4a89afcedd"
+        }
+      }
+    },
+    {
+      "key": "roasted-duck-leg",
+      "name": "原味烤鸭腿",
+      "aliases": [
+        "鸭腿",
+        "熟鸭腿",
+        "带皮鸭腿"
+      ],
+      "category": "meat_dish",
+      "recipe_ids": [
+        "catalog-roasted-duck-leg"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-roasted-duck-leg",
+          "name": "原味烤鸭腿",
+          "category": "meat_dish",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/roasted-duck-leg.md",
+          "blob_sha": "47e041941c74363b57f8e6ff8f84784251657a5f",
+          "origin": "project",
+          "version": "1",
+          "entry_type": "generic_food",
+          "details": {
+            "introduction": "项目整理的通用熟食参考。插画以带皮、无裹粉、原味烤熟的禽肉为例。",
+            "difficulty": null,
+            "sections": [
+              {
+                "heading": "食品范围",
+                "markdown": "鸭大腿和小腿连在一起，带骨带皮。示意图的粗端为大腿，细长的一端为小腿。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "插画中的骨头用于识别部位。称量实际食用份量时，去除骨头及未食用的部分。"
+              },
+              {
+                "heading": "营养资料",
+                "markdown": "目前暂缺经过核对、与这个部位和熟制状态相符的营养参考。"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "serving_g": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null
+      },
+      "generation": {
+        "prompt": "Use case: stylized-concept. Create one isolated square Q-style food spot illustration for a Chinese recipe and food reference catalog. Show exactly the requested plain cooked poultry cut on a small plain ivory ceramic plate with a narrow light sky-blue rim. Three-quarter overhead view. Clean thick continuous dark navy-blue outlines, rounded chibi forms, understated soft dimension, roasted golden or amber skin, a few broad toasted patches, and a strong readable silhouette at 44px. Visually describe the shape of the cut itself. Center the fully visible plate inside the frame with about 8 percent space around it, no crop. The single piece of poultry should dominate the plate. True clean alpha transparency around the plate, including corners, with no floor, table, cast shadow, glow, vignette, texture or backdrop. No lettering, branding, faces, gore, tools, garnish, sauce, crumbs, extra food, or extra poultry pieces. Render a food illustration, not a photograph. Keep the small plate rim visible and scale the anatomy to the food, without cartoonishly enlarging bones.\nExactly one bone-in skin-on roasted DUCK LEG, thigh and attached lower leg in one piece. Rounded flattened broad triangle of darker deep russet roasted duck skin with fine subtle crisp texture, tapering into a comparatively slim long lower shank and a small smooth pale terminal bone. The thigh is low and broad, not a chicken drumstick bulb; stronger deep reddish brown on skin and warm amber along the edges. No cuts in the skin.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "Q 版菜谱图鉴，深蓝轮廓、浅蓝边餐具与真实透明背景",
+        "source_file": "sources/prompts/PROJECT_POULTRY_CUTS_20261210.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/roasted-duck-leg.864b4fd9398ec089.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17084,
+          "sha256": "864b4fd9398ec08921b3677776dbf6926cac61f74e708e6674d7d8d60db18a83"
+        },
+        "512": {
+          "path": "assets/food-artwork/roasted-duck-leg.3b5ed7bad42151d2.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 51782,
+          "sha256": "3b5ed7bad42151d29e9703df9d4a1f0bfedefc175a2fc5d8177ae4d6cfb577d3"
+        }
+      }
+    },
+    {
+      "key": "roasted-turkey-drumstick",
+      "name": "原味烤火鸡腿",
+      "aliases": [
+        "火鸡腿",
+        "熟火鸡腿",
+        "火鸡小腿"
+      ],
+      "category": "meat_dish",
+      "recipe_ids": [
+        "catalog-roasted-turkey-drumstick"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-roasted-turkey-drumstick",
+          "name": "原味烤火鸡腿",
+          "category": "meat_dish",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/roasted-turkey-drumstick.md",
+          "blob_sha": "1fdef5313c11c7c07e13a3b1a8264f2dd9cba4b6",
+          "origin": "project",
+          "version": "1",
+          "entry_type": "generic_food",
+          "details": {
+            "introduction": "项目整理的通用熟食参考。插画以带皮、无裹粉、原味烤熟的禽肉为例。",
+            "difficulty": null,
+            "sections": [
+              {
+                "heading": "食品范围",
+                "markdown": "火鸡腿的下段，带骨带皮。斜长的肉段收向较粗的踝端。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "插画中的骨头用于识别部位。称量实际食用份量时，去除骨头及未食用的部分。"
+              },
+              {
+                "heading": "营养资料",
+                "markdown": "目前暂缺经过核对、与这个部位和熟制状态相符的营养参考。"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "serving_g": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null
+      },
+      "generation": {
+        "prompt": "Use case: stylized-concept. Create one isolated square Q-style food spot illustration for a Chinese recipe and food reference catalog. Show exactly the requested plain cooked poultry cut on a small plain ivory ceramic plate with a narrow light sky-blue rim. Three-quarter overhead view. Clean thick continuous dark navy-blue outlines, rounded chibi forms, understated soft dimension, roasted golden or amber skin, a few broad toasted patches, and a strong readable silhouette at 44px. Visually describe the shape of the cut itself. Center the fully visible plate inside the frame with about 8 percent space around it, no crop. The single piece of poultry should dominate the plate. True clean alpha transparency around the plate, including corners, with no floor, table, cast shadow, glow, vignette, texture or backdrop. No lettering, branding, faces, gore, tools, garnish, sauce, crumbs, extra food, or extra poultry pieces. Render a food illustration, not a photograph. Keep the small plate rim visible and scale the anatomy to the food, without cartoonishly enlarging bones.\nExactly one large roasted TURKEY DRUMSTICK, lower leg only. Longer and meatier than chicken, visibly elongated tapered dark-bronze drumstick with a large rounded upper side, slightly uneven lengthwise contours and a chunky ankle knuckle with a short pale bone tip. Fill an oval plate diagonally. Roasted without coating or glaze, amber-bronze skin, gentle texture.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "Q 版菜谱图鉴，深蓝轮廓、浅蓝边餐具与真实透明背景",
+        "source_file": "sources/prompts/PROJECT_POULTRY_CUTS_20261210.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/roasted-turkey-drumstick.d756ef2effefcff3.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 15058,
+          "sha256": "d756ef2effefcff3d7a619bec96d5039740acaad28aa1291c3ba87ccb9289a41"
+        },
+        "512": {
+          "path": "assets/food-artwork/roasted-turkey-drumstick.f6aa83db0b527fa8.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 38636,
+          "sha256": "f6aa83db0b527fa8b9a58f0f446cd207131a561d2a381a8e35455ee9f717d797"
+        }
+      }
+    },
+    {
+      "key": "roasted-whole-chicken-wing",
+      "name": "原味烤鸡全翅",
+      "aliases": [
+        "鸡全翅",
+        "全鸡翅",
+        "熟鸡全翅"
+      ],
+      "category": "meat_dish",
+      "recipe_ids": [
+        "catalog-roasted-whole-chicken-wing"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-roasted-whole-chicken-wing",
+          "name": "原味烤鸡全翅",
+          "category": "meat_dish",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/roasted-whole-chicken-wing.md",
+          "blob_sha": "5d4ddea2964f80b7d420f84015738364ad7d4774",
+          "origin": "project",
+          "version": "1",
+          "entry_type": "generic_food",
+          "details": {
+            "introduction": "项目整理的通用熟食参考。插画以带皮、无裹粉、原味烤熟的禽肉为例。",
+            "difficulty": null,
+            "sections": [
+              {
+                "heading": "食品范围",
+                "markdown": "从靠近鸡身的一端到末端，依次是翅根、翅中和翅尖。插画画出三个相连部分。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "插画中的骨头用于识别部位。称量实际食用份量时，去除骨头及未食用的部分。"
+              },
+              {
+                "heading": "营养资料",
+                "markdown": "目前暂缺经过核对、与这个部位和熟制状态相符的营养参考。"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "serving_g": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null
+      },
+      "generation": {
+        "prompt": "Use case: stylized-concept. Create one isolated square Q-style food spot illustration for a Chinese recipe and food reference catalog. Show exactly the requested plain cooked poultry cut on a small plain ivory ceramic plate with a narrow light sky-blue rim. Three-quarter overhead view. Clean thick continuous dark navy-blue outlines, rounded chibi forms, understated soft dimension, roasted golden or amber skin, a few broad toasted patches, and a strong readable silhouette at 44px. Visually describe the shape of the cut itself. Center the fully visible plate inside the frame with about 8 percent space around it, no crop. The single piece of poultry should dominate the plate. True clean alpha transparency around the plate, including corners, with no floor, table, cast shadow, glow, vignette, texture or backdrop. No lettering, branding, faces, gore, tools, garnish, sauce, crumbs, extra food, or extra poultry pieces. Render a food illustration, not a photograph. Keep the small plate rim visible and scale the anatomy to the food, without cartoonishly enlarging bones.\nExactly one WHOLE roast chicken wing with all three attached sections and a clearly folded zig-zag silhouette: the rounded thick proximal drumette, a flatter parallel-sided mid-wing, then its narrow gently pointed wingtip forming a clear terminal taper. One continuous 3-jointed piece, arranged at a mild angle so all three sections are visible and none is hidden. Golden roasted skin, small natural wrinkle lines only.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "Q 版菜谱图鉴，深蓝轮廓、浅蓝边餐具与真实透明背景",
+        "source_file": "sources/prompts/PROJECT_POULTRY_CUTS_20261210.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/roasted-whole-chicken-wing.2685396e7d271c40.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 16146,
+          "sha256": "2685396e7d271c403f84f2711228301c49209f5def5d973a3057a2b82a48c940"
+        },
+        "512": {
+          "path": "assets/food-artwork/roasted-whole-chicken-wing.318c639c019271f5.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 42998,
+          "sha256": "318c639c019271f539359b07ed5a002e96aaa23d4181550b4c4a3eb1ab71c7da"
+        }
+      }
+    },
+    {
+      "key": "roasted-chicken-wingette",
+      "name": "原味烤鸡翅中",
+      "aliases": [
+        "鸡翅中",
+        "熟鸡翅中",
+        "鸡中翅"
+      ],
+      "category": "meat_dish",
+      "recipe_ids": [
+        "catalog-roasted-chicken-wingette"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-roasted-chicken-wingette",
+          "name": "原味烤鸡翅中",
+          "category": "meat_dish",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/roasted-chicken-wingette.md",
+          "blob_sha": "762e06eadd8269f1c6c11c620964ab6eb92aacbe",
+          "origin": "project",
+          "version": "1",
+          "entry_type": "generic_food",
+          "details": {
+            "introduction": "项目整理的通用熟食参考。插画以带皮、无裹粉、原味烤熟的禽肉为例。",
+            "difficulty": null,
+            "sections": [
+              {
+                "heading": "食品范围",
+                "markdown": "鸡翅中间较平的一段，有两根近乎平行的骨头。图中带骨带皮，取自翅根和翅尖之间。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "插画中的骨头用于识别部位。称量实际食用份量时，去除骨头及未食用的部分。"
+              },
+              {
+                "heading": "营养资料",
+                "markdown": "目前暂缺经过核对、与这个部位和熟制状态相符的营养参考。"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "serving_g": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null
+      },
+      "generation": {
+        "prompt": "Use case: stylized-concept. Create one isolated square Q-style food spot illustration for a Chinese recipe and food reference catalog. Show exactly the requested plain cooked poultry cut on a small plain ivory ceramic plate with a narrow light sky-blue rim. Three-quarter overhead view. Clean thick continuous dark navy-blue outlines, rounded chibi forms, understated soft dimension, roasted golden or amber skin, a few broad toasted patches, and a strong readable silhouette at 44px. Visually describe the shape of the cut itself. Center the fully visible plate inside the frame with about 8 percent space around it, no crop. The single piece of poultry should dominate the plate. True clean alpha transparency around the plate, including corners, with no floor, table, cast shadow, glow, vignette, texture or backdrop. No lettering, branding, faces, gore, tools, garnish, sauce, crumbs, extra food, or extra poultry pieces. Render a food illustration, not a photograph. Keep the small plate rim visible and scale the anatomy to the food, without cartoonishly enlarging bones.\nExactly one chicken wing FLAT, mid-wing second segment only. A slim flattened elongated rectangle with mildly rounded short ends and a small natural arch between two nearly parallel sides; the shape implies two slender parallel bones under the skin. Small warmer gold patches. No tapered wingtip, no attached drumette, no pair of wings, no trench exposing bones, no visible bones protruding.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "Q 版菜谱图鉴，深蓝轮廓、浅蓝边餐具与真实透明背景",
+        "source_file": "sources/prompts/PROJECT_POULTRY_CUTS_20261210.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/roasted-chicken-wingette.2947d5ea642153b8.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14000,
+          "sha256": "2947d5ea642153b81203e816693c94cc90e61e0372e90d308979e17e2018d726"
+        },
+        "512": {
+          "path": "assets/food-artwork/roasted-chicken-wingette.3b0f0df21b281f7a.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 37754,
+          "sha256": "3b0f0df21b281f7a34a0bd78209d0263333cbb316eba3cd3b19ccdb2c673f335"
+        }
+      }
+    },
+    {
+      "key": "roasted-chicken-drumette",
+      "name": "原味烤鸡翅根",
+      "aliases": [
+        "鸡翅根",
+        "熟鸡翅根",
+        "鸡小翅"
+      ],
+      "category": "meat_dish",
+      "recipe_ids": [
+        "catalog-roasted-chicken-drumette"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-roasted-chicken-drumette",
+          "name": "原味烤鸡翅根",
+          "category": "meat_dish",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/roasted-chicken-drumette.md",
+          "blob_sha": "121f1d50e6cd30db88a14b5fdc33a9a48a8618b1",
+          "origin": "project",
+          "version": "1",
+          "entry_type": "generic_food",
+          "details": {
+            "introduction": "项目整理的通用熟食参考。插画以带皮、无裹粉、原味烤熟的禽肉为例。",
+            "difficulty": null,
+            "sections": [
+              {
+                "heading": "食品范围",
+                "markdown": "鸡翅靠肩的一段，肉集中在一端，外观像一根短小的鸡腿。插画展示带骨带皮的翅根。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "插画中的骨头用于识别部位。称量实际食用份量时，去除骨头及未食用的部分。"
+              },
+              {
+                "heading": "营养资料",
+                "markdown": "目前暂缺经过核对、与这个部位和熟制状态相符的营养参考。"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "serving_g": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null
+      },
+      "generation": {
+        "prompt": "Use case: stylized-concept. Create one isolated square Q-style food spot illustration for a Chinese recipe and food reference catalog. Show exactly the requested plain cooked poultry cut on a small plain ivory ceramic plate with a narrow light sky-blue rim. Three-quarter overhead view. Clean thick continuous dark navy-blue outlines, rounded chibi forms, understated soft dimension, roasted golden or amber skin, a few broad toasted patches, and a strong readable silhouette at 44px. Visually describe the shape of the cut itself. Center the fully visible plate inside the frame with about 8 percent space around it, no crop. The single piece of poultry should dominate the plate. True clean alpha transparency around the plate, including corners, with no floor, table, cast shadow, glow, vignette, texture or backdrop. No lettering, branding, faces, gore, tools, garnish, sauce, crumbs, extra food, or extra poultry pieces. Render a food illustration, not a photograph. Keep the small plate rim visible and scale the anatomy to the food, without cartoonishly enlarging bones.\nExactly one small chicken wing DRUMETTE, the shoulder segment of a wing. Make a short asymmetrical triangular mound of roasted chicken with a broad curved upper joint and short taper to a small rounded nipple-like joint, as compact as a small short drumstick but with no visibly bare shank or long bone. Slightly diagonal, warm golden-brown. No other attached wing segments.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "Q 版菜谱图鉴，深蓝轮廓、浅蓝边餐具与真实透明背景",
+        "source_file": "sources/prompts/PROJECT_POULTRY_CUTS_20261210.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/roasted-chicken-drumette.83638d7b0bd2c74c.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 13860,
+          "sha256": "83638d7b0bd2c74c5003214ad01409bb0424825941126601eb402120b1896596"
+        },
+        "512": {
+          "path": "assets/food-artwork/roasted-chicken-drumette.e29fb27dbd1deb80.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 35520,
+          "sha256": "e29fb27dbd1deb8004ebabf7429fa84f28c7c89f876ae1aa646e89b795bbc7bc"
+        }
+      }
+    },
+    {
+      "key": "braised-chicken-drumstick",
+      "name": "卤鸡腿",
+      "aliases": [
+        "散装卤鸡腿",
+        "酱卤鸡腿"
+      ],
+      "category": "meat_dish",
+      "recipe_ids": [
+        "catalog-braised-chicken-drumstick"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-braised-chicken-drumstick",
+          "name": "卤鸡腿",
+          "category": "meat_dish",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/braised-chicken-drumstick.md",
+          "blob_sha": "0d921faf80d782c778c6f99a194246264f0036d0",
+          "origin": "project",
+          "version": "1",
+          "entry_type": "generic_food",
+          "details": {
+            "introduction": "项目整理的通用卤味参考。插画以带皮、经酱卤熟制后沥去多余卤汁的外观为例。",
+            "difficulty": null,
+            "sections": [
+              {
+                "heading": "食品范围",
+                "markdown": "带骨带皮的鸡小腿，也就是全鸡腿的下段。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "称量时取实际食用的肉、皮和附着卤汁，去除骨头及剩余卤汁。"
+              },
+              {
+                "heading": "营养资料",
+                "markdown": "目前暂缺经过核对、与这个部位和酱卤熟制状态相符的成品营养参考。"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "serving_g": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null
+      },
+      "generation": {
+        "prompt": "Use case: stylized-concept. Create one chibi Chinese 卤味 food illustration. Place the requested cooked poultry piece on an ivory ceramic plate with a thin sky-blue rim. Represent homestyle soy-spice braising with a warm deep reddish mahogany, smooth skin and small reflections of glaze, plus a very thin dark amber trace of braising liquid against the meat. One tiny star anise on the plate edge can suggest the preparation without obscuring the cut. No herbs, chili or other side dishes. The plate is fully visible and centered with a clear margin. Single self-contained square illustration with a true transparent RGBA background and clean empty corners. No ground plane, external shadow, fog, outline halo or colored backdrop. Nothing touches the edges. No words, fake letters, logo, QR code, barcode, watermark, characters or hands. Use a gentle three-quarter overhead view, rounded Q-style food shapes, deep navy outlines, and larger simplified color areas that are easy to read at 44px. No realistic photography.\nOne compact lower chicken drumstick ONLY, round at the meaty end and smoothly tapering to a tiny rounded bone nub; no upper thigh. Dark amber brown glaze, with a little gold highlight on the meat and a clear navy contour.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和无品牌透明包装。",
+        "source_file": "sources/prompts/PROJECT_POULTRY_SNACKS_20261210.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/braised-chicken-drumstick.933208c6e208c498.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 11458,
+          "sha256": "933208c6e208c498554381383430c33bcc4176c0a6ff7b73af3185e0e0c9f5a9"
+        },
+        "512": {
+          "path": "assets/food-artwork/braised-chicken-drumstick.35cdcec5b64176db.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 27308,
+          "sha256": "35cdcec5b64176db61636c6d31ddf7e9e732e66575d09f43f9a830daa4fa66a9"
+        }
+      }
+    },
+    {
+      "key": "braised-duck-leg",
+      "name": "卤鸭腿",
+      "aliases": [
+        "散装卤鸭腿",
+        "酱卤鸭腿"
+      ],
+      "category": "meat_dish",
+      "recipe_ids": [
+        "catalog-braised-duck-leg"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-braised-duck-leg",
+          "name": "卤鸭腿",
+          "category": "meat_dish",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/braised-duck-leg.md",
+          "blob_sha": "65a9c207765badfbe6d8cac5ca0c9011aedf15ae",
+          "origin": "project",
+          "version": "1",
+          "entry_type": "generic_food",
+          "details": {
+            "introduction": "项目整理的通用卤味参考。插画以带皮、经酱卤熟制后沥去多余卤汁的外观为例。",
+            "difficulty": null,
+            "sections": [
+              {
+                "heading": "食品范围",
+                "markdown": "带骨带皮的鸭腿，包括相连的大腿和小腿。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "称量时取实际食用的肉、皮和附着卤汁，去除骨头及剩余卤汁。"
+              },
+              {
+                "heading": "营养资料",
+                "markdown": "目前暂缺经过核对、与这个部位和酱卤熟制状态相符的成品营养参考。"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "serving_g": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null
+      },
+      "generation": {
+        "prompt": "Use case: stylized-concept. Create one chibi Chinese 卤味 food illustration. Place the requested cooked poultry piece on an ivory ceramic plate with a thin sky-blue rim. Represent homestyle soy-spice braising with a warm deep reddish mahogany, smooth skin and small reflections of glaze, plus a very thin dark amber trace of braising liquid against the meat. One tiny star anise on the plate edge can suggest the preparation without obscuring the cut. No herbs, chili or other side dishes. The plate is fully visible and centered with a clear margin. Single self-contained square illustration with a true transparent RGBA background and clean empty corners. No ground plane, external shadow, fog, outline halo or colored backdrop. Nothing touches the edges. No words, fake letters, logo, QR code, barcode, watermark, characters or hands. Use a gentle three-quarter overhead view, rounded Q-style food shapes, deep navy outlines, and larger simplified color areas that are easy to read at 44px. No realistic photography.\nOne full cooked duck leg with the thigh and attached slender lower leg making a low, broad triangle with a long tapered end. Deep warm chestnut and mahogany braised skin. Use its flat wide area and narrow raised shank to distinguish it from a bulbous chicken drumstick.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和无品牌透明包装。",
+        "source_file": "sources/prompts/PROJECT_POULTRY_SNACKS_20261210.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/braised-duck-leg.0c96afd0c8475430.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14922,
+          "sha256": "0c96afd0c847543097579c8d56cc336f69db372ace11bd138e92fc47754b3763"
+        },
+        "512": {
+          "path": "assets/food-artwork/braised-duck-leg.ed9be421cbb41ea4.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 37186,
+          "sha256": "ed9be421cbb41ea4910b9a038e67754fe6833052e8a70e6eb711f0d2289fdb1e"
+        }
+      }
+    },
+    {
+      "key": "braised-chicken-wing",
+      "name": "卤鸡翅",
+      "aliases": [
+        "散装卤鸡翅",
+        "酱卤鸡翅"
+      ],
+      "category": "meat_dish",
+      "recipe_ids": [
+        "catalog-braised-chicken-wing"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-braised-chicken-wing",
+          "name": "卤鸡翅",
+          "category": "meat_dish",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/braised-chicken-wing.md",
+          "blob_sha": "ad0874dbb3ad3d05a1049cb68b879722d279ca72",
+          "origin": "project",
+          "version": "1",
+          "entry_type": "generic_food",
+          "details": {
+            "introduction": "项目整理的通用卤味参考。插画以带皮、经酱卤熟制后沥去多余卤汁的外观为例。",
+            "difficulty": null,
+            "sections": [
+              {
+                "heading": "食品范围",
+                "markdown": "带骨带皮的鸡全翅，包括相连的翅根、翅中和翅尖。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "称量时取实际食用的肉、皮和附着卤汁，去除骨头及剩余卤汁。"
+              },
+              {
+                "heading": "营养资料",
+                "markdown": "目前暂缺经过核对、与这个部位和酱卤熟制状态相符的成品营养参考。"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "serving_g": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null
+      },
+      "generation": {
+        "prompt": "Use case: stylized-concept. Create one chibi Chinese 卤味 food illustration. Place the requested cooked poultry piece on an ivory ceramic plate with a thin sky-blue rim. Represent homestyle soy-spice braising with a warm deep reddish mahogany, smooth skin and small reflections of glaze, plus a very thin dark amber trace of braising liquid against the meat. One tiny star anise on the plate edge can suggest the preparation without obscuring the cut. No herbs, chili or other side dishes. The plate is fully visible and centered with a clear margin. Single self-contained square illustration with a true transparent RGBA background and clean empty corners. No ground plane, external shadow, fog, outline halo or colored backdrop. Nothing touches the edges. No words, fake letters, logo, QR code, barcode, watermark, characters or hands. Use a gentle three-quarter overhead view, rounded Q-style food shapes, deep navy outlines, and larger simplified color areas that are easy to read at 44px. No realistic photography.\nA single soy-braised whole chicken wing curled in an open zigzag, visible shoulder drumette, flatter wing middle and tapered tip. The three segments are joined, not stacked on top of each other. Appetizing red-brown glaze. Make the sharp refold clearly different from a leg.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和无品牌透明包装。",
+        "source_file": "sources/prompts/PROJECT_POULTRY_SNACKS_20261210.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/braised-chicken-wing.c1696c8707f6c866.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 16036,
+          "sha256": "c1696c8707f6c8660d2037116ab70f2196c5d2db851557057def6bdb86871afb"
+        },
+        "512": {
+          "path": "assets/food-artwork/braised-chicken-wing.fd4ea802cb654616.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 39188,
+          "sha256": "fd4ea802cb654616538c80cc547557364c81c188f68b77df86686ca9cd5873ba"
+        }
+      }
+    },
+    {
+      "key": "pouched-braised-chicken-drumstick",
+      "name": "袋装卤鸡腿",
+      "aliases": [
+        "袋装鸡腿",
+        "真空包装卤鸡腿",
+        "包装鸡腿"
+      ],
+      "category": "meat_dish",
+      "recipe_ids": [
+        "catalog-pouched-braised-chicken-drumstick"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-pouched-braised-chicken-drumstick",
+          "name": "袋装卤鸡腿",
+          "category": "meat_dish",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/pouched-braised-chicken-drumstick.md",
+          "blob_sha": "c2e878e931cac7ad9b82f26a5d248e63c27ea963",
+          "origin": "project",
+          "version": "1",
+          "entry_type": "generic_food",
+          "details": {
+            "introduction": "项目整理的通用食品参考。插画展示透明独立袋装的酱卤熟食，采用无品牌包装示意。",
+            "difficulty": null,
+            "sections": [
+              {
+                "heading": "食品范围",
+                "markdown": "带骨带皮的鸡小腿，也就是全鸡腿的下段。图示为一袋一件，封口与色带用于区分袋装形态。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "袋中成品可能包含骨头及附着卤汁。净含量以实际商品标签为准，食用份量按实际食用部分称量。"
+              },
+              {
+                "heading": "营养资料",
+                "markdown": "此条目暂缺可核验的通用成品营养参考。具体商品的营养按对应地区、产品和规格的标签记录。"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "serving_g": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null
+      },
+      "generation": {
+        "prompt": "Use case: stylized-concept. Create one generic, unbranded Chinese ready-to-eat poultry snack illustration, shown sealed in a single clear flexible vacuum-sealed retail pouch. Use the clear window to reveal one fully cooked soy-braised poultry piece with deep russet glaze and its distinctly shaped silhouette. The tall rounded rectangular pack has a fully visible wide crimp-sealed border, a broad small blank colored top band and one matching thin base strip, clear reflections only along the edges, and a few simplified tight film folds. Show just the one unopened pouch at a mild diagonal, with no plate, bowl, utensils, or unpackaged food. Do not add any text or mock text on the colored band. Single self-contained square illustration with a true transparent RGBA background and clean empty corners. No ground plane, external shadow, fog, outline halo or colored backdrop. Nothing touches the edges. No words, fake letters, logo, QR code, barcode, watermark, characters or hands. Use a gentle three-quarter overhead view, rounded Q-style food shapes, deep navy outlines, and larger simplified color areas that are easy to read at 44px. No realistic photography.\nThe pouch has muted golden-amber blank colored header and ridged pale cream edges. In the window, one round-headed little chicken drumstick tapering toward a short ankle tip is clearly visible, no thigh and no other pieces.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和无品牌透明包装。",
+        "source_file": "sources/prompts/PROJECT_POULTRY_SNACKS_20261210.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/pouched-braised-chicken-drumstick.aea9ab929eb90305.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14774,
+          "sha256": "aea9ab929eb903058f024c9b3cca09243f1652ac460e73498956320a49c6d0a0"
+        },
+        "512": {
+          "path": "assets/food-artwork/pouched-braised-chicken-drumstick.7caec208b64306a3.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 35742,
+          "sha256": "7caec208b64306a38123e19d7dfc6a05d906d659f72d28b2375d99e4370cfc27"
+        }
+      }
+    },
+    {
+      "key": "pouched-braised-duck-leg",
+      "name": "袋装卤鸭腿",
+      "aliases": [
+        "袋装鸭腿",
+        "真空包装卤鸭腿",
+        "包装鸭腿"
+      ],
+      "category": "meat_dish",
+      "recipe_ids": [
+        "catalog-pouched-braised-duck-leg"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-pouched-braised-duck-leg",
+          "name": "袋装卤鸭腿",
+          "category": "meat_dish",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/pouched-braised-duck-leg.md",
+          "blob_sha": "86bd763037e05c577a1f86a0b9a38e903337e416",
+          "origin": "project",
+          "version": "1",
+          "entry_type": "generic_food",
+          "details": {
+            "introduction": "项目整理的通用食品参考。插画展示透明独立袋装的酱卤熟食，采用无品牌包装示意。",
+            "difficulty": null,
+            "sections": [
+              {
+                "heading": "食品范围",
+                "markdown": "带骨带皮的鸭腿，包括相连的大腿和小腿。图示为一袋一件，封口与色带用于区分袋装形态。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "袋中成品可能包含骨头及附着卤汁。净含量以实际商品标签为准，食用份量按实际食用部分称量。"
+              },
+              {
+                "heading": "营养资料",
+                "markdown": "此条目暂缺可核验的通用成品营养参考。具体商品的营养按对应地区、产品和规格的标签记录。"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "serving_g": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null
+      },
+      "generation": {
+        "prompt": "Use case: stylized-concept. Create one generic, unbranded Chinese ready-to-eat poultry snack illustration, shown sealed in a single clear flexible vacuum-sealed retail pouch. Use the clear window to reveal one fully cooked soy-braised poultry piece with deep russet glaze and its distinctly shaped silhouette. The tall rounded rectangular pack has a fully visible wide crimp-sealed border, a broad small blank colored top band and one matching thin base strip, clear reflections only along the edges, and a few simplified tight film folds. Show just the one unopened pouch at a mild diagonal, with no plate, bowl, utensils, or unpackaged food. Do not add any text or mock text on the colored band. Single self-contained square illustration with a true transparent RGBA background and clean empty corners. No ground plane, external shadow, fog, outline halo or colored backdrop. Nothing touches the edges. No words, fake letters, logo, QR code, barcode, watermark, characters or hands. Use a gentle three-quarter overhead view, rounded Q-style food shapes, deep navy outlines, and larger simplified color areas that are easy to read at 44px. No realistic photography.\nThe pouch has a muted burnt-red blank colored header and matching edging. Inside show one distinctive broad low triangular duck thigh continuous with a slim slanting lower shank and a short pale joint at the end. The exposed broad portion has dark mahogany-brown skin, the outline stays readable.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和无品牌透明包装。",
+        "source_file": "sources/prompts/PROJECT_POULTRY_SNACKS_20261210.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/pouched-braised-duck-leg.b53889c6a20a78bb.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14900,
+          "sha256": "b53889c6a20a78bbc7c199f7a563130042010c7c622b96387634631c80735cf3"
+        },
+        "512": {
+          "path": "assets/food-artwork/pouched-braised-duck-leg.2c30ce150ae20381.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 34900,
+          "sha256": "2c30ce150ae20381b01c337e358432655bd730391a0aa397242617cae530d5a9"
+        }
+      }
+    },
+    {
+      "key": "pouched-braised-chicken-wing",
+      "name": "袋装卤鸡翅",
+      "aliases": [
+        "袋装鸡翅",
+        "真空包装卤鸡翅",
+        "包装鸡翅"
+      ],
+      "category": "meat_dish",
+      "recipe_ids": [
+        "catalog-pouched-braised-chicken-wing"
+      ],
+      "illustration_only": true,
+      "reference_recipes": [
+        {
+          "id": "catalog-pouched-braised-chicken-wing",
+          "name": "袋装卤鸡翅",
+          "category": "meat_dish",
+          "url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/pouched-braised-chicken-wing.md",
+          "blob_sha": "47da27772d38e704886c48f5e4ab22c8354776e8",
+          "origin": "project",
+          "version": "1",
+          "entry_type": "generic_food",
+          "details": {
+            "introduction": "项目整理的通用食品参考。插画展示透明独立袋装的酱卤熟食，采用无品牌包装示意。",
+            "difficulty": null,
+            "sections": [
+              {
+                "heading": "食品范围",
+                "markdown": "带骨带皮的鸡全翅，包括相连的翅根、翅中和翅尖。图示为一袋一件，封口与色带用于区分袋装形态。"
+              },
+              {
+                "heading": "份量与使用",
+                "markdown": "袋中成品可能包含骨头及附着卤汁。净含量以实际商品标签为准，食用份量按实际食用部分称量。"
+              },
+              {
+                "heading": "营养资料",
+                "markdown": "此条目暂缺可核验的通用成品营养参考。具体商品的营养按对应地区、产品和规格的标签记录。"
+              }
+            ]
+          }
+        }
+      ],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "serving_g": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null
+      },
+      "generation": {
+        "prompt": "Use case: stylized-concept. Create one generic, unbranded Chinese ready-to-eat poultry snack illustration, shown sealed in a single clear flexible vacuum-sealed retail pouch. Use the clear window to reveal one fully cooked soy-braised poultry piece with deep russet glaze and its distinctly shaped silhouette. The tall rounded rectangular pack has a fully visible wide crimp-sealed border, a broad small blank colored top band and one matching thin base strip, clear reflections only along the edges, and a few simplified tight film folds. Show just the one unopened pouch at a mild diagonal, with no plate, bowl, utensils, or unpackaged food. Do not add any text or mock text on the colored band. Single self-contained square illustration with a true transparent RGBA background and clean empty corners. No ground plane, external shadow, fog, outline halo or colored backdrop. Nothing touches the edges. No words, fake letters, logo, QR code, barcode, watermark, characters or hands. Use a gentle three-quarter overhead view, rounded Q-style food shapes, deep navy outlines, and larger simplified color areas that are easy to read at 44px. No realistic photography.\nThe pouch has a muted dark blue-green blank colored header and matching edging. Inside show a single chicken whole wing curved with clear bends, visible thick shoulder, flat middle and skinny tapered point. The wing is warm chestnut. Keep the edges of the pouch light and navy-defined so the dark meat remains distinct.",
+        "correction": null,
+        "tool": "image_gen",
+        "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和无品牌透明包装。",
+        "source_file": "sources/prompts/PROJECT_POULTRY_SNACKS_20261210.json"
+      },
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/pouched-braised-chicken-wing.5209be161cedf53f.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14972,
+          "sha256": "5209be161cedf53f0bcc2d9de6ca332f88d98f967ea28123894160ef163ac215"
+        },
+        "512": {
+          "path": "assets/food-artwork/pouched-braised-chicken-wing.bd2d1e48122739a5.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 35786,
+          "sha256": "bd2d1e48122739a5b6f44d94c72a63e0e42eeff49433d8891cd61ae1faf36a88"
+        }
+      }
     }
   ],
   "recipes": [
@@ -137629,6 +138668,110 @@
       "category": "vegetable_dish",
       "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cucumber-dougan-salad.md",
       "artwork_key": "cucumber-dougan-salad",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-roasted-chicken-drumstick",
+      "name": "原味烤鸡小腿",
+      "category": "meat_dish",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/roasted-chicken-drumstick.md",
+      "artwork_key": "roasted-chicken-drumstick",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-roasted-chicken-whole-leg",
+      "name": "原味烤全鸡腿",
+      "category": "meat_dish",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/roasted-chicken-whole-leg.md",
+      "artwork_key": "roasted-chicken-whole-leg",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-roasted-duck-leg",
+      "name": "原味烤鸭腿",
+      "category": "meat_dish",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/roasted-duck-leg.md",
+      "artwork_key": "roasted-duck-leg",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-roasted-turkey-drumstick",
+      "name": "原味烤火鸡腿",
+      "category": "meat_dish",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/roasted-turkey-drumstick.md",
+      "artwork_key": "roasted-turkey-drumstick",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-roasted-whole-chicken-wing",
+      "name": "原味烤鸡全翅",
+      "category": "meat_dish",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/roasted-whole-chicken-wing.md",
+      "artwork_key": "roasted-whole-chicken-wing",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-roasted-chicken-wingette",
+      "name": "原味烤鸡翅中",
+      "category": "meat_dish",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/roasted-chicken-wingette.md",
+      "artwork_key": "roasted-chicken-wingette",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-roasted-chicken-drumette",
+      "name": "原味烤鸡翅根",
+      "category": "meat_dish",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/roasted-chicken-drumette.md",
+      "artwork_key": "roasted-chicken-drumette",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-braised-chicken-drumstick",
+      "name": "卤鸡腿",
+      "category": "meat_dish",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/braised-chicken-drumstick.md",
+      "artwork_key": "braised-chicken-drumstick",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-braised-duck-leg",
+      "name": "卤鸭腿",
+      "category": "meat_dish",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/braised-duck-leg.md",
+      "artwork_key": "braised-duck-leg",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-braised-chicken-wing",
+      "name": "卤鸡翅",
+      "category": "meat_dish",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/braised-chicken-wing.md",
+      "artwork_key": "braised-chicken-wing",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-pouched-braised-chicken-drumstick",
+      "name": "袋装卤鸡腿",
+      "category": "meat_dish",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/pouched-braised-chicken-drumstick.md",
+      "artwork_key": "pouched-braised-chicken-drumstick",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-pouched-braised-duck-leg",
+      "name": "袋装卤鸭腿",
+      "category": "meat_dish",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/pouched-braised-duck-leg.md",
+      "artwork_key": "pouched-braised-duck-leg",
+      "status": "ready"
+    },
+    {
+      "id": "catalog-pouched-braised-chicken-wing",
+      "name": "袋装卤鸡翅",
+      "category": "meat_dish",
+      "source_url": "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/pouched-braised-chicken-wing.md",
+      "artwork_key": "pouched-braised-chicken-wing",
       "status": "ready"
     }
   ]

@@ -1873,7 +1873,9 @@
     {
       "key": "dish-41754f839cbf",
       "name": "辣椒炒肉",
-      "aliases": [],
+      "aliases": [
+        "青椒炒肉"
+      ],
       "recipe_ids": [
         "howtocook-41754f839cbf"
       ],
@@ -5300,6 +5302,172 @@
         "catalog-cucumber-dougan-salad"
       ],
       "source_file": "sources/artwork/originals/cucumber-dougan-salad.png"
+    },
+    {
+      "key": "roasted-chicken-drumstick",
+      "name": "原味烤鸡小腿",
+      "aliases": [
+        "鸡小腿",
+        "熟鸡小腿",
+        "小鸡腿"
+      ],
+      "recipe_ids": [
+        "catalog-roasted-chicken-drumstick"
+      ],
+      "source_file": "sources/artwork/originals/roasted-chicken-drumstick.png"
+    },
+    {
+      "key": "roasted-chicken-whole-leg",
+      "name": "原味烤全鸡腿",
+      "aliases": [
+        "全鸡腿",
+        "烤全鸡腿",
+        "熟全鸡腿"
+      ],
+      "recipe_ids": [
+        "catalog-roasted-chicken-whole-leg"
+      ],
+      "source_file": "sources/artwork/originals/roasted-chicken-whole-leg.png"
+    },
+    {
+      "key": "roasted-duck-leg",
+      "name": "原味烤鸭腿",
+      "aliases": [
+        "鸭腿",
+        "熟鸭腿",
+        "带皮鸭腿"
+      ],
+      "recipe_ids": [
+        "catalog-roasted-duck-leg"
+      ],
+      "source_file": "sources/artwork/originals/roasted-duck-leg.png"
+    },
+    {
+      "key": "roasted-turkey-drumstick",
+      "name": "原味烤火鸡腿",
+      "aliases": [
+        "火鸡腿",
+        "熟火鸡腿",
+        "火鸡小腿"
+      ],
+      "recipe_ids": [
+        "catalog-roasted-turkey-drumstick"
+      ],
+      "source_file": "sources/artwork/originals/roasted-turkey-drumstick.png"
+    },
+    {
+      "key": "roasted-whole-chicken-wing",
+      "name": "原味烤鸡全翅",
+      "aliases": [
+        "鸡全翅",
+        "全鸡翅",
+        "熟鸡全翅"
+      ],
+      "recipe_ids": [
+        "catalog-roasted-whole-chicken-wing"
+      ],
+      "source_file": "sources/artwork/originals/roasted-whole-chicken-wing.png"
+    },
+    {
+      "key": "roasted-chicken-wingette",
+      "name": "原味烤鸡翅中",
+      "aliases": [
+        "鸡翅中",
+        "熟鸡翅中",
+        "鸡中翅"
+      ],
+      "recipe_ids": [
+        "catalog-roasted-chicken-wingette"
+      ],
+      "source_file": "sources/artwork/originals/roasted-chicken-wingette.png"
+    },
+    {
+      "key": "roasted-chicken-drumette",
+      "name": "原味烤鸡翅根",
+      "aliases": [
+        "鸡翅根",
+        "熟鸡翅根",
+        "鸡小翅"
+      ],
+      "recipe_ids": [
+        "catalog-roasted-chicken-drumette"
+      ],
+      "source_file": "sources/artwork/originals/roasted-chicken-drumette.png"
+    },
+    {
+      "key": "braised-chicken-drumstick",
+      "name": "卤鸡腿",
+      "aliases": [
+        "散装卤鸡腿",
+        "酱卤鸡腿"
+      ],
+      "recipe_ids": [
+        "catalog-braised-chicken-drumstick"
+      ],
+      "source_file": "sources/artwork/originals/braised-chicken-drumstick.png"
+    },
+    {
+      "key": "braised-duck-leg",
+      "name": "卤鸭腿",
+      "aliases": [
+        "散装卤鸭腿",
+        "酱卤鸭腿"
+      ],
+      "recipe_ids": [
+        "catalog-braised-duck-leg"
+      ],
+      "source_file": "sources/artwork/originals/braised-duck-leg.png"
+    },
+    {
+      "key": "braised-chicken-wing",
+      "name": "卤鸡翅",
+      "aliases": [
+        "散装卤鸡翅",
+        "酱卤鸡翅"
+      ],
+      "recipe_ids": [
+        "catalog-braised-chicken-wing"
+      ],
+      "source_file": "sources/artwork/originals/braised-chicken-wing.png"
+    },
+    {
+      "key": "pouched-braised-chicken-drumstick",
+      "name": "袋装卤鸡腿",
+      "aliases": [
+        "袋装鸡腿",
+        "真空包装卤鸡腿",
+        "包装鸡腿"
+      ],
+      "recipe_ids": [
+        "catalog-pouched-braised-chicken-drumstick"
+      ],
+      "source_file": "sources/artwork/originals/pouched-braised-chicken-drumstick.png"
+    },
+    {
+      "key": "pouched-braised-duck-leg",
+      "name": "袋装卤鸭腿",
+      "aliases": [
+        "袋装鸭腿",
+        "真空包装卤鸭腿",
+        "包装鸭腿"
+      ],
+      "recipe_ids": [
+        "catalog-pouched-braised-duck-leg"
+      ],
+      "source_file": "sources/artwork/originals/pouched-braised-duck-leg.png"
+    },
+    {
+      "key": "pouched-braised-chicken-wing",
+      "name": "袋装卤鸡翅",
+      "aliases": [
+        "袋装鸡翅",
+        "真空包装卤鸡翅",
+        "包装鸡翅"
+      ],
+      "recipe_ids": [
+        "catalog-pouched-braised-chicken-wing"
+      ],
+      "source_file": "sources/artwork/originals/pouched-braised-chicken-wing.png"
     }
   ],
   "batches": [
@@ -5331,6 +5499,8 @@
     "wikibooks-cookbook-003",
     "project-steamed-rice-pastries-20261127",
     "project-street-snacks-20261127",
-    "project-dougan-20261204"
+    "project-dougan-20261204",
+    "project-poultry-cuts-20261210",
+    "project-poultry-snacks-20261210"
   ]
 }

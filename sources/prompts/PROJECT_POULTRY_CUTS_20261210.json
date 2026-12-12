@@ -1,0 +1,183 @@
+{
+  "schema_version": 1,
+  "batch_id": "project-poultry-cuts-20261210",
+  "tool": "image_gen",
+  "style_reference": "Q 版菜谱图鉴，深蓝轮廓、浅蓝边餐具与真实透明背景",
+  "artworks": [
+    {
+      "key": "roasted-chicken-drumstick",
+      "name": "原味烤鸡小腿",
+      "aliases": [
+        "鸡小腿",
+        "熟鸡小腿",
+        "小鸡腿"
+      ],
+      "recipe_id": "catalog-roasted-chicken-drumstick",
+      "original": "sources/artwork/originals/roasted-chicken-drumstick.png",
+      "status": "approved",
+      "prompt": "Use case: stylized-concept. Create one isolated square Q-style food spot illustration for a Chinese recipe and food reference catalog. Show exactly the requested plain cooked poultry cut on a small plain ivory ceramic plate with a narrow light sky-blue rim. Three-quarter overhead view. Clean thick continuous dark navy-blue outlines, rounded chibi forms, understated soft dimension, roasted golden or amber skin, a few broad toasted patches, and a strong readable silhouette at 44px. Visually describe the shape of the cut itself. Center the fully visible plate inside the frame with about 8 percent space around it, no crop. The single piece of poultry should dominate the plate. True clean alpha transparency around the plate, including corners, with no floor, table, cast shadow, glow, vignette, texture or backdrop. No lettering, branding, faces, gore, tools, garnish, sauce, crumbs, extra food, or extra poultry pieces. Render a food illustration, not a photograph. Keep the small plate rim visible and scale the anatomy to the food, without cartoonishly enlarging bones.\nExactly one ordinary bone-in, skin-on chicken DRUMSTICK, the lower leg cut ONLY. Draw a clear compact rounded teardrop of warm golden chicken near the top left, narrowing smoothly toward a short small pale ankle-bone nub at lower right. One straight single bone axis, no upper thigh attached, no bend into a second segment. Moderate small shape, soft appetizing honey tones, dry roasted not battered.",
+      "category": "meat_dish",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-10",
+        "original_sha256": "488cec9cc65b7f10cc5ef7181ef7ec7cf0f2b88c91c38f17a54556672139f99b",
+        "checks": [
+          "已查看原稿与 44px 预览，主体及餐盘完整，背景具有真实透明通道。",
+          "单段鸡小腿为圆头到细踝的外形，与连接大腿的全鸡腿区分。"
+        ]
+      },
+      "review": "sources/artwork/reviews/6b29e09cd402.json"
+    },
+    {
+      "key": "roasted-chicken-whole-leg",
+      "name": "原味烤全鸡腿",
+      "aliases": [
+        "全鸡腿",
+        "烤全鸡腿",
+        "熟全鸡腿"
+      ],
+      "recipe_id": "catalog-roasted-chicken-whole-leg",
+      "original": "sources/artwork/originals/roasted-chicken-whole-leg.png",
+      "status": "approved",
+      "prompt": "Use case: stylized-concept. Create one isolated square Q-style food spot illustration for a Chinese recipe and food reference catalog. Show exactly the requested plain cooked poultry cut on a small plain ivory ceramic plate with a narrow light sky-blue rim. Three-quarter overhead view. Clean thick continuous dark navy-blue outlines, rounded chibi forms, understated soft dimension, roasted golden or amber skin, a few broad toasted patches, and a strong readable silhouette at 44px. Visually describe the shape of the cut itself. Center the fully visible plate inside the frame with about 8 percent space around it, no crop. The single piece of poultry should dominate the plate. True clean alpha transparency around the plate, including corners, with no floor, table, cast shadow, glow, vignette, texture or backdrop. No lettering, branding, faces, gore, tools, garnish, sauce, crumbs, extra food, or extra poultry pieces. Render a food illustration, not a photograph. Keep the small plate rim visible and scale the anatomy to the food, without cartoonishly enlarging bones.\nExactly one ordinary bone-in, skin-on chicken WHOLE LEG with both a broad flat chicken thigh and its attached plump lower drumstick, forming an obvious rounded obtuse angle at the knee. A broad wide triangular thigh makes the left part; a curved lower drumstick extends down to the right with a short pale ankle tip. They meet in one continuous skin surface. Golden dry roasted pale amber chicken; this is a chicken leg quarter with no back/rib attached.",
+      "category": "meat_dish",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-10",
+        "original_sha256": "e76b568add9acf15069078f024a10014dfcfabd62d616e6cca9131e84d1e69e2",
+        "checks": [
+          "已查看原稿与 44px 预览，主体及餐盘完整，背景具有真实透明通道。",
+          "宽扁的上腿和细长的下腿相连，呈清楚的转折。"
+        ]
+      },
+      "review": "sources/artwork/reviews/6b29e09cd402.json"
+    },
+    {
+      "key": "roasted-duck-leg",
+      "name": "原味烤鸭腿",
+      "aliases": [
+        "鸭腿",
+        "熟鸭腿",
+        "带皮鸭腿"
+      ],
+      "recipe_id": "catalog-roasted-duck-leg",
+      "original": "sources/artwork/originals/roasted-duck-leg.png",
+      "status": "approved",
+      "prompt": "Use case: stylized-concept. Create one isolated square Q-style food spot illustration for a Chinese recipe and food reference catalog. Show exactly the requested plain cooked poultry cut on a small plain ivory ceramic plate with a narrow light sky-blue rim. Three-quarter overhead view. Clean thick continuous dark navy-blue outlines, rounded chibi forms, understated soft dimension, roasted golden or amber skin, a few broad toasted patches, and a strong readable silhouette at 44px. Visually describe the shape of the cut itself. Center the fully visible plate inside the frame with about 8 percent space around it, no crop. The single piece of poultry should dominate the plate. True clean alpha transparency around the plate, including corners, with no floor, table, cast shadow, glow, vignette, texture or backdrop. No lettering, branding, faces, gore, tools, garnish, sauce, crumbs, extra food, or extra poultry pieces. Render a food illustration, not a photograph. Keep the small plate rim visible and scale the anatomy to the food, without cartoonishly enlarging bones.\nExactly one bone-in skin-on roasted DUCK LEG, thigh and attached lower leg in one piece. Rounded flattened broad triangle of darker deep russet roasted duck skin with fine subtle crisp texture, tapering into a comparatively slim long lower shank and a small smooth pale terminal bone. The thigh is low and broad, not a chicken drumstick bulb; stronger deep reddish brown on skin and warm amber along the edges. No cuts in the skin.",
+      "category": "meat_dish",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-10",
+        "original_sha256": "fa5a77cc0bd2113eff7cb0faca8ba65dc7b6ed9a054b11f17609039da5fef094",
+        "checks": [
+          "已查看原稿与 44px 预览，主体及餐盘完整，背景具有真实透明通道。",
+          "深红棕的鸭皮、宽而扁的腿肉和细长的下段清楚。"
+        ]
+      },
+      "review": "sources/artwork/reviews/6b29e09cd402.json"
+    },
+    {
+      "key": "roasted-turkey-drumstick",
+      "name": "原味烤火鸡腿",
+      "aliases": [
+        "火鸡腿",
+        "熟火鸡腿",
+        "火鸡小腿"
+      ],
+      "recipe_id": "catalog-roasted-turkey-drumstick",
+      "original": "sources/artwork/originals/roasted-turkey-drumstick.png",
+      "status": "approved",
+      "prompt": "Use case: stylized-concept. Create one isolated square Q-style food spot illustration for a Chinese recipe and food reference catalog. Show exactly the requested plain cooked poultry cut on a small plain ivory ceramic plate with a narrow light sky-blue rim. Three-quarter overhead view. Clean thick continuous dark navy-blue outlines, rounded chibi forms, understated soft dimension, roasted golden or amber skin, a few broad toasted patches, and a strong readable silhouette at 44px. Visually describe the shape of the cut itself. Center the fully visible plate inside the frame with about 8 percent space around it, no crop. The single piece of poultry should dominate the plate. True clean alpha transparency around the plate, including corners, with no floor, table, cast shadow, glow, vignette, texture or backdrop. No lettering, branding, faces, gore, tools, garnish, sauce, crumbs, extra food, or extra poultry pieces. Render a food illustration, not a photograph. Keep the small plate rim visible and scale the anatomy to the food, without cartoonishly enlarging bones.\nExactly one large roasted TURKEY DRUMSTICK, lower leg only. Longer and meatier than chicken, visibly elongated tapered dark-bronze drumstick with a large rounded upper side, slightly uneven lengthwise contours and a chunky ankle knuckle with a short pale bone tip. Fill an oval plate diagonally. Roasted without coating or glaze, amber-bronze skin, gentle texture.",
+      "category": "meat_dish",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-10",
+        "original_sha256": "a303c60e427992676060758d1dfae87c34f1bb807acf5b5950b24e6b9ebc0a6c",
+        "checks": [
+          "已查看原稿与 44px 预览，主体及餐盘完整，背景具有真实透明通道。",
+          "肉段厚实且向粗踝端收拢，保持单段轮廓。"
+        ]
+      },
+      "review": "sources/artwork/reviews/6b29e09cd402.json"
+    },
+    {
+      "key": "roasted-whole-chicken-wing",
+      "name": "原味烤鸡全翅",
+      "aliases": [
+        "鸡全翅",
+        "全鸡翅",
+        "熟鸡全翅"
+      ],
+      "recipe_id": "catalog-roasted-whole-chicken-wing",
+      "original": "sources/artwork/originals/roasted-whole-chicken-wing.png",
+      "status": "approved",
+      "prompt": "Use case: stylized-concept. Create one isolated square Q-style food spot illustration for a Chinese recipe and food reference catalog. Show exactly the requested plain cooked poultry cut on a small plain ivory ceramic plate with a narrow light sky-blue rim. Three-quarter overhead view. Clean thick continuous dark navy-blue outlines, rounded chibi forms, understated soft dimension, roasted golden or amber skin, a few broad toasted patches, and a strong readable silhouette at 44px. Visually describe the shape of the cut itself. Center the fully visible plate inside the frame with about 8 percent space around it, no crop. The single piece of poultry should dominate the plate. True clean alpha transparency around the plate, including corners, with no floor, table, cast shadow, glow, vignette, texture or backdrop. No lettering, branding, faces, gore, tools, garnish, sauce, crumbs, extra food, or extra poultry pieces. Render a food illustration, not a photograph. Keep the small plate rim visible and scale the anatomy to the food, without cartoonishly enlarging bones.\nExactly one WHOLE roast chicken wing with all three attached sections and a clearly folded zig-zag silhouette: the rounded thick proximal drumette, a flatter parallel-sided mid-wing, then its narrow gently pointed wingtip forming a clear terminal taper. One continuous 3-jointed piece, arranged at a mild angle so all three sections are visible and none is hidden. Golden roasted skin, small natural wrinkle lines only.",
+      "category": "meat_dish",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-10",
+        "original_sha256": "97581f64158fd29da18782cd6857c271e1074860df59dade48536018e698bd47",
+        "checks": [
+          "已查看原稿与 44px 预览，主体及餐盘完整，背景具有真实透明通道。",
+          "粗翅根、较扁的翅中和尖窄的翅尖组成连续全翅。"
+        ]
+      },
+      "review": "sources/artwork/reviews/6b29e09cd402.json"
+    },
+    {
+      "key": "roasted-chicken-wingette",
+      "name": "原味烤鸡翅中",
+      "aliases": [
+        "鸡翅中",
+        "熟鸡翅中",
+        "鸡中翅"
+      ],
+      "recipe_id": "catalog-roasted-chicken-wingette",
+      "original": "sources/artwork/originals/roasted-chicken-wingette.png",
+      "status": "approved",
+      "prompt": "Use case: stylized-concept. Create one isolated square Q-style food spot illustration for a Chinese recipe and food reference catalog. Show exactly the requested plain cooked poultry cut on a small plain ivory ceramic plate with a narrow light sky-blue rim. Three-quarter overhead view. Clean thick continuous dark navy-blue outlines, rounded chibi forms, understated soft dimension, roasted golden or amber skin, a few broad toasted patches, and a strong readable silhouette at 44px. Visually describe the shape of the cut itself. Center the fully visible plate inside the frame with about 8 percent space around it, no crop. The single piece of poultry should dominate the plate. True clean alpha transparency around the plate, including corners, with no floor, table, cast shadow, glow, vignette, texture or backdrop. No lettering, branding, faces, gore, tools, garnish, sauce, crumbs, extra food, or extra poultry pieces. Render a food illustration, not a photograph. Keep the small plate rim visible and scale the anatomy to the food, without cartoonishly enlarging bones.\nExactly one chicken wing FLAT, mid-wing second segment only. A slim flattened elongated rectangle with mildly rounded short ends and a small natural arch between two nearly parallel sides; the shape implies two slender parallel bones under the skin. Small warmer gold patches. No tapered wingtip, no attached drumette, no pair of wings, no trench exposing bones, no visible bones protruding.",
+      "category": "meat_dish",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-10",
+        "original_sha256": "e3e03966e3fa5d840574769783f49ec21fb23e3cb910feaabcd4db3e755a6f1a",
+        "checks": [
+          "已查看原稿与 44px 预览，主体及餐盘完整，背景具有真实透明通道。",
+          "翅中呈扁长单节轮廓，端部清楚。"
+        ]
+      },
+      "review": "sources/artwork/reviews/6b29e09cd402.json"
+    },
+    {
+      "key": "roasted-chicken-drumette",
+      "name": "原味烤鸡翅根",
+      "aliases": [
+        "鸡翅根",
+        "熟鸡翅根",
+        "鸡小翅"
+      ],
+      "recipe_id": "catalog-roasted-chicken-drumette",
+      "original": "sources/artwork/originals/roasted-chicken-drumette.png",
+      "status": "approved",
+      "prompt": "Use case: stylized-concept. Create one isolated square Q-style food spot illustration for a Chinese recipe and food reference catalog. Show exactly the requested plain cooked poultry cut on a small plain ivory ceramic plate with a narrow light sky-blue rim. Three-quarter overhead view. Clean thick continuous dark navy-blue outlines, rounded chibi forms, understated soft dimension, roasted golden or amber skin, a few broad toasted patches, and a strong readable silhouette at 44px. Visually describe the shape of the cut itself. Center the fully visible plate inside the frame with about 8 percent space around it, no crop. The single piece of poultry should dominate the plate. True clean alpha transparency around the plate, including corners, with no floor, table, cast shadow, glow, vignette, texture or backdrop. No lettering, branding, faces, gore, tools, garnish, sauce, crumbs, extra food, or extra poultry pieces. Render a food illustration, not a photograph. Keep the small plate rim visible and scale the anatomy to the food, without cartoonishly enlarging bones.\nExactly one small chicken wing DRUMETTE, the shoulder segment of a wing. Make a short asymmetrical triangular mound of roasted chicken with a broad curved upper joint and short taper to a small rounded nipple-like joint, as compact as a small short drumstick but with no visibly bare shank or long bone. Slightly diagonal, warm golden-brown. No other attached wing segments.",
+      "category": "meat_dish",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-10",
+        "original_sha256": "c28c8722b909b2b997d13b6e55b8a93209c57a4cde3be70f00c44ab76532d0f5",
+        "checks": [
+          "已查看原稿与 44px 预览，主体及餐盘完整，背景具有真实透明通道。",
+          "翅根短而上宽下窄，未附带翅中或翅尖。"
+        ]
+      },
+      "review": "sources/artwork/reviews/6b29e09cd402.json"
+    }
+  ]
+}

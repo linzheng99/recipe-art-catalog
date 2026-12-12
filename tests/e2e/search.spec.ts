@@ -1,6 +1,19 @@
 import { test, expect } from "@playwright/test";
 import { openCategoryFilters } from "./category-filters";
 
+test("搜青椒炒肉可打开辣椒炒肉及对应的营养参考", async ({ page }) => {
+  await page.goto("./catalog/");
+  await page.getByRole("searchbox").fill("青椒炒肉");
+  await page
+    .getByRole("button", { name: "查看辣椒炒肉插画详情", exact: true })
+    .click();
+  const dialog = page.getByRole("dialog", { name: "辣椒炒肉" });
+  await expect(
+    dialog.getByText("约 115.1 kcal / 100 g", { exact: true }),
+  ).toBeVisible();
+  await expect(page).toHaveURL(/\?dish=dish-41754f839cbf$/);
+});
+
 test("滚动菜谱图鉴时查询栏吸顶，仍可修改筛选", async ({ page }) => {
   await page.goto("./catalog/");
   const search = page.getByRole("searchbox");

@@ -1,6 +1,6 @@
 # 菜谱插画覆盖进度
 
-插画 549 张，覆盖 550 道菜，待生成 0 道。
+插画 562 张，覆盖 563 道菜，待生成 0 道。
 
 | 菜名 | 分类 | 状态 | 来源 |
 | --- | --- | --- | --- |
@@ -555,3 +555,16 @@
 | 芹菜炒豆干 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/celery-stir-fried-dougan.md) |
 | 青椒炒豆干 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/green-pepper-stir-fried-dougan.md) |
 | 黄瓜拌豆干 | vegetable_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/cucumber-dougan-salad.md) |
+| 原味烤鸡小腿 | meat_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/roasted-chicken-drumstick.md) |
+| 原味烤全鸡腿 | meat_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/roasted-chicken-whole-leg.md) |
+| 原味烤鸭腿 | meat_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/roasted-duck-leg.md) |
+| 原味烤火鸡腿 | meat_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/roasted-turkey-drumstick.md) |
+| 原味烤鸡全翅 | meat_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/roasted-whole-chicken-wing.md) |
+| 原味烤鸡翅中 | meat_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/roasted-chicken-wingette.md) |
+| 原味烤鸡翅根 | meat_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/roasted-chicken-drumette.md) |
+| 卤鸡腿 | meat_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/braised-chicken-drumstick.md) |
+| 卤鸭腿 | meat_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/braised-duck-leg.md) |
+| 卤鸡翅 | meat_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/braised-chicken-wing.md) |
+| 袋装卤鸡腿 | meat_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/pouched-braised-chicken-drumstick.md) |
+| 袋装卤鸭腿 | meat_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/pouched-braised-duck-leg.md) |
+| 袋装卤鸡翅 | meat_dish | ready | [源文档](https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/pouched-braised-chicken-wing.md) |

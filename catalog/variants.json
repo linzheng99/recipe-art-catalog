@@ -5153,7 +5153,9 @@
     {
       "key": "dish-41754f839cbf",
       "name": "辣椒炒肉",
-      "aliases": [],
+      "aliases": [
+        "青椒炒肉"
+      ],
       "recipe_ids": [
         "howtocook-41754f839cbf"
       ],
@@ -14084,6 +14086,380 @@
         }
       },
       "original_sha256": "834521751aafd426227476b286bc525084f42a539f996b6cfa4408d45efb5213"
+    },
+    {
+      "key": "roasted-chicken-drumstick",
+      "name": "原味烤鸡小腿",
+      "aliases": [
+        "鸡小腿",
+        "熟鸡小腿",
+        "小鸡腿"
+      ],
+      "recipe_ids": [
+        "catalog-roasted-chicken-drumstick"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/roasted-chicken-drumstick.6a6ea417cab1b774.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 13030,
+          "sha256": "6a6ea417cab1b7749a1d569ba9f02809118f43b03e2576b6f150ec00c9628557"
+        },
+        "512": {
+          "path": "assets/food-artwork/roasted-chicken-drumstick.9ccb8991b8fc4d67.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 32978,
+          "sha256": "9ccb8991b8fc4d67ba07d898462306ed4e91880e9fcf4adb7bbde3bdeea9b2c3"
+        }
+      },
+      "original_sha256": "488cec9cc65b7f10cc5ef7181ef7ec7cf0f2b88c91c38f17a54556672139f99b"
+    },
+    {
+      "key": "roasted-chicken-whole-leg",
+      "name": "原味烤全鸡腿",
+      "aliases": [
+        "全鸡腿",
+        "烤全鸡腿",
+        "熟全鸡腿"
+      ],
+      "recipe_ids": [
+        "catalog-roasted-chicken-whole-leg"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/roasted-chicken-whole-leg.27ed82a4cf635cef.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 16470,
+          "sha256": "27ed82a4cf635cef60b32778d07f4d686f0e3b6fc97f9f73683fb519e2af6ca7"
+        },
+        "512": {
+          "path": "assets/food-artwork/roasted-chicken-whole-leg.d1215c46f665998c.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 42756,
+          "sha256": "d1215c46f665998c53d3b4d32c57b9d7b365e000df53d410b0516f4a89afcedd"
+        }
+      },
+      "original_sha256": "e76b568add9acf15069078f024a10014dfcfabd62d616e6cca9131e84d1e69e2"
+    },
+    {
+      "key": "roasted-duck-leg",
+      "name": "原味烤鸭腿",
+      "aliases": [
+        "鸭腿",
+        "熟鸭腿",
+        "带皮鸭腿"
+      ],
+      "recipe_ids": [
+        "catalog-roasted-duck-leg"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/roasted-duck-leg.864b4fd9398ec089.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 17084,
+          "sha256": "864b4fd9398ec08921b3677776dbf6926cac61f74e708e6674d7d8d60db18a83"
+        },
+        "512": {
+          "path": "assets/food-artwork/roasted-duck-leg.3b5ed7bad42151d2.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 51782,
+          "sha256": "3b5ed7bad42151d29e9703df9d4a1f0bfedefc175a2fc5d8177ae4d6cfb577d3"
+        }
+      },
+      "original_sha256": "fa5a77cc0bd2113eff7cb0faca8ba65dc7b6ed9a054b11f17609039da5fef094"
+    },
+    {
+      "key": "roasted-turkey-drumstick",
+      "name": "原味烤火鸡腿",
+      "aliases": [
+        "火鸡腿",
+        "熟火鸡腿",
+        "火鸡小腿"
+      ],
+      "recipe_ids": [
+        "catalog-roasted-turkey-drumstick"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/roasted-turkey-drumstick.d756ef2effefcff3.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 15058,
+          "sha256": "d756ef2effefcff3d7a619bec96d5039740acaad28aa1291c3ba87ccb9289a41"
+        },
+        "512": {
+          "path": "assets/food-artwork/roasted-turkey-drumstick.f6aa83db0b527fa8.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 38636,
+          "sha256": "f6aa83db0b527fa8b9a58f0f446cd207131a561d2a381a8e35455ee9f717d797"
+        }
+      },
+      "original_sha256": "a303c60e427992676060758d1dfae87c34f1bb807acf5b5950b24e6b9ebc0a6c"
+    },
+    {
+      "key": "roasted-whole-chicken-wing",
+      "name": "原味烤鸡全翅",
+      "aliases": [
+        "鸡全翅",
+        "全鸡翅",
+        "熟鸡全翅"
+      ],
+      "recipe_ids": [
+        "catalog-roasted-whole-chicken-wing"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/roasted-whole-chicken-wing.2685396e7d271c40.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 16146,
+          "sha256": "2685396e7d271c403f84f2711228301c49209f5def5d973a3057a2b82a48c940"
+        },
+        "512": {
+          "path": "assets/food-artwork/roasted-whole-chicken-wing.318c639c019271f5.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 42998,
+          "sha256": "318c639c019271f539359b07ed5a002e96aaa23d4181550b4c4a3eb1ab71c7da"
+        }
+      },
+      "original_sha256": "97581f64158fd29da18782cd6857c271e1074860df59dade48536018e698bd47"
+    },
+    {
+      "key": "roasted-chicken-wingette",
+      "name": "原味烤鸡翅中",
+      "aliases": [
+        "鸡翅中",
+        "熟鸡翅中",
+        "鸡中翅"
+      ],
+      "recipe_ids": [
+        "catalog-roasted-chicken-wingette"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/roasted-chicken-wingette.2947d5ea642153b8.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14000,
+          "sha256": "2947d5ea642153b81203e816693c94cc90e61e0372e90d308979e17e2018d726"
+        },
+        "512": {
+          "path": "assets/food-artwork/roasted-chicken-wingette.3b0f0df21b281f7a.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 37754,
+          "sha256": "3b0f0df21b281f7a34a0bd78209d0263333cbb316eba3cd3b19ccdb2c673f335"
+        }
+      },
+      "original_sha256": "e3e03966e3fa5d840574769783f49ec21fb23e3cb910feaabcd4db3e755a6f1a"
+    },
+    {
+      "key": "roasted-chicken-drumette",
+      "name": "原味烤鸡翅根",
+      "aliases": [
+        "鸡翅根",
+        "熟鸡翅根",
+        "鸡小翅"
+      ],
+      "recipe_ids": [
+        "catalog-roasted-chicken-drumette"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/roasted-chicken-drumette.83638d7b0bd2c74c.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 13860,
+          "sha256": "83638d7b0bd2c74c5003214ad01409bb0424825941126601eb402120b1896596"
+        },
+        "512": {
+          "path": "assets/food-artwork/roasted-chicken-drumette.e29fb27dbd1deb80.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 35520,
+          "sha256": "e29fb27dbd1deb8004ebabf7429fa84f28c7c89f876ae1aa646e89b795bbc7bc"
+        }
+      },
+      "original_sha256": "c28c8722b909b2b997d13b6e55b8a93209c57a4cde3be70f00c44ab76532d0f5"
+    },
+    {
+      "key": "braised-chicken-drumstick",
+      "name": "卤鸡腿",
+      "aliases": [
+        "散装卤鸡腿",
+        "酱卤鸡腿"
+      ],
+      "recipe_ids": [
+        "catalog-braised-chicken-drumstick"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/braised-chicken-drumstick.933208c6e208c498.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 11458,
+          "sha256": "933208c6e208c498554381383430c33bcc4176c0a6ff7b73af3185e0e0c9f5a9"
+        },
+        "512": {
+          "path": "assets/food-artwork/braised-chicken-drumstick.35cdcec5b64176db.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 27308,
+          "sha256": "35cdcec5b64176db61636c6d31ddf7e9e732e66575d09f43f9a830daa4fa66a9"
+        }
+      },
+      "original_sha256": "807c739f6da5ed760497e5757881245a129f88ffdaa2124e9bdc6400dedd039f"
+    },
+    {
+      "key": "braised-duck-leg",
+      "name": "卤鸭腿",
+      "aliases": [
+        "散装卤鸭腿",
+        "酱卤鸭腿"
+      ],
+      "recipe_ids": [
+        "catalog-braised-duck-leg"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/braised-duck-leg.0c96afd0c8475430.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14922,
+          "sha256": "0c96afd0c847543097579c8d56cc336f69db372ace11bd138e92fc47754b3763"
+        },
+        "512": {
+          "path": "assets/food-artwork/braised-duck-leg.ed9be421cbb41ea4.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 37186,
+          "sha256": "ed9be421cbb41ea4910b9a038e67754fe6833052e8a70e6eb711f0d2289fdb1e"
+        }
+      },
+      "original_sha256": "3ada833c5095f55d63098d7bc3ce1d9e2096dab11e3d6c148558485c2d60961c"
+    },
+    {
+      "key": "braised-chicken-wing",
+      "name": "卤鸡翅",
+      "aliases": [
+        "散装卤鸡翅",
+        "酱卤鸡翅"
+      ],
+      "recipe_ids": [
+        "catalog-braised-chicken-wing"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/braised-chicken-wing.c1696c8707f6c866.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 16036,
+          "sha256": "c1696c8707f6c8660d2037116ab70f2196c5d2db851557057def6bdb86871afb"
+        },
+        "512": {
+          "path": "assets/food-artwork/braised-chicken-wing.fd4ea802cb654616.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 39188,
+          "sha256": "fd4ea802cb654616538c80cc547557364c81c188f68b77df86686ca9cd5873ba"
+        }
+      },
+      "original_sha256": "fecee576b349239f17033d218bf7a31d5583faf014bae42930c798ad8aade03a"
+    },
+    {
+      "key": "pouched-braised-chicken-drumstick",
+      "name": "袋装卤鸡腿",
+      "aliases": [
+        "袋装鸡腿",
+        "真空包装卤鸡腿",
+        "包装鸡腿"
+      ],
+      "recipe_ids": [
+        "catalog-pouched-braised-chicken-drumstick"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/pouched-braised-chicken-drumstick.aea9ab929eb90305.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14774,
+          "sha256": "aea9ab929eb903058f024c9b3cca09243f1652ac460e73498956320a49c6d0a0"
+        },
+        "512": {
+          "path": "assets/food-artwork/pouched-braised-chicken-drumstick.7caec208b64306a3.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 35742,
+          "sha256": "7caec208b64306a38123e19d7dfc6a05d906d659f72d28b2375d99e4370cfc27"
+        }
+      },
+      "original_sha256": "314857bcef5c48b813a0fcad8fdc269259cd8eefebbec9a99805712fbe1a2d09"
+    },
+    {
+      "key": "pouched-braised-duck-leg",
+      "name": "袋装卤鸭腿",
+      "aliases": [
+        "袋装鸭腿",
+        "真空包装卤鸭腿",
+        "包装鸭腿"
+      ],
+      "recipe_ids": [
+        "catalog-pouched-braised-duck-leg"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/pouched-braised-duck-leg.b53889c6a20a78bb.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14900,
+          "sha256": "b53889c6a20a78bbc7c199f7a563130042010c7c622b96387634631c80735cf3"
+        },
+        "512": {
+          "path": "assets/food-artwork/pouched-braised-duck-leg.2c30ce150ae20381.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 34900,
+          "sha256": "2c30ce150ae20381b01c337e358432655bd730391a0aa397242617cae530d5a9"
+        }
+      },
+      "original_sha256": "a2a86d01f7d488e175886674db7298fb54a4f6699bb2283ba4c1a79614709623"
+    },
+    {
+      "key": "pouched-braised-chicken-wing",
+      "name": "袋装卤鸡翅",
+      "aliases": [
+        "袋装鸡翅",
+        "真空包装卤鸡翅",
+        "包装鸡翅"
+      ],
+      "recipe_ids": [
+        "catalog-pouched-braised-chicken-wing"
+      ],
+      "variants": {
+        "256": {
+          "path": "assets/food-artwork/pouched-braised-chicken-wing.5209be161cedf53f.256.webp",
+          "width": 256,
+          "height": 256,
+          "bytes": 14972,
+          "sha256": "5209be161cedf53f0bcc2d9de6ca332f88d98f967ea28123894160ef163ac215"
+        },
+        "512": {
+          "path": "assets/food-artwork/pouched-braised-chicken-wing.bd2d1e48122739a5.512.webp",
+          "width": 512,
+          "height": 512,
+          "bytes": 35786,
+          "sha256": "bd2d1e48122739a5b6f44d94c72a63e0e42eeff49433d8891cd61ae1faf36a88"
+        }
+      },
+      "original_sha256": "4131916c949c896fd7ff5cc19130cf8b215e18ebcf30e0c28953b10639451f45"
     }
   ]
 }

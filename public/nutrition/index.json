@@ -3,11 +3,11 @@
   "rules_version": "nutrition-1.6.0",
   "source_commit": "0e106eea348c734fe1586f781202994439cf98a5",
   "coverage": {
-    "total": 550,
+    "total": 563,
     "direct_reference": 57,
     "recipe_estimate": 479,
     "candidate_pending": 0,
-    "missing_evidence": 14,
+    "missing_evidence": 27,
     "no_match": 0,
     "request_failed": 0,
     "not_assessed": 0
@@ -131423,6 +131423,396 @@
         "以 USDA 收录的Phoenix Bean 烟熏五香硬豆腐作五香豆干同类代理；加工、含水量和调味可能不同，不代表本地豆干或任意品牌的实测值。"
       ],
       "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-roasted-chicken-drumstick",
+      "artwork_key": "roasted-chicken-drumstick",
+      "name": "原味烤鸡小腿",
+      "batch_id": null,
+      "status": "missing_evidence",
+      "review_status": "reviewed_without_reference",
+      "blocker_code": "roasted_poultry_cut_reference_unverified",
+      "next_action": "核对对应烤熟鸡小腿、保留皮、剔除骨头的可食成分表条目。",
+      "evaluated_at": "2026-12-10",
+      "profile_ids": [],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null,
+        "requires_independent_match": true,
+        "reason": "no_approved_reference"
+      },
+      "reasons": [
+        "本批核对了原味烤鸡小腿的部位和可食范围，尚未核验相符的烤熟带皮成分记录。"
+      ],
+      "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-roasted-chicken-whole-leg",
+      "artwork_key": "roasted-chicken-whole-leg",
+      "name": "原味烤全鸡腿",
+      "batch_id": null,
+      "status": "missing_evidence",
+      "review_status": "reviewed_without_reference",
+      "blocker_code": "roasted_poultry_cut_reference_unverified",
+      "next_action": "核对覆盖大腿和小腿的整只烤熟鸡腿成分，不把单一部位的数值作为整腿数据。",
+      "evaluated_at": "2026-12-10",
+      "profile_ids": [],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null,
+        "requires_independent_match": true,
+        "reason": "no_approved_reference"
+      },
+      "reasons": [
+        "本批核对了原味烤全鸡腿的部位和可食范围，尚未核验相符的烤熟带皮成分记录。"
+      ],
+      "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-roasted-duck-leg",
+      "artwork_key": "roasted-duck-leg",
+      "name": "原味烤鸭腿",
+      "batch_id": null,
+      "status": "missing_evidence",
+      "review_status": "reviewed_without_reference",
+      "blocker_code": "roasted_poultry_cut_reference_unverified",
+      "next_action": "核对带皮烤熟鸭腿的成分，记录品种、可食部及烤后是否保留皮下脂肪。",
+      "evaluated_at": "2026-12-10",
+      "profile_ids": [],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null,
+        "requires_independent_match": true,
+        "reason": "no_approved_reference"
+      },
+      "reasons": [
+        "本批核对了原味烤鸭腿的部位和可食范围，尚未核验相符的烤熟带皮成分记录。"
+      ],
+      "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-roasted-turkey-drumstick",
+      "artwork_key": "roasted-turkey-drumstick",
+      "name": "原味烤火鸡腿",
+      "batch_id": null,
+      "status": "missing_evidence",
+      "review_status": "reviewed_without_reference",
+      "blocker_code": "roasted_poultry_cut_reference_unverified",
+      "next_action": "核对对应烤熟火鸡小腿的带皮可食部分，记录剔除骨头及粗硬肌腱的口径。",
+      "evaluated_at": "2026-12-10",
+      "profile_ids": [],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null,
+        "requires_independent_match": true,
+        "reason": "no_approved_reference"
+      },
+      "reasons": [
+        "本批核对了原味烤火鸡腿的部位和可食范围，尚未核验相符的烤熟带皮成分记录。"
+      ],
+      "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-roasted-whole-chicken-wing",
+      "artwork_key": "roasted-whole-chicken-wing",
+      "name": "原味烤鸡全翅",
+      "batch_id": null,
+      "status": "missing_evidence",
+      "review_status": "reviewed_without_reference",
+      "blocker_code": "roasted_poultry_cut_reference_unverified",
+      "next_action": "寻找明确涵盖翅根、翅中及翅尖的烤熟全翅成分，核对各部位的可食口径。",
+      "evaluated_at": "2026-12-10",
+      "profile_ids": [],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null,
+        "requires_independent_match": true,
+        "reason": "no_approved_reference"
+      },
+      "reasons": [
+        "本批核对了原味烤鸡全翅的部位和可食范围，尚未核验相符的烤熟带皮成分记录。"
+      ],
+      "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-roasted-chicken-wingette",
+      "artwork_key": "roasted-chicken-wingette",
+      "name": "原味烤鸡翅中",
+      "batch_id": null,
+      "status": "missing_evidence",
+      "review_status": "reviewed_without_reference",
+      "blocker_code": "roasted_poultry_cut_reference_unverified",
+      "next_action": "核对只包含烤熟翅中且保留皮的可食成分，区分带骨毛重与去骨净重。",
+      "evaluated_at": "2026-12-10",
+      "profile_ids": [],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null,
+        "requires_independent_match": true,
+        "reason": "no_approved_reference"
+      },
+      "reasons": [
+        "本批核对了原味烤鸡翅中的部位和可食范围，尚未核验相符的烤熟带皮成分记录。"
+      ],
+      "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-roasted-chicken-drumette",
+      "artwork_key": "roasted-chicken-drumette",
+      "name": "原味烤鸡翅根",
+      "batch_id": null,
+      "status": "missing_evidence",
+      "review_status": "reviewed_without_reference",
+      "blocker_code": "roasted_poultry_cut_reference_unverified",
+      "next_action": "核对只包含烤熟翅根且保留皮的可食成分，区分鸡腿下段与鸡翅肩段。",
+      "evaluated_at": "2026-12-10",
+      "profile_ids": [],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null,
+        "requires_independent_match": true,
+        "reason": "no_approved_reference"
+      },
+      "reasons": [
+        "本批核对了原味烤鸡翅根的部位和可食范围，尚未核验相符的烤熟带皮成分记录。"
+      ],
+      "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-braised-chicken-drumstick",
+      "artwork_key": "braised-chicken-drumstick",
+      "name": "卤鸡腿",
+      "batch_id": null,
+      "status": "missing_evidence",
+      "review_status": "reviewed_without_reference",
+      "blocker_code": "braised_poultry_cut_reference_unverified",
+      "next_action": "核对卤鸡腿的可食部成分，区分带皮与去皮、沥干状态和附着卤汁。",
+      "evaluated_at": "2026-12-10",
+      "profile_ids": [],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null,
+        "requires_independent_match": true,
+        "reason": "no_approved_reference"
+      },
+      "reasons": [
+        "卤鸡腿的部位和可食范围已记录，尚未核对到对应部位及酱卤做法的成品数据。"
+      ],
+      "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-braised-duck-leg",
+      "artwork_key": "braised-duck-leg",
+      "name": "卤鸭腿",
+      "batch_id": null,
+      "status": "missing_evidence",
+      "review_status": "reviewed_without_reference",
+      "blocker_code": "braised_poultry_cut_reference_unverified",
+      "next_action": "核对卤鸭腿的可食部成分，区分带皮与去皮、沥干状态和附着卤汁。",
+      "evaluated_at": "2026-12-10",
+      "profile_ids": [],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null,
+        "requires_independent_match": true,
+        "reason": "no_approved_reference"
+      },
+      "reasons": [
+        "卤鸭腿的部位和可食范围已记录，尚未核对到对应部位及酱卤做法的成品数据。"
+      ],
+      "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-braised-chicken-wing",
+      "artwork_key": "braised-chicken-wing",
+      "name": "卤鸡翅",
+      "batch_id": null,
+      "status": "missing_evidence",
+      "review_status": "reviewed_without_reference",
+      "blocker_code": "braised_poultry_cut_reference_unverified",
+      "next_action": "核对卤鸡翅的可食部成分，区分带皮与去皮、沥干状态和附着卤汁。",
+      "evaluated_at": "2026-12-10",
+      "profile_ids": [],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null,
+        "requires_independent_match": true,
+        "reason": "no_approved_reference"
+      },
+      "reasons": [
+        "卤鸡翅的部位和可食范围已记录，尚未核对到对应部位及酱卤做法的成品数据。"
+      ],
+      "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-pouched-braised-chicken-drumstick",
+      "artwork_key": "pouched-braised-chicken-drumstick",
+      "name": "袋装卤鸡腿",
+      "batch_id": null,
+      "status": "missing_evidence",
+      "review_status": "reviewed_without_reference",
+      "blocker_code": "packaged_poultry_product_not_specified",
+      "next_action": "若需查询某款商品，按销售地区、品牌和规格另建品牌记录，再核验标签及适用份量。",
+      "evaluated_at": "2026-12-10",
+      "profile_ids": [],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null,
+        "requires_independent_match": true,
+        "reason": "no_approved_reference"
+      },
+      "reasons": [
+        "袋装卤鸡腿为无品牌包装示意，品牌、配方、规格和标签均未指定。"
+      ],
+      "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-pouched-braised-duck-leg",
+      "artwork_key": "pouched-braised-duck-leg",
+      "name": "袋装卤鸭腿",
+      "batch_id": null,
+      "status": "missing_evidence",
+      "review_status": "reviewed_without_reference",
+      "blocker_code": "packaged_poultry_product_not_specified",
+      "next_action": "若需查询某款商品，按销售地区、品牌和规格另建品牌记录，再核验标签及适用份量。",
+      "evaluated_at": "2026-12-10",
+      "profile_ids": [],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null,
+        "requires_independent_match": true,
+        "reason": "no_approved_reference"
+      },
+      "reasons": [
+        "袋装卤鸭腿为无品牌包装示意，品牌、配方、规格和标签均未指定。"
+      ],
+      "candidate_fdc_ids": []
+    },
+    {
+      "recipe_id": "catalog-pouched-braised-chicken-wing",
+      "artwork_key": "pouched-braised-chicken-wing",
+      "name": "袋装卤鸡翅",
+      "batch_id": null,
+      "status": "missing_evidence",
+      "review_status": "reviewed_without_reference",
+      "blocker_code": "packaged_poultry_product_not_specified",
+      "next_action": "若需查询某款商品，按销售地区、品牌和规格另建品牌记录，再核验标签及适用份量。",
+      "evaluated_at": "2026-12-10",
+      "profile_ids": [],
+      "nutrition": {
+        "status": "unknown",
+        "basis": null,
+        "scope": null,
+        "per_100g": {
+          "energy_kcal": null,
+          "protein_g": null,
+          "carbohydrate_g": null,
+          "fat_g": null
+        },
+        "source": null,
+        "requires_independent_match": true,
+        "reason": "no_approved_reference"
+      },
+      "reasons": [
+        "袋装卤鸡翅为无品牌包装示意，品牌、配方、规格和标签均未指定。"
+      ],
+      "candidate_fdc_ids": []
     }
   ],
   "usage": "按recipe_id、配方版本和match条件独立核对；food_group_proxy是同类食物粗估，不代表原食材实测；候选与未知不可用于计算，不匹配时查询其他来源。",
@@ -133778,5 +134168,5 @@
       }
     ]
   },
-  "version": "b7cc6a6eb2744a94"
+  "version": "f2fbc621b73b06df"
 }

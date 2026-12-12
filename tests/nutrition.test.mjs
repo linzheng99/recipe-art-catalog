@@ -120,18 +120,18 @@ test("真实来源复核保留玉米值，全熟蛋按recipe_id与分支发布�
     legacy,
   );
   assert.deepEqual(result.index.coverage, {
-    total: 550,
+    total: 563,
     direct_reference: 57,
     recipe_estimate: 479,
     candidate_pending: 0,
-    missing_evidence: 14,
+    missing_evidence: 27,
     no_match: 0,
     request_failed: 0,
     not_assessed: 0,
   });
   assert.equal(
     new Set(result.index.recipes.map((row) => row.recipe_id)).size,
-    550,
+    563,
   );
   assert.deepEqual(
     result.defaults["dish-853f4dcc16af"].per_100g,
@@ -843,7 +843,7 @@ test("全部菜谱有逐篇结论，未发布条目有具体缺项与下一步�
     config,
     legacy,
   );
-  assert.equal(assessments.recipes.length, 550);
+  assert.equal(assessments.recipes.length, 563);
   const unresolved = result.index.recipes.filter(
     (row) => !row.profile_ids.length,
   );
@@ -864,6 +864,19 @@ test("全部菜谱有逐篇结论，未发布条目有具体缺项与下一步�
       "catalog-wikibooks-quinoa-shiitake-adzuki",
       "catalog-wikibooks-khichdi",
       "catalog-wikibooks-ragi-dosa",
+      "catalog-roasted-chicken-drumstick",
+      "catalog-roasted-chicken-whole-leg",
+      "catalog-roasted-duck-leg",
+      "catalog-roasted-turkey-drumstick",
+      "catalog-roasted-whole-chicken-wing",
+      "catalog-roasted-chicken-wingette",
+      "catalog-roasted-chicken-drumette",
+      "catalog-braised-chicken-drumstick",
+      "catalog-braised-duck-leg",
+      "catalog-braised-chicken-wing",
+      "catalog-pouched-braised-chicken-drumstick",
+      "catalog-pouched-braised-duck-leg",
+      "catalog-pouched-braised-chicken-wing",
     ].sort(),
   );
   for (const row of unresolved) {
@@ -1049,7 +1062,7 @@ test("标准配方和缺项结论可重复应用，无重复方案、不改变�
       assert.equal((await applyNutritionPlans({ root })).added, 0);
       assert.equal(
         (await applyUnresolvedReviews({ root })).assessment_count,
-        550,
+        563,
       );
     }
     assert.deepEqual(

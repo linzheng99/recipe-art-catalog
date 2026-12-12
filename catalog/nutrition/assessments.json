@@ -14703,6 +14703,214 @@
         "https://fdc.nal.usda.gov/food-details/172237/nutrients",
         "https://fdc.nal.usda.gov/food-details/171016/nutrients"
       ]
+    },
+    {
+      "recipe_id": "catalog-roasted-chicken-drumstick",
+      "recipe_blob_sha": "db85222b6c7e72898d3ccf2cd93754a1e611f187",
+      "status": "missing_evidence",
+      "evaluated_at": "2026-12-10",
+      "review_status": "reviewed_without_reference",
+      "candidate_fdc_ids": [],
+      "blocker_code": "roasted_poultry_cut_reference_unverified",
+      "next_action": "核对对应烤熟鸡小腿、保留皮、剔除骨头的可食成分表条目。",
+      "reasons": [
+        "本批核对了原味烤鸡小腿的部位和可食范围，尚未核验相符的烤熟带皮成分记录。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/roasted-chicken-drumstick.md"
+      ]
+    },
+    {
+      "recipe_id": "catalog-roasted-chicken-whole-leg",
+      "recipe_blob_sha": "8b5c81b0b302724822cb3ce5eec76c42296afa13",
+      "status": "missing_evidence",
+      "evaluated_at": "2026-12-10",
+      "review_status": "reviewed_without_reference",
+      "candidate_fdc_ids": [],
+      "blocker_code": "roasted_poultry_cut_reference_unverified",
+      "next_action": "核对覆盖大腿和小腿的整只烤熟鸡腿成分，不把单一部位的数值作为整腿数据。",
+      "reasons": [
+        "本批核对了原味烤全鸡腿的部位和可食范围，尚未核验相符的烤熟带皮成分记录。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/roasted-chicken-whole-leg.md"
+      ]
+    },
+    {
+      "recipe_id": "catalog-roasted-duck-leg",
+      "recipe_blob_sha": "47e041941c74363b57f8e6ff8f84784251657a5f",
+      "status": "missing_evidence",
+      "evaluated_at": "2026-12-10",
+      "review_status": "reviewed_without_reference",
+      "candidate_fdc_ids": [],
+      "blocker_code": "roasted_poultry_cut_reference_unverified",
+      "next_action": "核对带皮烤熟鸭腿的成分，记录品种、可食部及烤后是否保留皮下脂肪。",
+      "reasons": [
+        "本批核对了原味烤鸭腿的部位和可食范围，尚未核验相符的烤熟带皮成分记录。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/roasted-duck-leg.md"
+      ]
+    },
+    {
+      "recipe_id": "catalog-roasted-turkey-drumstick",
+      "recipe_blob_sha": "1fdef5313c11c7c07e13a3b1a8264f2dd9cba4b6",
+      "status": "missing_evidence",
+      "evaluated_at": "2026-12-10",
+      "review_status": "reviewed_without_reference",
+      "candidate_fdc_ids": [],
+      "blocker_code": "roasted_poultry_cut_reference_unverified",
+      "next_action": "核对对应烤熟火鸡小腿的带皮可食部分，记录剔除骨头及粗硬肌腱的口径。",
+      "reasons": [
+        "本批核对了原味烤火鸡腿的部位和可食范围，尚未核验相符的烤熟带皮成分记录。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/roasted-turkey-drumstick.md"
+      ]
+    },
+    {
+      "recipe_id": "catalog-roasted-whole-chicken-wing",
+      "recipe_blob_sha": "5d4ddea2964f80b7d420f84015738364ad7d4774",
+      "status": "missing_evidence",
+      "evaluated_at": "2026-12-10",
+      "review_status": "reviewed_without_reference",
+      "candidate_fdc_ids": [],
+      "blocker_code": "roasted_poultry_cut_reference_unverified",
+      "next_action": "寻找明确涵盖翅根、翅中及翅尖的烤熟全翅成分，核对各部位的可食口径。",
+      "reasons": [
+        "本批核对了原味烤鸡全翅的部位和可食范围，尚未核验相符的烤熟带皮成分记录。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/roasted-whole-chicken-wing.md"
+      ]
+    },
+    {
+      "recipe_id": "catalog-roasted-chicken-wingette",
+      "recipe_blob_sha": "762e06eadd8269f1c6c11c620964ab6eb92aacbe",
+      "status": "missing_evidence",
+      "evaluated_at": "2026-12-10",
+      "review_status": "reviewed_without_reference",
+      "candidate_fdc_ids": [],
+      "blocker_code": "roasted_poultry_cut_reference_unverified",
+      "next_action": "核对只包含烤熟翅中且保留皮的可食成分，区分带骨毛重与去骨净重。",
+      "reasons": [
+        "本批核对了原味烤鸡翅中的部位和可食范围，尚未核验相符的烤熟带皮成分记录。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/roasted-chicken-wingette.md"
+      ]
+    },
+    {
+      "recipe_id": "catalog-roasted-chicken-drumette",
+      "recipe_blob_sha": "121f1d50e6cd30db88a14b5fdc33a9a48a8618b1",
+      "status": "missing_evidence",
+      "evaluated_at": "2026-12-10",
+      "review_status": "reviewed_without_reference",
+      "candidate_fdc_ids": [],
+      "blocker_code": "roasted_poultry_cut_reference_unverified",
+      "next_action": "核对只包含烤熟翅根且保留皮的可食成分，区分鸡腿下段与鸡翅肩段。",
+      "reasons": [
+        "本批核对了原味烤鸡翅根的部位和可食范围，尚未核验相符的烤熟带皮成分记录。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/roasted-chicken-drumette.md"
+      ]
+    },
+    {
+      "recipe_id": "catalog-braised-chicken-drumstick",
+      "recipe_blob_sha": "0d921faf80d782c778c6f99a194246264f0036d0",
+      "status": "missing_evidence",
+      "evaluated_at": "2026-12-10",
+      "review_status": "reviewed_without_reference",
+      "candidate_fdc_ids": [],
+      "blocker_code": "braised_poultry_cut_reference_unverified",
+      "next_action": "核对卤鸡腿的可食部成分，区分带皮与去皮、沥干状态和附着卤汁。",
+      "reasons": [
+        "卤鸡腿的部位和可食范围已记录，尚未核对到对应部位及酱卤做法的成品数据。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/braised-chicken-drumstick.md"
+      ]
+    },
+    {
+      "recipe_id": "catalog-braised-duck-leg",
+      "recipe_blob_sha": "65a9c207765badfbe6d8cac5ca0c9011aedf15ae",
+      "status": "missing_evidence",
+      "evaluated_at": "2026-12-10",
+      "review_status": "reviewed_without_reference",
+      "candidate_fdc_ids": [],
+      "blocker_code": "braised_poultry_cut_reference_unverified",
+      "next_action": "核对卤鸭腿的可食部成分，区分带皮与去皮、沥干状态和附着卤汁。",
+      "reasons": [
+        "卤鸭腿的部位和可食范围已记录，尚未核对到对应部位及酱卤做法的成品数据。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/braised-duck-leg.md"
+      ]
+    },
+    {
+      "recipe_id": "catalog-braised-chicken-wing",
+      "recipe_blob_sha": "ad0874dbb3ad3d05a1049cb68b879722d279ca72",
+      "status": "missing_evidence",
+      "evaluated_at": "2026-12-10",
+      "review_status": "reviewed_without_reference",
+      "candidate_fdc_ids": [],
+      "blocker_code": "braised_poultry_cut_reference_unverified",
+      "next_action": "核对卤鸡翅的可食部成分，区分带皮与去皮、沥干状态和附着卤汁。",
+      "reasons": [
+        "卤鸡翅的部位和可食范围已记录，尚未核对到对应部位及酱卤做法的成品数据。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/braised-chicken-wing.md"
+      ]
+    },
+    {
+      "recipe_id": "catalog-pouched-braised-chicken-drumstick",
+      "recipe_blob_sha": "c2e878e931cac7ad9b82f26a5d248e63c27ea963",
+      "status": "missing_evidence",
+      "evaluated_at": "2026-12-10",
+      "review_status": "reviewed_without_reference",
+      "candidate_fdc_ids": [],
+      "blocker_code": "packaged_poultry_product_not_specified",
+      "next_action": "若需查询某款商品，按销售地区、品牌和规格另建品牌记录，再核验标签及适用份量。",
+      "reasons": [
+        "袋装卤鸡腿为无品牌包装示意，品牌、配方、规格和标签均未指定。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/pouched-braised-chicken-drumstick.md"
+      ]
+    },
+    {
+      "recipe_id": "catalog-pouched-braised-duck-leg",
+      "recipe_blob_sha": "86bd763037e05c577a1f86a0b9a38e903337e416",
+      "status": "missing_evidence",
+      "evaluated_at": "2026-12-10",
+      "review_status": "reviewed_without_reference",
+      "candidate_fdc_ids": [],
+      "blocker_code": "packaged_poultry_product_not_specified",
+      "next_action": "若需查询某款商品，按销售地区、品牌和规格另建品牌记录，再核验标签及适用份量。",
+      "reasons": [
+        "袋装卤鸭腿为无品牌包装示意，品牌、配方、规格和标签均未指定。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/pouched-braised-duck-leg.md"
+      ]
+    },
+    {
+      "recipe_id": "catalog-pouched-braised-chicken-wing",
+      "recipe_blob_sha": "47da27772d38e704886c48f5e4ab22c8354776e8",
+      "status": "missing_evidence",
+      "evaluated_at": "2026-12-10",
+      "review_status": "reviewed_without_reference",
+      "candidate_fdc_ids": [],
+      "blocker_code": "packaged_poultry_product_not_specified",
+      "next_action": "若需查询某款商品，按销售地区、品牌和规格另建品牌记录，再核验标签及适用份量。",
+      "reasons": [
+        "袋装卤鸡翅为无品牌包装示意，品牌、配方、规格和标签均未指定。"
+      ],
+      "evidence": [
+        "https://github.com/linzheng99/recipe-art-catalog/blob/main/sources/recipes/pouched-braised-chicken-wing.md"
+      ]
     }
   ]
 }

@@ -1,6 +1,74 @@
 import { test, expect } from "@playwright/test";
 import { openCategoryFilters } from "./category-filters";
 
+test("原味熟禽类按不同部位查找并下载独立插画", async ({ page }) => {
+  await page.goto("./catalog/?category=meat_dish");
+  const search = page.getByRole("searchbox");
+  for (const cut of [
+    "鸡小腿",
+    "全鸡腿",
+    "火鸡腿",
+    "鸡全翅",
+    "鸡翅中",
+    "鸡翅根",
+    "鸭腿",
+  ]) {
+    await search.fill(cut);
+    await expect(
+      page.getByRole("button", {
+        name: `查看原味烤${cut}插画详情`,
+        exact: true,
+      }),
+    ).toBeVisible();
+  }
+  await page.getByRole("button", { name: "查看原味烤鸭腿插画详情" }).click();
+  const dialog = page.getByRole("dialog", { name: "原味烤鸭腿" });
+  await expect(dialog.getByText("项目整理食品参考")).toBeVisible();
+  await expect(dialog.getByText(/鸭大腿和小腿连在一起/)).toBeVisible();
+  await expect(dialog.getByText("暂缺可靠数据")).toBeVisible();
+  await expect(
+    dialog.getByRole("img", { name: "原味烤鸭腿" }),
+  ).toHaveJSProperty("naturalWidth", 512);
+  const download = page.waitForEvent("download");
+  await dialog.getByRole("link", { name: /下载 256 px/ }).click();
+  expect((await download).suggestedFilename()).toBe(
+    "roasted-duck-leg.256.webp",
+  );
+});
+
+test("卤味与袋装按各自的名称查找，包装条目提供独立下载", async ({ page }) => {
+  await page.goto("./catalog/");
+  const search = page.getByRole("searchbox");
+  for (const cut of ["鸡腿", "鸡翅", "鸭腿"]) {
+    await search.fill(`卤${cut}`);
+    await expect(
+      page.getByRole("button", { name: `查看卤${cut}插画详情`, exact: true }),
+    ).toBeVisible();
+    await search.fill(`真空包装卤${cut}`);
+    await expect(
+      page.getByRole("button", {
+        name: `查看袋装卤${cut}插画详情`,
+        exact: true,
+      }),
+    ).toBeVisible();
+    await expect(
+      page.getByRole("button", { name: /^查看.+插画详情$/ }),
+    ).toHaveCount(1);
+  }
+  await page.getByRole("button", { name: "查看袋装卤鸭腿插画详情" }).click();
+  const dialog = page.getByRole("dialog", { name: "袋装卤鸭腿" });
+  await expect(dialog.getByText(/无品牌包装示意/)).toBeVisible();
+  await expect(dialog.getByText("暂缺可靠数据")).toBeVisible();
+  await expect(
+    dialog.getByRole("img", { name: "袋装卤鸭腿" }),
+  ).toHaveJSProperty("naturalWidth", 512);
+  const download = page.waitForEvent("download");
+  await dialog.getByRole("link", { name: /下载 512 px/ }).click();
+  expect((await download).suggestedFilename()).toBe(
+    "pouched-braised-duck-leg.512.webp",
+  );
+});
+
 for (const sample of [
   {
     key: "plain-oatmeal",

@@ -1,0 +1,155 @@
+{
+  "schema_version": 1,
+  "batch_id": "project-poultry-snacks-20261210",
+  "tool": "image_gen",
+  "style_reference": "深蓝轮廓、圆润 Q 版食材、浅蓝边餐具和无品牌透明包装。",
+  "artworks": [
+    {
+      "key": "braised-chicken-drumstick",
+      "name": "卤鸡腿",
+      "aliases": [
+        "散装卤鸡腿",
+        "酱卤鸡腿"
+      ],
+      "category": "meat_dish",
+      "recipe_id": "catalog-braised-chicken-drumstick",
+      "original": "sources/artwork/originals/braised-chicken-drumstick.png",
+      "status": "approved",
+      "prompt": "Use case: stylized-concept. Create one chibi Chinese 卤味 food illustration. Place the requested cooked poultry piece on an ivory ceramic plate with a thin sky-blue rim. Represent homestyle soy-spice braising with a warm deep reddish mahogany, smooth skin and small reflections of glaze, plus a very thin dark amber trace of braising liquid against the meat. One tiny star anise on the plate edge can suggest the preparation without obscuring the cut. No herbs, chili or other side dishes. The plate is fully visible and centered with a clear margin. Single self-contained square illustration with a true transparent RGBA background and clean empty corners. No ground plane, external shadow, fog, outline halo or colored backdrop. Nothing touches the edges. No words, fake letters, logo, QR code, barcode, watermark, characters or hands. Use a gentle three-quarter overhead view, rounded Q-style food shapes, deep navy outlines, and larger simplified color areas that are easy to read at 44px. No realistic photography.\nOne compact lower chicken drumstick ONLY, round at the meaty end and smoothly tapering to a tiny rounded bone nub; no upper thigh. Dark amber brown glaze, with a little gold highlight on the meat and a clear navy contour.",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-10",
+        "original_sha256": "807c739f6da5ed760497e5757881245a129f88ffdaa2124e9bdc6400dedd039f",
+        "checks": [
+          "已查看原稿及 44px 预览，插画主体完整，背景具有真实透明通道。",
+          "卤色较深，呈单段鸡小腿的圆头和窄踝。"
+        ]
+      },
+      "review": "sources/artwork/reviews/b6bf1dd4e061.json"
+    },
+    {
+      "key": "braised-duck-leg",
+      "name": "卤鸭腿",
+      "aliases": [
+        "散装卤鸭腿",
+        "酱卤鸭腿"
+      ],
+      "category": "meat_dish",
+      "recipe_id": "catalog-braised-duck-leg",
+      "original": "sources/artwork/originals/braised-duck-leg.png",
+      "status": "approved",
+      "prompt": "Use case: stylized-concept. Create one chibi Chinese 卤味 food illustration. Place the requested cooked poultry piece on an ivory ceramic plate with a thin sky-blue rim. Represent homestyle soy-spice braising with a warm deep reddish mahogany, smooth skin and small reflections of glaze, plus a very thin dark amber trace of braising liquid against the meat. One tiny star anise on the plate edge can suggest the preparation without obscuring the cut. No herbs, chili or other side dishes. The plate is fully visible and centered with a clear margin. Single self-contained square illustration with a true transparent RGBA background and clean empty corners. No ground plane, external shadow, fog, outline halo or colored backdrop. Nothing touches the edges. No words, fake letters, logo, QR code, barcode, watermark, characters or hands. Use a gentle three-quarter overhead view, rounded Q-style food shapes, deep navy outlines, and larger simplified color areas that are easy to read at 44px. No realistic photography.\nOne full cooked duck leg with the thigh and attached slender lower leg making a low, broad triangle with a long tapered end. Deep warm chestnut and mahogany braised skin. Use its flat wide area and narrow raised shank to distinguish it from a bulbous chicken drumstick.",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-10",
+        "original_sha256": "3ada833c5095f55d63098d7bc3ce1d9e2096dab11e3d6c148558485c2d60961c",
+        "checks": [
+          "已查看原稿及 44px 预览，插画主体完整，背景具有真实透明通道。",
+          "卤色、宽阔鸭腿肉和细长的末端清楚。"
+        ]
+      },
+      "review": "sources/artwork/reviews/b6bf1dd4e061.json"
+    },
+    {
+      "key": "braised-chicken-wing",
+      "name": "卤鸡翅",
+      "aliases": [
+        "散装卤鸡翅",
+        "酱卤鸡翅"
+      ],
+      "category": "meat_dish",
+      "recipe_id": "catalog-braised-chicken-wing",
+      "original": "sources/artwork/originals/braised-chicken-wing.png",
+      "status": "approved",
+      "prompt": "Use case: stylized-concept. Create one chibi Chinese 卤味 food illustration. Place the requested cooked poultry piece on an ivory ceramic plate with a thin sky-blue rim. Represent homestyle soy-spice braising with a warm deep reddish mahogany, smooth skin and small reflections of glaze, plus a very thin dark amber trace of braising liquid against the meat. One tiny star anise on the plate edge can suggest the preparation without obscuring the cut. No herbs, chili or other side dishes. The plate is fully visible and centered with a clear margin. Single self-contained square illustration with a true transparent RGBA background and clean empty corners. No ground plane, external shadow, fog, outline halo or colored backdrop. Nothing touches the edges. No words, fake letters, logo, QR code, barcode, watermark, characters or hands. Use a gentle three-quarter overhead view, rounded Q-style food shapes, deep navy outlines, and larger simplified color areas that are easy to read at 44px. No realistic photography.\nA single soy-braised whole chicken wing curled in an open zigzag, visible shoulder drumette, flatter wing middle and tapered tip. The three segments are joined, not stacked on top of each other. Appetizing red-brown glaze. Make the sharp refold clearly different from a leg.",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-10",
+        "original_sha256": "fecee576b349239f17033d218bf7a31d5583faf014bae42930c798ad8aade03a",
+        "checks": [
+          "已查看原稿及 44px 预览，插画主体完整，背景具有真实透明通道。",
+          "完整鸡翅有清楚的两道转折，翅尖单独可辨。"
+        ]
+      },
+      "review": "sources/artwork/reviews/b6bf1dd4e061.json"
+    },
+    {
+      "key": "pouched-braised-chicken-drumstick",
+      "name": "袋装卤鸡腿",
+      "aliases": [
+        "袋装鸡腿",
+        "真空包装卤鸡腿",
+        "包装鸡腿"
+      ],
+      "category": "meat_dish",
+      "recipe_id": "catalog-pouched-braised-chicken-drumstick",
+      "original": "sources/artwork/originals/pouched-braised-chicken-drumstick.png",
+      "status": "approved",
+      "prompt": "Use case: stylized-concept. Create one generic, unbranded Chinese ready-to-eat poultry snack illustration, shown sealed in a single clear flexible vacuum-sealed retail pouch. Use the clear window to reveal one fully cooked soy-braised poultry piece with deep russet glaze and its distinctly shaped silhouette. The tall rounded rectangular pack has a fully visible wide crimp-sealed border, a broad small blank colored top band and one matching thin base strip, clear reflections only along the edges, and a few simplified tight film folds. Show just the one unopened pouch at a mild diagonal, with no plate, bowl, utensils, or unpackaged food. Do not add any text or mock text on the colored band. Single self-contained square illustration with a true transparent RGBA background and clean empty corners. No ground plane, external shadow, fog, outline halo or colored backdrop. Nothing touches the edges. No words, fake letters, logo, QR code, barcode, watermark, characters or hands. Use a gentle three-quarter overhead view, rounded Q-style food shapes, deep navy outlines, and larger simplified color areas that are easy to read at 44px. No realistic photography.\nThe pouch has muted golden-amber blank colored header and ridged pale cream edges. In the window, one round-headed little chicken drumstick tapering toward a short ankle tip is clearly visible, no thigh and no other pieces.",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-10",
+        "original_sha256": "314857bcef5c48b813a0fcad8fdc269259cd8eefebbec9a99805712fbe1a2d09",
+        "checks": [
+          "已查看原稿及 44px 预览，插画主体完整，背景具有真实透明通道。",
+          "透明独立袋、封边与鸡小腿轮廓可辨，包装无品牌标识。"
+        ]
+      },
+      "review": "sources/artwork/reviews/b6bf1dd4e061.json"
+    },
+    {
+      "key": "pouched-braised-duck-leg",
+      "name": "袋装卤鸭腿",
+      "aliases": [
+        "袋装鸭腿",
+        "真空包装卤鸭腿",
+        "包装鸭腿"
+      ],
+      "category": "meat_dish",
+      "recipe_id": "catalog-pouched-braised-duck-leg",
+      "original": "sources/artwork/originals/pouched-braised-duck-leg.png",
+      "status": "approved",
+      "prompt": "Use case: stylized-concept. Create one generic, unbranded Chinese ready-to-eat poultry snack illustration, shown sealed in a single clear flexible vacuum-sealed retail pouch. Use the clear window to reveal one fully cooked soy-braised poultry piece with deep russet glaze and its distinctly shaped silhouette. The tall rounded rectangular pack has a fully visible wide crimp-sealed border, a broad small blank colored top band and one matching thin base strip, clear reflections only along the edges, and a few simplified tight film folds. Show just the one unopened pouch at a mild diagonal, with no plate, bowl, utensils, or unpackaged food. Do not add any text or mock text on the colored band. Single self-contained square illustration with a true transparent RGBA background and clean empty corners. No ground plane, external shadow, fog, outline halo or colored backdrop. Nothing touches the edges. No words, fake letters, logo, QR code, barcode, watermark, characters or hands. Use a gentle three-quarter overhead view, rounded Q-style food shapes, deep navy outlines, and larger simplified color areas that are easy to read at 44px. No realistic photography.\nThe pouch has a muted burnt-red blank colored header and matching edging. Inside show one distinctive broad low triangular duck thigh continuous with a slim slanting lower shank and a short pale joint at the end. The exposed broad portion has dark mahogany-brown skin, the outline stays readable.",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-10",
+        "original_sha256": "a2a86d01f7d488e175886674db7298fb54a4f6699bb2283ba4c1a79614709623",
+        "checks": [
+          "已查看原稿及 44px 预览，插画主体完整，背景具有真实透明通道。",
+          "透明独立袋、封边与宽鸭腿轮廓可辨，包装无品牌标识。"
+        ]
+      },
+      "review": "sources/artwork/reviews/b6bf1dd4e061.json"
+    },
+    {
+      "key": "pouched-braised-chicken-wing",
+      "name": "袋装卤鸡翅",
+      "aliases": [
+        "袋装鸡翅",
+        "真空包装卤鸡翅",
+        "包装鸡翅"
+      ],
+      "category": "meat_dish",
+      "recipe_id": "catalog-pouched-braised-chicken-wing",
+      "original": "sources/artwork/originals/pouched-braised-chicken-wing.png",
+      "status": "approved",
+      "prompt": "Use case: stylized-concept. Create one generic, unbranded Chinese ready-to-eat poultry snack illustration, shown sealed in a single clear flexible vacuum-sealed retail pouch. Use the clear window to reveal one fully cooked soy-braised poultry piece with deep russet glaze and its distinctly shaped silhouette. The tall rounded rectangular pack has a fully visible wide crimp-sealed border, a broad small blank colored top band and one matching thin base strip, clear reflections only along the edges, and a few simplified tight film folds. Show just the one unopened pouch at a mild diagonal, with no plate, bowl, utensils, or unpackaged food. Do not add any text or mock text on the colored band. Single self-contained square illustration with a true transparent RGBA background and clean empty corners. No ground plane, external shadow, fog, outline halo or colored backdrop. Nothing touches the edges. No words, fake letters, logo, QR code, barcode, watermark, characters or hands. Use a gentle three-quarter overhead view, rounded Q-style food shapes, deep navy outlines, and larger simplified color areas that are easy to read at 44px. No realistic photography.\nThe pouch has a muted dark blue-green blank colored header and matching edging. Inside show a single chicken whole wing curved with clear bends, visible thick shoulder, flat middle and skinny tapered point. The wing is warm chestnut. Keep the edges of the pouch light and navy-defined so the dark meat remains distinct.",
+      "visual_review": {
+        "decision": "approved",
+        "reviewer": "Codex visual inspection; no human sign-off claimed",
+        "reviewed_at": "2026-12-10",
+        "original_sha256": "4131916c949c896fd7ff5cc19130cf8b215e18ebcf30e0c28953b10639451f45",
+        "checks": [
+          "已查看原稿及 44px 预览，插画主体完整，背景具有真实透明通道。",
+          "透明独立袋、封边与全翅轮廓可辨，包装无品牌标识。"
+        ]
+      },
+      "review": "sources/artwork/reviews/b6bf1dd4e061.json"
+    }
+  ]
+}
