@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "version": "86831b00ba81ddaf",
+  "version": "babefb764e771acb",
   "source": {
     "name": "Anduin2017/HowToCook",
     "commit": "0e106eea348c734fe1586f781202994439cf98a5",
@@ -39,6 +39,13 @@
       "bytes": 1586883,
       "sha256": "65017013fe418fb53b3e86b216ec8185f692d37a26ea28e747539edb605e781f"
     }
+  },
+  "meal_catalog": {
+    "path": "meals/index.json",
+    "version": "206ec03ba95788d8",
+    "nutrition_version": "f2fbc621b73b06df",
+    "bytes": 132319,
+    "sha256": "21c781314dfe26f672f719dc67df89c0c476a1c5c89f0b49e3ffa7ddf9771cb9"
   },
   "reuse": {
     "scope": [

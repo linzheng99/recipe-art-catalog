@@ -44,3 +44,9 @@ Mealora 单独记品牌食品时，可直接读取现有 `nutrition/index-lite.j
 源数据维护在 `catalog/meals.json`，构建从已审核营养索引和固定成分表快照解析食材。修改组成、可替换项、品牌规格或配料范围时，重新审核源数据并运行 `npm run build`。
 
 整餐插画的提示词和审核状态记录在 `sources/prompts/PROJECT_MEAL_ARTWORK_*.json`，PNG 原稿保存在 `sources/artwork/originals/meals/`。使用 `scripts/food-artwork/review.py --queue <队列> sheet` 查看原稿和 44px 预览。通过后，用 `scripts/food-artwork/publish-meals.py <队列> <审核 JSON> --reviewed-at YYYY-MM-DD` 登记和压图，再运行 `npm run build`。发布时保留已有摘要图片。
+
+## 版本与完整性
+
+两个图片清单均提供 `meal_catalog`。独立页面可请求内容相同的描述 `meals/descriptor.json`，避免为看整餐下载图片清单。描述里的 `path` 固定为相对站点根目录的 `meals/index.json`。先核对 `nutrition_version` 与已加载的 `nutrition_catalog.version`，再按响应原始字节验证 `bytes` 和 `sha256`，解析后核对整餐 `version` 及营养版本。内容版本沿用去掉顶层 version 后以原键序 JSON.stringify 的 SHA-256 前 16 位。独立入口没有外部营养目录时仅核对描述和正文，合并其他数据前仍须核对其版本。
+
+旧清单没有描述或独立描述返回 404 时，可直接读取旧入口，仍校验内容版本、搭配引用并复算。声明的描述损坏时显示重试。仅复用同一地址、清单版本、营养版本、整餐版本及摘要的成功结果。可选项的 0 表示省略，其他项的 0 非法。用 `resolveMealChoice` 取当前替换的建议量，用 `calculateMeal` 复算默认与每种变体，单位只允许克和标准份。构建、网页与发布验收共用 `src/lib/meal-integrity.mjs`。

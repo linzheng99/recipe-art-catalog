@@ -44,7 +44,7 @@ export async function publishCatalog({
   root,
   check,
   manifest,
-  meals,
+  mealText,
   nutritionCatalog,
   nutritionLite,
 }) {
@@ -80,7 +80,8 @@ export async function publishCatalog({
   const runtime = createRuntimeCatalog(manifest);
   // 先写内容寻址的正文，再更新入口；旧摘要文件保留，已打开的页面仍能读取旧版本。
   const runtimeFiles = [
-    ["meals/index.json", JSON.stringify(meals, null, 2) + "\n"],
+    ["meals/index.json", mealText],
+    ["meals/descriptor.json", JSON.stringify(manifest.meal_catalog) + "\n"],
     ["nutrition/index-lite.json", nutritionLite.text],
     [
       "nutrition/index.json",

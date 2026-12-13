@@ -1,3 +1,4 @@
+import { validateMealDescriptor } from "./meal-integrity.mjs";
 import type {
   Artwork,
   Catalog,
@@ -201,6 +202,14 @@ export function parseCatalog(value: unknown): Catalog {
     const count = value.coverage[field];
     if (!Number.isSafeInteger(count) || (count as number) < 0)
       throw new Error("Invalid coverage");
+  }
+  if (value.meal_catalog !== undefined) {
+    validateMealDescriptor(
+      value.meal_catalog,
+      record(value.nutrition_catalog)
+        ? value.nutrition_catalog.version
+        : undefined,
+    );
   }
   const keys = new Set<string>();
   // 原始 JSON 是不可信的运行时数据；完整校验后再交给组件，避免详情点击时才崩溃。

@@ -1,3 +1,5 @@
+import { decodeMealCatalog } from "../src/lib/meal-integrity.mjs";
+import { validateNutritionLinks } from "../src/lib/nutrition-integrity.mjs";
 import path from "node:path";
 import { pathToFileURL } from "node:url";
 import { isDeepStrictEqual } from "node:util";
@@ -41,7 +43,7 @@ export async function verifyPublishedNutrition({
         requestURL.pathname.startsWith(base.pathname),
       "发布资源超出站点目录",
     );
-    requestURL.searchParams.set("nutrition_check", expected.version);
+    requestURL.searchParams.set("nutrition_check", expectedManifest.version);
     const response = await fetchImpl(requestURL, {
       ...options,
       cache: "no-store",
@@ -65,6 +67,30 @@ export async function verifyPublishedNutrition({
         manifest.version === expectedManifest.version,
         "线上图片目录版本尚未更新",
       );
+      const descriptor = manifest.meal_catalog;
+      ensure(
+        descriptor &&
+          isDeepStrictEqual(descriptor, expectedManifest.meal_catalog) &&
+          isDeepStrictEqual(
+            manifest.nutrition_catalog,
+            expectedManifest.nutrition_catalog,
+          ),
+        "餐食或营养清单描述不一致",
+      );
+      const standalone = await fetchFresh(
+        new URL("meals/descriptor.json", base),
+      );
+      ensure(
+        standalone.ok && isDeepStrictEqual(await standalone.json(), descriptor),
+        "餐食独立入口描述不一致",
+      );
+      const response = await fetchFresh(new URL(descriptor.path, base));
+      ensure(response.ok, "餐食目录请求失败");
+      const meals = await decodeMealCatalog(
+        await response.arrayBuffer(),
+        descriptor,
+        expected.version,
+      );
       const loaded = await loadNutritionIndex(manifestURL, {
         fetchImpl: fetchFresh,
       });
@@ -77,20 +103,22 @@ export async function verifyPublishedNutrition({
       );
       ensure(fullResponse.ok, "线上完整营养目录请求失败");
       const full = await fullResponse.json();
+      validateNutritionLinks(full);
       ensure(
         full.schema_version === 1 &&
           full.version === expected.version &&
-          isDeepStrictEqual(full.recipes, expected.recipes),
+          isDeepStrictEqual(full, expected),
         "线上完整营养数据不符合本次构建",
       );
       ensure(
         loaded.index.recipes.length === expected.recipes.length,
         "线上轻量目录覆盖不完整",
       );
+      const byRecipe = new Map(
+        loaded.index.recipes.map((row) => [row.recipe_id, row]),
+      );
       for (const row of expected.recipes) {
-        const actual = loaded.index.recipes.find(
-          (item) => item.recipe_id === row.recipe_id,
-        );
+        const actual = byRecipe.get(row.recipe_id);
         ensure(
           actual &&
             isDeepStrictEqual(actual.nutrition, row.nutrition) &&
@@ -151,6 +179,8 @@ export async function verifyPublishedNutrition({
         version: expected.version,
         recipes: expected.recipes.length,
         details_checked: selected.size,
+        meals: meals.meals.length,
+        meal_version: meals.version,
         attempts: attempt,
       };
     } catch (error) {

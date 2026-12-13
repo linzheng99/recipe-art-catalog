@@ -1,3 +1,4 @@
+import type { MealDescriptor } from "./meal-integrity.mjs";
 import type {
   FoodReference,
   NutritionProfile as PublishedNutritionProfile,
@@ -99,6 +100,8 @@ export type GalleryCard = Artwork & {
 };
 
 export interface Catalog {
+  meal_catalog?: MealDescriptor;
+  nutrition_catalog?: { version: string };
   schema_version: 1;
   version: string;
   coverage: {

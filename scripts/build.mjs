@@ -38,6 +38,7 @@ export function assemble(
   nutritionLite = nutritionCatalog
     ? createNutritionLite(nutritionCatalog.index)
     : null,
+  mealDescriptor,
 ) {
   const recipes = uniqueIndex(source.recipes, (r) => r.id, "菜谱 ID");
   const images = variants instanceof Map ? variants : indexVariants(variants);
@@ -188,6 +189,7 @@ export function assemble(
           },
         }
       : {}),
+    ...(mealDescriptor ? { meal_catalog: mealDescriptor } : {}),
     reuse: {
       scope: [
         "independent_artwork",
@@ -275,6 +277,20 @@ export async function build({ check = false } = {}) {
     nutritionCatalog.report += foodReport(foodCatalog);
   }
   const nutritionLite = createNutritionLite(nutritionCatalog.index);
+  const meals = await buildMealCatalog(
+    root,
+    await readJSON("catalog/meals.json"),
+    nutritionCatalog.index,
+    await readJSON("catalog/meal-artwork.json"),
+  );
+  const mealText = JSON.stringify(meals, null, 2) + "\n";
+  const mealDescriptor = {
+    path: "meals/index.json",
+    version: meals.version,
+    nutrition_version: meals.nutrition_version,
+    bytes: Buffer.byteLength(mealText),
+    sha256: hash(mealText),
+  };
   const manifest = assemble(
     source,
     config,
@@ -288,19 +304,14 @@ export async function build({ check = false } = {}) {
     nutritionCatalog,
     foodCatalog,
     nutritionLite,
-  );
-  const meals = await buildMealCatalog(
-    root,
-    await readJSON("catalog/meals.json"),
-    nutritionCatalog.index,
-    await readJSON("catalog/meal-artwork.json"),
+    mealDescriptor,
   );
   await validateImages(root, manifest, meals);
   const bytes = await publishCatalog({
     root,
     check,
     manifest,
-    meals,
+    mealText,
     nutritionCatalog,
     nutritionLite,
   });

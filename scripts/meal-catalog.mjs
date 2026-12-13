@@ -1,3 +1,5 @@
+import { validateMealCatalog } from "../src/lib/meal-integrity.mjs";
+import { uniqueIndex } from "./catalog-index.mjs";
 import path from "node:path";
 import {
   calculateMeal,
@@ -14,24 +16,6 @@ const validKey = (key) =>
 const nonempty = (value) =>
   typeof value === "string" && value.trim().length > 0;
 const validNumber = (value) => Number.isFinite(value) && value >= 0;
-const roles = [
-  "staple",
-  "protein",
-  "produce",
-  "drink",
-  "dairy",
-  "side",
-  "sauce",
-  "oil",
-];
-const methods = [
-  "home_recipe",
-  "canteen_estimate",
-  "takeaway_estimate",
-  "packaged_estimate",
-  "brand_serving_mix",
-];
-
 export async function buildMealCatalog(
   root,
   source,
@@ -53,6 +37,16 @@ export async function buildMealCatalog(
           entry.variants?.["512"],
       ),
     "整餐插画来源或版本错误",
+  );
+  const byRecipe = uniqueIndex(
+    nutritionIndex.recipes,
+    (r) => r.recipe_id,
+    "餐食菜谱",
+  );
+  const byFood = uniqueIndex(
+    nutritionIndex.foods ?? [],
+    (f) => f.id,
+    "餐食食品",
   );
   const snapshots = new Map();
   async function loadUSDA(id) {
@@ -92,9 +86,7 @@ export async function buildMealCatalog(
       servingLabel,
       artworkKey;
     if (recipe_id) {
-      const recipe = nutritionIndex.recipes.find(
-        (entry) => entry.recipe_id === recipe_id,
-      );
+      const recipe = byRecipe.get(recipe_id);
       const n = recipe?.nutrition;
       ensure(
         n?.status === "reference" &&
@@ -114,7 +106,7 @@ export async function buildMealCatalog(
       ({ name, artwork_key: artworkKey } = recipe);
       extra = n.additional_nutrients?.per_100g;
     } else if (food_id) {
-      const food = nutritionIndex.foods?.find((entry) => entry.id === food_id);
+      const food = byFood.get(food_id);
       if (
         food?.kind === "generic_food" &&
         food.nutrition.status === "reference"
@@ -197,48 +189,7 @@ export async function buildMealCatalog(
       reference: provenance,
     };
   }
-  const seen = new Set();
   const meals = source.meals.map((plan) => {
-    ensure(
-      validKey(plan.id) &&
-        !seen.has(plan.id) &&
-        Object.hasOwn(source.scenes, plan.scene) &&
-        methods.includes(plan.method) &&
-        ["none", "microwave", "stove"].includes(plan.heat) &&
-        Number.isSafeInteger(plan.prep_minutes) &&
-        plan.prep_minutes > 0 &&
-        [plan.name, plan.channel, plan.member_note].every(nonempty) &&
-        Array.isArray(plan.slots) &&
-        plan.slots.length >= 3,
-      `餐食模板错误 ${plan.id}`,
-    );
-    seen.add(plan.id);
-    const slots = new Set();
-    for (const slot of plan.slots) {
-      ensure(
-        validKey(slot.id) &&
-          !slots.has(slot.id) &&
-          roles.includes(slot.role) &&
-          typeof slot.optional === "boolean" &&
-          Array.isArray(slot.alternatives),
-        `餐食组成格式错误 ${plan.id}`,
-      );
-      slots.add(slot.id);
-      const choices = [slot, ...slot.alternatives];
-      ensure(
-        new Set(choices.map((choice) => choice.item_id)).size ===
-          choices.length &&
-          choices.every((choice) => Object.hasOwn(items, choice.item_id)),
-        `未知或重复替换 ${plan.id}`,
-      );
-      for (const choice of choices)
-        calculateMeal(plan, items, { [slot.id]: choice });
-    }
-    ensure(
-      plan.slots.some((slot) => slot.role === "staple") &&
-        plan.slots.some((slot) => slot.role === "protein"),
-      `缺少主食或蛋白质食物 ${plan.id}`,
-    );
     const artwork = artworkIndex.artworks[plan.id];
     const variations = (plan.variations ?? []).map((variation) => {
       ensure(
@@ -269,5 +220,8 @@ export async function buildMealCatalog(
     items,
     meals,
   };
-  return { ...body, version: sha256(JSON.stringify(body)).slice(0, 16) };
+  return validateMealCatalog(
+    { ...body, version: sha256(JSON.stringify(body)).slice(0, 16) },
+    nutritionIndex.version,
+  );
 }

@@ -124,3 +124,22 @@ test("发布验收拒绝损坏详情、未开放跨域和错误变更版本", as
     );
   }
 });
+
+test("发布检查拒绝过期的整餐正文和独立描述", async () => {
+  for (const file of ["meals/index.json", "meals/descriptor.json"]) {
+    await assert.rejects(
+      verifyPublishedNutrition({
+        baseURL,
+        attempts: 1,
+        fetchImpl: async (url) =>
+          new URL(url).pathname.endsWith(file)
+            ? Response.json(
+                { stale: true },
+                { headers: { "access-control-allow-origin": "*" } },
+              )
+            : localFetch(url),
+      }),
+      /餐食/,
+    );
+  }
+});

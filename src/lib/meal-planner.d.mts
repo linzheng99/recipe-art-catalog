@@ -150,3 +150,9 @@ export function resolveMealChoice(
   slot: MealSlot,
   change?: Partial<MealChoice>,
 ): MealChoice;
+
+export function validMealAmount(
+  unit: MealItem["unit"],
+  amount: number,
+  optional: boolean,
+): boolean;

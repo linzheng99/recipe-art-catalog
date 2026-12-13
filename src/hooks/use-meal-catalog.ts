@@ -6,29 +6,29 @@ import type { MealCatalog } from "@/lib/meal-planner.mjs";
 
 const load = createMealLoader();
 export function useMealCatalog() {
-  const version = useCatalogStore((state) => state.catalog?.version);
+  const catalog = useCatalogStore((state) => state.catalog);
   const [attempt, setAttempt] = useState(0);
   const [state, setState] = useState<{
-    version?: string;
+    catalog: typeof catalog;
     attempt: number;
     data?: MealCatalog;
   }>();
   useEffect(() => {
     let current = true;
-    load(getCatalogURL(), version).then(
+    load(getCatalogURL(), catalog).then(
       (data) => {
-        if (current) setState({ version, attempt, data });
+        if (current) setState({ catalog, attempt, data });
       },
       () => {
-        if (current) setState({ version, attempt });
+        if (current) setState({ catalog, attempt });
       },
     );
     return () => {
       current = false;
     };
-  }, [version, attempt]);
+  }, [catalog, attempt]);
   const result =
-    state?.version === version && state?.attempt === attempt
+    state?.catalog === catalog && state?.attempt === attempt
       ? state
       : undefined;
   return {

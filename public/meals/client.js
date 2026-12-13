@@ -35,6 +35,13 @@ export function resolveMealChoice(slot, change = {}) {
   };
 }
 
+export function validMealAmount(unit, amount, optional) {
+  if (!Number.isFinite(amount) || amount < 0 || (amount === 0 && !optional))
+    return false;
+  if (unit === "g") return amount <= 3000;
+  return unit === "serving" && Number.isInteger(amount) && amount <= 10;
+}
+
 export function calculateMeal(plan, items, changes = {}, multiplier = 1) {
   if (!Number.isFinite(multiplier) || multiplier <= 0 || multiplier > 10)
     throw new Error("整餐倍数必须大于 0 且不超过 10");
@@ -55,15 +62,7 @@ export function calculateMeal(plan, items, changes = {}, multiplier = 1) {
   for (const slot of plan.slots) {
     const { item_id, amount } = resolveMealChoice(slot, changes[slot.id]);
     const item = items[item_id];
-    if (
-      !item ||
-      !Number.isFinite(amount) ||
-      amount < 0 ||
-      (amount === 0 && !slot.optional) ||
-      (item.unit === "serving"
-        ? !Number.isInteger(amount) || amount > 10
-        : amount > 3000)
-    )
+    if (!item || !validMealAmount(item.unit, amount, slot.optional))
       throw new Error("请填写有效的克数或标准规格份数");
     if (amount === 0) continue;
     hasFood = true;
