@@ -114,3 +114,29 @@ test("不凭空补写缺失 prompt，拒绝重复或不完整的归档记录", (
   invalid.data.artworks[0].prompt = " ";
   assert.throws(() => collectGenerationPrompts([invalid]), /不完整/);
 });
+test("建索引前拒绝重复的菜谱或配图 key，不能静默覆盖", async () => {
+  const [source, config, variants, nutrition] = await Promise.all(
+    ["howtocook", "illustrations", "variants", "nutrition"].map(json),
+  );
+  const duplicate = (rows) => [...rows, rows[0]];
+  assert.throws(
+    () =>
+      assemble(
+        { ...source, recipes: duplicate(source.recipes) },
+        config,
+        variants,
+        nutrition,
+      ),
+    /菜谱 ID.*重复/,
+  );
+  assert.throws(
+    () =>
+      assemble(
+        source,
+        config,
+        { artworks: duplicate(variants.artworks) },
+        nutrition,
+      ),
+    /衍生图 key.*重复/,
+  );
+});

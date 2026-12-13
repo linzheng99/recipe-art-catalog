@@ -1,11 +1,13 @@
-import { readFile, writeFile, mkdir } from "node:fs/promises";
+import { foodReport } from "./nutrition-report.mjs";
+import { readFile } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
 import { writeFrontendNotices } from "./frontend-notices.mjs";
 import { loadGenerationPrompts } from "./generation-prompts.mjs";
 import { loadRecipeContents } from "./recipe-content.mjs";
-import { createRuntimeCatalog } from "./runtime-catalog.mjs";
+import { uniqueIndex } from "./catalog-index.mjs";
+import { validateImages, publishCatalog } from "./catalog-output.mjs";
 import { createSearchTerms } from "./search-index.mjs";
 import { loadNutritionCatalog } from "./nutrition-catalog.mjs";
 import { createNutritionLite } from "./nutrition-lite.mjs";
@@ -22,6 +24,8 @@ const assert = (condition, message) => {
   if (!condition) throw new Error(message);
 };
 
+const indexVariants = (variants) =>
+  uniqueIndex(variants.artworks, (v) => v.key, "衍生图 key");
 export function assemble(
   source,
   config,
@@ -35,8 +39,9 @@ export function assemble(
     ? createNutritionLite(nutritionCatalog.index)
     : null,
 ) {
-  const recipes = new Map(source.recipes.map((recipe) => [recipe.id, recipe]));
-  const images = new Map(variants.artworks.map((image) => [image.key, image]));
+  const recipes = uniqueIndex(source.recipes, (r) => r.id, "菜谱 ID");
+  const images = variants instanceof Map ? variants : indexVariants(variants);
+  const byArtwork = Map.groupBy(foodCatalog?.foods ?? [], (f) => f.artwork_key);
   const keys = new Set(),
     names = new Set(),
     covered = new Map();
@@ -102,9 +107,7 @@ export function assemble(
         );
       if (reference.status === "unknown") assert(value === null, "未知不能填0");
     }
-    const foodReferences =
-      foodCatalog?.foods.filter((food) => food.artwork_key === artwork.key) ??
-      [];
+    const foodReferences = byArtwork.get(artwork.key) ?? [];
     const productCards = foodReferences.filter((food) => food.catalog_card);
     return {
       key: artwork.key,
@@ -242,20 +245,18 @@ export async function build({ check = false } = {}) {
       "catalog/nutrition.json",
     ].map(readJSON),
   ]);
-  const prompts = await loadGenerationPrompts(root);
-  const recipeContents = await loadRecipeContents(root, source, config);
-  const nutritionCatalog = await loadNutritionCatalog(
-    root,
-    source,
-    config,
-    nutrition,
-  );
+  const images = indexVariants(variants);
+  const [prompts, recipeContents, nutritionCatalog] = await Promise.all([
+    loadGenerationPrompts(root),
+    loadRecipeContents(root, source, config),
+    loadNutritionCatalog(root, source, config, nutrition),
+  ]);
   const foodCatalog = await loadFoodCatalog(
     root,
     nutritionCatalog.index.profiles,
     config.artworks.map((artwork) => ({
       ...artwork,
-      variants: variants.artworks.find((v) => v.key === artwork.key)?.variants,
+      variants: images.get(artwork.key)?.variants,
     })),
   );
   if (foodCatalog.foods.length) {
@@ -271,35 +272,13 @@ export async function build({ check = false } = {}) {
       ...extended,
       version: hash(JSON.stringify(extended)).slice(0, 16),
     };
-    nutritionCatalog.report += [
-      "## 通用与品牌食品（独立食品条目）",
-      "",
-      `另收录${foodCatalog.coverage.total}个食品条目：${foodCatalog.coverage.generic_reference}个通用参考、${foodCatalog.coverage.generic_proxy_only}个仅提供可选粗估的通用食品、${foodCatalog.coverage.official_label}个品牌官方每份参考、${foodCatalog.coverage.official_data_unavailable}个品牌官方数据待补充。部分关联上方已有食品，不重复计为新增菜谱。`,
-      "",
-      "| 食品 | 状态 | 基准与限制 |",
-      "| --- | --- | --- |",
-      ...foodCatalog.foods.map((food) => {
-        const status =
-          food.nutrition.method === "official_label"
-            ? "官方每份参考"
-            : food.nutrition.status === "reference"
-              ? "USDA通用参考"
-              : food.kind === "branded_food"
-                ? "官方待补充"
-                : "直接参考待补充";
-        const fallback = food.fallback ? "；可选通用粗估" : "";
-        return `| ${food.name} (${food.id}) | ${status}${fallback} | ${food.nutrition.scope.replaceAll("|", " / ")} |`;
-      }),
-      "",
-      "详见 nutrition/index-lite.json 的 foods 数组。未知份重不生成每100g；同类食品代理仅在显式接受后使用，不能因图片相似自动套用。",
-      "",
-    ].join("\n");
+    nutritionCatalog.report += foodReport(foodCatalog);
   }
   const nutritionLite = createNutritionLite(nutritionCatalog.index);
   const manifest = assemble(
     source,
     config,
-    variants,
+    images,
     {
       ...nutrition,
       entries: { ...nutrition.entries, ...nutritionCatalog.defaults },
@@ -316,120 +295,17 @@ export async function build({ check = false } = {}) {
     nutritionCatalog.index,
     await readJSON("catalog/meal-artwork.json"),
   );
-  // Git checkout只需要压缩成品；不依赖未提交的PNG原稿、Python或其他应用仓库。
-  const mealArtworks = meals.meals
-    .filter((plan) => plan.artwork)
-    .map((plan) => ({
-      key: `meal-${plan.id}`,
-      variants: plan.artwork.variants,
-    }));
-  for (const artwork of [...manifest.artworks, ...mealArtworks]) {
-    for (const size of [256, 512]) {
-      const variant = artwork.variants[String(size)];
-      const expected = `assets/food-artwork/${artwork.key}.${variant?.sha256?.slice(0, 16)}.${size}.webp`;
-      assert(
-        variant?.path === expected && /^[a-f0-9]{64}$/.test(variant.sha256),
-        "非法图片路径或摘要",
-      );
-      const data = await readFile(path.join(root, "public", expected));
-      assert(
-        variant.width === size &&
-          variant.height === size &&
-          data.length === variant.bytes &&
-          data.length <= (size === 256 ? 24 : 64) * 1024 &&
-          hash(data) === variant.sha256,
-        `图片校验失败 ${expected}`,
-      );
-    }
-  }
-  // 来源文本与许可证同时进入公开站点，避免部署产物丢失上游声明。
-  const publications = [
-    ["src/lib/nutrition-integrity.mjs", "nutrition/nutrition-integrity.mjs"],
-    [
-      "src/lib/nutrition-integrity.d.mts",
-      "nutrition/nutrition-integrity.d.mts",
-    ],
-    ["src/lib/nutrition-client.mjs", "nutrition/client.js"],
-    ["src/lib/nutrition-client.d.mts", "nutrition/client.d.ts"],
-    ["src/lib/meal-planner.mjs", "meals/client.js"],
-    ["src/lib/meal-planner.d.mts", "meals/client.d.ts"],
-    ["LICENSE", "licenses/PROJECT-REUSE.txt"],
-    ["THIRD_PARTY_NOTICES.md", "THIRD_PARTY_NOTICES.md"],
-    ["catalog/HOWTOCOOK-LICENSE", "licenses/HOWTOCOOK-LICENSE.txt"],
-  ];
-  for (const [sourcePath, publishedPath] of publications) {
-    const sourceText = await readFile(path.join(root, sourcePath), "utf8");
-    const target = path.join(root, "public", publishedPath);
-    if (check)
-      assert(
-        (await readFile(target, "utf8")) === sourceText,
-        `来源副本过期 ${publishedPath}`,
-      );
-    else {
-      await mkdir(path.dirname(target), { recursive: true });
-      await writeFile(target, sourceText);
-    }
-  }
-  const text = JSON.stringify(manifest, null, 2) + "\n";
-  const runtime = createRuntimeCatalog(manifest);
-  // 先写内容寻址的正文，再更新入口；旧摘要文件保留，已打开的页面仍能读取旧版本。
-  const runtimeFiles = [
-    ["meals/index.json", JSON.stringify(meals, null, 2) + "\n"],
-    ["nutrition/index-lite.json", nutritionLite.text],
-    ...nutritionCatalog.files.map(({ path, text }) => [path, text]),
-    [
-      "nutrition/index.json",
-      JSON.stringify(nutritionCatalog.index, null, 2) + "\n",
-    ],
-    ...runtime.details.map(({ path, text }) => [path, text]),
-    ["manifest-lite.json", JSON.stringify(runtime.index) + "\n"],
-  ];
-  const reportPath = path.join(root, "catalog/NUTRITION_COVERAGE.md");
-  if (check)
-    assert(
-      (await readFile(reportPath, "utf8")) === nutritionCatalog.report,
-      "营养覆盖报告过期，请运行 npm run build",
-    );
-  else await writeFile(reportPath, nutritionCatalog.report);
-  for (const [filename, content] of runtimeFiles) {
-    const target = path.join(root, "public", filename);
-    if (check)
-      assert(
-        (await readFile(target, "utf8")) === content,
-        `运行目录过期 ${filename}，请运行 npm run build`,
-      );
-    else {
-      await mkdir(path.dirname(target), { recursive: true });
-      await writeFile(target, content);
-    }
-  }
-  if (check)
-    assert(
-      (await readFile(path.join(root, "public/manifest.json"), "utf8")) ===
-        text,
-      "manifest过期，请运行 npm run build",
-    );
-  else {
-    await writeFile(path.join(root, "public/manifest.json"), text);
-    const lines = [
-      "# 菜谱插画覆盖进度",
-      "",
-      `插画 ${manifest.coverage.artworks} 张，覆盖 ${manifest.coverage.recipes} 道菜，待生成 ${manifest.coverage.pending} 道。`,
-      "",
-      "| 菜名 | 分类 | 状态 | 来源 |",
-      "| --- | --- | --- | --- |",
-      ...manifest.recipes.map(
-        (recipe) =>
-          `| ${recipe.name.replaceAll("|", "／")} | ${recipe.category} | ${recipe.status} | [源文档](${recipe.source_url}) |`,
-      ),
-    ];
-    await writeFile(
-      path.join(root, "catalog/COVERAGE.md"),
-      lines.join("\n") + "\n",
-    );
-  }
+  await validateImages(root, manifest, meals);
+  const bytes = await publishCatalog({
+    root,
+    check,
+    manifest,
+    meals,
+    nutritionCatalog,
+    nutritionLite,
+  });
   console.log(
-    `目录校验通过：${manifest.coverage.artworks}张图，${manifest.coverage.recipes}道菜，${Buffer.byteLength(text)}B JSON；version=${manifest.version}`,
+    `目录校验通过：${manifest.coverage.artworks}张图，${manifest.coverage.recipes}道菜，${bytes}B JSON；version=${manifest.version}`,
   );
   return manifest;
 }

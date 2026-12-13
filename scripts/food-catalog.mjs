@@ -1,3 +1,4 @@
+import { uniqueIndex } from "./catalog-index.mjs";
 import path from "node:path";
 import { readJSON, sha256 } from "./nutrition-usda.mjs";
 import {
@@ -172,6 +173,8 @@ export function compileFoodCatalog(
     document.schema_version === 1 && Array.isArray(document.foods),
     "食品目录schema错误",
   );
+  const images = uniqueIndex(artworks, (a) => a.key, "食品插画");
+  const byProfile = uniqueIndex(profiles, (p) => p.id, "营养方案");
   const ids = new Set();
   const foods = document.foods.map((entry) => {
     ensure(
@@ -179,7 +182,7 @@ export function compileFoodCatalog(
       "食品ID重复或非法",
     );
     ids.add(entry.id);
-    const artwork = artworks.find((a) => a.key === entry.artwork_key);
+    const artwork = images.get(entry.artwork_key);
     ensure(artwork?.variants && entry.name?.trim(), "食品图片映射或名称缺失");
     ensure(
       ["generic_food", "branded_food"].includes(entry.kind),
@@ -191,8 +194,7 @@ export function compileFoodCatalog(
       entry.source_status === "direct_data_unavailable";
     if (entry.kind === "generic_food" && !pendingGeneric) {
       validateReview(entry.review, true);
-      const profile =
-        entry.profile_id && profiles.find((p) => p.id === entry.profile_id);
+      const profile = entry.profile_id && byProfile.get(entry.profile_id);
       if (entry.profile_id)
         ensure(
           profile?.review_status === "approved" &&
@@ -369,9 +371,10 @@ export function compileFoodCatalog(
       review: entry.review,
     };
   });
+  const byFood = new Map(foods.map((food) => [food.id, food]));
   for (const food of foods) {
     if (!food.fallback_food_id) continue;
-    const generic = foods.find((f) => f.id === food.fallback_food_id);
+    const generic = byFood.get(food.fallback_food_id);
     ensure(
       (food.kind === "branded_food" || food.nutrition.status === "unknown") &&
         generic?.kind === "generic_food" &&
