@@ -326,3 +326,7 @@ PLAYWRIGHT_CHANNEL=chrome npm run test:e2e
 生成步骤仍是 `npm run nutrition:prepare` → 同步变化批次（全部已缓存时不发网络请求）→ `npm run nutrition:apply` → `npm run nutrition:review` → `npm run build`。同版本已有方案重跑跳过；未来拿到更精确资料时新建plan.version并显式撤回旧方案，不覆盖历史。规则版本为nutrition-1.6.0，schema_version仍为1，稳定key、recipe_ids、图片地址及读取字段不变。
 
 轻量目录仅保留精度标记、每100g和来源摘要；scope简写为“见详情”或“代理估算，见详情”，完整限制随按需正文和nutrition/index.json读取。保持768KiB预算，不删除历史字段，也不将未知数据补0。单独营养索引的 `reference_quality` 给出21篇food_group_proxy与351篇other_available；后者不表示全部为原配方实测。
+
+## v1 营养索引投影校验
+
+完整营养索引以 `profiles[].id` 对应的已审核方案为准。每行的 `profile_ids` 必须唯一、可解析并属于该菜谱。默认 `nutrition` 只额外包含指向原方案 ID 的 `profile_id`。其余字段按 JSON 值递归比较，包括配方与来源版本、适用条件、单位、营养素、重量假设、详情路径、字节数和摘要。对象键序不影响结果，数组顺序、缺项、null 和 0 有区别。此规则不适用于另有精简约定的图片清单。完整索引允许保留未引用的历史方案，选择时只考虑当前行列出的方案。无默认时保留 unknown，不能推断首项。

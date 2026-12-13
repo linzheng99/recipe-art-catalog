@@ -114,3 +114,33 @@ test("轻量目录拒绝丢失、跨菜谱或重复的方案，默认值必须�
     /默认营养/,
   );
 });
+
+test("默认投影只允许额外的 profile_id，逐字段匹配审核方案", () => {
+  const original = full.recipes.find((row) => row.nutrition.profile_id);
+  const profile = full.profiles.find(
+    (p) => p.id === original.nutrition.profile_id,
+  );
+  for (const [path, change] of [
+    ["per_100g.energy_kcal", (n) => n.per_100g.energy_kcal++],
+    ["scope", (n) => (n.scope += "其他条件")],
+    ["source.version", (n) => (n.source.version = "other")],
+    ["details.sha256", (n) => (n.details.sha256 = "0".repeat(64))],
+    ["match", (n) => delete n.match],
+    [
+      "additional_nutrients.per_100g.sodium_mg",
+      (n) => (n.additional_nutrients.per_100g.sodium_mg = null),
+    ],
+  ]) {
+    const row = structuredClone(original);
+    change(row.nutrition);
+    assert.throws(
+      () => createNutritionLite({ recipes: [row], profiles: [profile] }),
+      (error) =>
+        [row.recipe_id, profile.id, path].every((part) =>
+          error.message.includes(part),
+        ),
+      path,
+    );
+  }
+  assert.doesNotThrow(() => createNutritionLite(full));
+});
