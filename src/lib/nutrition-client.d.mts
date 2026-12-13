@@ -138,7 +138,9 @@ export interface NutritionRecipe {
   reasons?: string[];
   evaluated_at?: string | null;
   profile_ids: string[];
-  nutrition: NutritionProfile | { status: "unknown"; per_100g: NutrientValues };
+  nutrition:
+    | (NutritionProfile & { profile_id: string })
+    | { status: "unknown"; reason?: string; per_100g: NutrientValues };
 }
 export interface NutritionIndex {
   schema_version: 1;
@@ -151,6 +153,7 @@ export interface NutritionIndex {
 export interface Fallback {
   status: "fallback";
   reason: string;
+  issue?: string;
   fallback: "USDA";
 }
 export interface LoadedNutrition {

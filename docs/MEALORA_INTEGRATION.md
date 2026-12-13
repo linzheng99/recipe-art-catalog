@@ -12,7 +12,7 @@ Mealora读取本项目**按菜谱汇总、计算后的JSON**。不读取 `source
 
 其他应用也可直接读取 `https://linzheng99.github.io/recipe-art-catalog/nutrition/index-lite.json`，字段仍是 `recipes[].nutrition.per_100g`。轻量文件只存一份运行时方案，保留scope、match、来源版本、重量假设、代理精度和详情摘要，省略候选、处理历史和重复的profiles数组。多方案时nutrition为unknown，需从该行nutrition_profiles中独立选择，不以插画合并。完整入口继续兼容。
 
-`loadNutritionIndex` 默认从manifest的 `nutrition_catalog.lite` 获取轻量地址并验证字节数与SHA-256，然后在内存恢复原有profiles接口。旧manifest没有lite描述时读取完整入口；可传 `{ format: "full" }` 显式获取评估记录。轻量请求失败、摘要或版本不一致时返回fallback，不静默接受损坏数据。直接读取JSON的应用也应保存version并检查schema_version。
+`loadNutritionIndex` 默认从manifest的 `nutrition_catalog.lite` 获取轻量地址并验证字节数与SHA-256，然后在内存恢复原有profiles接口。旧manifest没有lite描述时读取完整入口；可传 `{ format: "full" }` 显式获取评估记录。轻量请求失败、摘要或版本不一致时返回fallback，不静默接受损坏数据。直接读取JSON的应用也应保存version并检查schema_version。关联校验失败时返回 `reason=invalid_or_mixed_version`，通过 `issue` 定位具体字段。轻量入口不含独立副本，只有构建和完整入口能逐字段核对原方案。
 
 部署后的入口：
 
@@ -76,7 +76,7 @@ const kcal = available && nutrition.per_100g.energy_kcal !== null
 
 ## 复用已测试的客户端工具
 
-源码为 `src/lib/nutrition-client.mjs`，随站点发布为 `nutrition/client.js`。可以将源码及相邻的 `nutrition-client.d.mts` 类型声明一起复制到Mealora；它是无依赖ES模块，适用于现代浏览器、TypeScript项目和Node.js，不含任何密钥。
+源码为 `src/lib/nutrition-client.mjs`，随站点发布为 `nutrition/client.js`。复制时保留同目录的 `nutrition-integrity.mjs` 和两个模块对应的类型声明。它们是无第三方依赖的 ES 模块，适用于现代浏览器、TypeScript项目和Node.js，不含任何密钥。
 
 ```js
 import {

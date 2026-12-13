@@ -344,6 +344,11 @@ export async function build({ check = false } = {}) {
   }
   // 来源文本与许可证同时进入公开站点，避免部署产物丢失上游声明。
   const publications = [
+    ["src/lib/nutrition-integrity.mjs", "nutrition/nutrition-integrity.mjs"],
+    [
+      "src/lib/nutrition-integrity.d.mts",
+      "nutrition/nutrition-integrity.d.mts",
+    ],
     ["src/lib/nutrition-client.mjs", "nutrition/client.js"],
     ["src/lib/nutrition-client.d.mts", "nutrition/client.d.ts"],
     ["src/lib/meal-planner.mjs", "meals/client.js"],

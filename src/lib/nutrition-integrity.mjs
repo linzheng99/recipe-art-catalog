@@ -92,3 +92,42 @@ export function validateNutritionLinks({ profiles, recipes }) {
   }
   return byId;
 }
+
+// 轻量入口的嵌套方案只可出现在所属行，不能用其他行的同名引用补齐。
+export function restoreNutritionLite(lite) {
+  if (
+    lite?.format !== "nutrition-lite" ||
+    !Array.isArray(lite.recipes) ||
+    Object.hasOwn(lite, "profiles")
+  )
+    throw new Error("invalid_lite_format");
+  const profiles = [];
+  for (const row of lite.recipes) {
+    const {
+      recipe_id,
+      profile_ids,
+      nutrition,
+      nutrition_profiles = [],
+    } = row ?? {};
+    if (!Array.isArray(nutrition_profiles) || !Array.isArray(profile_ids))
+      throw new Error(`非法轻量方案列表 ${recipe_id}`);
+    const nested = [...nutrition_profiles];
+    if (nutrition?.status === "reference") {
+      const { profile_id, ...summary } = nutrition;
+      nested.unshift(summary);
+    }
+    const ids = new Set(nested.map((p) => p?.id));
+    for (const id of profile_ids)
+      if (!ids.has(id))
+        throw new Error(`营养方案缺失 ${recipe_id} / ${id} / profile_ids`);
+    const references = new Set(profile_ids);
+    for (const p of nested) {
+      if (p?.recipe_id !== recipe_id || !references.has(p?.id))
+        throw new Error(`轻量方案归属错误 ${recipe_id} / ${p?.id}`);
+      profiles.push(p);
+    }
+  }
+  const index = { ...lite, profiles };
+  validateNutritionLinks(index);
+  return index;
+}

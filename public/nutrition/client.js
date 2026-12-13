@@ -1,3 +1,8 @@
+import {
+  restoreNutritionLite,
+  validateNutritionLinks,
+} from "./nutrition-integrity.mjs";
+
 const fields = ["energy_kcal", "protein_g", "carbohydrate_g", "fat_g"];
 const fallback = (reason) => ({ status: "fallback", reason, fallback: "USDA" });
 
@@ -81,17 +86,7 @@ async function getLiteJSON(url, descriptor, fetchImpl, timeoutMs) {
   ).join("");
   if (bytes.byteLength !== descriptor.bytes || digest !== descriptor.sha256)
     throw new Error("lite_integrity_failed");
-  const lite = JSON.parse(new TextDecoder().decode(bytes));
-  if (lite.format !== "nutrition-lite" || !Array.isArray(lite.recipes))
-    throw new Error("invalid_lite_format");
-  // 网络只传一份方案；在内存中还原旧客户端接口，不合并同图的不同菜谱。
-  return {
-    ...lite,
-    profiles: lite.recipes.flatMap((row) => [
-      ...(row.nutrition?.status === "reference" ? [row.nutrition] : []),
-      ...(row.nutrition_profiles ?? []),
-    ]),
-  };
+  return JSON.parse(new TextDecoder().decode(bytes));
 }
 
 // 仅读取公开JSON，无USDA凭据；未部署、旧目录和请求失败都有显式回退状态。
@@ -105,12 +100,18 @@ export async function loadNutritionIndex(
     if (!descriptor) return fallback("nutrition_not_published");
     if (
       manifest.schema_version !== 1 ||
-      descriptor.path !== "nutrition/index.json"
+      descriptor.path !== "nutrition/index.json" ||
+      !["lite", "full"].includes(format) ||
+      typeof descriptor.version !== "string" ||
+      !descriptor.version ||
+      (descriptor.schema_version !== undefined &&
+        descriptor.schema_version !== 1)
     )
       return fallback("unsupported_catalog");
     let index;
-    if (format === "lite" && descriptor.lite) {
-      if (descriptor.lite.path !== "nutrition/index-lite.json")
+    const lite = format === "lite" && Object.hasOwn(descriptor, "lite");
+    if (lite) {
+      if (descriptor.lite?.path !== "nutrition/index-lite.json")
         return fallback("unsupported_catalog");
       index = await getLiteJSON(
         new URL(descriptor.lite.path, manifestURL),
@@ -125,30 +126,18 @@ export async function loadNutritionIndex(
         timeoutMs,
       );
     }
-    if (
-      index.schema_version !== 1 ||
-      index.version !== descriptor.version ||
-      !Array.isArray(index.profiles) ||
-      !Array.isArray(index.recipes) ||
-      !index.recipes.every(
-        (row) =>
-          row &&
-          typeof row.recipe_id === "string" &&
-          Array.isArray(row.profile_ids) &&
-          row.profile_ids.every((id) => typeof id === "string"),
-      ) ||
-      !index.profiles.every(
-        (profile) =>
-          profile &&
-          typeof profile.id === "string" &&
-          typeof profile.recipe_id === "string",
-      ) ||
-      new Set(index.recipes.map((row) => row.recipe_id)).size !==
-        index.recipes.length ||
-      new Set(index.profiles.map((profile) => profile.id)).size !==
-        index.profiles.length
-    )
-      return fallback("invalid_or_mixed_version");
+    try {
+      if (index?.schema_version !== 1 || index.version !== descriptor.version)
+        throw new Error("nutrition_catalog.version");
+      if (lite) index = restoreNutritionLite(index);
+      else validateNutritionLinks(index);
+      for (const count of [descriptor.coverage?.total, index.coverage?.total]) {
+        if (count !== undefined && count !== index.recipes.length)
+          throw new Error("recipes.length / coverage.total");
+      }
+    } catch (error) {
+      return { ...fallback("invalid_or_mixed_version"), issue: error.message };
+    }
     return {
       status: "available",
       manifestURL: String(manifestURL),
