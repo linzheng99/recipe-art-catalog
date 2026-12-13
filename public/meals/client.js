@@ -22,6 +22,19 @@ export const allergenLabels = {
   crustacean: "甲壳类",
 };
 
+// 替换时使用新选项自己的建议量，编辑框与计算使用相同的解析规则。
+export function resolveMealChoice(slot, change = {}) {
+  const choice =
+    change.item_id === undefined || change.item_id === slot.item_id
+      ? slot
+      : slot.alternatives.find((entry) => entry.item_id === change.item_id);
+  if (!choice) throw new Error("此组成不支持该替换");
+  return {
+    item_id: choice.item_id,
+    amount: change.amount === undefined ? choice.amount : change.amount,
+  };
+}
+
 export function calculateMeal(plan, items, changes = {}, multiplier = 1) {
   if (!Number.isFinite(multiplier) || multiplier <= 0 || multiplier > 10)
     throw new Error("整餐倍数必须大于 0 且不超过 10");
@@ -40,15 +53,8 @@ export function calculateMeal(plan, items, changes = {}, multiplier = 1) {
     plan.method,
   );
   for (const slot of plan.slots) {
-    const change = changes[slot.id] ?? {};
-    const choices = [slot, ...slot.alternatives];
-    const choice =
-      change.item_id === undefined
-        ? slot
-        : choices.find((entry) => entry.item_id === change.item_id);
-    if (!choice) throw new Error("此组成不支持该替换");
-    const item = items[choice.item_id];
-    const amount = change.amount ?? choice.amount;
+    const { item_id, amount } = resolveMealChoice(slot, changes[slot.id]);
+    const item = items[item_id];
     if (
       !item ||
       !Number.isFinite(amount) ||

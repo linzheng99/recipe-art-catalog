@@ -145,3 +145,8 @@ export function matchesMeal(
     excludeDeclaredAllergen?: Allergen;
   },
 ): boolean;
+
+export function resolveMealChoice(
+  slot: MealSlot,
+  change?: Partial<MealChoice>,
+): MealChoice;
