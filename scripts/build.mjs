@@ -31,6 +31,9 @@ export function assemble(
   recipeContents = new Map(),
   nutritionCatalog = null,
   foodCatalog = null,
+  nutritionLite = nutritionCatalog
+    ? createNutritionLite(nutritionCatalog.index)
+    : null,
 ) {
   const recipes = new Map(source.recipes.map((recipe) => [recipe.id, recipe]));
   const images = new Map(variants.artworks.map((image) => [image.key, image]));
@@ -178,7 +181,7 @@ export function assemble(
             path: "nutrition/index.json",
             version: nutritionCatalog.index.version,
             coverage: nutritionCatalog.index.coverage,
-            lite: createNutritionLite(nutritionCatalog.index).descriptor,
+            lite: nutritionLite.descriptor,
           },
         }
       : {}),
@@ -292,6 +295,7 @@ export async function build({ check = false } = {}) {
       "",
     ].join("\n");
   }
+  const nutritionLite = createNutritionLite(nutritionCatalog.index);
   const manifest = assemble(
     source,
     config,
@@ -304,6 +308,7 @@ export async function build({ check = false } = {}) {
     recipeContents,
     nutritionCatalog,
     foodCatalog,
+    nutritionLite,
   );
   const meals = await buildMealCatalog(
     root,
@@ -365,10 +370,7 @@ export async function build({ check = false } = {}) {
   // 先写内容寻址的正文，再更新入口；旧摘要文件保留，已打开的页面仍能读取旧版本。
   const runtimeFiles = [
     ["meals/index.json", JSON.stringify(meals, null, 2) + "\n"],
-    [
-      "nutrition/index-lite.json",
-      createNutritionLite(nutritionCatalog.index).text,
-    ],
+    ["nutrition/index-lite.json", nutritionLite.text],
     ...nutritionCatalog.files.map(({ path, text }) => [path, text]),
     [
       "nutrition/index.json",

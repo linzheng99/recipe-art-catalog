@@ -53,6 +53,8 @@ npm run preview
 
 线上地址以站点根目录为基准，例如 [manifest-lite.json](https://linzheng99.github.io/recipe-art-catalog/manifest-lite.json)。图片及详情的相对路径使用 `new URL(path, manifestURL)` 解析。公开目录保持 `schema_version=1`，菜品 `key`、`recipe_ids` 和已有图片摘要地址保持稳定。
 
+轻量索引构建时校验方案 ID、所属菜谱与默认引用。`profile_ids` 列出可选方案，`nutrition.status` 为 `unknown` 时不能按列表顺序或 ID 推断默认值。例如瘦肉丸汤需区分是否喝汤。
+
 ## 营养参考
 
 563 条菜谱与通用食品中，57 条有 USDA 直接参考，479 条经计算路径发布，其中 50 条为单项食品成分表换算、27 条使用同类食物代理。另有 27 条暂缺适用的营养参考，详见覆盖报告。韩式麻辣烫详情另有韩国门店整份抽样参考。菜谱营养以 **每 100g 成品可食部分** 为基准，估算用量与成品重量假设可追溯，不代表实际摄入的精确营养。

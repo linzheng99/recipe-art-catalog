@@ -92,3 +92,25 @@ test("兼容旧完整入口，拒绝轻量摘要损坏；多方案不静默选�
   assert.equal(multi.document.recipes[0].nutrition.status, "unknown");
   assert.equal(multi.document.recipes[0].nutrition_profiles.length, 2);
 });
+
+test("轻量目录拒绝丢失、跨菜谱或重复的方案，默认值必须来自当前方案", () => {
+  const row = full.recipes.find((item) => item.nutrition.profile_id);
+  const profile = full.profiles.find(
+    (item) => item.id === row.nutrition.profile_id,
+  );
+  const make = (profiles, patch = {}) =>
+    createNutritionLite({ recipes: [{ ...row, ...patch }], profiles });
+  assert.throws(() => make([]), /营养方案/);
+  assert.throws(() => make([{ ...profile, recipe_id: "other" }]), /营养方案/);
+  assert.throws(() => make([profile, profile]), /营养方案/);
+  assert.throws(
+    () => make([profile], { profile_ids: [profile.id, profile.id] }),
+    /营养方案/,
+  );
+  assert.throws(() => make([profile], { profile_ids: [] }), /默认营养/);
+  assert.throws(
+    () =>
+      make([profile], { nutrition: { ...row.nutrition, recipe_id: "other" } }),
+    /默认营养/,
+  );
+});
