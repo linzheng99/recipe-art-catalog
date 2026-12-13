@@ -1,4 +1,4 @@
-import type { NutritionReference } from "./catalog";
+import type { NutritionReference } from "./catalog-types";
 
 export function validAdditionalNutrition(value: unknown): boolean {
   if (value === undefined) return true;

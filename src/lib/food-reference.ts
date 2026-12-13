@@ -1,5 +1,5 @@
 import type { FoodReference, NutrientValues } from "./nutrition-client.mjs";
-import { safeExternalURL } from "./catalog";
+import { safeExternalURL } from "./catalog-urls";
 import { validAdditionalNutrition } from "./nutrition-portion";
 
 const isRecord = (v: unknown): v is Record<string, unknown> =>
