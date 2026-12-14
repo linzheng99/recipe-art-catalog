@@ -48,6 +48,7 @@ export interface MealItem {
 export interface MealChoice {
   item_id: string;
   amount: number;
+  unit?: MealItem["unit"];
 }
 export interface MealSlot extends MealChoice {
   id: string;

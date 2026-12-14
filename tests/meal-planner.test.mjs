@@ -154,6 +154,21 @@ test("换玉米、加鸡胸和去酱逐项计算，半份按比例缩放", () =>
   );
 });
 
+test("替换量只接受所选食物的计量单位，省略时沿用该食物的单位", () => {
+  const plan = meals.find((entry) => entry.id === "canteen-chicken-rice");
+  const change = (unit) => ({ staple: { item_id: "corn", amount: 130, unit } });
+  assert.deepEqual(
+    calculateMeal(plan, items, change("g")),
+    calculateMeal(plan, items, change(undefined)),
+  );
+  for (const unit of ["serving", "ml", null]) {
+    assert.throws(
+      () => calculateMeal(plan, items, change(unit)),
+      /canteen-chicken-rice.*staple.unit/,
+    );
+  }
+});
+
 test("筛选排除配料待核对条目，保留已识别过敏原与钠纤维的独立未知", () => {
   const plan = meals.find((entry) => entry.id === "quick-tofu-edamame-rice");
   const result = calculateMeal(plan, items, { sauce: { amount: 0 } });

@@ -77,6 +77,7 @@ test("重算传输摘要和内容版本后仍拒绝非法单位、替换、份�
     [(m) => m.default_portion.nutrients.energy_kcal++, /energy_kcal/],
     [(m) => m.default_portion.grams++, /grams/],
     [(m) => (m.variations[0].changes.protein.item_id = "rice"), /variations/],
+    [(m) => (m.variations[0].changes.protein.unit = "ml"), /protein.unit/],
     [(m) => m.variations[0].default_portion.grams++, /grams/],
     [(m) => m.variations.push(m.variations[0]), /variations/],
     [(m) => (m.artwork.variants["512"].path = "../bad"), /artwork/],

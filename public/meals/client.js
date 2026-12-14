@@ -32,6 +32,7 @@ export function resolveMealChoice(slot, change = {}) {
   return {
     item_id: choice.item_id,
     amount: change.amount === undefined ? choice.amount : change.amount,
+    ...(choice.unit === undefined ? {} : { unit: choice.unit }),
   };
 }
 
@@ -60,8 +61,17 @@ export function calculateMeal(plan, items, changes = {}, multiplier = 1) {
     plan.method,
   );
   for (const slot of plan.slots) {
-    const { item_id, amount } = resolveMealChoice(slot, changes[slot.id]);
+    const change = changes[slot.id];
+    const { item_id, amount, unit } = resolveMealChoice(slot, change);
     const item = items[item_id];
+    // 单位由替换后的食物决定。显式声明只用于核对，不能把份数或毫升当作克数。
+    if (
+      (unit !== undefined && unit !== item?.unit) ||
+      (change?.unit !== undefined && change.unit !== item?.unit)
+    )
+      throw new Error(
+        `整餐单位不匹配 ${plan.id} / ${slot.id}.unit / ${item_id}`,
+      );
     if (!item || !validMealAmount(item.unit, amount, slot.optional))
       throw new Error("请填写有效的克数或标准规格份数");
     if (amount === 0) continue;
