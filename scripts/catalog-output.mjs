@@ -1,3 +1,4 @@
+import { checkDocumentBytes } from "../src/lib/catalog-limits.mjs";
 import { readFile, writeFile, mkdir } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import path from "node:path";
@@ -88,7 +89,14 @@ export async function publishCatalog({
       JSON.stringify(nutritionCatalog.index, null, 2) + "\n",
     ],
     ["manifest-lite.json", JSON.stringify(runtime.index) + "\n"],
+    ["manifest.json", text],
   ];
+  const sizes = Object.fromEntries(
+    runtimeFiles.map(([file, body]) => [
+      file,
+      checkDocumentBytes(file, Buffer.byteLength(body)),
+    ]),
+  );
   const reportPath = path.join(root, "catalog/NUTRITION_COVERAGE.md");
   if (check)
     assert(
@@ -112,7 +120,6 @@ export async function publishCatalog({
     publish([detail.path, detail.text]),
   );
   for (const entry of runtimeFiles) await publish(entry);
-  await publish(["manifest.json", text]);
   if (!check) {
     const lines = [
       "# 菜谱插画覆盖进度",
@@ -131,5 +138,5 @@ export async function publishCatalog({
       lines.join("\n") + "\n",
     );
   }
-  return Buffer.byteLength(text);
+  return sizes;
 }

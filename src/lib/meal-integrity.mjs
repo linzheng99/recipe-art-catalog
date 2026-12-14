@@ -1,3 +1,4 @@
+import { checkDocumentBytes } from "./catalog-limits.mjs";
 import {
   allergenLabels,
   calculateMeal,
@@ -39,13 +40,8 @@ export function validateMealDescriptor(d, nutritionVersion) {
     version(d.nutrition_version) && d.nutrition_version === nutritionVersion,
     "meal_catalog.nutrition_version",
   );
-  check(
-    Number.isSafeInteger(d.bytes) &&
-      d.bytes > 0 &&
-      d.bytes <= 8 * 1024 * 1024 &&
-      /^[a-f0-9]{64}$/.test(d.sha256),
-    "meal_catalog.bytes/sha256",
-  );
+  checkDocumentBytes(d.path, d.bytes);
+  check(/^[a-f0-9]{64}$/.test(d.sha256), "meal_catalog.bytes/sha256");
 }
 
 function checkItem(id, item) {
@@ -295,6 +291,7 @@ async function digest(bytes) {
 }
 
 export async function decodeMealCatalog(bytes, descriptor, nutritionVersion) {
+  checkDocumentBytes("meals/index.json", bytes.byteLength);
   if (descriptor !== undefined) {
     validateMealDescriptor(descriptor, nutritionVersion);
     check(

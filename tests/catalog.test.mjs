@@ -140,3 +140,26 @@ test("建索引前拒绝重复的菜谱或配图 key，不能静默覆盖", asyn
     /衍生图 key.*重复/,
   );
 });
+
+test("Mealora 每个 JSON 独立受 8 MiB 限制，以 UTF-8 文件字节数计", async () => {
+  const { checkDocumentBytes } = await import("../src/lib/catalog-limits.mjs");
+  const limit = 8 * 1024 * 1024;
+  assert.equal(checkDocumentBytes("manifest.json", limit), limit);
+  const over = "菜".repeat(Math.floor(limit / 3) + 1);
+  assert.throws(
+    () =>
+      checkDocumentBytes("nutrition/index-lite.json", Buffer.byteLength(over)),
+    /nutrition\/index-lite.json.*8388609/,
+  );
+  for (const name of [
+    "manifest-lite.json",
+    "manifest.json",
+    "nutrition/index-lite.json",
+    "nutrition/index.json",
+    "meals/index.json",
+    "meals/descriptor.json",
+  ]) {
+    const body = await readFile(new URL("../public/" + name, import.meta.url));
+    assert.ok(body.byteLength <= limit, name);
+  }
+});

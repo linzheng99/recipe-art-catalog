@@ -307,7 +307,7 @@ export async function build({ check = false } = {}) {
     mealDescriptor,
   );
   await validateImages(root, manifest, meals);
-  const bytes = await publishCatalog({
+  const sizes = await publishCatalog({
     root,
     check,
     manifest,
@@ -316,8 +316,9 @@ export async function build({ check = false } = {}) {
     nutritionLite,
   });
   console.log(
-    `目录校验通过：${manifest.coverage.artworks}张图，${manifest.coverage.recipes}道菜，${bytes}B JSON；version=${manifest.version}`,
+    `目录校验通过：${manifest.coverage.artworks}张图，${manifest.coverage.recipes}道菜，${sizes["manifest.json"]}B JSON；version=${manifest.version}`,
   );
+  console.log("目录字节数（UTF-8）", sizes);
   return manifest;
 }
 if (
