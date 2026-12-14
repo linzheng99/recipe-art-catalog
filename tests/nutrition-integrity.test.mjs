@@ -106,3 +106,37 @@ test("声明了损坏的 lite 时绝不改取完整入口", async () => {
   assert.equal(result.status, "fallback");
   assert.equal(calls, 1);
 });
+
+test("轻量客户端沿用 v1 默认摘要，保留 profile_id 且无需复制第二份", async () => {
+  const loaded = await load("lite", () => {});
+  assert.equal(loaded.status, "available");
+  const profiles = new Map(loaded.index.profiles.map((p) => [p.id, p]));
+  for (const { nutrition } of loaded.index.recipes) {
+    if (nutrition.status !== "reference") continue;
+    const restored = profiles.get(nutrition.profile_id);
+    assert.equal(restored.profile_id, nutrition.profile_id);
+    assert.equal(restored, nutrition);
+  }
+});
+
+test("轻量索引重算摘要后仍校验必需字段、计量口径和来源", async () => {
+  for (const [field, mutate] of [
+    ["source.version", (p) => delete p.source.version],
+    ["scope", (p) => (p.scope = "")],
+    ["basis", (p) => (p.basis = "per_serving")],
+    ["per_100g.fat_g", (p) => (p.per_100g.fat_g = -1)],
+    ["per_serving.grams", (p) => (p.per_serving.grams = null)],
+    ["details.bytes", (p) => (p.details.bytes = 0)],
+  ]) {
+    let id;
+    const loaded = await load("lite", (index) => {
+      const profile = index.recipes.find(
+        (r) => r.nutrition.per_serving,
+      ).nutrition;
+      id = profile.id;
+      mutate(profile);
+    });
+    assert.equal(loaded.status, "fallback");
+    assert.ok(loaded.issue.includes(id) && loaded.issue.includes(field), field);
+  }
+});

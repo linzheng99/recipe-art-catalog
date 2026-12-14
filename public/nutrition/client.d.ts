@@ -91,6 +91,7 @@ export function calculateFoodServings(
       source: NonNullable<FoodReference["nutrition"]["source"]>;
     };
 export interface NutritionProfile {
+  profile_id?: string;
   additional_nutrients?: AdditionalNutrition;
   id: string;
   supersedes?: string;
@@ -127,6 +128,7 @@ export interface NutritionProfile {
   details: { path: string; bytes: number; sha256: string };
 }
 export interface NutritionRecipe {
+  artwork_key?: string;
   nutrition_profiles?: NutritionProfile[];
   recipe_id: string;
   name: string;

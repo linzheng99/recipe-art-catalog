@@ -1,5 +1,55 @@
 const validId = (id) => typeof id === "string" && id.trim().length > 0;
 const object = (value) => value !== null && typeof value === "object";
+const nutrients = ["energy_kcal", "protein_g", "carbohydrate_g", "fat_g"];
+
+function checkReference(profile) {
+  function requireField(ok, field) {
+    if (!ok)
+      throw new Error(
+        `营养方案字段无效 ${profile.recipe_id} / ${profile.id} / ${field}`,
+      );
+  }
+  function checkValues(values, path) {
+    for (const field of nutrients) {
+      const value = values?.[field];
+      requireField(
+        value === null || (Number.isFinite(value) && value >= 0),
+        path + "." + field,
+      );
+    }
+  }
+  requireField(profile.basis === "per_100g", "basis");
+  requireField(validId(profile.scope), "scope");
+  requireField(object(profile.match) && !Array.isArray(profile.match), "match");
+  requireField(validId(profile.recipe_blob_sha), "recipe_blob_sha");
+  requireField(validId(profile.data_version), "data_version");
+  requireField(validId(profile.source?.version), "source.version");
+  requireField(/^https:\/\//.test(profile.source?.url), "source.url");
+  checkValues(profile.per_100g, "per_100g");
+  requireField(
+    nutrients.some((k) => profile.per_100g[k] !== null),
+    "per_100g",
+  );
+  if (profile.per_serving != null) {
+    const { grams, nutrients: values } = profile.per_serving;
+    requireField(
+      Number.isFinite(grams) && grams > 0 && grams === profile.serving_g,
+      "per_serving.grams",
+    );
+    checkValues(values, "per_serving.nutrients");
+  }
+  const detail = profile.details;
+  requireField(
+    Number.isSafeInteger(detail?.bytes) && detail.bytes > 0,
+    "details.bytes",
+  );
+  requireField(/^[a-f0-9]{64}$/.test(detail.sha256), "details.sha256");
+  requireField(
+    /^assets\/nutrition\/[a-z0-9-]+\.[a-f0-9]{16}\.json$/.test(detail.path) &&
+      detail.path.endsWith("." + detail.sha256.slice(0, 16) + ".json"),
+    "details.path",
+  );
+}
 
 // JSON 对象键序无关，数组顺序和 null 均有意义。返回首个不一致字段，避免输出整份配方。
 function difference(expected, actual, path) {
@@ -48,6 +98,9 @@ function checkDefault(row, byId) {
     !row.profile_ids.includes(primary)
   )
     fail("nutrition.profile_id");
+  if (n.id !== primary) fail("nutrition.id");
+  // 轻量客户端沿用原行的对象及 profile_id。只有完整索引还存有独立的原方案副本。
+  if (byId.get(primary) === n) return;
   const { profile_id, ...projection } = n;
   const field = difference(byId.get(profile_id), projection, "nutrition");
   if (field) fail(field);
@@ -87,6 +140,7 @@ export function validateNutritionLinks({ profiles, recipes }) {
           `营养方案缺失、重复、未审核或关联错误 ${recipe} / ${id} / profile_ids`,
         );
       seen.add(id);
+      checkReference(p);
     }
     checkDefault(row, byId);
   }
@@ -112,10 +166,7 @@ export function restoreNutritionLite(lite) {
     if (!Array.isArray(nutrition_profiles) || !Array.isArray(profile_ids))
       throw new Error(`非法轻量方案列表 ${recipe_id}`);
     const nested = [...nutrition_profiles];
-    if (nutrition?.status === "reference") {
-      const { profile_id, ...summary } = nutrition;
-      nested.unshift(summary);
-    }
+    if (nutrition?.status === "reference") nested.unshift(nutrition);
     const ids = new Set(nested.map((p) => p?.id));
     for (const id of profile_ids)
       if (!ids.has(id))
