@@ -34,7 +34,9 @@ export interface ReferenceRecipe {
 export interface NutritionReference {
   additional_nutrients?: AdditionalNutrition;
   final_weight?: { grams: number; is_measured?: boolean };
+  recipe_id?: string;
   match?: {
+    edible_part?: string;
     brand?: string | null;
     food_proxies?: { target: string; reference_name: string }[];
   };

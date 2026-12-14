@@ -330,16 +330,28 @@ for (const sample of [
   });
 }
 
-test("瘦肉丸汤可查看不加葱盐汤的每份估算", async ({ page }) => {
+test("瘦肉丸汤可用键盘按各自一份或相同克数比较两种吃法", async ({ page }) => {
+  await page.emulateMedia({ colorScheme: "dark" });
   await page.goto("./catalog/?dish=lean-pork-meatball-soup");
   const dialog = page.getByRole("dialog", { name: "瘦肉丸汤" });
   await expect(dialog.getByText("一人份营养估算 · 435g")).toBeVisible();
   await expect(dialog.getByText(/只吃肉丸并保留少量盘中蒸汁/)).toBeVisible();
-  await dialog.getByRole("button", { name: "限定做法一份 · 165g" }).click();
+  const broth = dialog.getByRole("region", { name: /^连汤吃/ });
+  const solid = dialog.getByRole("region", { name: /^只吃肉丸/ });
+  await expect(broth.getByText("约 224.6 kcal", { exact: true })).toBeVisible();
+  await expect(dialog.getByText("默认参考", { exact: true })).toHaveCount(0);
   await expect(dialog.getByText("一人份营养估算 · 165g")).toBeVisible();
   await expect(
     dialog.getByText("约 223.3 kcal", { exact: true }),
   ).toBeVisible();
+  await dialog.getByRole("button", { name: "相同克数" }).focus();
+  await page.keyboard.press("Enter");
+  await dialog.getByLabel("食用量", { exact: true }).fill("150");
+  await expect(broth.getByText("约 77.4 kcal", { exact: true })).toBeVisible();
+  await expect(solid.getByText("约 203.0 kcal", { exact: true })).toBeVisible();
+  await dialog.getByRole("button", { name: "各自一份" }).click();
+  await expect(solid.getByText("一人份营养估算 · 165g")).toBeVisible();
+  await expect(broth.getByText("一人份营养估算 · 435g")).toBeVisible();
 });
 
 test("原味核桃仁是独立坚果条目，可按去壳净重换算和下载", async ({ page }) => {

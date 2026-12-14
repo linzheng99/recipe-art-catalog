@@ -502,7 +502,13 @@ test("食用克数换算保留每100g基准，支持自定义、小数、错误�
   await expect(panel.getByText(/红熟番茄400g/)).toBeVisible();
   await expect(
     panel.getByRole("link", { name: "完整营养依据（JSON）" }),
-  ).toHaveAttribute("href", /^assets\/nutrition\//);
+  ).toHaveAttribute("href", /\/recipe-art-catalog\/assets\/nutrition\//);
+  const address = await panel
+    .getByRole("link", { name: "完整营养依据（JSON）" })
+    .getAttribute("href");
+  const detail = await page.request.get(address!);
+  expect(detail.ok()).toBe(true);
+  expect((await detail.json()).recipe_id).toBe("howtocook-2130948c0fd2");
   await page.keyboard.press("Space");
   await expect(evidence).toHaveAttribute("aria-expanded", "false");
   await expect(

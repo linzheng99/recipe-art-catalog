@@ -1,3 +1,4 @@
+import { servingCaption } from "@/lib/nutrition-options";
 import { useMemo, useRef, useState } from "react";
 import { motion } from "motion/react";
 import {
@@ -305,6 +306,7 @@ export function CatalogSection() {
                     {portion?.energy_kcal != null &&
                       portion.protein_g != null && (
                         <span className="basis-full text-xs text-muted-foreground">
+                          {servingCaption(item.nutrition.profile_id)}{" "}
                           {item.category === "drink" ? "每杯约" : "每份约"}{" "}
                           {Math.round(portion.energy_kcal)} kcal · 蛋白质{" "}
                           {portion.protein_g.toFixed(1)}g

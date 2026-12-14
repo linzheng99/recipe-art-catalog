@@ -91,6 +91,8 @@ export function parseNutrition(nutrition: unknown): NutritionReference {
     if (
       nutrition.match !== undefined &&
       (!record(nutrition.match) ||
+        (nutrition.match.edible_part !== undefined &&
+          typeof nutrition.match.edible_part !== "string") ||
         (nutrition.match.brand !== undefined &&
           nutrition.match.brand !== null &&
           typeof nutrition.match.brand !== "string") ||
@@ -337,7 +339,12 @@ export function parseCatalog(value: unknown): Catalog {
       throw new Error("Invalid difficulty");
     if (item.recipe_details !== undefined)
       parseRecipeDescriptor(item.recipe_details, item.key);
-    parseNutrition(item.nutrition);
+    const primary = parseNutrition(item.nutrition);
+    if (
+      primary.recipe_id !== undefined &&
+      !recipes.some((r) => r.id === primary.recipe_id)
+    )
+      throw new Error("Invalid default nutrition recipe");
     if (item.nutrition_profiles !== undefined) {
       if (!Array.isArray(item.nutrition_profiles))
         throw new Error("Invalid nutrition profiles");

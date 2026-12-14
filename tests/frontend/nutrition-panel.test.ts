@@ -99,3 +99,50 @@ it("兼容旧目录，拒绝不属于当前菜谱的营养方案、无来源数�
   egg.nutrition_profiles[0].source = null;
   expect(() => parseCatalog(bad)).toThrow(/nutrition reference/);
 });
+
+it("同一菜谱的吃法以方案身份区分，倒序或补充吃法不会选中第一项", () => {
+  const item = structuredClone(
+    catalog.artworks.find((a) => a.key === "lean-pork-meatball-soup")!,
+  );
+  const soup = {
+    ...item.nutrition,
+    id: item.nutrition.profile_id!,
+    recipe_id: item.nutrition.recipe_id!,
+    review_status: "approved" as const,
+  };
+  const solid = item.nutrition_profiles![0];
+  item.nutrition = {
+    status: "unknown",
+    scope: null,
+    basis: null,
+    source: null,
+    per_100g: {
+      energy_kcal: null,
+      protein_g: null,
+      carbohydrate_g: null,
+      fat_g: null,
+    },
+  };
+  for (const order of [
+    [solid, soup],
+    [soup, solid],
+  ]) {
+    item.nutrition_profiles = order;
+    const html = render(item);
+    expect(html).toContain("连汤吃");
+    expect(html).toContain("只吃肉丸（固形物）");
+    expect(html).toContain("各自一份");
+    expect(html).toContain("暂无通用默认参考");
+    expect(html).not.toContain(">默认参考<");
+  }
+  item.nutrition_profiles!.push({
+    ...solid,
+    id: "test-other",
+    match: { edible_part: "另一种吃法" },
+    per_serving: undefined,
+  });
+  const html = render(item);
+  expect(html).toContain("另一种吃法");
+  expect(html).not.toContain("各自一份");
+  expect(html).not.toContain("一人份营养估算");
+});
