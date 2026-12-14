@@ -50,10 +50,13 @@ npm run preview
 | [manifest.json](public/manifest.json)                         | 完整图片目录，另含菜谱正文及历史生成 Prompt。                             |
 | [nutrition/index.json](public/nutrition/index.json)           | 完整营养目录，另含方案列表及评估记录。                                    |
 | [meals/index.json](public/meals/index.json)                   | 场景餐食搭配、默认用量、可选替换、配料、营养及出处。 |
+| [meals/descriptor.json](public/meals/descriptor.json)         | 独立整餐入口的相对路径、整餐版本、营养版本、字节数和 SHA-256。 |
 
 线上地址以站点根目录为基准，例如 [manifest-lite.json](https://linzheng99.github.io/recipe-art-catalog/manifest-lite.json)。图片及详情的相对路径使用 `new URL(path, manifestURL)` 解析。公开目录保持 `schema_version=1`，菜品 `key`、`recipe_ids` 和已有图片摘要地址保持稳定。
 
-轻量索引构建时校验方案 ID、所属菜谱与默认引用。`profile_ids` 列出可选方案，`nutrition.status` 为 `unknown` 时不能按列表顺序或 ID 推断默认值。例如瘦肉丸汤需区分是否喝汤。
+构建时逐字段核对默认营养和已审核方案，公开客户端校验轻量与完整索引中的方案 ID、所属菜谱和默认关系。`profile_ids` 列出可选方案，`nutrition.status` 为 `unknown` 时不能按列表顺序或 ID 推断默认值。例如瘦肉丸汤可按各自一份或相同克数比较连汤和只吃固形物两种吃法。
+
+首次对接可先运行 [Mealora 离线样例](docs/MEALORA_INTEGRATION.md#离线验证接入)。各入口的字节预算、构建计时、数据兼容性和验证结果见[目录重构验收记录](docs/CATALOG_REFACTOR.md)。
 
 ## 营养参考
 

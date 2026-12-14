@@ -101,7 +101,7 @@ import {
   findNutritionProfiles,
   calculateNutrition,
   loadNutritionDetails,
-} from './nutrition-client.mjs';
+} from './nutrition/client.js';
 
 const manifestURL = 'https://linzheng99.github.io/recipe-art-catalog/manifest-lite.json';
 const loaded = await loadNutritionIndex(manifestURL);
