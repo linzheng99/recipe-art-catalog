@@ -163,3 +163,25 @@ test("Mealora 每个 JSON 独立受 8 MiB 限制，以 UTF-8 文件字节数计"
     assert.ok(body.byteLength <= limit, name);
   }
 });
+
+test("Mealora 样例可由审核过的公开索引复现，不附带原稿和候选记录", async () => {
+  const { mealoraExample } = await import("../scripts/mealora-example.mjs");
+  const index = JSON.parse(
+    await readFile(new URL("../public/nutrition/index.json", import.meta.url)),
+  );
+  for (const [file, expected] of mealoraExample(index)) {
+    const actual = await readFile(
+      new URL("../examples/mealora/" + file, import.meta.url),
+      "utf8",
+    );
+    assert.equal(
+      actual === expected,
+      true,
+      "请用 node scripts/mealora-example.mjs 更新并复核 " + file,
+    );
+    assert.doesNotMatch(
+      actual,
+      /sources\/|candidate_fdc_ids|generation|source_records|reviewer|\.png/,
+    );
+  }
+});

@@ -2,7 +2,24 @@
 
 Mealora读取本项目**按菜谱汇总、计算后的JSON**。不读取 `sources/nutrition/usda/`，也不在前端放USDA Key。
 
-营养数据由GitHub Actions随站点构建发布。请以实际部署的版本为准；未部署的新入口返回404时使用已有完整入口或其他来源，不将本地构建状态当作线上状态。
+营养数据由 GitHub Actions 随站点构建发布。请以实际部署的版本为准。仅在旧清单未声明轻量地址时自动使用完整入口。已声明的轻量文件返回 404、摘要不符或内容失效时，保留错误原因并重试，避免混用版本。
+
+## 离线验证接入
+
+从 [样例清单](../examples/mealora/manifest-lite.json) 读取 `nutrition_catalog.lite`，相对于清单地址加载[样例营养索引](../examples/mealora/nutrition/index-lite.json)。先按原始字节核对 `bytes` 与 `sha256`，再校验 v1 结构、`nutrition_catalog.version` 与索引的 `version`、方案归属和默认关系。清单自己的 `version` 独立于营养版本。
+
+在仓库根目录执行 `node --test tests/mealora-example.test.mjs`。这组[示例测试](../tests/mealora-example.test.mjs)只需 Node.js 22.14+、两份 JSON 和公开客户端及其同目录依赖，无需联网或配置密钥。其他语言可直接复用两份 JSON 和以下断言。
+
+| 样例 | 预期行为 |
+| --- | --- |
+| `catalog-lean-pork-meatball-soup` | 没有默认值。按 `profile_ids` 和 `nutrition_profiles[].match` 确认连汤 435 克或固形物 165 克。 |
+| `steamed-egg` | 同一插画对应两篇菜谱，按 `recipe_id` 分别取各自的 `nutrition.profile_id`。 |
+| `catalog-roasted-duck-leg` | 已审核但无适用参考，能量为 `null`。 |
+| `howtocook-eb849be42cbb` | 核对 `match.food_proxies`、标准配方和假设重量。已失效的方案 ID 不能沿用。 |
+| `food-mcd-cn-42-1`、`food-sprite-hk-no-sugar` | 核对品牌、地区与规格。分别按份或每 100 毫升换算，克数未知，明确的 0 保持为 0。 |
+| 在内存中替换方案引用或索引版本 | 即使重算字节数与摘要，客户端也应返回 `fallback` 和可定位的 `issue`。 |
+
+样例仅覆盖营养匹配。它有独立版本，保留公开追溯字段和详情描述，不打包图片、原稿、详情文件或完整回退索引。维护者使用 `node scripts/mealora-example.mjs` 从已构建的公开索引重新提取，复核差异后提交。实际接入时按 `recipe_id`、`profile_id`、`data_version` 记录所选依据，目录更新后重新核对。整餐另按 [整餐接入说明](MEAL_PLANS.md) 比对 `meal_catalog.nutrition_version` 和营养版本。
 
 ## Mealora 服务端配置
 
@@ -149,7 +166,7 @@ Actions每次发布还提供 `nutrition/changes.json`，包含本次push对应�
 
 ## 新增官方食物成分来源
 
-目前372篇有可读参考，其中21篇属于同类食物代理粗估。JSON字段位置保持不变；混合来源方案新增 `method=recipe_estimate`，旧USDA方法仍为 `usda_direct` / `usda_recipe_estimate`。严格枚举或旧版客户端请更新本仓库的客户端及类型声明。
+引入混合来源时的快照有 372 篇可读参考，其中 21 篇属于同类食物代理粗估。最新覆盖以实际索引为准。JSON 字段位置保持不变，混合来源方案新增 `method=recipe_estimate`，旧 USDA 方法仍为 `usda_direct` / `usda_recipe_estimate`。严格枚举或旧版客户端请更新本仓库的客户端及类型声明。
 
 例如 `howtocook-cf76d9b00d1d`（韭菜炒蛋）的 `nutrition.per_100g` 为：
 
