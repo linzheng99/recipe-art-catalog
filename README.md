@@ -127,3 +127,9 @@ Mealora 服务端配置 `FOOD_ARTWORK_MANIFEST_URL` 和 `FOOD_NUTRITION_MANIFEST
 从 `manifest-lite.json` 读取 `schema_version`、`version`、`versions` 和 `resources`。离线核对可先取 `manifest-lite.integrity.json`，对照入口原始字节长度和 SHA-256。所有路径相对于发布根目录。每次获取模块后先验证字节数与摘要，校验失败保留上次完整缓存。
 
 `versions.catalog` 保留食谱目录版本。`versions.nutrition` 对应营养计算依据，`versions.meals` 对应配餐模板。旧的 `nutrition_catalog.lite` 和 `meal_catalog` 继续可用，分别与 `resources.nutrition_lite`、`resources.meals` 指向同一份文件。配餐的 `nutrition_version` 必须与所用营养版本一致。用户份量、品牌选择和记录仍由接入方保存。
+
+## 自动更新与发布验证
+
+默认分支发布后，可通过同目录的 `manifest-lite.integrity.json` 检查更新。先比较其中的 SHA-256，再核验 `manifest-lite.json` 的长度、摘要及各模块版本。按 `resources` 的相对路径读取所需模块，复用摘要未变的内容。只有整套数据通过校验才切换，遇到 CDN 缓存尚未更新时保留上一版并稍后重试。媒体按需加载。
+
+运行 `npm run build` 和 `node scripts/verify-release.mjs` 检查发布产物。Pages 工作流上传前校验声明的 JSON 资源，部署后再核对公开入口与本次构建摘要。部署后的检查失败会标记工作流失败，不会撤回已上线的静态文件。
