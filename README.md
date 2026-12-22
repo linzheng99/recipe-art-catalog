@@ -121,3 +121,9 @@ Mealora 服务端配置 `FOOD_ARTWORK_MANIFEST_URL` 和 `FOOD_NUTRITION_MANIFEST
 ## 自由使用
 
 任何人均可免费使用本项目的独立插画、新增代码、生成提示词和自行维护的目录内容，包括个人或商业用途，允许复制、修改和分发，无需另行申请。授权说明见 [LICENSE](LICENSE)；第三方内容继续遵循各自原有许可。
+
+### 跨项目目录入口
+
+从 `manifest-lite.json` 读取 `schema_version`、`version`、`versions` 和 `resources`。离线核对可先取 `manifest-lite.integrity.json`，对照入口原始字节长度和 SHA-256。所有路径相对于发布根目录。每次获取模块后先验证字节数与摘要，校验失败保留上次完整缓存。
+
+`versions.catalog` 保留食谱目录版本。`versions.nutrition` 对应营养计算依据，`versions.meals` 对应配餐模板。旧的 `nutrition_catalog.lite` 和 `meal_catalog` 继续可用，分别与 `resources.nutrition_lite`、`resources.meals` 指向同一份文件。配餐的 `nutrition_version` 必须与所用营养版本一致。用户份量、品牌选择和记录仍由接入方保存。

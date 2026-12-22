@@ -80,17 +80,45 @@ export async function publishCatalog({
   const text = JSON.stringify(manifest, null, 2) + "\n";
   const runtime = createRuntimeCatalog(manifest);
   // 先写内容寻址的正文，再更新入口；旧摘要文件保留，已打开的页面仍能读取旧版本。
-  const runtimeFiles = [
-    ["meals/index.json", mealText],
-    ["meals/descriptor.json", JSON.stringify(manifest.meal_catalog) + "\n"],
-    ["nutrition/index-lite.json", nutritionLite.text],
-    [
+  const entries = {
+    meals: ["meals/index.json", mealText],
+    meal_descriptor: [
+      "meals/descriptor.json",
+      JSON.stringify(manifest.meal_catalog) + "\n",
+    ],
+    nutrition_lite: ["nutrition/index-lite.json", nutritionLite.text],
+    nutrition: [
       "nutrition/index.json",
       JSON.stringify(nutritionCatalog.index, null, 2) + "\n",
     ],
-    ["manifest-lite.json", JSON.stringify(runtime.index) + "\n"],
-    ["manifest.json", text],
-  ];
+    manifest: ["manifest.json", text],
+  };
+  const runtimeFiles = Object.values(entries);
+  // 共用入口按实际发布字节计算，沿用已有的营养、配餐独立版本。
+  const descriptor = (path, body) => ({
+    path,
+    bytes: Buffer.byteLength(body),
+    sha256: hash(body),
+  });
+  const resources = Object.fromEntries(
+    Object.entries(entries).map(([key, [file, body]]) => [
+      key,
+      descriptor(file, body),
+    ]),
+  );
+  const versions = {
+    catalog: manifest.version,
+    nutrition: manifest.nutrition_catalog.version,
+    meals: manifest.meal_catalog.version,
+  };
+  const lite = JSON.stringify({ ...runtime.index, versions, resources }) + "\n";
+  runtimeFiles.push(
+    ["manifest-lite.json", lite],
+    [
+      "manifest-lite.integrity.json",
+      JSON.stringify(descriptor("manifest-lite.json", lite)) + "\n",
+    ],
+  );
   const sizes = Object.fromEntries(
     runtimeFiles.map(([file, body]) => [
       file,
